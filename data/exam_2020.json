@@ -6,7 +6,7 @@
     "area": "Linguagens",
     "topicoCodigo": "L4",
     "topico": "Variação e Preconceito Linguístico",
-    "textoApoio": "Título da tira: \"Chico Bento em BOM PORTUGUÊS\"\nQuadro 1: Chico Bento: \"INTÃO, FESSORA... QUAR SÃO MINHAS NOTA?\" | Professora: \"COMO?\"\nQuadro 2: Chico Bento: \"QUAR SÃO MINHAS NOTA?\" | Professora: \"QUAIS SÃO AS MINHAS NOTAS, CHICO!\"\nQuadro 3: Chico Bento: \"I EU QUI VÔ SABÊ?\" | Professora: \"OCÊ TAMBÉM FEIZ PROVA?\" (nota: erro de revisão na tira original ou fala de Chico continuada; na sequência, a professora reage indignada).\nQuadro 4: Professora: \"ISSO É LÁ PORTUGUÊS QUE SE FALE? JÁ PRO CASTIGO!\" | Chico Bento: \"MAIS...\"\nQuadro 5: Professora: \"E AMANHÃ QUERO VOCÊ O FINO NO PORTUGUÊS!\"\nFonte: SOUSA, M. Chico Bento. 1995.",
+    "textoApoio": "Título da tira: \"Chico Bento em BOM PORTUGUÊS\"\nQuadro 1: Chico Bento: \"INTÃO, FESSORA... QUAR SÃO MINHAS NOTA?\" — Professora: \"COMO?\"\nQuadro 2: Chico Bento: \"QUAR SÃO MINHAS NOTA?\" — Professora: \"QUAIS SÃO AS MINHAS NOTAS, CHICO!\"\nQuadro 3: Chico Bento: \"I EU QUI VÔ SABÊ?\" — Professora: \"OCÊ TAMBÉM FEIZ PROVA?\" (nota: erro de revisão na tira original ou fala de Chico continuada; na sequência, a professora reage indignada).\nQuadro 4: Professora: \"ISSO É LÁ PORTUGUÊS QUE SE FALE? JÁ PRO CASTIGO!\" — Chico Bento: \"MAIS...\"\nQuadro 5: Professora: \"E AMANHÃ QUERO VOCÊ O FINO NO PORTUGUÊS!\"\nFonte: SOUSA, M. Chico Bento. 1995.",
     "imagem": "img/2020/p03_0.jpeg",
     "enunciado": "Leia atentamente a tira abaixo e, considerando o texto e as variações de uso da linguagem, assinale a alternativa que apresenta a interpretação mais adequada:",
     "alternativas": {
@@ -30,11 +30,27 @@
     "visual": {
       "type": "table",
       "title": "Variação Linguística na Tira",
-      "headers": ["Aspecto", "Variante Rural (Chico Bento)", "Norma-Padrão Escolar"],
+      "headers": [
+        "Aspecto",
+        "Variante Rural (Chico Bento)",
+        "Norma-Padrão Escolar"
+      ],
       "rows": [
-        ["Exemplo na tira", "\"Quar são minhas nota?\"", "\"Quais são as minhas notas?\""],
-        ["Natureza linguística", "Variante regional legítima", "Variante de prestígio formal"],
-        ["Postura adequada", "Respeitar e ampliar repertório", "Ensinar sem estigmatizar"]
+        [
+          "Exemplo na tira",
+          "\"Quar são minhas nota?\"",
+          "\"Quais são as minhas notas?\""
+        ],
+        [
+          "Natureza linguística",
+          "Variante regional legítima",
+          "Variante de prestígio formal"
+        ],
+        [
+          "Postura adequada",
+          "Respeitar e ampliar repertório",
+          "Ensinar sem estigmatizar"
+        ]
       ]
     }
   },
@@ -108,13 +124,31 @@
     "visual": {
       "type": "table",
       "title": "Elementos da Notícia no Texto",
-      "headers": ["Pergunta do Lide", "Informação no Texto"],
+      "headers": [
+        "Pergunta do Lide",
+        "Informação no Texto"
+      ],
       "rows": [
-        ["O quê?", "Apagão no sistema interconectado"],
-        ["Quem?", "47,4 milhões de pessoas (Argentina e Uruguai)"],
-        ["Quando?", "Manhã de 16 de junho de 2019, às 7h06"],
-        ["Onde?", "Argentina e Uruguai (Usina de Salto Grande)"],
-        ["Fontes", "UTE (Uruguai) e Edesur (Argentina)"]
+        [
+          "O quê?",
+          "Apagão no sistema interconectado"
+        ],
+        [
+          "Quem?",
+          "47,4 milhões de pessoas (Argentina e Uruguai)"
+        ],
+        [
+          "Quando?",
+          "Manhã de 16 de junho de 2019, às 7h06"
+        ],
+        [
+          "Onde?",
+          "Argentina e Uruguai (Usina de Salto Grande)"
+        ],
+        [
+          "Fontes",
+          "UTE (Uruguai) e Edesur (Argentina)"
+        ]
       ]
     }
   },
@@ -189,11 +223,27 @@
     "visual": {
       "type": "table",
       "title": "O Sentido de 'Legal!' na Crônica",
-      "headers": ["Momento no Texto", "Comportamento do Filho", "Sentido Real"],
+      "headers": [
+        "Momento no Texto",
+        "Comportamento do Filho",
+        "Sentido Real"
+      ],
       "rows": [
-        ["Ao desembrulhar", "Procura botão de ligar e manual", "Decepção disfarçada por educação"],
-        ["Após o diálogo", "Deixa a bola de lado e joga videogame", "Indiferença pelo brinquedo"],
-        ["Pai faz embaixadinhas", "Diz 'Legal' sem desviar os olhos da TV", "Descaso completo"]
+        [
+          "Ao desembrulhar",
+          "Procura botão de ligar e manual",
+          "Decepção disfarçada por educação"
+        ],
+        [
+          "Após o diálogo",
+          "Deixa a bola de lado e joga videogame",
+          "Indiferença pelo brinquedo"
+        ],
+        [
+          "Pai faz embaixadinhas",
+          "Diz 'Legal' sem desviar os olhos da TV",
+          "Descaso completo"
+        ]
       ]
     }
   },
@@ -229,8 +279,16 @@
       "type": "bar",
       "title": "Relação Uso de Telas × Felicidade (Segundo o Estudo)",
       "unit": "h/sem",
-      "labels": ["Sem contato (0h)", "Uso moderado (1–5h)", "Uso excessivo (>20h)"],
-      "values": [0, 3, 20],
+      "labels": [
+        "Sem contato (0h)",
+        "Uso moderado (1–5h)",
+        "Uso excessivo (>20h)"
+      ],
+      "values": [
+        0,
+        3,
+        20
+      ],
       "highlight": 1
     }
   },
@@ -245,11 +303,11 @@
     "imagem": null,
     "enunciado": "Em relação à notícia “Adolescentes que passam menos tempo na frente de telas são mais felizes”, marque a alternativa CORRETA:",
     "alternativas": {
-      "A": "Na frase “[...] é muito difícil manter uma amizade sem mandar mensagens, _ou_ estar nas redes sociais”, a conjunção em destaque tem sentido de exclusão.",
-      "B": "Caso o sujeito da sentença “Seus pais têm toda razão” fosse para o singular, manteríamos a forma verbal “_têm_”.",
-      "C": "Na frase “Mas não adianta _jogar o celular dos adolescentes pela janela_”, a expressão em destaque tem sentido figurado.",
-      "D": "Na frase “A razão _pode ser_ porque eles acabam excluídos do contexto social de um colégio”, a locução verbal em destaque confere um caráter de certeza à informação.",
-      "E": "Na frase “Os jovens que passaram pouco tempo na frente das telas eram _mais_ felizes _do que_ aqueles sem qualquer tipo de contato com meios digitais”, temos um comparativo de inferioridade."
+      "A": "Na frase “[...] é muito difícil manter uma amizade sem mandar mensagens, __ou__ estar nas redes sociais”, a conjunção em destaque tem sentido de exclusão.",
+      "B": "Caso o sujeito da sentença “Seus pais têm toda razão” fosse para o singular, manteríamos a forma verbal “__têm__”.",
+      "C": "Na frase “Mas não adianta __jogar o celular dos adolescentes pela janela__”, a expressão em destaque tem sentido figurado.",
+      "D": "Na frase “A razão __pode ser__ porque eles acabam excluídos do contexto social de um colégio”, a locução verbal em destaque confere um caráter de certeza à informação.",
+      "E": "Na frase “Os jovens que passaram pouco tempo na frente das telas eram __mais__ felizes __do que__ aqueles sem qualquer tipo de contato com meios digitais”, temos um comparativo de inferioridade."
     },
     "gabarito": "C",
     "correcao": "A expressão \"jogar o celular dos adolescentes pela janela\" não deve ser interpretada literalmente (arremessar o aparelho pela vidraça), mas em sentido figurado (conotativo), indicando que não resolve proibir radicalmente ou se livrar por completo do celular.",
@@ -265,13 +323,37 @@
     "visual": {
       "type": "table",
       "title": "Revisão Gramatical das 5 Alternativas",
-      "headers": ["Item", "Tópico Cobrado", "Correção"],
+      "headers": [
+        "Item",
+        "Tópico Cobrado",
+        "Correção"
+      ],
       "rows": [
-        ["A", "Valor de 'ou'", "Alternância inclusiva, não exclusão"],
-        ["B", "Concordância de 'ter'", "Singular: 'tem' (sem acento); Plural: 'têm'"],
-        ["C", "Sentido figurado", "'Jogar pela janela' = proibir radicalmente (CORRETA)"],
-        ["D", "Locução 'pode ser'", "Indica hipótese/dúvida, não certeza"],
-        ["E", "'Mais ... do que'", "Comparativo de superioridade"]
+        [
+          "A",
+          "Valor de 'ou'",
+          "Alternância inclusiva, não exclusão"
+        ],
+        [
+          "B",
+          "Concordância de 'ter'",
+          "Singular: 'tem' (sem acento); Plural: 'têm'"
+        ],
+        [
+          "C",
+          "Sentido figurado",
+          "'Jogar pela janela' = proibir radicalmente (CORRETA)"
+        ],
+        [
+          "D",
+          "Locução 'pode ser'",
+          "Indica hipótese/dúvida, não certeza"
+        ],
+        [
+          "E",
+          "'Mais ... do que'",
+          "Comparativo de superioridade"
+        ]
       ]
     }
   },
@@ -282,9 +364,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "O Sr. e a Sra. Dursley, da rua dos Alfeneiros, nº 4, se orgulhavam de dizer que eram perfeitamente normais, muito bem, obrigado. Eram as últimas pessoas no mundo que se esperaria que se metessem em alguma coisa estranha ou misteriosa, _porque_ simplesmente não compactuavam com esse tipo de bobagem.\nO Sr. Dursley era diretor de uma firma chamada Grunnings, que fazia perfurações. Era um homem alto e corpulento quase sem pescoço, _embora_ tivesse enormes bigodes. [...]\nOs Dursley tinham tudo que queriam, _mas_ tinham também um segredo, e seu maior receio era que alguém o descobrisse.\n\nFonte: ROWLING, J. K. Harry Potter e a pedra filosofal. Rio de Janeiro: Rocco, 2000, p. 7.",
+    "textoApoio": "O Sr. e a Sra. Dursley, da rua dos Alfeneiros, nº 4, se orgulhavam de dizer que eram perfeitamente normais, muito bem, obrigado. Eram as últimas pessoas no mundo que se esperaria que se metessem em alguma coisa estranha ou misteriosa, **__1__** simplesmente não compactuavam com esse tipo de bobagem.\nO Sr. Dursley era diretor de uma firma chamada Grunnings, que fazia perfurações. Era um homem alto e corpulento quase sem pescoço, **__1__** tivesse enormes bigodes. [...]\nOs Dursley tinham tudo que queriam, **__1__** tinham também um segredo, e seu maior receio era que alguém o descobrisse.\n\nFonte: ROWLING, J. K. Harry Potter e a pedra filosofal. Rio de Janeiro: Rocco, 2000, p. 7.",
     "imagem": null,
-    "enunciado": "Conjunções são palavras que ligam orações ou termos. No trecho lido, há três conjunções sublinhadas (destacadas entre sublinhados no texto: porque, embora, mas). Com relação ao valor semântico, isto é, o sentido que essas conjunções expressam nos períodos, é correto afirmar que os itens sublinhados transmitem, respectivamente, as ideias de:",
+    "enunciado": "Conjunções são palavras que ligam orações ou termos. No trecho lido, há três conjunções sublinhadas. Com relação ao valor semântico, isto é, o sentido que essas conjunções expressam nos períodos, é correto afirmar que os itens sublinhados transmitem, respectivamente, as ideias de:",
     "alternativas": {
       "A": "proporção, tempo e consequência.",
       "B": "soma, alternância e explicação.",
@@ -306,11 +388,27 @@
     "visual": {
       "type": "table",
       "title": "Classificação das Conjunções no Trecho",
-      "headers": ["Conjunção", "Trecho", "Valor Semântico"],
+      "headers": [
+        "Conjunção",
+        "Trecho",
+        "Valor Semântico"
+      ],
       "rows": [
-        ["porque", "...porque simplesmente não compactuavam...", "Explicação"],
-        ["embora", "...embora tivesse enormes bigodes.", "Concessão"],
-        ["mas (+ também)", "...mas tinham também um segredo...", "Adição (acréscimo)"]
+        [
+          "porque",
+          "...porque simplesmente não compactuavam...",
+          "Explicação"
+        ],
+        [
+          "embora",
+          "...embora tivesse enormes bigodes.",
+          "Concessão"
+        ],
+        [
+          "mas (+ também)",
+          "...mas tinham também um segredo...",
+          "Adição (acréscimo)"
+        ]
       ]
     }
   },
@@ -439,7 +537,7 @@
     "area": "Matemática",
     "topicoCodigo": "M1c",
     "topico": "Reais, Potenciação, Radiciação e Expressões",
-    "textoApoio": "Categorização da condição da saúde de uma pessoa adulta (homem e mulher) de acordo com o índice de massa corporal:\nCondição da saúde de uma pessoa de acordo com o seu peso | Mulheres | Homens\nAbaixo do peso | Menor do que 19,1 | Menor do que 20,7\nNo peso normal | 19,1–25,8 | 20,7–26,4\nMarginalmente acima do peso | 25,8–27,3 | 26,4–27,8\nAcima do peso ideal | 27,3–32,3 | 27,8–31,1\nObeso | Maior do que 32,3 | Maior do que 31,1\nFonte: Ministério da Saúde.",
+    "textoApoio": "Categorização da condição da saúde de uma pessoa adulta (homem e mulher) de acordo com o índice de massa corporal:\nCondição da saúde de uma pessoa de acordo com o seu peso | Mulheres | Homens\n| --- | --- | --- |\nAbaixo do peso | Menor do que 19,1 | Menor do que 20,7\nNo peso normal | 19,1–25,8 | 20,7–26,4\nMarginalmente acima do peso | 25,8–27,3 | 26,4–27,8\nAcima do peso ideal | 27,3–32,3 | 27,8–31,1\nObeso | Maior do que 32,3 | Maior do que 31,1\nFonte: Ministério da Saúde.",
     "imagem": null,
     "enunciado": "O índice (I) de massa corporal de uma pessoa adulta é expresso pela relação: I = m/h² em que m é a massa do corpo expressa em quilogramas, e h é a altura da pessoa, em metros. O índice (I) possibilita categorizar uma pessoa adulta segundo a tabela. Com base nas informações mencionadas anteriormente, uma mulher – cuja massa é de 72 quilogramas e cuja altura é de 1,6 metros – é considerada:",
     "alternativas": {
@@ -503,12 +601,37 @@
     "visual": {
       "type": "table",
       "title": "Julgamento das Equações do 2º Grau",
-      "headers": ["Item", "Equação", "Verificação", "Status"],
+      "headers": [
+        "Item",
+        "Equação",
+        "Verificação",
+        "Status"
+      ],
       "rows": [
-        ["I", "x² - 4x + 3 = 0", "Produto = c/a = 3/1 = 3", "Verdadeira"],
-        ["II", "x² - 4x + 4 = 0", "Δ = (-4)² - 4·1·4 = 0 (raízes iguais)", "Verdadeira"],
-        ["III", "x² - 9 = 0", "x = +3 e x = -3 (uma positiva)", "Falsa"],
-        ["IV", "x² - 5x + 6 = 0", "Soma = -b/a = -(-5)/1 = +5", "Falsa"]
+        [
+          "I",
+          "x² - 4x + 3 = 0",
+          "Produto = c/a = 3/1 = 3",
+          "Verdadeira"
+        ],
+        [
+          "II",
+          "x² - 4x + 4 = 0",
+          "Δ = (-4)² - 4·1·4 = 0 (raízes iguais)",
+          "Verdadeira"
+        ],
+        [
+          "III",
+          "x² - 9 = 0",
+          "x = +3 e x = -3 (uma positiva)",
+          "Falsa"
+        ],
+        [
+          "IV",
+          "x² - 5x + 6 = 0",
+          "Soma = -b/a = -(-5)/1 = +5",
+          "Falsa"
+        ]
       ]
     }
   },
@@ -544,8 +667,16 @@
       "type": "bar",
       "title": "Descontos Possíveis sobre R$ 120,00",
       "unit": "R$",
-      "labels": ["1 dia antes (5%)", "2 dias antes (10%)", "3 dias antes (15%)"],
-      "values": [6, 12, 18],
+      "labels": [
+        "1 dia antes (5%)",
+        "2 dias antes (10%)",
+        "3 dias antes (15%)"
+      ],
+      "values": [
+        6,
+        12,
+        18
+      ],
       "highlight": 1
     }
   },
@@ -556,7 +687,7 @@
     "area": "Matemática",
     "topicoCodigo": "M4",
     "topico": "Gráficos, Tabelas, Média e Probabilidade",
-    "textoApoio": "Tabela de notas de João:\nAvaliação | Nota\nPrimeira | 5,8\nSegunda | 6,5\nTerceira | 7,0\nQuarta | 8,2",
+    "textoApoio": "Tabela de notas de João:\nAvaliação | Nota\n| --- | --- |\nPrimeira | 5,8\nSegunda | 6,5\nTerceira | 7,0\nQuarta | 8,2",
     "imagem": null,
     "enunciado": "Em um comunicado geral, no início do período letivo, a professora de Matemática informou que faria 5 (cinco) avaliações escritas durante o semestre e que a nota final da disciplina seria composta pela média aritmética dessas avaliações. Assim, a aprovação se daria pela média igual ou superior a 7,0 (sete) pontos. João, aluno desta turma, recebeu as notas das 4 (quatro) primeiras avaliações e organizou-as em uma sequência. Qual deverá ser a nota mínima de João, na quinta avaliação, para que ele obtenha aprovação no semestre?",
     "alternativas": {
@@ -581,8 +712,20 @@
       "type": "bar",
       "title": "Notas de João × Meta (7,0)",
       "unit": "pts",
-      "labels": ["1ª Av.", "2ª Av.", "3ª Av.", "4ª Av.", "5ª Av. (mín.)"],
-      "values": [5.8, 6.5, 7.0, 8.2, 7.5],
+      "labels": [
+        "1ª Av.",
+        "2ª Av.",
+        "3ª Av.",
+        "4ª Av.",
+        "5ª Av. (mín.)"
+      ],
+      "values": [
+        5.8,
+        6.5,
+        7.0,
+        8.2,
+        7.5
+      ],
       "highlight": 4
     }
   },
@@ -697,11 +840,27 @@
     "visual": {
       "type": "table",
       "title": "Aplicação das Leis de Newton ao Empurrar o Carro",
-      "headers": ["Afirmação", "Lei Envolvida", "Análise"],
+      "headers": [
+        "Afirmação",
+        "Lei Envolvida",
+        "Análise"
+      ],
       "rows": [
-        ["Força no carro > força em nós", "3ª Lei (Ação e Reação)", "Falsa — módulos são sempre iguais"],
-        ["F_R = massa × aceleração", "2ª Lei (Dinâmica)", "Verdadeira — definição de F_R = m·a"],
-        ["Ao iniciar movimento, F_R = 0", "1ª e 2ª Leis", "Falsa — sair do repouso exige aceleração (F_R ≠ 0)"]
+        [
+          "Força no carro > força em nós",
+          "3ª Lei (Ação e Reação)",
+          "Falsa — módulos são sempre iguais"
+        ],
+        [
+          "F_R = massa × aceleração",
+          "2ª Lei (Dinâmica)",
+          "Verdadeira — definição de F_R = m·a"
+        ],
+        [
+          "Ao iniciar movimento, F_R = 0",
+          "1ª e 2ª Leis",
+          "Falsa — sair do repouso exige aceleração (F_R ≠ 0)"
+        ]
       ]
     }
   },
@@ -736,11 +895,27 @@
     "visual": {
       "type": "table",
       "title": "Organização da Tabela Periódica",
-      "headers": ["Estrutura", "Direção", "O que indica no Átomo"],
+      "headers": [
+        "Estrutura",
+        "Direção",
+        "O que indica no Átomo"
+      ],
       "rows": [
-        ["Períodos (1 a 7)", "Linhas horizontais", "Quantidade de camadas eletrônicas (K, L, M...)"],
-        ["Grupos / Famílias (1 a 18)", "Colunas verticais", "Semelhança química / elétrons de valência"],
-        ["Número Atômico (Z)", "Ordem crescente", "Quantidade de prótons no núcleo"]
+        [
+          "Períodos (1 a 7)",
+          "Linhas horizontais",
+          "Quantidade de camadas eletrônicas (K, L, M...)"
+        ],
+        [
+          "Grupos / Famílias (1 a 18)",
+          "Colunas verticais",
+          "Semelhança química / elétrons de valência"
+        ],
+        [
+          "Número Atômico (Z)",
+          "Ordem crescente",
+          "Quantidade de prótons no núcleo"
+        ]
       ]
     }
   },
@@ -751,7 +926,7 @@
     "area": "Ciências da Natureza",
     "topicoCodigo": "N1a",
     "topico": "Mecânica (Velocidade, Leis de Newton, SI)",
-    "textoApoio": "Tabela de viagem com saída às 7h30min para Blumenau – SC:\nViajante | Origem | Distância | Velocidade Média\nPedro | Santa Rosa do Sul – SC | 380 km | 95 km/h\nPaulo | Rio do Sul – SC | 100 km | 50 km/h\nTiago | Concórdia – SC | 390 km | 65 km/h\nJoão | Videira – SC | 280 km | 40 km/h\nMarcos | São Bento do Sul – SC | 120 km | 40 km/h",
+    "textoApoio": "Tabela de viagem com saída às 7h30min para Blumenau – SC:\nViajante | Origem | Distância | Velocidade Média\n| --- | --- | --- | --- |\nPedro | Santa Rosa do Sul – SC | 380 km | 95 km/h\nPaulo | Rio do Sul – SC | 100 km | 50 km/h\nTiago | Concórdia – SC | 390 km | 65 km/h\nJoão | Videira – SC | 280 km | 40 km/h\nMarcos | São Bento do Sul – SC | 120 km | 40 km/h",
     "imagem": null,
     "enunciado": "Pedro, Paulo, Tiago, João e Marcos fizeram uma viagem com destino a Blumenau – SC. Todos iniciaram a viagem às 7h30min do mesmo dia. A tabela apresenta a cidade de origem de cada um, a distância entre Blumenau e a cidade de origem e a velocidade média da viagem. Assinale a alternativa que contém APENAS os indivíduos que concluíram a viagem antes do meio-dia.",
     "alternativas": {
@@ -776,8 +951,20 @@
       "type": "bar",
       "title": "Duração da Viagem até Blumenau (Limite: 4,5 h)",
       "unit": "h",
-      "labels": ["Pedro", "Paulo", "Tiago", "João", "Marcos"],
-      "values": [4, 2, 6, 7, 3],
+      "labels": [
+        "Pedro",
+        "Paulo",
+        "Tiago",
+        "João",
+        "Marcos"
+      ],
+      "values": [
+        4,
+        2,
+        6,
+        7,
+        3
+      ],
       "highlight": 0
     }
   },
@@ -812,12 +999,32 @@
     "visual": {
       "type": "table",
       "title": "Análise Física da Corrida de F1",
-      "headers": ["Afirmação", "Conceito", "Veredicto"],
+      "headers": [
+        "Afirmação",
+        "Conceito",
+        "Veredicto"
+      ],
       "rows": [
-        ["I. Ec aumenta até 150 km/h", "Ec = m·v² / 2", "Correta"],
-        ["II. Ec constante ao frear", "Redução de v reduz Ec", "Incorreta"],
-        ["III. km/h é unidade do SI", "SI usa m/s", "Incorreta"],
-        ["IV. Atrito permite a curva", "Atrito = força centrípeta", "Correta"]
+        [
+          "I. Ec aumenta até 150 km/h",
+          "Ec = m·v² / 2",
+          "Correta"
+        ],
+        [
+          "II. Ec constante ao frear",
+          "Redução de v reduz Ec",
+          "Incorreta"
+        ],
+        [
+          "III. km/h é unidade do SI",
+          "SI usa m/s",
+          "Incorreta"
+        ],
+        [
+          "IV. Atrito permite a curva",
+          "Atrito = força centrípeta",
+          "Correta"
+        ]
       ]
     }
   },
@@ -852,13 +1059,37 @@
     "visual": {
       "type": "table",
       "title": "Hierarquia Taxonômica: Cachorro × Gato",
-      "headers": ["Categoria (ReFiCOFaGE)", "Cachorro", "Gato"],
+      "headers": [
+        "Categoria (ReFiCOFaGE)",
+        "Cachorro",
+        "Gato"
+      ],
       "rows": [
-        ["Reino", "Animalia", "Animalia"],
-        ["Filo", "Chordata", "Chordata"],
-        ["Classe", "Mammalia", "Mammalia"],
-        ["Família", "Canidae", "Felidae"],
-        ["Espécie", "Canis lupus familiaris", "Felis catus"]
+        [
+          "Reino",
+          "Animalia",
+          "Animalia"
+        ],
+        [
+          "Filo",
+          "Chordata",
+          "Chordata"
+        ],
+        [
+          "Classe",
+          "Mammalia",
+          "Mammalia"
+        ],
+        [
+          "Família",
+          "Canidae",
+          "Felidae"
+        ],
+        [
+          "Espécie",
+          "Canis lupus familiaris",
+          "Felis catus"
+        ]
       ]
     }
   },
@@ -894,9 +1125,18 @@
       "type": "timeline",
       "title": "Marcos Históricos da República Brasileira",
       "events": [
-        {"year": "1894–1930", "label": "República Oligárquica: Café com Leite, coronelismo, voto de cabresto"},
-        {"year": "1932–1943", "label": "Era Vargas: Voto feminino (32), ANL (35), CSN (41), Vale (42), CLT (43)"},
-        {"year": "1964–1985", "label": "Ditadura Militar: AI-5 (1968), Ponte Rio-Niterói, Itaipu, Transamazônica"}
+        {
+          "year": "1894–1930",
+          "label": "República Oligárquica: Café com Leite, coronelismo, voto de cabresto"
+        },
+        {
+          "year": "1932–1943",
+          "label": "Era Vargas: Voto feminino (32), ANL (35), CSN (41), Vale (42), CLT (43)"
+        },
+        {
+          "year": "1964–1985",
+          "label": "Ditadura Militar: AI-5 (1968), Ponte Rio-Niterói, Itaipu, Transamazônica"
+        }
       ]
     }
   },
@@ -932,11 +1172,26 @@
       "type": "timeline",
       "title": "As 5 Fases de Getúlio Vargas na Ilustração",
       "events": [
-        {"year": "1930–1934", "label": "1º Vargas: Revolução de 1930 e Governo Provisório"},
-        {"year": "1934–1937", "label": "2º Vargas: Constituição de 1934 e Governo Constitucional"},
-        {"year": "1937–1945", "label": "3º Vargas: Estado Novo (ditadura anticomunista)"},
-        {"year": "1945–1950", "label": "4º Vargas: Deposição após vitória aliada na 2ª Guerra e retiro"},
-        {"year": "1951–1954", "label": "5º Vargas: Eleito pelo voto direto; suicídio em 1954"}
+        {
+          "year": "1930–1934",
+          "label": "1º Vargas: Revolução de 1930 e Governo Provisório"
+        },
+        {
+          "year": "1934–1937",
+          "label": "2º Vargas: Constituição de 1934 e Governo Constitucional"
+        },
+        {
+          "year": "1937–1945",
+          "label": "3º Vargas: Estado Novo (ditadura anticomunista)"
+        },
+        {
+          "year": "1945–1950",
+          "label": "4º Vargas: Deposição após vitória aliada na 2ª Guerra e retiro"
+        },
+        {
+          "year": "1951–1954",
+          "label": "5º Vargas: Eleito pelo voto direto; suicídio em 1954"
+        }
       ]
     }
   },
@@ -972,11 +1227,26 @@
       "type": "timeline",
       "title": "Eventos-Chave da Guerra Fria",
       "events": [
-        {"year": "1945", "label": "EUA usam armas nucleares; início da corrida atômica"},
-        {"year": "1950–1953", "label": "Guerra da Coreia: divisão Norte socialista × Sul capitalista"},
-        {"year": "1957", "label": "URSS lança o Sputnik (pioneirismo espacial soviético)"},
-        {"year": "1969", "label": "ARPANET (origem militar da Internet nos EUA)"},
-        {"year": "1975", "label": "Fim da Guerra do Vietnã: derrota dos EUA e unificação socialista pelo Norte"}
+        {
+          "year": "1945",
+          "label": "EUA usam armas nucleares; início da corrida atômica"
+        },
+        {
+          "year": "1950–1953",
+          "label": "Guerra da Coreia: divisão Norte socialista × Sul capitalista"
+        },
+        {
+          "year": "1957",
+          "label": "URSS lança o Sputnik (pioneirismo espacial soviético)"
+        },
+        {
+          "year": "1969",
+          "label": "ARPANET (origem militar da Internet nos EUA)"
+        },
+        {
+          "year": "1975",
+          "label": "Fim da Guerra do Vietnã: derrota dos EUA e unificação socialista pelo Norte"
+        }
       ]
     }
   },
@@ -1011,12 +1281,27 @@
     "visual": {
       "type": "table",
       "title": "Características do Renascimento no Texto sobre Da Vinci",
-      "headers": ["Característica Renascentista", "Evidência no Texto"],
+      "headers": [
+        "Característica Renascentista",
+        "Evidência no Texto"
+      ],
       "rows": [
-        ["Cientificismo / Empirismo", "Ajudou a formatar o método científico; anatomia, ótica, botânica"],
-        ["Cultura Clássica Greco-Romana", "Leitor de Euclides e Arquimedes; estudioso do latim"],
-        ["Inovação Artística", "Uso de luz e cor; novas narrativas visuais"],
-        ["Temas Religiosos e Profanos", "Madonas e 'A última ceia' (religiosos) + 'Mona Lisa' (secular)"]
+        [
+          "Cientificismo / Empirismo",
+          "Ajudou a formatar o método científico; anatomia, ótica, botânica"
+        ],
+        [
+          "Cultura Clássica Greco-Romana",
+          "Leitor de Euclides e Arquimedes; estudioso do latim"
+        ],
+        [
+          "Inovação Artística",
+          "Uso de luz e cor; novas narrativas visuais"
+        ],
+        [
+          "Temas Religiosos e Profanos",
+          "Madonas e 'A última ceia' (religiosos) + 'Mona Lisa' (secular)"
+        ]
       ]
     }
   },
@@ -1051,11 +1336,31 @@
     "visual": {
       "type": "table",
       "title": "Movimentos das Placas Tectônicas e Relevos Formados",
-      "headers": ["Tipo de Limite", "Movimento", "Relevo / Fenômeno Típico", "Exemplo"],
+      "headers": [
+        "Tipo de Limite",
+        "Movimento",
+        "Relevo / Fenômeno Típico",
+        "Exemplo"
+      ],
       "rows": [
-        ["Convergente", "Colisão (choque)", "Cadeias montanhosas e fossas", "Andes e Himalaia"],
-        ["Divergente", "Afastamento", "Dorsais oceânicas (nova crosta)", "Dorsal Mesoatlântica"],
-        ["Transformante", "Deslizamento lateral", "Falhas sísmicas", "Falha de San Andreas"]
+        [
+          "Convergente",
+          "Colisão (choque)",
+          "Cadeias montanhosas e fossas",
+          "Andes e Himalaia"
+        ],
+        [
+          "Divergente",
+          "Afastamento",
+          "Dorsais oceânicas (nova crosta)",
+          "Dorsal Mesoatlântica"
+        ],
+        [
+          "Transformante",
+          "Deslizamento lateral",
+          "Falhas sísmicas",
+          "Falha de San Andreas"
+        ]
       ]
     }
   },
@@ -1090,12 +1395,32 @@
     "visual": {
       "type": "table",
       "title": "Elementos de uma Bacia Hidrográfica",
-      "headers": ["Elemento", "Definição", "Presente na Imagem?"],
+      "headers": [
+        "Elemento",
+        "Definição",
+        "Presente na Imagem?"
+      ],
       "rows": [
-        ["Divisores de água", "Partes mais altas do relevo que separam bacias", "Sim (topo esquerdo)"],
-        ["Nascente / Alto curso", "Onde o rio nasce e tem maior declividade", "Sim"],
-        ["Afluentes e subafluentes", "Rios que deságuam no rio principal ou em outro afluente", "Sim"],
-        ["Foz em delta", "Desembocadura ramificada com ilhas de sedimentos", "Sim (canto inferior direito)"]
+        [
+          "Divisores de água",
+          "Partes mais altas do relevo que separam bacias",
+          "Sim (topo esquerdo)"
+        ],
+        [
+          "Nascente / Alto curso",
+          "Onde o rio nasce e tem maior declividade",
+          "Sim"
+        ],
+        [
+          "Afluentes e subafluentes",
+          "Rios que deságuam no rio principal ou em outro afluente",
+          "Sim"
+        ],
+        [
+          "Foz em delta",
+          "Desembocadura ramificada com ilhas de sedimentos",
+          "Sim (canto inferior direito)"
+        ]
       ]
     }
   },
@@ -1130,12 +1455,27 @@
     "visual": {
       "type": "table",
       "title": "Conceitos de Geografia Urbana",
-      "headers": ["Conceito", "Significado"],
+      "headers": [
+        "Conceito",
+        "Significado"
+      ],
       "rows": [
-        ["Conurbação", "Encontro/fusão física das malhas urbanas de 2 ou mais cidades vizinhas"],
-        ["Metrópole", "Cidade principal que polariza serviços, empregos e fluxos regionais"],
-        ["Região Metropolitana", "Conjunto institucional de municípios integrados em torno de uma metrópole"],
-        ["Hierarquia Urbana", "Escala de subordinação e influência entre as cidades de uma rede"]
+        [
+          "Conurbação",
+          "Encontro/fusão física das malhas urbanas de 2 ou mais cidades vizinhas"
+        ],
+        [
+          "Metrópole",
+          "Cidade principal que polariza serviços, empregos e fluxos regionais"
+        ],
+        [
+          "Região Metropolitana",
+          "Conjunto institucional de municípios integrados em torno de uma metrópole"
+        ],
+        [
+          "Hierarquia Urbana",
+          "Escala de subordinação e influência entre as cidades de uma rede"
+        ]
       ]
     }
   },
@@ -1170,12 +1510,32 @@
     "visual": {
       "type": "table",
       "title": "Tipos de Migração Interna",
-      "headers": ["Tipo de Migração", "Periodicidade", "Exemplo Típico"],
+      "headers": [
+        "Tipo de Migração",
+        "Periodicidade",
+        "Exemplo Típico"
+      ],
       "rows": [
-        ["Migração Sazonal", "Estacional / temporária (meses)", "Turistas e trabalhadores de verão nas praias; safristas"],
-        ["Migração Pendular", "Diária (ida e volta no mesmo dia)", "Morar em Palhoça/São José e trabalhar em Florianópolis"],
-        ["Êxodo Rural", "Definitiva (longo prazo)", "Saída do campo para centros urbanos"],
-        ["Nomadismo", "Contínua (sem moradia fixa)", "Povos caçadores-coletores ou pastores nômades"]
+        [
+          "Migração Sazonal",
+          "Estacional / temporária (meses)",
+          "Turistas e trabalhadores de verão nas praias; safristas"
+        ],
+        [
+          "Migração Pendular",
+          "Diária (ida e volta no mesmo dia)",
+          "Morar em Palhoça/São José e trabalhar em Florianópolis"
+        ],
+        [
+          "Êxodo Rural",
+          "Definitiva (longo prazo)",
+          "Saída do campo para centros urbanos"
+        ],
+        [
+          "Nomadismo",
+          "Contínua (sem moradia fixa)",
+          "Povos caçadores-coletores ou pastores nômades"
+        ]
       ]
     }
   }

@@ -30,12 +30,32 @@
     "visual": {
       "type": "table",
       "title": "Comparação entre os Gêneros: Poema vs. Verbete",
-      "headers": ["Característica", "Texto 1 (Poema)", "Texto 2 (Verbete)"],
+      "headers": [
+        "Característica",
+        "Texto 1 (Poema)",
+        "Texto 2 (Verbete)"
+      ],
       "rows": [
-        ["Estrutura", "Versos e estrofes com refrão", "Prosa em tópicos definidores"],
-        ["Linguagem", "Predominantemente conotativa (figurada)", "Predominantemente denotativa (literal)"],
-        ["Função principal", "Poética e crítico-reflexiva", "Metalinguística e informativa"],
-        ["Relação com 'ladainha'", "Aplica a estrutura de perguntas e súplica repetida", "Define os sentidos litúrgico e figurado"]
+        [
+          "Estrutura",
+          "Versos e estrofes com refrão",
+          "Prosa em tópicos definidores"
+        ],
+        [
+          "Linguagem",
+          "Predominantemente conotativa (figurada)",
+          "Predominantemente denotativa (literal)"
+        ],
+        [
+          "Função principal",
+          "Poética e crítico-reflexiva",
+          "Metalinguística e informativa"
+        ],
+        [
+          "Relação com 'ladainha'",
+          "Aplica a estrutura de perguntas e súplica repetida",
+          "Define os sentidos litúrgico e figurado"
+        ]
       ]
     }
   },
@@ -70,12 +90,27 @@
     "visual": {
       "type": "table",
       "title": "Estrutura Informativa da Notícia (Lide)",
-      "headers": ["Elemento", "Informação no texto"],
+      "headers": [
+        "Elemento",
+        "Informação no texto"
+      ],
       "rows": [
-        ["O quê?", "Encontro de três tartarugas verdes mortas presas em rede de pesca"],
-        ["Quem?", "Equipe do Projeto de Monitoramento de Praias (PMP-BS)"],
-        ["Onde?", "Praia da Pinheira, em Palhoça (SC)"],
-        ["Orientação ao público", "Contatar o PMP-BS pelo 0800 642 3341 ao ver animais encalhados"]
+        [
+          "O quê?",
+          "Encontro de três tartarugas verdes mortas presas em rede de pesca"
+        ],
+        [
+          "Quem?",
+          "Equipe do Projeto de Monitoramento de Praias (PMP-BS)"
+        ],
+        [
+          "Onde?",
+          "Praia da Pinheira, em Palhoça (SC)"
+        ],
+        [
+          "Orientação ao público",
+          "Contatar o PMP-BS pelo 0800 642 3341 ao ver animais encalhados"
+        ]
       ]
     }
   },
@@ -110,14 +145,42 @@
     "visual": {
       "type": "table",
       "title": "Análise Semântica de 'Incidental'",
-      "headers": ["Termo", "Sentido", "Compatível com o texto?"],
+      "headers": [
+        "Termo",
+        "Sentido",
+        "Compatível com o texto?"
+      ],
       "rows": [
-        ["Incidental (original)", "Casual, não intencional, fortuito", "Referência"],
-        ["Acidental (A)", "Que ocorre por acaso, sem intenção", "Sim (sinônimo)"],
-        ["Previsível (B)", "Que pode ser antecipado", "Não"],
-        ["Proposital (C)", "Feito com intenção (antônimo)", "Não"],
-        ["Predatória (D)", "Que explora de forma destrutiva", "Não"],
-        ["Repetitiva (E)", "Que se repete com frequência", "Não"]
+        [
+          "Incidental (original)",
+          "Casual, não intencional, fortuito",
+          "Referência"
+        ],
+        [
+          "Acidental (A)",
+          "Que ocorre por acaso, sem intenção",
+          "Sim (sinônimo)"
+        ],
+        [
+          "Previsível (B)",
+          "Que pode ser antecipado",
+          "Não"
+        ],
+        [
+          "Proposital (C)",
+          "Feito com intenção (antônimo)",
+          "Não"
+        ],
+        [
+          "Predatória (D)",
+          "Que explora de forma destrutiva",
+          "Não"
+        ],
+        [
+          "Repetitiva (E)",
+          "Que se repete com frequência",
+          "Não"
+        ]
       ]
     }
   },
@@ -128,9 +191,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça\n\nA equipe do Projeto de Monitoramento de Praias da Bacia de Santos (PMP-BS) encontrou três tartarugas verdes (Chelonia mydas) presas em uma rede de pesca na praia da Pinheira, em Palhoça. A rede, localizada durante o monitoramento diário, estava abandonada em uma duna de areia e os animais em estado de decomposição avançado. Todas as tartarugas eram jovens.\n\nSegundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares, por isso, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.\n\nA orientação em caso de presenciar algum animal encalhado na praia – vivo ou morto – é entrar em contato com o PMP-BS pelo telefone 0800 642 3341, fornecendo o local e outras informações que possam ser úteis aos profissionais.\n\n(Disponível em: <http://dc.clicrbs.com.br/sc/estilo-de-vida/noticia/2017/07/tres-tartarugas-sao-encontradas-mortas-em-rede-de-pesca-na-praia-da-pinheira-em-palhoca-9853708.html>. Acesso em: 10 jul. 2017.)",
+    "textoApoio": "Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça\n\nA equipe do Projeto de Monitoramento de Praias da Bacia de Santos (PMP-BS) encontrou três tartarugas verdes (Chelonia mydas) presas em uma rede de pesca na praia da Pinheira, em Palhoça. A rede, localizada durante o monitoramento diário, estava abandonada em uma duna de areia e os animais em estado de decomposição avançado. Todas as tartarugas eram jovens.\n\nSegundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares, **__por isso__**, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.\n\nA orientação em caso de presenciar algum animal encalhado na praia – vivo ou morto – é entrar em contato com o PMP-BS pelo telefone 0800 642 3341, fornecendo o local e outras informações que possam ser úteis aos profissionais.\n\n(Disponível em: <http://dc.clicrbs.com.br/sc/estilo-de-vida/noticia/2017/07/tres-tartarugas-sao-encontradas-mortas-em-rede-de-pesca-na-praia-da-pinheira-em-palhoca-9853708.html>. Acesso em: 10 jul. 2017.)",
     "imagem": null,
-    "enunciado": "Considerando o texto que você leu – “Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça” –, no trecho “a pesca incidental é uma grande ameaça para a conservação da vida nos mares, **por isso**, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.”, a conjunção em destaque pode ser substituída, sem que haja alteração de sentido, por:",
+    "enunciado": "Considerando o texto que você leu – “Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça” –, no trecho “a pesca incidental é uma grande ameaça para a conservação da vida nos mares, **__por isso__**, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.”, a conjunção em destaque pode ser substituída, sem que haja alteração de sentido, por:",
     "alternativas": {
       "A": "já que",
       "B": "contanto",
@@ -152,13 +215,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos Conectivos das Alternativas",
-      "headers": ["Conectivo", "Valor semântico", "Substitui 'por isso'?"],
+      "headers": [
+        "Conectivo",
+        "Valor semântico",
+        "Substitui 'por isso'?"
+      ],
       "rows": [
-        ["já que", "Causal", "Não"],
-        ["contanto", "Condicional", "Não"],
-        ["porque", "Causal / Explicativo", "Não"],
-        ["portanto", "Conclusivo", "Sim (Gabarito)"],
-        ["mas", "Adversativo (oposição)", "Não"]
+        [
+          "já que",
+          "Causal",
+          "Não"
+        ],
+        [
+          "contanto",
+          "Condicional",
+          "Não"
+        ],
+        [
+          "porque",
+          "Causal / Explicativo",
+          "Não"
+        ],
+        [
+          "portanto",
+          "Conclusivo",
+          "Sim (Gabarito)"
+        ],
+        [
+          "mas",
+          "Adversativo (oposição)",
+          "Não"
+        ]
       ]
     }
   },
@@ -193,13 +280,37 @@
     "visual": {
       "type": "table",
       "title": "Verificação das 5 Afirmações Gramaticais",
-      "headers": ["Afirmação", "Ponto-chave / Contraexemplo", "Veredicto"],
+      "headers": [
+        "Afirmação",
+        "Ponto-chave / Contraexemplo",
+        "Veredicto"
+      ],
       "rows": [
-        ["1. Todas são oxítonas", "va-ZI-os e FRI-as são paroxítonas", "F"],
-        ["2. Todas são subst. concretos", "'mudança' é substantivo abstrato", "F"],
-        ["3. 'minha' é pron. demonstrativo", "'minha' é pronome possessivo", "F"],
-        ["4. Todas têm dígrafos", "'magro' (gr) e 'frias' (fr) têm encontros consonantais", "F"],
-        ["5. Todas são adjetivos", "calmo, amargo, simples, frias qualificam substantivos", "V"]
+        [
+          "1. Todas são oxítonas",
+          "va-ZI-os e FRI-as são paroxítonas",
+          "F"
+        ],
+        [
+          "2. Todas são subst. concretos",
+          "'mudança' é substantivo abstrato",
+          "F"
+        ],
+        [
+          "3. 'minha' é pron. demonstrativo",
+          "'minha' é pronome possessivo",
+          "F"
+        ],
+        [
+          "4. Todas têm dígrafos",
+          "'magro' (gr) e 'frias' (fr) têm encontros consonantais",
+          "F"
+        ],
+        [
+          "5. Todas são adjetivos",
+          "calmo, amargo, simples, frias qualificam substantivos",
+          "V"
+        ]
       ]
     }
   },
@@ -234,11 +345,23 @@
     "visual": {
       "type": "table",
       "title": "Estrutura do Trecho do ECA (Lei nº 8.069/1990)",
-      "headers": ["Dispositivo", "Conteúdo principal"],
+      "headers": [
+        "Dispositivo",
+        "Conteúdo principal"
+      ],
       "rows": [
-        ["Art. 1º", "Objetivo da lei: proteção integral à criança e ao adolescente"],
-        ["Art. 2º", "Criança: até 12 anos incompletos | Adolescente: de 12 a 18 anos"],
-        ["Parágrafo único", "Exceção legal: aplicação entre 18 e 21 anos em casos previstos em lei"]
+        [
+          "Art. 1º",
+          "Objetivo da lei: proteção integral à criança e ao adolescente"
+        ],
+        [
+          "Art. 2º",
+          "Criança: até 12 anos incompletos | Adolescente: de 12 a 18 anos"
+        ],
+        [
+          "Parágrafo único",
+          "Exceção legal: aplicação entre 18 e 21 anos em casos previstos em lei"
+        ]
       ]
     }
   },
@@ -273,11 +396,27 @@
     "visual": {
       "type": "table",
       "title": "Mapeamento dos Registros Linguísticos na Notícia",
-      "headers": ["Expressão no texto", "Equivalente na norma padrão", "Classificação"],
+      "headers": [
+        "Expressão no texto",
+        "Equivalente na norma padrão",
+        "Classificação"
+      ],
       "rows": [
-        ["Prefa", "Prefeitura", "Abreviação coloquial / popular"],
-        ["deu um bizu", "visitou / vistoriou / conferiu", "Gíria / variedade popular"],
-        ["deve rolar", "deve ocorrer / acontecer", "Expressão informal / popular"]
+        [
+          "Prefa",
+          "Prefeitura",
+          "Abreviação coloquial / popular"
+        ],
+        [
+          "deu um bizu",
+          "visitou / vistoriou / conferiu",
+          "Gíria / variedade popular"
+        ],
+        [
+          "deve rolar",
+          "deve ocorrer / acontecer",
+          "Expressão informal / popular"
+        ]
       ]
     }
   },
@@ -312,11 +451,27 @@
     "visual": {
       "type": "table",
       "title": "Leitura Verbo-Visual da Charge",
-      "headers": ["Elemento", "O que aparece na imagem", "Efeito de sentido"],
+      "headers": [
+        "Elemento",
+        "O que aparece na imagem",
+        "Efeito de sentido"
+      ],
       "rows": [
-        ["Verbal (fala do casal)", "Negam que as redes afastam as pessoas", "Contraste irônico com a cena"],
-        ["Não-verbal (postura)", "Casal à mesa sem contato visual, focados nas telas", "Isolamento no convívio presencial"],
-        ["Não-verbal (garçom + ícone)", "Garçom no celular com balão de 'curtir'", "Referência ao Facebook e impacto no trabalho/convívio"]
+        [
+          "Verbal (fala do casal)",
+          "Negam que as redes afastam as pessoas",
+          "Contraste irônico com a cena"
+        ],
+        [
+          "Não-verbal (postura)",
+          "Casal à mesa sem contato visual, focados nas telas",
+          "Isolamento no convívio presencial"
+        ],
+        [
+          "Não-verbal (garçom + ícone)",
+          "Garçom no celular com balão de 'curtir'",
+          "Referência ao Facebook e impacto no trabalho/convívio"
+        ]
       ]
     }
   },
@@ -471,8 +626,16 @@
       "type": "bar",
       "title": "Distribuição das 20 Vagas do Concurso",
       "unit": " vagas",
-      "labels": ["PcD (5%)", "Negros (20%)", "Ampla Conc. (75%)"],
-      "values": [1, 4, 15],
+      "labels": [
+        "PcD (5%)",
+        "Negros (20%)",
+        "Ampla Conc. (75%)"
+      ],
+      "values": [
+        1,
+        4,
+        15
+      ],
       "highlight": 0
     }
   },
@@ -586,12 +749,32 @@
     "visual": {
       "type": "table",
       "title": "Verificação das Quatro Expressões com Frações",
-      "headers": ["Expressão", "Operação inversa / Verificação", "Fração correta"],
+      "headers": [
+        "Expressão",
+        "Operação inversa / Verificação",
+        "Fração correta"
+      ],
       "rows": [
-        ["(1) 1/2 + ? = 3/4", "3/4 - 2/4 = 1/4", "1/4"],
-        ["(2) 3/2 > ? > 1", "1,5 > 1,4 > 1 (pois 7/5 = 1,4)", "7/5"],
-        ["(3) 2/5 : ? = 2", "(2/5) ÷ 2 = 2/10 = 1/5", "1/5"],
-        ["(4) 4/7 × ? = 1/3", "(1/3) × (7/4) = 7/12", "7/12"]
+        [
+          "(1) 1/2 + ? = 3/4",
+          "3/4 - 2/4 = 1/4",
+          "1/4"
+        ],
+        [
+          "(2) 3/2 > ? > 1",
+          "1,5 > 1,4 > 1 (pois 7/5 = 1,4)",
+          "7/5"
+        ],
+        [
+          "(3) 2/5 : ? = 2",
+          "(2/5) ÷ 2 = 2/10 = 1/5",
+          "1/5"
+        ],
+        [
+          "(4) 4/7 × ? = 1/3",
+          "(1/3) × (7/4) = 7/12",
+          "7/12"
+        ]
       ]
     }
   },
@@ -705,13 +888,37 @@
     "visual": {
       "type": "table",
       "title": "Os 5 Reinos dos Seres Vivos",
-      "headers": ["Reino", "Tipo de célula", "Exemplos principais"],
+      "headers": [
+        "Reino",
+        "Tipo de célula",
+        "Exemplos principais"
+      ],
       "rows": [
-        ["Monera", "Procarionte (unicelular)", "Bactérias e cianobactérias"],
-        ["Protista", "Eucarionte", "Protozoários e algas"],
-        ["Fungi", "Eucarionte", "Cogumelos, bolores e leveduras"],
-        ["Plantae", "Eucarionte multicelular", "Musgos, samambaias, pinheiros, plantas com flores"],
-        ["Animalia", "Eucarionte multicelular", "Invertebrados e vertebrados"]
+        [
+          "Monera",
+          "Procarionte (unicelular)",
+          "Bactérias e cianobactérias"
+        ],
+        [
+          "Protista",
+          "Eucarionte",
+          "Protozoários e algas"
+        ],
+        [
+          "Fungi",
+          "Eucarionte",
+          "Cogumelos, bolores e leveduras"
+        ],
+        [
+          "Plantae",
+          "Eucarionte multicelular",
+          "Musgos, samambaias, pinheiros, plantas com flores"
+        ],
+        [
+          "Animalia",
+          "Eucarionte multicelular",
+          "Invertebrados e vertebrados"
+        ]
       ]
     }
   },
@@ -748,9 +955,21 @@
       "kind": "celula",
       "title": "Comparação: Célula Vegetal vs. Célula Animal",
       "params": {
-        "exclusivasVegetal": ["Parede celular (celulose)", "Cloroplastos (fotossíntese)", "Vacúolo central grande"],
-        "comuns": ["Núcleo", "Membrana plasmática", "Mitocôndrias", "Ribossomos"],
-        "exclusivasAnimal": ["Centríolos (na maioria)", "Lisossomos típicos"]
+        "exclusivasVegetal": [
+          "Parede celular (celulose)",
+          "Cloroplastos (fotossíntese)",
+          "Vacúolo central grande"
+        ],
+        "comuns": [
+          "Núcleo",
+          "Membrana plasmática",
+          "Mitocôndrias",
+          "Ribossomos"
+        ],
+        "exclusivasAnimal": [
+          "Centríolos (na maioria)",
+          "Lisossomos típicos"
+        ]
       }
     }
   },
@@ -824,12 +1043,37 @@
     "visual": {
       "type": "table",
       "title": "Estado Físico nas Temperaturas Testadas",
-      "headers": ["Substância", "PF / PE (ºC)", "Temperatura testada", "Estado real"],
+      "headers": [
+        "Substância",
+        "PF / PE (ºC)",
+        "Temperatura testada",
+        "Estado real"
+      ],
       "rows": [
-        ["Gosma cósmica", "-16 / 110", "15 ºC (-16 < 15 < 110)", "Líquido (Correta - B)"],
-        ["Pedra filosofal", "50 / 80", "5 ºC (5 < 50)", "Sólido"],
-        ["Chulé de ogro", "-12 / 0", "10 ºC (10 > 0)", "Gasoso"],
-        ["Gosma cósmica", "-16 / 110", "90 ºC (-16 < 90 < 110)", "Líquido"]
+        [
+          "Gosma cósmica",
+          "-16 / 110",
+          "15 ºC (-16 < 15 < 110)",
+          "Líquido (Correta - B)"
+        ],
+        [
+          "Pedra filosofal",
+          "50 / 80",
+          "5 ºC (5 < 50)",
+          "Sólido"
+        ],
+        [
+          "Chulé de ogro",
+          "-12 / 0",
+          "10 ºC (10 > 0)",
+          "Gasoso"
+        ],
+        [
+          "Gosma cósmica",
+          "-16 / 110",
+          "90 ºC (-16 < 90 < 110)",
+          "Líquido"
+        ]
       ]
     }
   },
@@ -865,8 +1109,20 @@
       "type": "bar",
       "title": "Altitude dos Municípios Catarinenses (m)",
       "unit": " m",
-      "labels": ["Camboriú", "Brusque", "Rio do Sul", "Luzerna", "São Bento do Sul"],
-      "values": [8, 21, 340, 511, 838],
+      "labels": [
+        "Camboriú",
+        "Brusque",
+        "Rio do Sul",
+        "Luzerna",
+        "São Bento do Sul"
+      ],
+      "values": [
+        8,
+        21,
+        340,
+        511,
+        838
+      ],
       "highlight": 4
     }
   },
@@ -901,13 +1157,37 @@
     "visual": {
       "type": "table",
       "title": "Análise das Afirmativas (Texto + Gráfico de Precipitação em SC)",
-      "headers": ["Item", "Conceito analisado", "Status"],
+      "headers": [
+        "Item",
+        "Conceito analisado",
+        "Status"
+      ],
       "rows": [
-        ["I", "Ciclo hidrológico (evaporação, condensação, chuva)", "Correta"],
-        ["II", "Clima de SC: é subtropical úmido, não tropical de altitude seco", "Incorreta"],
-        ["III", "Deslizamentos = movimentos de massa em encostas", "Correta"],
-        ["IV", "Top 4 (110 a 144 mm) > média dos demais (90,6 mm)", "Correta"],
-        ["V", "Municípios citados pertencem à Serra, não ao litoral", "Incorreta"]
+        [
+          "I",
+          "Ciclo hidrológico (evaporação, condensação, chuva)",
+          "Correta"
+        ],
+        [
+          "II",
+          "Clima de SC: é subtropical úmido, não tropical de altitude seco",
+          "Incorreta"
+        ],
+        [
+          "III",
+          "Deslizamentos = movimentos de massa em encostas",
+          "Correta"
+        ],
+        [
+          "IV",
+          "Top 4 (110 a 144 mm) > média dos demais (90,6 mm)",
+          "Correta"
+        ],
+        [
+          "V",
+          "Municípios citados pertencem à Serra, não ao litoral",
+          "Incorreta"
+        ]
       ]
     }
   },
@@ -942,13 +1222,31 @@
     "visual": {
       "type": "table",
       "title": "Principais Conceitos Demográficos",
-      "headers": ["Indicador / Gráfico", "O que mede ou representa"],
+      "headers": [
+        "Indicador / Gráfico",
+        "O que mede ou representa"
+      ],
       "rows": [
-        ["Pirâmide etária (Gabarito - B)", "Distribuição da população por faixas de idade e sexo"],
-        ["Renda per capita", "Renda média por habitante (PIB / população)"],
-        ["Taxa de fecundidade", "Número médio de filhos por mulher em idade fértil"],
-        ["Densidade demográfica", "Habitantes por quilômetro quadrado (hab/km²)"],
-        ["Taxa de mortalidade", "Óbitos por mil habitantes em determinado período"]
+        [
+          "Pirâmide etária (Gabarito - B)",
+          "Distribuição da população por faixas de idade e sexo"
+        ],
+        [
+          "Renda per capita",
+          "Renda média por habitante (PIB / população)"
+        ],
+        [
+          "Taxa de fecundidade",
+          "Número médio de filhos por mulher em idade fértil"
+        ],
+        [
+          "Densidade demográfica",
+          "Habitantes por quilômetro quadrado (hab/km²)"
+        ],
+        [
+          "Taxa de mortalidade",
+          "Óbitos por mil habitantes em determinado período"
+        ]
       ]
     }
   },
@@ -984,9 +1282,18 @@
       "type": "timeline",
       "title": "Linha do Tempo: Acordo de Paris (Textos 1 e 2)",
       "events": [
-        {"year": "Dez/2015", "label": "COP21 aprova Acordo de Paris (195 países; meta < 2°C)"},
-        {"year": "Set/2016", "label": "EUA (Obama) e China ratificam o Acordo de Paris"},
-        {"year": "Jun/2017", "label": "Donald Trump anuncia retirada dos EUA, ameaçando metas globais"}
+        {
+          "year": "Dez/2015",
+          "label": "COP21 aprova Acordo de Paris (195 países; meta < 2°C)"
+        },
+        {
+          "year": "Set/2016",
+          "label": "EUA (Obama) e China ratificam o Acordo de Paris"
+        },
+        {
+          "year": "Jun/2017",
+          "label": "Donald Trump anuncia retirada dos EUA, ameaçando metas globais"
+        }
       ]
     }
   },
@@ -1021,13 +1328,37 @@
     "visual": {
       "type": "table",
       "title": "Comparação Rápida dos Biomas Brasileiros",
-      "headers": ["Bioma", "Vegetação típica", "Clima / Característica-chave"],
+      "headers": [
+        "Bioma",
+        "Vegetação típica",
+        "Clima / Característica-chave"
+      ],
       "rows": [
-        ["Amazônia (E)", "Arbórea, densa, latifoliada e higrófita", "Equatorial úmido; maior bacia hidrográfica; Arco do Desmatamento"],
-        ["Cerrado", "Savânica (troncos retorcidos e casca grossa)", "Tropical típico (verão chuvoso, inverno seco)"],
-        ["Caatinga", "Xerófita (cactos, arbustos com espinhos)", "Semiárido nordestino"],
-        ["Mata Atlântica", "Florestal úmida e latifoliada", "Faixa litorânea; alta devastação histórica"],
-        ["Pantanal", "Formações abertas e áreas alagáveis", "Planície inundável (Bacia do Paraguai)"]
+        [
+          "Amazônia (E)",
+          "Arbórea, densa, latifoliada e higrófita",
+          "Equatorial úmido; maior bacia hidrográfica; Arco do Desmatamento"
+        ],
+        [
+          "Cerrado",
+          "Savânica (troncos retorcidos e casca grossa)",
+          "Tropical típico (verão chuvoso, inverno seco)"
+        ],
+        [
+          "Caatinga",
+          "Xerófita (cactos, arbustos com espinhos)",
+          "Semiárido nordestino"
+        ],
+        [
+          "Mata Atlântica",
+          "Florestal úmida e latifoliada",
+          "Faixa litorânea; alta devastação histórica"
+        ],
+        [
+          "Pantanal",
+          "Formações abertas e áreas alagáveis",
+          "Planície inundável (Bacia do Paraguai)"
+        ]
       ]
     }
   },
@@ -1063,10 +1394,22 @@
       "type": "timeline",
       "title": "Da Crise de 1929 à Industrialização Brasileira",
       "events": [
-        {"year": "1929", "label": "Quebra da Bolsa de NY derruba demanda e preço do café"},
-        {"year": "1930", "label": "Queda das exportações reduz capacidade de importar manufaturados"},
-        {"year": "1931+", "label": "Governo Vargas compra/queima estoques de café e preserva mercado interno"},
-        {"year": "Anos 1930", "label": "Capitais agrários migram para a indústria (Substituição de Importações)"}
+        {
+          "year": "1929",
+          "label": "Quebra da Bolsa de NY derruba demanda e preço do café"
+        },
+        {
+          "year": "1930",
+          "label": "Queda das exportações reduz capacidade de importar manufaturados"
+        },
+        {
+          "year": "1931+",
+          "label": "Governo Vargas compra/queima estoques de café e preserva mercado interno"
+        },
+        {
+          "year": "Anos 1930",
+          "label": "Capitais agrários migram para a indústria (Substituição de Importações)"
+        }
       ]
     }
   },
@@ -1102,10 +1445,22 @@
       "type": "timeline",
       "title": "O 'Breve Século XX' segundo Eric Hobsbawm",
       "events": [
-        {"year": "1914", "label": "Início da I Guerra Mundial (abertura do Breve Século XX)"},
-        {"year": "Out/1917", "label": "Revolução Russa (Revolução de Outubro / Bolchevique)"},
-        {"year": "1922", "label": "Criação oficial da União Soviética (URSS)"},
-        {"year": "1991", "label": "Dissolução da URSS (encerramento do Breve Século XX)"}
+        {
+          "year": "1914",
+          "label": "Início da I Guerra Mundial (abertura do Breve Século XX)"
+        },
+        {
+          "year": "Out/1917",
+          "label": "Revolução Russa (Revolução de Outubro / Bolchevique)"
+        },
+        {
+          "year": "1922",
+          "label": "Criação oficial da União Soviética (URSS)"
+        },
+        {
+          "year": "1991",
+          "label": "Dissolução da URSS (encerramento do Breve Século XX)"
+        }
       ]
     }
   },
@@ -1116,7 +1471,7 @@
     "area": "Ciências Humanas",
     "topicoCodigo": "H5b",
     "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
-    "textoApoio": "Texto 1 – Apresentação da Constituição da República Federativa do Brasil (1988):\n“Nós, representantes do povo brasileiro, reunidos em Assembleia Nacional Constituinte para instituir um Estado democrático, destinado a assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, fundada na harmonia social e comprometida, na ordem interna e internacional, com a solução pacífica das controvérsias, promulgamos, sob a proteção de Deus, a seguinte Constituição da República Federativa do Brasil.”\n\nTexto 2 – Declaração de guerra feita pelo ditador fascista italiano Mussolini (1940):\n“Soldados, marinheiros e aviadores! Camisas-pretas da revolução e das legiões! Homens e mulheres de Itália […]! Uma hora marcada pelo destino se abateu nos céus da nossa pátria! A declaração de guerra já foi entregue para os embaixadores da Grã-Bretanha e França. Nós vamos para a batalha contra as plutocráticas e reacionárias democracias do Ocidente (1), que a cada momento têm impedido o avanço e muitas vezes colocando em perigo a própria existência do povo italiano. […] Se agora decidimos enfrentar os riscos e os sacrifícios de uma guerra, é por causa da honra, dos interesses, das imposições do futuro e de uma necessidade de ferro […] E nós saudamos com nossas vozes o Führer (2), o chefe da grande aliada Alemanha. A proletária e fascista Itália se levanta uma terceira vez, forte, orgulhosa e unida como nunca antes (3). […] Povo da Itália! Corram para as armas e mostrem a sua tenacidade, sua coragem, e seu valor! (4)”\n(Disponível em: <http://www.clubedosgenerais.org/site/projeto-atena/discursos/61/2014/06/discurso-de-mussolini---declaracao-de-guerra-contrafranca-e-gra-bretanha---10/06/1940/>. Acesso em: 26 jul. 2017.)",
+    "textoApoio": "Texto 1 – Apresentação da Constituição da República Federativa do Brasil (1988):\n“Nós, representantes do povo brasileiro, reunidos em Assembleia Nacional Constituinte para instituir um Estado democrático, destinado a assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, fundada na harmonia social e comprometida, na ordem interna e internacional, com a solução pacífica das controvérsias, promulgamos, sob a proteção de Deus, a seguinte Constituição da República Federativa do Brasil.”\n\nTexto 2 – Declaração de guerra feita pelo ditador fascista italiano Mussolini (1940):\n“Soldados, marinheiros e aviadores! Camisas-pretas da revolução e das legiões! Homens e mulheres de Itália […]! Uma hora marcada pelo destino se abateu nos céus da nossa pátria! A declaração de guerra já foi entregue para os embaixadores da Grã-Bretanha e França. Nós vamos para a batalha contra as __plutocráticas e reacionárias democracias do Ocidente__ **(1)**, que a cada momento têm impedido o avanço e muitas vezes colocando em perigo a própria existência do povo italiano. […] Se agora decidimos enfrentar os riscos e os sacrifícios de uma guerra, é por causa da honra, dos interesses, das imposições do futuro e de uma necessidade de ferro […] E nós saudamos com nossas vozes __o Führer__ **(2)**, o chefe da grande aliada Alemanha. __A proletária e fascista Itália se levanta uma terceira vez, forte, orgulhosa e unida como nunca antes__ **(3)**. […] Povo da Itália! __Corram para as armas e mostrem a sua tenacidade, sua coragem, e seu valor!__ **(4)**”\n(Disponível em: <http://www.clubedosgenerais.org/site/projeto-atena/discursos/61/2014/06/discurso-de-mussolini---declaracao-de-guerra-contrafranca-e-gra-bretanha---10/06/1940/>. Acesso em: 26 jul. 2017.)",
     "imagem": null,
     "enunciado": "Considerando as diferenças entre os dois textos, analise as proposições e assinale a alternativa que apresenta as características do fascismo presentes nos trechos destacados no discurso de Mussolini:",
     "alternativas": {
@@ -1140,12 +1495,32 @@
     "visual": {
       "type": "table",
       "title": "Características do Fascismo no Discurso de Mussolini (1940)",
-      "headers": ["Trecho", "Passagem do discurso", "Característica fascista"],
+      "headers": [
+        "Trecho",
+        "Passagem do discurso",
+        "Característica fascista"
+      ],
       "rows": [
-        ["(1)", "'contra as plutocráticas e reacionárias democracias do Ocidente'", "Desprezo pelas democracias (antiliberalismo)"],
-        ["(2)", "'saudamos com nossas vozes o Führer, o chefe...'", "Culto ao chefe da nação"],
-        ["(3)", "'Itália se levanta... forte, orgulhosa e unida'", "Nacionalismo exacerbado"],
-        ["(4)", "'Corram para as armas e mostrem a sua tenacidade...'", "Valorização da guerra (militarismo)"]
+        [
+          "(1)",
+          "'contra as plutocráticas e reacionárias democracias do Ocidente'",
+          "Desprezo pelas democracias (antiliberalismo)"
+        ],
+        [
+          "(2)",
+          "'saudamos com nossas vozes o Führer, o chefe...'",
+          "Culto ao chefe da nação"
+        ],
+        [
+          "(3)",
+          "'Itália se levanta... forte, orgulhosa e unida'",
+          "Nacionalismo exacerbado"
+        ],
+        [
+          "(4)",
+          "'Corram para as armas e mostrem a sua tenacidade...'",
+          "Valorização da guerra (militarismo)"
+        ]
       ]
     }
   },
@@ -1181,10 +1556,22 @@
       "type": "timeline",
       "title": "Cronologia da Guerra do Contestado (1912–1916)",
       "events": [
-        {"year": "1908–1910", "label": "Construção da ferrovia SP–RS (Brazil Railway) e expulsão de posseiros"},
-        {"year": "Out/1912", "label": "Batalha do Irani: morre o beato José Maria, mas o movimento se intensifica"},
-        {"year": "1913–1915", "label": "Organização das 'cidades santas' (Taquaruçu, Caraguatá) pelos caboclos"},
-        {"year": "1916", "label": "Derrota militar dos redutos e acordo oficial de limites entre PR e SC"}
+        {
+          "year": "1908–1910",
+          "label": "Construção da ferrovia SP–RS (Brazil Railway) e expulsão de posseiros"
+        },
+        {
+          "year": "Out/1912",
+          "label": "Batalha do Irani: morre o beato José Maria, mas o movimento se intensifica"
+        },
+        {
+          "year": "1913–1915",
+          "label": "Organização das 'cidades santas' (Taquaruçu, Caraguatá) pelos caboclos"
+        },
+        {
+          "year": "1916",
+          "label": "Derrota militar dos redutos e acordo oficial de limites entre PR e SC"
+        }
       ]
     }
   }

@@ -1,6 +1,6 @@
 import json, os, sys
 
-GAME = "/home/nizer/.gemini/antigravity/scratch/guia-ifc-2027/ifc-game"
+GAME = "/home/nizer/Code/ifc-quest"
 DATA = f"{GAME}/data"
 
 CANONICAL_TOPICS = {

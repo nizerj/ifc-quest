@@ -24,11 +24,23 @@
     "visual": {
       "type": "table",
       "title": "Elementos da Fábula no Texto 1",
-      "headers": ["Característica do Gênero", "Presença em 'A Galinha Reivindicativa'"],
+      "headers": [
+        "Característica do Gênero",
+        "Presença em 'A Galinha Reivindicativa'"
+      ],
       "rows": [
-        ["Personificação (animais humanos)", "Galo e galinha dialogam e expressam opiniões e desejos"],
-        ["Narrativa breve e conflituosa", "Revolta da galinha contra sua rotina × ação da cozinheira"],
-        ["Desfecho com ensinamento", "Moral explícita ao final: 'Um trabalho por jornada mantém a faca afastada.'"]
+        [
+          "Personificação (animais humanos)",
+          "Galo e galinha dialogam e expressam opiniões e desejos"
+        ],
+        [
+          "Narrativa breve e conflituosa",
+          "Revolta da galinha contra sua rotina × ação da cozinheira"
+        ],
+        [
+          "Desfecho com ensinamento",
+          "Moral explícita ao final: 'Um trabalho por jornada mantém a faca afastada.'"
+        ]
       ]
     }
   },
@@ -57,11 +69,23 @@
     "visual": {
       "type": "table",
       "title": "Contraste na Fala da Galinha (Texto 1)",
-      "headers": ["Vida do Galo (percepção da galinha)", "Vida da Galinha (até então)"],
+      "headers": [
+        "Vida do Galo (percepção da galinha)",
+        "Vida da Galinha (até então)"
+      ],
       "rows": [
-        ["Livre e feliz", "Pôr ovos todo dia"],
-        ["Sem obrigações domésticas", "Chocar ovos todo semestre e criar pintos"],
-        ["Satisfeito e tranquilo", "Indignada ('posso estar satisfeita? Não posso')"]
+        [
+          "Livre e feliz",
+          "Pôr ovos todo dia"
+        ],
+        [
+          "Sem obrigações domésticas",
+          "Chocar ovos todo semestre e criar pintos"
+        ],
+        [
+          "Satisfeito e tranquilo",
+          "Indignada ('posso estar satisfeita? Não posso')"
+        ]
       ]
     }
   },
@@ -90,10 +114,22 @@
     "visual": {
       "type": "table",
       "title": "Os Equívocos do Prefeito no Texto 2",
-      "headers": ["O que disse o prefeito", "O que seria favorável", "Erro cometido"],
+      "headers": [
+        "O que disse o prefeito",
+        "O que seria favorável",
+        "Erro cometido"
+      ],
       "rows": [
-        ["'prazos curtos e juros longos'", "'prazos longos e juros curtos'", "Inversão dos adjetivos (sentido oposto)"],
-        ["'os pronomes não têm importância'", "Referia-se aos adjetivos", "Confusão de classes gramaticais"]
+        [
+          "'prazos curtos e juros longos'",
+          "'prazos longos e juros curtos'",
+          "Inversão dos adjetivos (sentido oposto)"
+        ],
+        [
+          "'os pronomes não têm importância'",
+          "Referia-se aos adjetivos",
+          "Confusão de classes gramaticais"
+        ]
       ]
     }
   },
@@ -122,12 +158,32 @@
     "visual": {
       "type": "table",
       "title": "Análise das Afirmativas sobre o Texto 2",
-      "headers": ["Elemento", "Função no Texto", "Avaliação"],
+      "headers": [
+        "Elemento",
+        "Função no Texto",
+        "Avaliação"
+      ],
       "rows": [
-        ["Aspas ('economês', 'causos', 'capitão')", "Sentido figurado / apelido", "Verdadeira"],
-        ["Travessões (—)", "Introdução do discurso direto", "Verdadeira"],
-        ["Foco narrativo", "3ª pessoa ('O deputado gosta...', 'Segundo Inocêncio...')", "FALSA (afirmou 1ª pessoa)"],
-        ["Conectivo 'mas' / 'No entanto'", "Valor adversativo (oposição/contraste)", "Verdadeira"]
+        [
+          "Aspas ('economês', 'causos', 'capitão')",
+          "Sentido figurado / apelido",
+          "Verdadeira"
+        ],
+        [
+          "Travessões (—)",
+          "Introdução do discurso direto",
+          "Verdadeira"
+        ],
+        [
+          "Foco narrativo",
+          "3ª pessoa ('O deputado gosta...', 'Segundo Inocêncio...')",
+          "FALSA (afirmou 1ª pessoa)"
+        ],
+        [
+          "Conectivo 'mas' / 'No entanto'",
+          "Valor adversativo (oposição/contraste)",
+          "Verdadeira"
+        ]
       ]
     }
   },
@@ -156,11 +212,27 @@
     "visual": {
       "type": "table",
       "title": "Leitura da Charge 1 (Grump)",
-      "headers": ["Quadrinho", "Fala / Elemento", "Relação com o Tema"],
+      "headers": [
+        "Quadrinho",
+        "Fala / Elemento",
+        "Relação com o Tema"
+      ],
       "rows": [
-        ["1º Quadro", "'Novas regras do tal Acordo Ortográfico. Acentuação, hífen...'", "Apresenta diretamente o tema"],
-        ["2º Quadro", "'Sabe o que isso significa?'", "Cria expectativa para o desfecho humorístico"],
-        ["3º Quadro", "'Precisamos de um novo corretor ortográfico para essa máquina'", "Humor sobre a adaptação ao Novo Acordo Ortográfico"]
+        [
+          "1º Quadro",
+          "'Novas regras do tal Acordo Ortográfico. Acentuação, hífen...'",
+          "Apresenta diretamente o tema"
+        ],
+        [
+          "2º Quadro",
+          "'Sabe o que isso significa?'",
+          "Cria expectativa para o desfecho humorístico"
+        ],
+        [
+          "3º Quadro",
+          "'Precisamos de um novo corretor ortográfico para essa máquina'",
+          "Humor sobre a adaptação ao Novo Acordo Ortográfico"
+        ]
       ]
     }
   },
@@ -189,12 +261,27 @@
     "visual": {
       "type": "table",
       "title": "Estrutura Argumentativa do Texto 3",
-      "headers": ["Parte do Argumento", "Conteúdo no Texto"],
+      "headers": [
+        "Parte do Argumento",
+        "Conteúdo no Texto"
+      ],
       "rows": [
-        ["Tese", "Na sociedade do espetáculo, 'ter e aparentar' vale mais que 'ser cidadão'"],
-        ["Causa midiática/econômica", "Capitalismo e mídia constroem celebridades artificiais para vender produtos"],
-        ["Consequência política", "Afastamento dos debates públicos em favor de questões frívolas"],
-        ["Exemplo/Evidência", "Transtornos alimentares (anorexia e bulimia) em busca do 'corpo perfeito'"]
+        [
+          "Tese",
+          "Na sociedade do espetáculo, 'ter e aparentar' vale mais que 'ser cidadão'"
+        ],
+        [
+          "Causa midiática/econômica",
+          "Capitalismo e mídia constroem celebridades artificiais para vender produtos"
+        ],
+        [
+          "Consequência política",
+          "Afastamento dos debates públicos em favor de questões frívolas"
+        ],
+        [
+          "Exemplo/Evidência",
+          "Transtornos alimentares (anorexia e bulimia) em busca do 'corpo perfeito'"
+        ]
       ]
     }
   },
@@ -223,12 +310,32 @@
     "visual": {
       "type": "table",
       "title": "Confronto: Texto 3 × Alternativas",
-      "headers": ["Ideia no Texto", "Alternativa Correspondente", "Veredito"],
+      "headers": [
+        "Ideia no Texto",
+        "Alternativa Correspondente",
+        "Veredito"
+      ],
       "rows": [
-        ["'Aparentar' supera 'ser cidadão' e afasta da política", "Alternativa A", "CORRETA"],
-        ["Efeito danoso da formatação midiática", "Alternativa B ('maneira saudável')", "Contradição"],
-        ["Celebridades são construção artificial", "Alternativa D ('de fato são')", "Contradição"],
-        ["Anorexia e bulimia = problemas de saúde; narcisismo = ego", "Alternativa E (mistura categorias)", "Extrapolação"]
+        [
+          "'Aparentar' supera 'ser cidadão' e afasta da política",
+          "Alternativa A",
+          "CORRETA"
+        ],
+        [
+          "Efeito danoso da formatação midiática",
+          "Alternativa B ('maneira saudável')",
+          "Contradição"
+        ],
+        [
+          "Celebridades são construção artificial",
+          "Alternativa D ('de fato são')",
+          "Contradição"
+        ],
+        [
+          "Anorexia e bulimia = problemas de saúde; narcisismo = ego",
+          "Alternativa E (mistura categorias)",
+          "Extrapolação"
+        ]
       ]
     }
   },
@@ -239,15 +346,15 @@
     "area": "Linguagens",
     "topicoCodigo": "L3",
     "topico": "Coesão, Intertextualidade e Argumentação",
-    "textoApoio": "Texto 3: “Somos quem podemos ser”\n\nComo a visualidade acabou sendo central para a exploração dos desejos do ser humano e da sociedade, ter e aparentar ser alguma coisa ficou muito mais importante do que realmente você ser: ser cidadão, ser humano com valores. Porque o espetáculo leva a uma sociedade de aparências, em que os ícones do capitalismo, do dinheiro, investem pesadamente no narcisismo do ser humano, afastando as pessoas das discussões políticas. Então, canalizamos o que seria para debatermos publicamente como importante, o nosso ímpeto político acaba sendo canalizado para questões frívolas e individuais.\nO modelo que os astros e as celebridades despertam nos jovens está muito relacionado com esse universo cultural que a sociedade do espetáculo acaba oferecendo. Temos hoje toda uma valorização de quem é famoso e uma tentativa de pessoas anônimas, especialmente de jovens, de querer ser o que aquelas pessoas são. Mas, na verdade, o que essas celebridades são, ou o que pensamos que elas são, nada mais é do que o resultado artificial de uma construção desse eu para alavancar produtos, vender mercadorias.\nQuando normalmente vemos um artista na televisão e queremos ser ele, esse ele que vemos já é formatado e reconstruído pelos sistemas midiáticos. Muitas vezes acreditamos que as pessoas são como são, ou do ponto de vista físico ou da personalidade, e queremos segui-las. Mas elas já são esse produto, e isso tem um efeito muito danoso, porque essa busca pelo ideal, ou esse mimetismo do que tais pessoas fazem, do que elas gostam, isso causa algumas disfunções muito grandes.\nExemplo disso é a anorexia. Muitas meninas, porque não são celebridades, tentam acompanhar a busca do corpo perfeito. Esse é um grande sintoma da nossa sociedade, de como a busca por esse ideal cultural tem muito efeito. Anorexia e bulimia são problemas de saúde que afetam o corpo de jovens, principalmente meninas, em busca de um corpo perfeito que foi muito transmitido e vendido mesmo pelas celebridades.\n\n(In: Sociedade do espetáculo: é preciso andar na contramão - entrevista com Rosane Borges. Publicada na Revista Mundo Jovem, edição nº 432, novembro de 2012).",
+    "textoApoio": "Texto 3: “Somos quem podemos ser”\n\nComo a visualidade acabou sendo central para a exploração dos desejos do ser humano e da sociedade, ter e aparentar ser alguma coisa ficou muito mais importante do que realmente você ser: ser cidadão, ser humano com valores. __Porque__ o espetáculo leva a uma sociedade de aparências, em que os ícones do capitalismo, do dinheiro, investem pesadamente no narcisismo do ser humano, afastando as pessoas das discussões políticas. __Então__, canalizamos o que seria para debatermos publicamente como importante, o nosso ímpeto político acaba sendo canalizado para questões frívolas e individuais.\nO modelo que os astros e as celebridades despertam nos jovens está muito relacionado com esse universo cultural que a sociedade do espetáculo acaba oferecendo. Temos hoje toda uma valorização de quem é famoso e uma tentativa de pessoas anônimas, especialmente de jovens, de querer ser o que aquelas pessoas são. Mas, na verdade, o que essas celebridades são, ou o que pensamos que elas são, nada mais é do que o resultado artificial de uma construção desse eu para alavancar produtos, vender mercadorias.\n__Quando__ normalmente vemos um artista na televisão e queremos ser ele, esse ele que vemos já é formatado e reconstruído pelos sistemas midiáticos. Muitas vezes acreditamos que as pessoas são como são, ou do ponto de vista físico ou da personalidade, e queremos segui-las. Mas elas já são esse produto, e __isso__ tem um efeito muito danoso, porque essa busca pelo ideal, ou esse mimetismo do que __tais pessoas__ fazem, do que elas gostam, isso causa algumas disfunções muito grandes.\nExemplo disso é a anorexia. Muitas meninas, porque não são celebridades, tentam acompanhar a busca do corpo perfeito. Esse é um grande sintoma da nossa sociedade, de como a busca por esse ideal cultural tem muito efeito. Anorexia e bulimia são problemas de saúde que afetam o corpo de jovens, principalmente meninas, em busca de um corpo perfeito que foi muito transmitido e vendido mesmo pelas celebridades.\n\n(In: Sociedade do espetáculo: é preciso andar na contramão - entrevista com Rosane Borges. Publicada na Revista Mundo Jovem, edição nº 432, novembro de 2012).",
     "imagem": null,
-    "enunciado": "Em relação aos conectivos e à organização textual presentes no texto 3, é CORRETO afirmar que: (Obs.: os termos originalmente sublinhados na prova estão destacados entre colchetes.)",
+    "enunciado": "Em relação aos conectivos e à organização textual presentes no Texto 3, é CORRETO afirmar que:",
     "alternativas": {
-      "A": "Na expressão “(...) ou esse mimetismo do que [tais pessoas] fazem (...)” (linha 23), os termos sublinhados retomam a palavra “personalidade” (linha 21).",
-      "B": "No trecho “[Então], canalizamos o que seria para debatermos publicamente como importante (...)” (linhas 7 e 8), o conectivo sublinhado tem função adversativa e pode ser substituído por “mas” sem prejuízo de sentido para o parágrafo.",
-      "C": "Na expressão “[Quando] normalmente vemos um artista na televisão e queremos ser ele (...)” (linhas 18-19), o termo sublinhado é um advérbio de espaço e, assim, pode ser substituído pelo termo “aqui”, sem alterar o sentido da frase.",
-      "D": "Na expressão “Mas elas já são esse produto, e [isso] tem um efeito muito danoso, porque essa busca pelo ideal (...)” (linhas 21-23), o pronome destacado retoma apenas o termo “ponto de vista” (linha 21).",
-      "E": "No trecho “[Porque] o espetáculo leva a uma sociedade de aparências (...)” (linhas 4-5), o conectivo sublinhado tem função explicativa e pode ser substituído, sem prejuízo de sentido, por “Pois”."
+      "A": "Na expressão “(...) ou esse mimetismo do que __tais pessoas__ fazem (...)” (linha 23), os termos sublinhados retomam a palavra “personalidade” (linha 21).",
+      "B": "No trecho “__Então__, canalizamos o que seria para debatermos publicamente como importante (...)” (linhas 7 e 8), o conectivo sublinhado tem função adversativa e pode ser substituído por “mas” sem prejuízo de sentido para o parágrafo.",
+      "C": "Na expressão “__Quando__ normalmente vemos um artista na televisão e queremos ser ele (...)” (linhas 18-19), o termo sublinhado é um advérbio de espaço e, assim, pode ser substituído pelo termo “aqui”, sem alterar o sentido da frase.",
+      "D": "Na expressão “Mas elas já são esse produto, e __isso__ tem um efeito muito danoso, porque essa busca pelo ideal (...)” (linhas 21-23), o pronome destacado retoma apenas o termo “ponto de vista” (linha 21).",
+      "E": "No trecho “__Porque__ o espetáculo leva a uma sociedade de aparências (...)” (linhas 4-5), o conectivo sublinhado tem função explicativa e pode ser substituído, sem prejuízo de sentido, por “Pois”."
     },
     "gabarito": "E",
     "correcao": "No período inicial, após afirmar que “ter e aparentar ser alguma coisa ficou muito mais importante do que realmente você ser”, a autora justifica essa afirmação com o conectivo explicativo “Porque” (“Porque o espetáculo leva a uma sociedade de aparências...”). Como “Porque” (explicativo/causal) e “Pois” (explicativo antes do verbo da oração) exercem a mesma função explicativa nesse contexto, a substituição mantém integralmente o sentido.",
@@ -257,13 +364,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos Termos Coesivos (Q08)",
-      "headers": ["Termo", "Classificação / Função Real", "Substituição Testada"],
+      "headers": [
+        "Termo",
+        "Classificação / Função Real",
+        "Substituição Testada"
+      ],
       "rows": [
-        ["tais pessoas", "Coesão referencial -> artistas/celebridades", "Não retoma 'personalidade'"],
-        ["Então", "Conectivo conclusivo (= portanto)", "Não equivale a 'mas'"],
-        ["Quando", "Conjunção temporal (tempo)", "Não equivale a 'aqui' (lugar)"],
-        ["isso", "Pronome resumitivo (retoma toda a ideia anterior)", "Não retoma só 'ponto de vista'"],
-        ["Porque", "Conectivo explicativo", "Equivale a 'Pois' (CORRETA)"]
+        [
+          "tais pessoas",
+          "Coesão referencial -> artistas/celebridades",
+          "Não retoma 'personalidade'"
+        ],
+        [
+          "Então",
+          "Conectivo conclusivo (= portanto)",
+          "Não equivale a 'mas'"
+        ],
+        [
+          "Quando",
+          "Conjunção temporal (tempo)",
+          "Não equivale a 'aqui' (lugar)"
+        ],
+        [
+          "isso",
+          "Pronome resumitivo (retoma toda a ideia anterior)",
+          "Não retoma só 'ponto de vista'"
+        ],
+        [
+          "Porque",
+          "Conectivo explicativo",
+          "Equivale a 'Pois' (CORRETA)"
+        ]
       ]
     }
   },
@@ -274,9 +405,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Texto 4: “A Língua de Nhem”\n\nHavia uma velhinha\nque andava aborrecida\npois dava a sua vida\npara falar com alguém.\n\nE estava sempre em casa\na boa velhinha\nresmungando sozinha:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nO gato que dormia\nno canto da cozinha\nescutando a velhinha,\nprincipiou também\n\na miar nessa língua\ne se ela resmungava,\no gatinho a acompanhava:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nDepois veio o cachorro\nda casa da vizinha,\npato, cabra e galinha\nde cá, de lá, de além,\n\ne todos aprenderam\na falar noite e dia\nnaquela melodia\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nDe modo que a velhinha\nque muito padecia\npor não ter companhia\nnem falar com ninguém,\n\nficou toda contente,\npois mal a boca abria\ntudo lhe respondia:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\n(MEIRELES, Cecília. Ou isto ou aquilo. Nova Fronteira, 2005).",
+    "textoApoio": "Texto 4: “A Língua de Nhem”\n\nHavia uma velhinha\nque andava aborrecida\npois **__dava a sua vida__**\npara falar com alguém.\n\nE estava sempre em casa\na boa velhinha\nresmungando sozinha:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nO gato que dormia\nno canto da cozinha\nescutando a velhinha,\nprincipiou também\n\na miar nessa língua\ne se ela resmungava,\no gatinho a acompanhava:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nDepois veio o cachorro\nda casa da vizinha,\npato, cabra e galinha\nde cá, de lá, de além,\n\ne todos aprenderam\na falar noite e dia\nnaquela melodia\nnhem-nhem-nhem-nhem-nhem-nhem...\n\nDe modo que a velhinha\nque muito padecia\npor não ter companhia\nnem falar com ninguém,\n\nficou toda contente,\npois mal a boca abria\ntudo lhe respondia:\nnhem-nhem-nhem-nhem-nhem-nhem...\n\n(MEIRELES, Cecília. Ou isto ou aquilo. Nova Fronteira, 2005).",
     "imagem": null,
-    "enunciado": "No trecho “Havia uma velhinha / que andava aborrecida / pois DAVA SUA VIDA / para falar com alguém”, a expressão destacada significa que:",
+    "enunciado": "No trecho “Havia uma velhinha / que andava aborrecida / pois **__DAVA SUA VIDA__** / para falar com alguém”, a expressão destacada significa que:",
     "alternativas": {
       "A": "a velhinha queria morrer para poder falar com alguém.",
       "B": "a velhinha morreria se falasse com alguém.",
@@ -292,10 +423,22 @@
     "visual": {
       "type": "table",
       "title": "Denotação × Conotação em 'Dar a vida'",
-      "headers": ["Leitura", "Interpretação", "Adequação ao Poema"],
+      "headers": [
+        "Leitura",
+        "Interpretação",
+        "Adequação ao Poema"
+      ],
       "rows": [
-        ["Denotativa (literal)", "Entregar a própria existência / morrer", "Inadequada (alternativas A e B)"],
-        ["Conotativa (hipérbole)", "Querer muito, desejar intensamente", "CORRETA (alternativa C)"]
+        [
+          "Denotativa (literal)",
+          "Entregar a própria existência / morrer",
+          "Inadequada (alternativas A e B)"
+        ],
+        [
+          "Conotativa (hipérbole)",
+          "Querer muito, desejar intensamente",
+          "CORRETA (alternativa C)"
+        ]
       ]
     }
   },
@@ -324,11 +467,27 @@
     "visual": {
       "type": "table",
       "title": "Vocabulário e Parônimos (Q10)",
-      "headers": ["Palavra", "Significado", "No Contexto da Estrofe"],
+      "headers": [
+        "Palavra",
+        "Significado",
+        "No Contexto da Estrofe"
+      ],
       "rows": [
-        ["Padecer", "Sofrer, sentir dor/angústia", "Sofria por não ter companhia (CORRETA)"],
-        ["Perecer", "Morrer, extinguir-se", "Distrator comum na alternativa A"],
-        ["Ficar contente", "Alegria (contraste na estrofe final)", "Marca a mudança após os bichos responderem"]
+        [
+          "Padecer",
+          "Sofrer, sentir dor/angústia",
+          "Sofria por não ter companhia (CORRETA)"
+        ],
+        [
+          "Perecer",
+          "Morrer, extinguir-se",
+          "Distrator comum na alternativa A"
+        ],
+        [
+          "Ficar contente",
+          "Alegria (contraste na estrofe final)",
+          "Marca a mudança após os bichos responderem"
+        ]
       ]
     }
   },
@@ -357,11 +516,27 @@
     "visual": {
       "type": "table",
       "title": "Cadeia de Propagação no Poema de Mario Quintana",
-      "headers": ["Elo da Corrente", "Verso do Poema", "Consequência Lógica"],
+      "headers": [
+        "Elo da Corrente",
+        "Verso do Poema",
+        "Consequência Lógica"
+      ],
       "rows": [
-        ["Você -> Teu amigo", "'Não te abras com teu amigo'", "Se contar, o segredo já sai de você"],
-        ["Teu amigo -> Outro amigo", "'Que ele um outro amigo tem'", "O segredo passa adiante"],
-        ["Outro amigo -> Amigos", "'E o amigo de teu amigo / Possui amigos também...'", "Conclusão: não conte a ninguém"]
+        [
+          "Você -> Teu amigo",
+          "'Não te abras com teu amigo'",
+          "Se contar, o segredo já sai de você"
+        ],
+        [
+          "Teu amigo -> Outro amigo",
+          "'Que ele um outro amigo tem'",
+          "O segredo passa adiante"
+        ],
+        [
+          "Outro amigo -> Amigos",
+          "'E o amigo de teu amigo / Possui amigos também...'",
+          "Conclusão: não conte a ninguém"
+        ]
       ]
     }
   },
@@ -390,11 +565,23 @@
     "visual": {
       "type": "table",
       "title": "Marcas do Gênero Informativo no Texto 5",
-      "headers": ["Elemento Jornalístico", "Exemplo no Texto"],
+      "headers": [
+        "Elemento Jornalístico",
+        "Exemplo no Texto"
+      ],
       "rows": [
-        ["Pergunta-tema factual", "'É verdade que o Brasil é o único país onde vereador ganha salário'"],
-        ["Fonte especializada", "Yi-Shin Tang (Instituto de Relações Internacionais da USP)"],
-        ["Dado comparativo objetivo", "Vereador em Los Angeles (~R$ 24 mil/mês) × São Paulo (R$ 9 mil/mês)"]
+        [
+          "Pergunta-tema factual",
+          "'É verdade que o Brasil é o único país onde vereador ganha salário'"
+        ],
+        [
+          "Fonte especializada",
+          "Yi-Shin Tang (Instituto de Relações Internacionais da USP)"
+        ],
+        [
+          "Dado comparativo objetivo",
+          "Vereador em Los Angeles (~R$ 24 mil/mês) × São Paulo (R$ 9 mil/mês)"
+        ]
       ]
     }
   },
@@ -405,9 +592,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Texto 5: “É verdade que o Brasil é o único país onde vereador ganha salário”\n\nUma corrente de e-mail fez barulho nos últimos meses dizendo que somos o único lugar em que os vereadores são pagos pelo cargo que exercem. O problema é que isso é mentira.\n\nEm algumas cidades do mundo, vereadores não ganham nada. Em outras, têm apenas um pequeno auxílio. Mas o e-mail que correu a internet nos últimos meses, depois de uma onda de reajustes salariais dos vereadores brasileiros previstos para 2013, é falso. Vereador com salário não é uma realidade apenas no Brasil.\n\nA corrente também propõe uma emenda na Constituição que limita alguns benefícios aos membros da Câmara. E afirma que o serviço do vereador é encarado como dever público em outros países, como se fosse trabalho voluntário. Só no Brasil ele seria um serviço remunerado. “O e-mail tem um fundo de exagero”, diz Yi-Shin Tang, do Instituto de Relações Internacionais da USP. “Em alguns países, a atividade de vereador pode exigir dedicação exclusiva e remunerada”. Por exemplo: um vereador de Los Angeles, Estados Unidos, ganha em média R$ 24 mil por mês. Isso representa 116% a mais do que o salário de um vereador de São Paulo, que recebe R$ 9 mil mensais.\n\n(adaptado de: IKEDA, Patrícia. Revista Superinteressante, Abril de 2012, p. 35)",
+    "textoApoio": "Texto 5: “É verdade que o Brasil é o único país onde vereador ganha salário”\n\nUma corrente de e-mail fez barulho nos últimos meses dizendo que somos o único lugar em que os vereadores são pagos pelo cargo que exercem. O problema é que isso é mentira.\n\nEm algumas cidades do mundo, vereadores não ganham nada. Em outras, têm apenas um pequeno auxílio. __Mas__ o e-mail que correu a internet nos últimos meses, depois de uma onda de reajustes salariais dos vereadores brasileiros previstos para 2013, é falso. Vereador com salário não é uma realidade apenas no Brasil.\n\nA corrente também propõe uma emenda na Constituição que limita alguns benefícios aos membros da Câmara. E afirma que o serviço do vereador é encarado como dever público em outros países, como se fosse trabalho voluntário. Só no Brasil ele seria um serviço remunerado. “O e-mail tem um fundo de exagero”, diz Yi-Shin Tang, do Instituto de Relações Internacionais da USP. “Em alguns países, a atividade de vereador pode exigir dedicação exclusiva e remunerada”. Por exemplo: um vereador de Los Angeles, Estados Unidos, ganha em média R$ 24 mil por mês. Isso representa 116% a mais do que o salário de um vereador de São Paulo, que recebe R$ 9 mil mensais.\n\n(adaptado de: IKEDA, Patrícia. Revista Superinteressante, Abril de 2012, p. 35)",
     "imagem": null,
-    "enunciado": "Em “[Mas] o e-mail que correu a internet nos últimos meses, depois de uma onda de reajustes salariais dos vereadores brasileiros previstos para 2013, é falso” (linhas 6-8), o termo sublinhado (destacado entre colchetes) estabelece, nesse trecho, relação de:",
+    "enunciado": "Em “__Mas__ o e-mail que correu a internet nos últimos meses, depois de uma onda de reajustes salariais dos vereadores brasileiros previstos para 2013, é falso” (linhas 6-8), o termo sublinhado estabelece, nesse trecho, relação de:",
     "alternativas": {
       "A": "adição",
       "B": "causa",
@@ -423,13 +610,37 @@
     "visual": {
       "type": "table",
       "title": "Quadro dos Valores Semânticos das Conjunções",
-      "headers": ["Relação Lógica", "Principais Conectivos", "Exemplo na Questão"],
+      "headers": [
+        "Relação Lógica",
+        "Principais Conectivos",
+        "Exemplo na Questão"
+      ],
       "rows": [
-        ["Adversidade (Oposição)", "mas, porém, contudo, todavia, no entanto", "'Mas o e-mail... é falso' (CORRETA)"],
-        ["Adição", "e, nem, não só... mas também", "Não se aplica ao 'Mas' isolado"],
-        ["Causa", "porque, pois, já que, visto que", "Não se aplica"],
-        ["Condição", "se, caso, desde que, contanto que", "Não se aplica"],
-        ["Tempo", "quando, enquanto, depois que", "Não se aplica"]
+        [
+          "Adversidade (Oposição)",
+          "mas, porém, contudo, todavia, no entanto",
+          "'Mas o e-mail... é falso' (CORRETA)"
+        ],
+        [
+          "Adição",
+          "e, nem, não só... mas também",
+          "Não se aplica ao 'Mas' isolado"
+        ],
+        [
+          "Causa",
+          "porque, pois, já que, visto que",
+          "Não se aplica"
+        ],
+        [
+          "Condição",
+          "se, caso, desde que, contanto que",
+          "Não se aplica"
+        ],
+        [
+          "Tempo",
+          "quando, enquanto, depois que",
+          "Não se aplica"
+        ]
       ]
     }
   },
@@ -440,7 +651,7 @@
     "area": "Linguagens",
     "topicoCodigo": "L2a",
     "topico": "Morfossintaxe, Fonologia e Ortografia",
-    "textoApoio": "Tirinha 1 – Calvin\nWATERSON, Bill. In: http://depositodocalvin.blogspot.com.br/2009_01_01_archive.html",
+    "textoApoio": "Tirinha 1 – Calvin\nWATERSON, Bill. In: http://depositodocalvin.blogspot.com.br/20090101_archive.html",
     "imagem": "img/2013/p11_0.png",
     "enunciado": "No último quadro da tirinha 1, ao usar o termo “sobremesariano”, Calvin empregou um vício de linguagem chamado:",
     "alternativas": {
@@ -458,9 +669,17 @@
     "visual": {
       "type": "table",
       "title": "Formação do Neologismo na Tirinha do Calvin",
-      "headers": ["Palavra-modelo", "Palavra criada (Neologismo)", "Processo"],
+      "headers": [
+        "Palavra-modelo",
+        "Palavra criada (Neologismo)",
+        "Processo"
+      ],
       "rows": [
-        ["vegetal / vegetariano", "sobremesa + -(a)riano -> sobremesariano", "Analogia morfológica com efeito de humor"]
+        [
+          "vegetal / vegetariano",
+          "sobremesa + -(a)riano -> sobremesariano",
+          "Analogia morfológica com efeito de humor"
+        ]
       ]
     }
   },
@@ -489,12 +708,32 @@
     "visual": {
       "type": "table",
       "title": "Comparação Temática: Texto 6 × Texto 7",
-      "headers": ["Aspecto do Roubo", "Texto 6", "Texto 7"],
+      "headers": [
+        "Aspecto do Roubo",
+        "Texto 6",
+        "Texto 7"
+      ],
       "rows": [
-        ["Obras de arte (Cézanne e Picasso)", "SIM (tema central)", "Não"],
-        ["Vítimas urbanas (carro, confeitaria, garoto)", "Não", "SIM"],
-        ["Violência/brutalidade e medo social", "Não", "SIM"],
-        ["Perspectiva dos ladrões (impossibilidade de troca)", "SIM", "Não (diálogo dirigido ao assaltante)"]
+        [
+          "Obras de arte (Cézanne e Picasso)",
+          "SIM (tema central)",
+          "Não"
+        ],
+        [
+          "Vítimas urbanas (carro, confeitaria, garoto)",
+          "Não",
+          "SIM"
+        ],
+        [
+          "Violência/brutalidade e medo social",
+          "Não",
+          "SIM"
+        ],
+        [
+          "Perspectiva dos ladrões (impossibilidade de troca)",
+          "SIM",
+          "Não (diálogo dirigido ao assaltante)"
+        ]
       ]
     }
   },
@@ -523,10 +762,22 @@
     "visual": {
       "type": "table",
       "title": "Análise Semântica de 'Viceja'",
-      "headers": ["Pista no Texto", "Sentido Associado", "Sinônimo Equivalente"],
+      "headers": [
+        "Pista no Texto",
+        "Sentido Associado",
+        "Sinônimo Equivalente"
+      ],
       "rows": [
-        ["Etimologia: 'viço'", "Vigor, vitalidade vegetal", "Crescer vigorosamente"],
-        ["Comparação: 'como erva daninha'", "Proliferação rápida e difícil de conter", "'Desenvolve-se com força' (D)"]
+        [
+          "Etimologia: 'viço'",
+          "Vigor, vitalidade vegetal",
+          "Crescer vigorosamente"
+        ],
+        [
+          "Comparação: 'como erva daninha'",
+          "Proliferação rápida e difícil de conter",
+          "'Desenvolve-se com força' (D)"
+        ]
       ]
     }
   },
@@ -590,8 +841,14 @@
       "type": "bar",
       "title": "Distribuição da Turma (42 alunos)",
       "unit": " alunos",
-      "labels": ["Feminino (4/7)", "Masculino (3/7)"],
-      "values": [24, 18],
+      "labels": [
+        "Feminino (4/7)",
+        "Masculino (3/7)"
+      ],
+      "values": [
+        24,
+        18
+      ],
       "highlight": 1
     }
   },
@@ -723,8 +980,16 @@
       "type": "bar",
       "title": "Composição do Preço do Notebook (R$)",
       "unit": " R$",
-      "labels": ["Preço Original (100%)", "Preço à Vista (85%)", "Desconto (15%)"],
-      "values": [1800, 1530, 270],
+      "labels": [
+        "Preço Original (100%)",
+        "Preço à Vista (85%)",
+        "Desconto (15%)"
+      ],
+      "values": [
+        1800,
+        1530,
+        270
+      ],
       "highlight": 2
     }
   },

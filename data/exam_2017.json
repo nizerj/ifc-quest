@@ -24,13 +24,43 @@
     "visual": {
       "type": "table",
       "title": "Classificação Gramatical das Palavras da Tirinha",
-      "headers": ["Palavra", "Ocorrência na tira", "Classe original", "Processo na tira"],
+      "headers": [
+        "Palavra",
+        "Ocorrência na tira",
+        "Classe original",
+        "Processo na tira"
+      ],
       "rows": [
-        ["dez", "\"UM DEZ?\" (1º q.)", "Numeral cardinal", "Nominalizado (precedido do artigo 'um' -> substantivo)"],
-        ["mochila", "\"NA MOCHILA!\" (3º q.)", "Substantivo", "Sem mudança de classe"],
-        ["prova", "\"NA PROVA!\" (1º q.)", "Substantivo", "Sem mudança de classe"],
-        ["Pudim", "\"NÃO, PUDIM...\" (2º q.)", "Substantivo", "Substantivo próprio (vocativo)"],
-        ["cola", "\"TENHO COLA!\" (2º q.)", "Substantivo", "Sem mudança de classe (trocadilho com 'colou')"]
+        [
+          "dez",
+          "\"UM DEZ?\" (1º q.)",
+          "Numeral cardinal",
+          "Nominalizado (precedido do artigo 'um' -> substantivo)"
+        ],
+        [
+          "mochila",
+          "\"NA MOCHILA!\" (3º q.)",
+          "Substantivo",
+          "Sem mudança de classe"
+        ],
+        [
+          "prova",
+          "\"NA PROVA!\" (1º q.)",
+          "Substantivo",
+          "Sem mudança de classe"
+        ],
+        [
+          "Pudim",
+          "\"NÃO, PUDIM...\" (2º q.)",
+          "Substantivo",
+          "Substantivo próprio (vocativo)"
+        ],
+        [
+          "cola",
+          "\"TENHO COLA!\" (2º q.)",
+          "Substantivo",
+          "Sem mudança de classe (trocadilho com 'colou')"
+        ]
       ]
     }
   },
@@ -59,11 +89,27 @@
     "visual": {
       "type": "table",
       "title": "Efeito Estilístico da Pontuação na Campanha",
-      "headers": ["Aspecto", "Texto 1", "Texto 2"],
+      "headers": [
+        "Aspecto",
+        "Texto 1",
+        "Texto 2"
+      ],
       "rows": [
-        ["Pontuação", "Ponto final após cada palavra (15 pontos)", "Apenas 1 ponto final no encerramento"],
-        ["Ritmo de leitura", "Entrecortado, pausado, brusco", "Contínuo, linear, fluido"],
-        ["Analogia com o carro", "Solavancos do câmbio manual/mecânico", "Suavidade do câmbio automático"]
+        [
+          "Pontuação",
+          "Ponto final após cada palavra (15 pontos)",
+          "Apenas 1 ponto final no encerramento"
+        ],
+        [
+          "Ritmo de leitura",
+          "Entrecortado, pausado, brusco",
+          "Contínuo, linear, fluido"
+        ],
+        [
+          "Analogia com o carro",
+          "Solavancos do câmbio manual/mecânico",
+          "Suavidade do câmbio automático"
+        ]
       ]
     }
   },
@@ -93,10 +139,22 @@
       "type": "timeline",
       "title": "Sequência da Disputa Pai x Filha na Crônica",
       "events": [
-        { "year": "1º ato", "label": "Menina entra decidida: 'Quero lasanha'" },
-        { "year": "2º ato", "label": "Pai tenta negociar: 'Depois do camarão a gente traça uma lasanha'" },
-        { "year": "3º ato", "label": "Pai pede camarão; menina come tudo em silêncio ('papou-a, e bem')" },
-        { "year": "Desfecho", "label": "Menina cobra o combinado ('Agora a lasanha'); pai cede e salão aplaude" }
+        {
+          "year": "1º ato",
+          "label": "Menina entra decidida: 'Quero lasanha'"
+        },
+        {
+          "year": "2º ato",
+          "label": "Pai tenta negociar: 'Depois do camarão a gente traça uma lasanha'"
+        },
+        {
+          "year": "3º ato",
+          "label": "Pai pede camarão; menina come tudo em silêncio ('papou-a, e bem')"
+        },
+        {
+          "year": "Desfecho",
+          "label": "Menina cobra o combinado ('Agora a lasanha'); pai cede e salão aplaude"
+        }
       ]
     }
   },
@@ -125,12 +183,32 @@
     "visual": {
       "type": "table",
       "title": "Conferência dos Itens no Texto 'No Restaurante'",
-      "headers": ["Item", "Evidência textual", "Julgamento"],
+      "headers": [
+        "Item",
+        "Evidência textual",
+        "Julgamento"
+      ],
       "rows": [
-        ["1) Pai queria dirigir o jantar", "\"...dirigir a operação-jantar, que é, ou era, da competência dos senhores pais.\"", "Verdadeiro (V)"],
-        ["2) Gostava de camarão, mas queria lasanha", "\"— Gosto, mas quero lasanha.\"", "Verdadeiro (V)"],
-        ["3) Não surpreende pai e clientes", "\"...para surpresa do restaurante inteiro...\"", "Falso (F)"],
-        ["4) Pai sente-se orgulhoso no final", "\"O pai baixou a cabeça... não sabia onde se meter.\"", "Falso (F)"]
+        [
+          "1) Pai queria dirigir o jantar",
+          "\"...dirigir a operação-jantar, que é, ou era, da competência dos senhores pais.\"",
+          "Verdadeiro (V)"
+        ],
+        [
+          "2) Gostava de camarão, mas queria lasanha",
+          "\"— Gosto, mas quero lasanha.\"",
+          "Verdadeiro (V)"
+        ],
+        [
+          "3) Não surpreende pai e clientes",
+          "\"...para surpresa do restaurante inteiro...\"",
+          "Falso (F)"
+        ],
+        [
+          "4) Pai sente-se orgulhoso no final",
+          "\"O pai baixou a cabeça... não sabia onde se meter.\"",
+          "Falso (F)"
+        ]
       ]
     }
   },
@@ -160,8 +238,16 @@
       "type": "bar",
       "title": "Mortes Confirmadas no Nordeste (1º Semestre — Dados do Texto)",
       "unit": "óbitos",
-      "labels": ["Chikungunya", "Dengue", "Zika"],
-      "values": [45, 35, 5],
+      "labels": [
+        "Chikungunya",
+        "Dengue",
+        "Zika"
+      ],
+      "values": [
+        45,
+        35,
+        5
+      ],
       "highlight": 0
     }
   },
@@ -172,9 +258,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Trecho do texto \"Chikungunya desafia ciência e já mata mais que dengue e zika no Nordeste\":\n\"O alto número de mortes confirmadas por chikungunya no Nordeste está desafiando médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal.\"\n\n[Palavra destacada no texto original: \"desafiando\"]",
+    "textoApoio": "Trecho do texto \"Chikungunya desafia ciência e já mata mais que dengue e zika no Nordeste\":\n\"O alto número de mortes confirmadas por chikungunya no Nordeste está **__desafiando__** médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal.\"\n\n[Palavra destacada no texto original: \"desafiando\"]",
     "imagem": null,
-    "enunciado": "Na frase: “o alto número de mortes confirmadas por chikungunya no Nordeste está DESAFIANDO médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal”, a palavra destacada pode ser substituída, sem alteração de sentido, por:",
+    "enunciado": "Na frase: “o alto número de mortes confirmadas por chikungunya no Nordeste está **__DESAFIANDO__** médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal”, a palavra destacada pode ser substituída, sem alteração de sentido, por:",
     "alternativas": {
       "A": "Obrigando",
       "B": "Acalentando",
@@ -190,13 +276,37 @@
     "visual": {
       "type": "table",
       "title": "Substituição Semântica de 'Desafiando'",
-      "headers": ["Substituto", "Sentido predominante", "Mantém o sentido?"],
+      "headers": [
+        "Substituto",
+        "Sentido predominante",
+        "Mantém o sentido?"
+      ],
       "rows": [
-        ["Provocando (C)", "Instigando, incitando à busca de respostas", "Sim (sinônimo contextual)"],
-        ["Obrigando (A)", "Impondo por força/dever", "Não (muda para coerção)"],
-        ["Acalentando (B)", "Acalmando, alimentando esperança", "Não (sentido oposto)"],
-        ["Desatinando (D)", "Fazendo perder o juízo", "Não (incoerente)"],
-        ["Operando (E)", "Executando operação/cirurgia", "Não (sem nexo)"]
+        [
+          "Provocando (C)",
+          "Instigando, incitando à busca de respostas",
+          "Sim (sinônimo contextual)"
+        ],
+        [
+          "Obrigando (A)",
+          "Impondo por força/dever",
+          "Não (muda para coerção)"
+        ],
+        [
+          "Acalentando (B)",
+          "Acalmando, alimentando esperança",
+          "Não (sentido oposto)"
+        ],
+        [
+          "Desatinando (D)",
+          "Fazendo perder o juízo",
+          "Não (incoerente)"
+        ],
+        [
+          "Operando (E)",
+          "Executando operação/cirurgia",
+          "Não (sem nexo)"
+        ]
       ]
     }
   },
@@ -225,11 +335,27 @@
     "visual": {
       "type": "table",
       "title": "Comparação Poética em 'Convite' (José Paulo Paes)",
-      "headers": ["Elemento", "Comportamento ao brincar", "Analogia no poema"],
+      "headers": [
+        "Elemento",
+        "Comportamento ao brincar",
+        "Analogia no poema"
+      ],
       "rows": [
-        ["Bola, papagaio, pião", "Se gastam com o uso", "Objetos materiais finitos"],
-        ["Palavras / Poesia", "Ficam sempre mais novas", "Água do rio e cada novo dia"],
-        ["Verso final", "\"Vamos brincar de poesia?\"", "Justifica o título 'Convite'"]
+        [
+          "Bola, papagaio, pião",
+          "Se gastam com o uso",
+          "Objetos materiais finitos"
+        ],
+        [
+          "Palavras / Poesia",
+          "Ficam sempre mais novas",
+          "Água do rio e cada novo dia"
+        ],
+        [
+          "Verso final",
+          "\"Vamos brincar de poesia?\"",
+          "Justifica o título 'Convite'"
+        ]
       ]
     }
   },
@@ -258,12 +384,27 @@
     "visual": {
       "type": "table",
       "title": "Traços do Gênero Fábula em 'O Lobo e o Cordeiro'",
-      "headers": ["Característica", "Exemplo no texto"],
+      "headers": [
+        "Característica",
+        "Exemplo no texto"
+      ],
       "rows": [
-        ["Personificação de animais", "Lobo e Cordeiro dialogam e argumentam"],
-        ["Discurso direto (travessões)", "\"- Como tu ousas sujar a água que estou bebendo?\""],
-        ["Enredo curto com conflito", "Lobo busca pretexto para devorar o Cordeiro"],
-        ["Moral da história", "\"Onde a lei não existe... a razão do mais forte prevalece.\""]
+        [
+          "Personificação de animais",
+          "Lobo e Cordeiro dialogam e argumentam"
+        ],
+        [
+          "Discurso direto (travessões)",
+          "\"- Como tu ousas sujar a água que estou bebendo?\""
+        ],
+        [
+          "Enredo curto com conflito",
+          "Lobo busca pretexto para devorar o Cordeiro"
+        ],
+        [
+          "Moral da história",
+          "\"Onde a lei não existe... a razão do mais forte prevalece.\""
+        ]
       ]
     }
   },
@@ -339,7 +480,7 @@
     "area": "Matemática",
     "topicoCodigo": "M1b",
     "topico": "Porcentagem, Razão, Proporção e Frações",
-    "textoApoio": "Quadro: candidatos aos exames de 2015 (Fonte: IFC).\n• Informática — Número de vagas: 40 | Total de candidatos: 160\n• Agropecuária — Número de vagas: 40 | Total de candidatos: 200",
+    "textoApoio": "Quadro: Candidatos aos exames de ingresso de 2015 (Fonte: IFC)\n\n| Curso Técnico Integrado | Número de Vagas | Total de Candidatos |\n| --- | --- | --- |\n| Informática | 40 | 160 |\n| Agropecuária | 40 | 200 |",
     "imagem": null,
     "enunciado": "Em um campus do Instituto Federal Catarinense, há dois exames de ingresso aos cursos integrados ao ensino médio: um para o curso de Informática e outro para o curso de Agropecuária. Observe, no quadro abaixo, o número de vagas e o número total de candidatos por curso nos exames de 2015:\n\nDe acordo com esse quadro, a relação de candidatos por vaga do curso mais concorrido foi de:",
     "alternativas": {
@@ -358,8 +499,14 @@
       "type": "bar",
       "title": "Concorrência (Candidatos por Vaga) — IFC 2015",
       "unit": "cand/vaga",
-      "labels": ["Agropecuária (200 / 40)", "Informática (160 / 40)"],
-      "values": [5, 4],
+      "labels": [
+        "Agropecuária (200 / 40)",
+        "Informática (160 / 40)"
+      ],
+      "values": [
+        5,
+        4
+      ],
       "highlight": 0
     }
   },
@@ -370,7 +517,7 @@
     "area": "Matemática",
     "topicoCodigo": "M4",
     "topico": "Gráficos, Tabelas, Média e Probabilidade",
-    "textoApoio": "Quadro apresentado na questão (Fonte: http://globoesporte.globo.com. Acesso em: 12 jul. 2016):\n• Cruzeiro — 80 pontos — Ano: 2014\n• São Paulo — 78 pontos — Ano: 2006\n• Fluminense — 77 pontos — Ano: 2012\n• São Paulo — 77 pontos — Ano: 2007\n• Cruzeiro — 76 pontos — Ano: 2013",
+    "textoApoio": "Quadro: Clubes recordistas de pontuação no Campeonato Brasileiro (Fonte: GloboEsporte)\n\n| Clube | Pontuação | Ano |\n| --- | --- | --- |\n| Cruzeiro | 80 pontos | 2014 |\n| São Paulo | 78 pontos | 2006 |\n| Fluminense | 77 pontos | 2012 |\n| São Paulo | 77 pontos | 2007 |\n| Cruzeiro | 76 pontos | 2013 |",
     "imagem": null,
     "enunciado": "No quadro a seguir, temos a pontuação dos clubes recordistas, no campeonato brasileiro de futebol, entre os anos de 2006 e 2013.\n\nDe acordo com esse quadro, a média aritmética dos pontos obtidos por esses clubes recordistas, no campeonato brasileiro de futebol, foi de:",
     "alternativas": {
@@ -388,10 +535,25 @@
     "visual": {
       "type": "table",
       "title": "Comparação das Duas Médias (Causa da Anulação)",
-      "headers": ["Critério", "Dados incluídos", "Soma / Quantidade", "Resultado"],
+      "headers": [
+        "Critério",
+        "Dados incluídos",
+        "Soma / Quantidade",
+        "Resultado"
+      ],
       "rows": [
-        ["Todas as linhas da tabela", "2014, 2006, 2012, 2007, 2013", "388 ÷ 5", "77,6 pontos (Alt. A)"],
-        ["Apenas intervalo 2006–2013", "2006, 2012, 2007, 2013", "308 ÷ 4", "77,0 pontos (Alt. C)"]
+        [
+          "Todas as linhas da tabela",
+          "2014, 2006, 2012, 2007, 2013",
+          "388 ÷ 5",
+          "77,6 pontos (Alt. A)"
+        ],
+        [
+          "Apenas intervalo 2006–2013",
+          "2006, 2012, 2007, 2013",
+          "308 ÷ 4",
+          "77,0 pontos (Alt. C)"
+        ]
       ]
     }
   },
@@ -470,7 +632,7 @@
     "area": "Matemática",
     "topicoCodigo": "M4",
     "topico": "Gráficos, Tabelas, Média e Probabilidade",
-    "textoApoio": "Municípios mais Populosos de Santa Catarina (Fonte: IBGE - Censo demográfico, 2010):\n• Joinville: 515.288 habitantes\n• Florianópolis: 421.240 habitantes\n• Blumenau: 309.011 habitantes\n• São José: 209.804 habitantes\n• Criciúma: 192.308 habitantes\n• Chapecó: 183.530 habitantes",
+    "textoApoio": "Municípios mais populosos de Santa Catarina (Fonte: IBGE — Censo 2010)\n\n| Município | População (habitantes) |\n| --- | --- |\n| Joinville | 515.288 |\n| Florianópolis | 421.240 |\n| Blumenau | 309.011 |\n| São José | 209.804 |\n| Criciúma | 192.308 |\n| Chapecó | 183.530 |",
     "imagem": null,
     "enunciado": "A tabela a seguir traz a população dos seis municípios mais populosos de Santa Catarina.\n\nCom base nos dados da tabela, podemos afirmar que:",
     "alternativas": {
@@ -489,8 +651,22 @@
       "type": "bar",
       "title": "6 Municípios Mais Populosos de SC (Censo IBGE 2010)",
       "unit": "hab.",
-      "labels": ["Joinville", "Florianópolis", "Blumenau", "São José", "Criciúma", "Chapecó"],
-      "values": [515288, 421240, 309011, 209804, 192308, 183530]
+      "labels": [
+        "Joinville",
+        "Florianópolis",
+        "Blumenau",
+        "São José",
+        "Criciúma",
+        "Chapecó"
+      ],
+      "values": [
+        515288,
+        421240,
+        309011,
+        209804,
+        192308,
+        183530
+      ]
     }
   },
   {
@@ -519,9 +695,18 @@
       "type": "timeline",
       "title": "Distância na Reta Numérica do Tempo (a.C. → d.C.)",
       "events": [
-        { "year": "753 a.C.", "label": "Fundação de Roma (−753)" },
-        { "year": "Marco 0", "label": "Início da Era Cristã (+753 anos transcorridos)" },
-        { "year": "1726 d.C.", "label": "Fundação de Florianópolis (+1726 anos → Total: 2.479 anos)" }
+        {
+          "year": "753 a.C.",
+          "label": "Fundação de Roma (−753)"
+        },
+        {
+          "year": "Marco 0",
+          "label": "Início da Era Cristã (+753 anos transcorridos)"
+        },
+        {
+          "year": "1726 d.C.",
+          "label": "Fundação de Florianópolis (+1726 anos → Total: 2.479 anos)"
+        }
       ]
     }
   },
@@ -550,14 +735,42 @@
     "visual": {
       "type": "table",
       "title": "Elementos Químicos Presentes na Furosemida (C₁₂H₁₁ClN₂O₅S)",
-      "headers": ["Símbolo na figura", "Elemento químico", "Onde aparece na estrutura"],
+      "headers": [
+        "Símbolo na figura",
+        "Elemento químico",
+        "Onde aparece na estrutura"
+      ],
       "rows": [
-        ["Vértices (implícito)", "Carbono (C)", "Anéis benzênico e furano, além da carboxila"],
-        ["H (explícito e implícito)", "Hidrogênio (H)", "Grupos HN, OH, NH₂ e ligados aos carbonos"],
-        ["Cl", "Cloro (Cl)", "Ligado ao anel aromático central"],
-        ["N", "Nitrogênio (N)", "Grupos amina (-NH-) e sulfonamida (-NH₂)"],
-        ["O", "Oxigênio (O)", "Anel furano, ácido carboxílico (-COOH) e grupo -SO₂-"],
-        ["S", "Enxofre (S)", "Ligado a dois oxigênios e ao grupo -NH₂"]
+        [
+          "Vértices (implícito)",
+          "Carbono (C)",
+          "Anéis benzênico e furano, além da carboxila"
+        ],
+        [
+          "H (explícito e implícito)",
+          "Hidrogênio (H)",
+          "Grupos HN, OH, NH₂ e ligados aos carbonos"
+        ],
+        [
+          "Cl",
+          "Cloro (Cl)",
+          "Ligado ao anel aromático central"
+        ],
+        [
+          "N",
+          "Nitrogênio (N)",
+          "Grupos amina (-NH-) e sulfonamida (-NH₂)"
+        ],
+        [
+          "O",
+          "Oxigênio (O)",
+          "Anel furano, ácido carboxílico (-COOH) e grupo -SO₂-"
+        ],
+        [
+          "S",
+          "Enxofre (S)",
+          "Ligado a dois oxigênios e ao grupo -NH₂"
+        ]
       ]
     }
   },
@@ -586,12 +799,32 @@
     "visual": {
       "type": "table",
       "title": "Comparação de Doenças, Agentes e Vetores",
-      "headers": ["Doença", "Agente causador", "Transmissor / Prevenção"],
+      "headers": [
+        "Doença",
+        "Agente causador",
+        "Transmissor / Prevenção"
+      ],
       "rows": [
-        ["Dengue, Zika, Chikungunya, Febre Amarela", "Vírus (arbovírus)", "Fêmea do Aedes aegypti / Eliminar água parada"],
-        ["Doença de Chagas", "Protozoário (Trypanosoma cruzi)", "Barbeiro / Melhoria de casas (pau-a-pique)"],
-        ["Malária", "Protozoário (Plasmodium)", "Fêmea do mosquito Anopheles"],
-        ["Leptospirose", "Bactéria (Leptospira)", "Contato com água/urina de ratos"]
+        [
+          "Dengue, Zika, Chikungunya, Febre Amarela",
+          "Vírus (arbovírus)",
+          "Fêmea do Aedes aegypti / Eliminar água parada"
+        ],
+        [
+          "Doença de Chagas",
+          "Protozoário (Trypanosoma cruzi)",
+          "Barbeiro / Melhoria de casas (pau-a-pique)"
+        ],
+        [
+          "Malária",
+          "Protozoário (Plasmodium)",
+          "Fêmea do mosquito Anopheles"
+        ],
+        [
+          "Leptospirose",
+          "Bactéria (Leptospira)",
+          "Contato com água/urina de ratos"
+        ]
       ]
     }
   },
@@ -620,12 +853,32 @@
     "visual": {
       "type": "table",
       "title": "Identificando as Funções Inorgânicas",
-      "headers": ["Função", "Regra prática", "Exemplo"],
+      "headers": [
+        "Função",
+        "Regra prática",
+        "Exemplo"
+      ],
       "rows": [
-        ["Ácido", "Começa com H⁺ (em água)", "HClO (ácido hipocloroso)"],
-        ["Base", "Termina com OH⁻ (metal + hidroxila)", "NaOH (hidróxido de sódio)"],
-        ["Sal", "Cátion ≠ H⁺ e Ânion ≠ OH⁻", "NaClO (hipoclorito de sódio) ✓"],
-        ["Óxido / Anidrido", "Composto binário com Oxigênio", "CaO (óxido básico), CO₂ (anidrido)"]
+        [
+          "Ácido",
+          "Começa com H⁺ (em água)",
+          "HClO (ácido hipocloroso)"
+        ],
+        [
+          "Base",
+          "Termina com OH⁻ (metal + hidroxila)",
+          "NaOH (hidróxido de sódio)"
+        ],
+        [
+          "Sal",
+          "Cátion ≠ H⁺ e Ânion ≠ OH⁻",
+          "NaClO (hipoclorito de sódio) ✓"
+        ],
+        [
+          "Óxido / Anidrido",
+          "Composto binário com Oxigênio",
+          "CaO (óxido básico), CO₂ (anidrido)"
+        ]
       ]
     }
   },
@@ -657,12 +910,30 @@
       "xLabel": "T (°C)",
       "yLabel": "ρ (g/ml)",
       "points": [
-        { "x": "0°C", "y": 0.99987 },
-        { "x": "2°C", "y": 0.99997 },
-        { "x": "4°C", "y": 1.00000 },
-        { "x": "6°C", "y": 0.99997 },
-        { "x": "8°C", "y": 0.99988 },
-        { "x": "10°C", "y": 0.99973 }
+        {
+          "x": "0°C",
+          "y": 0.99987
+        },
+        {
+          "x": "2°C",
+          "y": 0.99997
+        },
+        {
+          "x": "4°C",
+          "y": 1.0
+        },
+        {
+          "x": "6°C",
+          "y": 0.99997
+        },
+        {
+          "x": "8°C",
+          "y": 0.99988
+        },
+        {
+          "x": "10°C",
+          "y": 0.99973
+        }
       ]
     }
   },
@@ -724,13 +995,37 @@
     "visual": {
       "type": "table",
       "title": "Principais Sais Minerais e Suas Funções no Corpo Humano",
-      "headers": ["Mineral", "Função principal", "Principais fontes"],
+      "headers": [
+        "Mineral",
+        "Função principal",
+        "Principais fontes"
+      ],
       "rows": [
-        ["Cálcio (Ca) ✓", "Ossos/dentes, contração muscular e coagulação sanguínea", "Leite e derivados, vegetais verde-escuros"],
-        ["Ferro (Fe)", "Composição da hemoglobina (transporte de O₂)", "Carnes vermelhas, fígado, feijão"],
-        ["Iodo (I)", "Síntese dos hormônios da tireoide (T3/T4)", "Sal iodado, frutos do mar"],
-        ["Potássio (K)", "Impulso nervoso e equilíbrio hídrico", "Banana, abacate, batata"],
-        ["Magnésio (Mg)", "Cofator enzimático e metabolismo energético", "Oleaginosas, grãos integrais"]
+        [
+          "Cálcio (Ca) ✓",
+          "Ossos/dentes, contração muscular e coagulação sanguínea",
+          "Leite e derivados, vegetais verde-escuros"
+        ],
+        [
+          "Ferro (Fe)",
+          "Composição da hemoglobina (transporte de O₂)",
+          "Carnes vermelhas, fígado, feijão"
+        ],
+        [
+          "Iodo (I)",
+          "Síntese dos hormônios da tireoide (T3/T4)",
+          "Sal iodado, frutos do mar"
+        ],
+        [
+          "Potássio (K)",
+          "Impulso nervoso e equilíbrio hídrico",
+          "Banana, abacate, batata"
+        ],
+        [
+          "Magnésio (Mg)",
+          "Cofator enzimático e metabolismo energético",
+          "Oleaginosas, grãos integrais"
+        ]
       ]
     }
   },
@@ -760,10 +1055,22 @@
       "type": "timeline",
       "title": "Marcos Trabalhistas na Era Vargas",
       "events": [
-        { "year": "1930", "label": "Criação do Ministério do Trabalho, Indústria e Comércio" },
-        { "year": "1937", "label": "Início da ditadura do Estado Novo (sindicatos atrelados ao Estado)" },
-        { "year": "1º/05/1940", "label": "Instituição do Salário Mínimo no estádio de São Januário" },
-        { "year": "1º/05/1943", "label": "Promulgação da CLT (Consolidação das Leis do Trabalho)" }
+        {
+          "year": "1930",
+          "label": "Criação do Ministério do Trabalho, Indústria e Comércio"
+        },
+        {
+          "year": "1937",
+          "label": "Início da ditadura do Estado Novo (sindicatos atrelados ao Estado)"
+        },
+        {
+          "year": "1º/05/1940",
+          "label": "Instituição do Salário Mínimo no estádio de São Januário"
+        },
+        {
+          "year": "1º/05/1943",
+          "label": "Promulgação da CLT (Consolidação das Leis do Trabalho)"
+        }
       ]
     }
   },
@@ -793,8 +1100,14 @@
       "type": "bar",
       "title": "Fluxo Comercial Bilateral em 2010 (em bilhões de €)",
       "unit": "bi €",
-      "labels": ["China → União Europeia", "União Europeia → China"],
-      "values": [281.9, 113.1],
+      "labels": [
+        "China → União Europeia",
+        "União Europeia → China"
+      ],
+      "values": [
+        281.9,
+        113.1
+      ],
       "highlight": 0
     }
   },
@@ -823,11 +1136,27 @@
     "visual": {
       "type": "table",
       "title": "O Paradoxo da Globalização nos Dois Documentos",
-      "headers": ["Documento", "Fluxo retratado", "Realidade criticada"],
+      "headers": [
+        "Documento",
+        "Fluxo retratado",
+        "Realidade criticada"
+      ],
       "rows": [
-        ["Charge I (Latuff)", "Pessoas / Imigrantes", "Repressão, fechamento de fronteiras e xenofobia na Europa"],
-        ["Cartaz II (Berlim)", "Bens e elementos culturais", "Aceitação natural de carro japonês, café brasileiro, pizza italiana..."],
-        ["Síntese (Alt. C)", "Capital/bens vs. Pessoas", "Mundo aberto ao consumo global, mas hostil ao trabalhador estrangeiro"]
+        [
+          "Charge I (Latuff)",
+          "Pessoas / Imigrantes",
+          "Repressão, fechamento de fronteiras e xenofobia na Europa"
+        ],
+        [
+          "Cartaz II (Berlim)",
+          "Bens e elementos culturais",
+          "Aceitação natural de carro japonês, café brasileiro, pizza italiana..."
+        ],
+        [
+          "Síntese (Alt. C)",
+          "Capital/bens vs. Pessoas",
+          "Mundo aberto ao consumo global, mas hostil ao trabalhador estrangeiro"
+        ]
       ]
     }
   },
@@ -838,7 +1167,7 @@
     "area": "Ciências Humanas",
     "topicoCodigo": "H3c",
     "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
-    "textoApoio": "Número de teatros no Brasil, por UF, em 2009 (Fonte: Funarte; Minc, 2009):\n01. São Paulo: 306 | 02. Rio de Janeiro: 231 | 03. Minas Gerais: 132 | 04. Paraná: 77 | 05. Rio Grande do Sul: 76 | 06. Pernambuco: 66 | 07. Bahia: 60 | 08. Santa Catarina: 30 | 09. Distrito Federal: 30 | 10. Ceará: 29 | 11. Paraíba: 28 | 12. Espírito Santo: 20 | 13. Piauí: 18 | 14. Goiás: 17 | 15. Pará: 16 | 16. Rio Grande do Norte: 16 | 17. Amazonas: 13 | 18. Mato Grosso do Sul: 11 | 19. Maranhão: 11 | 20. Sergipe: 9 | 21. Alagoas: 9 | 22. Mato Grosso: 7 | 23. Acre: 6 | 24. Roraima: 5 | 25. Rondônia: 3 | 26. Amapá: 2 | 27. Tocantins: 1",
+    "textoApoio": "Número de teatros no Brasil, por Unidade da Federação, em 2009 (Fonte: Funarte / MinC, 2009)\n\n| Pos. / UF | Teatros | Pos. / UF | Teatros | Pos. / UF | Teatros |\n| --- | --- | --- | --- | --- | --- |\n| 01. São Paulo | 306 | 10. Ceará | 29 | 19. Maranhão | 11 |\n| 02. Rio de Janeiro | 231 | 11. Paraíba | 28 | 20. Sergipe | 9 |\n| 03. Minas Gerais | 132 | 12. Espírito Santo | 20 | 21. Alagoas | 9 |\n| 04. Paraná | 77 | 13. Piauí | 18 | 22. Mato Grosso | 7 |\n| 05. Rio Grande do Sul | 76 | 14. Goiás | 17 | 23. Acre | 6 |\n| 06. Pernambuco | 66 | 15. Pará | 16 | 24. Roraima | 5 |\n| 07. Bahia | 60 | 16. Rio Grande do Norte | 16 | 25. Rondônia | 3 |\n| 08. Santa Catarina | 30 | 17. Amazonas | 13 | 26. Amapá | 2 |\n| 09. Distrito Federal | 30 | 18. Mato Grosso do Sul | 11 | 27. Tocantins | 1 |",
     "imagem": null,
     "enunciado": "Observe o número de teatros no Brasil, por Unidade da Federação, em 2009:\n\nApós a leitura e análise da tabela, assinale a alternativa que indica, por ordem decrescente, a quantidade de teatros segundo as regiões do Brasil:",
     "alternativas": {
@@ -857,8 +1186,20 @@
       "type": "bar",
       "title": "Quantidade Total de Teatros por Região do Brasil (2009)",
       "unit": "teatros",
-      "labels": ["Sudeste", "Nordeste", "Sul", "Centro-Oeste", "Norte"],
-      "values": [689, 246, 183, 65, 46],
+      "labels": [
+        "Sudeste",
+        "Nordeste",
+        "Sul",
+        "Centro-Oeste",
+        "Norte"
+      ],
+      "values": [
+        689,
+        246,
+        183,
+        65,
+        46
+      ],
       "highlight": 0
     }
   },
@@ -887,11 +1228,27 @@
     "visual": {
       "type": "table",
       "title": "Principais Blocos e Arranjos Geopolíticos Citados",
-      "headers": ["Grupo / Bloco", "Países principais / Origem", "Objetivo central"],
+      "headers": [
+        "Grupo / Bloco",
+        "Países principais / Origem",
+        "Objetivo central"
+      ],
       "rows": [
-        ["Mercosul (1991)", "Brasil, Argentina, Paraguai, Uruguai", "Integração comercial e aduaneira no Cone Sul"],
-        ["União Europeia (1993)", "Países europeus (Tratado de Maastricht)", "Mercado comum, livre circulação e moeda única (Eurozone)"],
-        ["BRICS (2009–2011)", "Brasil, Rússia, Índia, China, África do Sul", "Cooperação multissetorial entre grandes potências emergentes"]
+        [
+          "Mercosul (1991)",
+          "Brasil, Argentina, Paraguai, Uruguai",
+          "Integração comercial e aduaneira no Cone Sul"
+        ],
+        [
+          "União Europeia (1993)",
+          "Países europeus (Tratado de Maastricht)",
+          "Mercado comum, livre circulação e moeda única (Eurozone)"
+        ],
+        [
+          "BRICS (2009–2011)",
+          "Brasil, Rússia, Índia, China, África do Sul",
+          "Cooperação multissetorial entre grandes potências emergentes"
+        ]
       ]
     }
   },
@@ -920,11 +1277,23 @@
     "visual": {
       "type": "table",
       "title": "Análise Crítica dos Meios de Comunicação de Massa",
-      "headers": ["Eixo", "Efeito na sociedade (Visão Crítica)"],
+      "headers": [
+        "Eixo",
+        "Efeito na sociedade (Visão Crítica)"
+      ],
       "rows": [
-        ["Concentração informacional", "Poucos veículos definem a pauta pública e limitam visões plurais"],
-        ["Padronização cultural", "Difusão de valores, normas morais e estilos de vida homogêneos"],
-        ["Sociedade de consumo", "Publicidade e entretenimento criam necessidades e modelos de consumo"]
+        [
+          "Concentração informacional",
+          "Poucos veículos definem a pauta pública e limitam visões plurais"
+        ],
+        [
+          "Padronização cultural",
+          "Difusão de valores, normas morais e estilos de vida homogêneos"
+        ],
+        [
+          "Sociedade de consumo",
+          "Publicidade e entretenimento criam necessidades e modelos de consumo"
+        ]
       ]
     }
   },
@@ -953,13 +1322,37 @@
     "visual": {
       "type": "table",
       "title": "Leitura Geográfica da Canção 'Alagados'",
-      "headers": ["Verso", "Significado urbano / espacial", "Item (V/F)"],
+      "headers": [
+        "Verso",
+        "Significado urbano / espacial",
+        "Item (V/F)"
+      ],
       "rows": [
-        ["\"Lhes nega oportunidades\"", "Segregação e desigualdade de acesso à cidade", "Item 1 = F"],
-        ["\"Palafitas, trapiches, farrapos\"", "Moradia precária em áreas alagadas/periféricas", "Item 2 = V"],
-        ["\"Braços abertos num cartão-postal\" / \"Maré\"", "Referência explícita ao Rio de Janeiro", "Item 3 = V"],
-        ["\"A arte de viver dá fé\"", "Resistência e esperança apesar da precariedade", "Item 4 = V"],
-        ["\"Não vem do mar / Nem das antenas de TV\"", "Rejeita ilusão midiática; não cita shoppings", "Item 5 = F"]
+        [
+          "\"Lhes nega oportunidades\"",
+          "Segregação e desigualdade de acesso à cidade",
+          "Item 1 = F"
+        ],
+        [
+          "\"Palafitas, trapiches, farrapos\"",
+          "Moradia precária em áreas alagadas/periféricas",
+          "Item 2 = V"
+        ],
+        [
+          "\"Braços abertos num cartão-postal\" / \"Maré\"",
+          "Referência explícita ao Rio de Janeiro",
+          "Item 3 = V"
+        ],
+        [
+          "\"A arte de viver dá fé\"",
+          "Resistência e esperança apesar da precariedade",
+          "Item 4 = V"
+        ],
+        [
+          "\"Não vem do mar / Nem das antenas de TV\"",
+          "Rejeita ilusão midiática; não cita shoppings",
+          "Item 5 = F"
+        ]
       ]
     }
   },
@@ -988,11 +1381,27 @@
     "visual": {
       "type": "table",
       "title": "Dimensões da Globalização e Seus Efeitos",
-      "headers": ["Dimensão", "Principais agentes", "Efeito crítico principal"],
+      "headers": [
+        "Dimensão",
+        "Principais agentes",
+        "Efeito crítico principal"
+      ],
       "rows": [
-        ["Econômica", "Transnacionais, bancos, OMC", "Divisão internacional do trabalho e concentração de capital"],
-        ["Técnico-informacional", "Internet, satélites, redes", "Instantaneidade da informação (encurtamento do espaço-tempo)"],
-        ["Cultural", "Indústria cultural, mídia, marcas globais", "Homogeneização de hábitos, valores e consumo (Alt. E)"]
+        [
+          "Econômica",
+          "Transnacionais, bancos, OMC",
+          "Divisão internacional do trabalho e concentração de capital"
+        ],
+        [
+          "Técnico-informacional",
+          "Internet, satélites, redes",
+          "Instantaneidade da informação (encurtamento do espaço-tempo)"
+        ],
+        [
+          "Cultural",
+          "Indústria cultural, mídia, marcas globais",
+          "Homogeneização de hábitos, valores e consumo (Alt. E)"
+        ]
       ]
     }
   }

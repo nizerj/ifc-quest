@@ -57,12 +57,27 @@
     "visual": {
       "type": "table",
       "title": "Estrutura da Economia Açucareira Colonial (Plantation)",
-      "headers": ["Elemento", "Característica no Brasil Colônia"],
+      "headers": [
+        "Elemento",
+        "Característica no Brasil Colônia"
+      ],
       "rows": [
-        ["Propriedade da terra", "Latifúndio (grandes sesmarias e engenhos)"],
-        ["Produção", "Monocultura da cana-de-açúcar"],
-        ["Destino", "Exportação para a metrópole (Portugal / mercado europeu)"],
-        ["Mão de obra", "Trabalho escravizado africano ('mãos e pés do senhor')"]
+        [
+          "Propriedade da terra",
+          "Latifúndio (grandes sesmarias e engenhos)"
+        ],
+        [
+          "Produção",
+          "Monocultura da cana-de-açúcar"
+        ],
+        [
+          "Destino",
+          "Exportação para a metrópole (Portugal / mercado europeu)"
+        ],
+        [
+          "Mão de obra",
+          "Trabalho escravizado africano ('mãos e pés do senhor')"
+        ]
       ]
     }
   },
@@ -92,10 +107,22 @@
       "type": "timeline",
       "title": "Principais Ciclos Econômicos da História do Brasil",
       "events": [
-        {"year": "Séc. XVI–XVII", "label": "Colônia: Pau-brasil e Açúcar (Nordeste)"},
-        {"year": "Séc. XVIII", "label": "Colônia: Mineração de ouro e diamantes (MG, GO, MT)"},
-        {"year": "1822–1889", "label": "Império: Ascensão e liderança absoluta do Café (Sudeste)"},
-        {"year": "1930 em diante", "label": "República: Substituição de importações e Industrialização"}
+        {
+          "year": "Séc. XVI–XVII",
+          "label": "Colônia: Pau-brasil e Açúcar (Nordeste)"
+        },
+        {
+          "year": "Séc. XVIII",
+          "label": "Colônia: Mineração de ouro e diamantes (MG, GO, MT)"
+        },
+        {
+          "year": "1822–1889",
+          "label": "Império: Ascensão e liderança absoluta do Café (Sudeste)"
+        },
+        {
+          "year": "1930 em diante",
+          "label": "República: Substituição de importações e Industrialização"
+        }
       ]
     }
   },
@@ -125,10 +152,22 @@
       "type": "timeline",
       "title": "O Papel do Estado na Industrialização da Era Vargas",
       "events": [
-        {"year": "1930", "label": "Crise do café e início da substituição de importações"},
-        {"year": "1941", "label": "Criação da CSN (Companhia Siderúrgica Nacional) em Volta Redonda"},
-        {"year": "1942", "label": "Criação da Companhia Vale do Rio Doce (mineração)"},
-        {"year": "1953", "label": "Criação da Petrobras (monopólio estatal do petróleo)"}
+        {
+          "year": "1930",
+          "label": "Crise do café e início da substituição de importações"
+        },
+        {
+          "year": "1941",
+          "label": "Criação da CSN (Companhia Siderúrgica Nacional) em Volta Redonda"
+        },
+        {
+          "year": "1942",
+          "label": "Criação da Companhia Vale do Rio Doce (mineração)"
+        },
+        {
+          "year": "1953",
+          "label": "Criação da Petrobras (monopólio estatal do petróleo)"
+        }
       ]
     }
   },
@@ -157,12 +196,32 @@
     "visual": {
       "type": "table",
       "title": "Mecanismos de Controle Eleitoral na Ditadura Militar",
-      "headers": ["Medida", "Ano / Governo", "Objetivo político"],
+      "headers": [
+        "Medida",
+        "Ano / Governo",
+        "Objetivo político"
+      ],
       "rows": [
-        ["AI-2 (Bipartidarismo)", "1965 (Castelo Branco)", "Extinguiu partidos antigos; criou ARENA e MDB"],
-        ["AI-5", "1968 (Costa e Silva)", "Fechou o Congresso, instituiu censura prévia e cassações"],
-        ["Lei Falcão", "1976 (Geisel)", "Limitou TV/rádio eleitoral a foto 3×4 e currículo, proibindo críticas"],
-        ["Pacote de Abril", "1977 (Geisel)", "Criou os 'senadores biônicos' para manter maioria governista"]
+        [
+          "AI-2 (Bipartidarismo)",
+          "1965 (Castelo Branco)",
+          "Extinguiu partidos antigos; criou ARENA e MDB"
+        ],
+        [
+          "AI-5",
+          "1968 (Costa e Silva)",
+          "Fechou o Congresso, instituiu censura prévia e cassações"
+        ],
+        [
+          "Lei Falcão",
+          "1976 (Geisel)",
+          "Limitou TV/rádio eleitoral a foto 3×4 e currículo, proibindo críticas"
+        ],
+        [
+          "Pacote de Abril",
+          "1977 (Geisel)",
+          "Criou os 'senadores biônicos' para manter maioria governista"
+        ]
       ]
     }
   },
@@ -191,12 +250,32 @@
     "visual": {
       "type": "table",
       "title": "Colônia de Exploração × Colônia de Povoamento",
-      "headers": ["Critério", "Colônia de Exploração (Brasil)", "Colônia de Povoamento (ex.: Nova Inglaterra)"],
+      "headers": [
+        "Critério",
+        "Colônia de Exploração (Brasil)",
+        "Colônia de Povoamento (ex.: Nova Inglaterra)"
+      ],
       "rows": [
-        ["Objetivo principal", "Fornecer mercadorias e lucros à metrópole", "Fixar população e desenvolver mercado interno"],
-        ["Propriedade", "Latifúndios monocultores", "Pequenas e médias propriedades policultoras"],
-        ["Trabalho", "Predominantemente escravo", "Predominantemente livre / familiar"],
-        ["Comércio", "Voltado para exportação (Pacto Colonial)", "Voltado ao consumo local e comércio próprio"]
+        [
+          "Objetivo principal",
+          "Fornecer mercadorias e lucros à metrópole",
+          "Fixar população e desenvolver mercado interno"
+        ],
+        [
+          "Propriedade",
+          "Latifúndios monocultores",
+          "Pequenas e médias propriedades policultoras"
+        ],
+        [
+          "Trabalho",
+          "Predominantemente escravo",
+          "Predominantemente livre / familiar"
+        ],
+        [
+          "Comércio",
+          "Voltado para exportação (Pacto Colonial)",
+          "Voltado ao consumo local e comércio próprio"
+        ]
       ]
     }
   },
@@ -226,10 +305,22 @@
       "type": "timeline",
       "title": "Principais Conflitos da Primeira República e Guerra do Contestado",
       "events": [
-        {"year": "1896–1897", "label": "Guerra de Canudos (BA) — movimento messiânico no Nordeste"},
-        {"year": "1904", "label": "Revolta da Vacina (RJ) — protesto urbano popular"},
-        {"year": "1910", "label": "Revolta da Chibata (RJ) — marinheiros contra castigos físicos"},
-        {"year": "1912–1916", "label": "Guerra do Contestado (SC/PR) — movimento messiânico e agrário no Sul"}
+        {
+          "year": "1896–1897",
+          "label": "Guerra de Canudos (BA) — movimento messiânico no Nordeste"
+        },
+        {
+          "year": "1904",
+          "label": "Revolta da Vacina (RJ) — protesto urbano popular"
+        },
+        {
+          "year": "1910",
+          "label": "Revolta da Chibata (RJ) — marinheiros contra castigos físicos"
+        },
+        {
+          "year": "1912–1916",
+          "label": "Guerra do Contestado (SC/PR) — movimento messiânico e agrário no Sul"
+        }
       ]
     }
   },
@@ -258,13 +349,31 @@
     "visual": {
       "type": "table",
       "title": "Os 5 Pilares do Plano de Metas de JK (1956–1961)",
-      "headers": ["Setor", "Exemplos de investimentos"],
+      "headers": [
+        "Setor",
+        "Exemplos de investimentos"
+      ],
       "rows": [
-        ["Energia", "Usinas hidrelétricas (Furnas, Três Marias) e eletrificação"],
-        ["Transportes", "Expansão rodoviária (Belém–Brasília) e indústria automobilística"],
-        ["Indústria de Base", "Aço, cimento, alumínio, química pesada e papel"],
-        ["Alimentação & Educação", "Mecanização agrícola e formação técnica"],
-        ["Meta-Síntese", "Construção e inauguração de Brasília (1960)"]
+        [
+          "Energia",
+          "Usinas hidrelétricas (Furnas, Três Marias) e eletrificação"
+        ],
+        [
+          "Transportes",
+          "Expansão rodoviária (Belém–Brasília) e indústria automobilística"
+        ],
+        [
+          "Indústria de Base",
+          "Aço, cimento, alumínio, química pesada e papel"
+        ],
+        [
+          "Alimentação & Educação",
+          "Mecanização agrícola e formação técnica"
+        ],
+        [
+          "Meta-Síntese",
+          "Construção e inauguração de Brasília (1960)"
+        ]
       ]
     }
   },
@@ -293,12 +402,32 @@
     "visual": {
       "type": "table",
       "title": "Posição Geográfica e Fusos Horários do Brasil",
-      "headers": ["Aspecto", "Situação Real", "Pegadinha Comum"],
+      "headers": [
+        "Aspecto",
+        "Situação Real",
+        "Pegadinha Comum"
+      ],
       "rows": [
-        ["Hemisférios (Longitude)", "100% Ocidental (Oeste de Greenwich)", "—"],
-        ["Hemisférios (Latitude)", "~93% Sul e ~7% Norte", "Dizer '100% no Hemisfério Sul' (FALSO)"],
-        ["Paralelos principais", "Equador (norte) e Capricórnio (sul)", "Inverter com Trópico de Câncer (fica no Norte)"],
-        ["Fusos horários", "3 fusos (2008–2013) | 4 fusos (desde nov/2013)", "Atenção à data da prova (2012)"]
+        [
+          "Hemisférios (Longitude)",
+          "100% Ocidental (Oeste de Greenwich)",
+          "—"
+        ],
+        [
+          "Hemisférios (Latitude)",
+          "~93% Sul e ~7% Norte",
+          "Dizer '100% no Hemisfério Sul' (FALSO)"
+        ],
+        [
+          "Paralelos principais",
+          "Equador (norte) e Capricórnio (sul)",
+          "Inverter com Trópico de Câncer (fica no Norte)"
+        ],
+        [
+          "Fusos horários",
+          "3 fusos (2008–2013) | 4 fusos (desde nov/2013)",
+          "Atenção à data da prova (2012)"
+        ]
       ]
     }
   },
@@ -327,11 +456,31 @@
     "visual": {
       "type": "table",
       "title": "Comparação entre as Regionalizações do Brasil",
-      "headers": ["Proposta", "Nº de Regiões", "Respeita limites estaduais?", "Critério principal"],
+      "headers": [
+        "Proposta",
+        "Nº de Regiões",
+        "Respeita limites estaduais?",
+        "Critério principal"
+      ],
       "rows": [
-        ["IBGE (Oficial)", "5 (N, NE, CO, SE, S)", "Sim", "Aspectos naturais e socioeconômicos para estatística"],
-        ["Geoeconômica (Geiger)", "3 (Amazônia, NE, Centro-Sul)", "Não", "Formação histórico-econômica"],
-        ["Quatro Brasis (Milton Santos)", "4 (Amazônia, NE, CO, Concentrada)", "Sim", "Meio técnico-científico-informacional e fluxos"]
+        [
+          "IBGE (Oficial)",
+          "5 (N, NE, CO, SE, S)",
+          "Sim",
+          "Aspectos naturais e socioeconômicos para estatística"
+        ],
+        [
+          "Geoeconômica (Geiger)",
+          "3 (Amazônia, NE, Centro-Sul)",
+          "Não",
+          "Formação histórico-econômica"
+        ],
+        [
+          "Quatro Brasis (Milton Santos)",
+          "4 (Amazônia, NE, CO, Concentrada)",
+          "Sim",
+          "Meio técnico-científico-informacional e fluxos"
+        ]
       ]
     }
   },
@@ -360,13 +509,43 @@
     "visual": {
       "type": "table",
       "title": "Climas do Brasil — Resumo Comparativo",
-      "headers": ["Clima", "Localização", "Temperatura média", "Regime de chuvas"],
+      "headers": [
+        "Clima",
+        "Localização",
+        "Temperatura média",
+        "Regime de chuvas"
+      ],
       "rows": [
-        ["Equatorial", "Amazônia (Norte)", "Elevada (24–26 °C)", "Abundantes o ano inteiro"],
-        ["Tropical", "Brasil Central (Cerrado)", "Elevada (>20 °C)", "Verão chuvoso / Inverno seco"],
-        ["Tropical Úmido", "Litoral (RN ao PR)", "18–26 °C", "Úmido, chuvas intensas no verão"],
-        ["Semiárido", "Sertão Nordestino", "Elevada (~27 °C)", "Escassas e irregulares"],
-        ["Subtropical", "Sul do Trópico de Capricórnio (Sul/SC)", "Amena (<20 °C), alta amplitude", "Bem distribuídas o ano todo"]
+        [
+          "Equatorial",
+          "Amazônia (Norte)",
+          "Elevada (24–26 °C)",
+          "Abundantes o ano inteiro"
+        ],
+        [
+          "Tropical",
+          "Brasil Central (Cerrado)",
+          "Elevada (>20 °C)",
+          "Verão chuvoso / Inverno seco"
+        ],
+        [
+          "Tropical Úmido",
+          "Litoral (RN ao PR)",
+          "18–26 °C",
+          "Úmido, chuvas intensas no verão"
+        ],
+        [
+          "Semiárido",
+          "Sertão Nordestino",
+          "Elevada (~27 °C)",
+          "Escassas e irregulares"
+        ],
+        [
+          "Subtropical",
+          "Sul do Trópico de Capricórnio (Sul/SC)",
+          "Amena (<20 °C), alta amplitude",
+          "Bem distribuídas o ano todo"
+        ]
       ]
     }
   },
@@ -395,12 +574,27 @@
     "visual": {
       "type": "table",
       "title": "Principais Causas Humanas das Enchentes Urbanas",
-      "headers": ["Fator antrópico", "Consequência hidrológica"],
+      "headers": [
+        "Fator antrópico",
+        "Consequência hidrológica"
+      ],
       "rows": [
-        ["Impermeabilização (asfalto/concreto)", "Menor infiltração no solo e maior escoamento superficial"],
-        ["Retirada da mata ciliar", "Erosão das margens e assoreamento (leito mais raso)"],
-        ["Ocupação das várzeas", "População instalada diretamente no leito de cheia do rio"],
-        ["Lixo e entulho em córregos", "Obstrução de galerias e bueiros, agravando alagamentos"]
+        [
+          "Impermeabilização (asfalto/concreto)",
+          "Menor infiltração no solo e maior escoamento superficial"
+        ],
+        [
+          "Retirada da mata ciliar",
+          "Erosão das margens e assoreamento (leito mais raso)"
+        ],
+        [
+          "Ocupação das várzeas",
+          "População instalada diretamente no leito de cheia do rio"
+        ],
+        [
+          "Lixo e entulho em córregos",
+          "Obstrução de galerias e bueiros, agravando alagamentos"
+        ]
       ]
     }
   },
@@ -432,11 +626,26 @@
       "xLabel": "Censo",
       "yLabel": "Filhos/mulher",
       "points": [
-        {"x": "1960", "y": 6.3},
-        {"x": "1980", "y": 4.4},
-        {"x": "1991", "y": 2.9},
-        {"x": "2000", "y": 2.4},
-        {"x": "2010", "y": 1.9}
+        {
+          "x": "1960",
+          "y": 6.3
+        },
+        {
+          "x": "1980",
+          "y": 4.4
+        },
+        {
+          "x": "1991",
+          "y": 2.9
+        },
+        {
+          "x": "2000",
+          "y": 2.4
+        },
+        {
+          "x": "2010",
+          "y": 1.9
+        }
       ]
     }
   },
@@ -465,10 +674,25 @@
     "visual": {
       "type": "table",
       "title": "Segregação Socioespacial Urbana (Centro × Periferia)",
-      "headers": ["Espaço urbano", "Valor da terra", "Infraestrutura e serviços", "População predominante"],
+      "headers": [
+        "Espaço urbano",
+        "Valor da terra",
+        "Infraestrutura e serviços",
+        "População predominante"
+      ],
       "rows": [
-        ["Áreas centrais / valorizadas", "Alto (especulação imobiliária)", "Saneamento, transporte, lazer e saúde completos", "Classes média alta e alta"],
-        ["Periferias e favelas", "Baixo ou ocupação irregular", "Precários ou insuficientes", "Trabalhadores de baixa renda"]
+        [
+          "Áreas centrais / valorizadas",
+          "Alto (especulação imobiliária)",
+          "Saneamento, transporte, lazer e saúde completos",
+          "Classes média alta e alta"
+        ],
+        [
+          "Periferias e favelas",
+          "Baixo ou ocupação irregular",
+          "Precários ou insuficientes",
+          "Trabalhadores de baixa renda"
+        ]
       ]
     }
   },
@@ -497,10 +721,25 @@
     "visual": {
       "type": "table",
       "title": "Dualidade do Espaço Agrário Brasileiro",
-      "headers": ["Modelo", "Tamanho das terras", "Mão de obra", "Destino principal"],
+      "headers": [
+        "Modelo",
+        "Tamanho das terras",
+        "Mão de obra",
+        "Destino principal"
+      ],
       "rows": [
-        ["Agronegócio patronal", "Grandes latifúndios (ex.: Centro-Oeste)", "Poucos trabalhadores (alta mecanização)", "Exportação (soja, carne, milho)"],
-        ["Agricultura familiar", "Pequenas propriedades (ex.: Sul e Nordeste)", "Maioria da população ocupada no campo", "Abastecimento do mercado interno"]
+        [
+          "Agronegócio patronal",
+          "Grandes latifúndios (ex.: Centro-Oeste)",
+          "Poucos trabalhadores (alta mecanização)",
+          "Exportação (soja, carne, milho)"
+        ],
+        [
+          "Agricultura familiar",
+          "Pequenas propriedades (ex.: Sul e Nordeste)",
+          "Maioria da população ocupada no campo",
+          "Abastecimento do mercado interno"
+        ]
       ]
     }
   },
@@ -529,11 +768,27 @@
     "visual": {
       "type": "table",
       "title": "Movimentos da Terra e seus Efeitos",
-      "headers": ["Fator / Movimento", "Duração / Valor", "Consequência principal"],
+      "headers": [
+        "Fator / Movimento",
+        "Duração / Valor",
+        "Consequência principal"
+      ],
       "rows": [
-        ["Rotação", "~24 horas", "Sucessão dos dias e noites"],
-        ["Translação + Inclinação axial", "~365,25 dias + 23,5°", "Estações do ano (opostas nos hemisférios N e S)"],
-        ["Periélio / Afélio", "Jan (mais perto) / Jul (mais longe)", "NÃO causa as estações (excentricidade mínima)"]
+        [
+          "Rotação",
+          "~24 horas",
+          "Sucessão dos dias e noites"
+        ],
+        [
+          "Translação + Inclinação axial",
+          "~365,25 dias + 23,5°",
+          "Estações do ano (opostas nos hemisférios N e S)"
+        ],
+        [
+          "Periélio / Afélio",
+          "Jan (mais perto) / Jul (mais longe)",
+          "NÃO causa as estações (excentricidade mínima)"
+        ]
       ]
     }
   },
@@ -562,12 +817,37 @@
     "visual": {
       "type": "table",
       "title": "Defeitos da Visão Humana e suas Lentes Corretivas",
-      "headers": ["Ametropia", "Onde vê com nitidez?", "Formação da imagem", "Lente corretiva"],
+      "headers": [
+        "Ametropia",
+        "Onde vê com nitidez?",
+        "Formação da imagem",
+        "Lente corretiva"
+      ],
       "rows": [
-        ["Miopia", "Perto nítido / Longe borrado", "Antes da retina", "Divergente (côncava)"],
-        ["Hipermetropia", "Longe nítido / Perto borrado", "Depois da retina", "Convergente (convexa)"],
-        ["Presbiopia (vista cansada)", "Dificuldade para perto (idade)", "Falta de acomodação do cristalino", "Convergente"],
-        ["Astigmatismo", "Borrada em várias distâncias", "Múltiplos focos (córnea irregular)", "Cilíndrica"]
+        [
+          "Miopia",
+          "Perto nítido / Longe borrado",
+          "Antes da retina",
+          "Divergente (côncava)"
+        ],
+        [
+          "Hipermetropia",
+          "Longe nítido / Perto borrado",
+          "Depois da retina",
+          "Convergente (convexa)"
+        ],
+        [
+          "Presbiopia (vista cansada)",
+          "Dificuldade para perto (idade)",
+          "Falta de acomodação do cristalino",
+          "Convergente"
+        ],
+        [
+          "Astigmatismo",
+          "Borrada em várias distâncias",
+          "Múltiplos focos (córnea irregular)",
+          "Cilíndrica"
+        ]
       ]
     }
   },
@@ -596,11 +876,31 @@
     "visual": {
       "type": "table",
       "title": "Comparativo de Usinas Elétricas e Impactos Ambientais",
-      "headers": ["Tipo de Usina", "Fonte / Princípio", "Renovável?", "Principais Impactos"],
+      "headers": [
+        "Tipo de Usina",
+        "Fonte / Princípio",
+        "Renovável?",
+        "Principais Impactos"
+      ],
       "rows": [
-        ["Hidrelétrica", "Queda d'água em turbinas", "Sim", "Alagamento de áreas, perda de fauna/flora, deslocamento humano"],
-        ["Nuclear", "Fissão do urânio → vapor → turbina", "Não", "Lixo radioativo e risco de contaminação"],
-        ["Eólica", "Vento move pás do aerogerador", "Sim", "Poluição sonora, visual e impacto em aves"]
+        [
+          "Hidrelétrica",
+          "Queda d'água em turbinas",
+          "Sim",
+          "Alagamento de áreas, perda de fauna/flora, deslocamento humano"
+        ],
+        [
+          "Nuclear",
+          "Fissão do urânio → vapor → turbina",
+          "Não",
+          "Lixo radioativo e risco de contaminação"
+        ],
+        [
+          "Eólica",
+          "Vento move pás do aerogerador",
+          "Sim",
+          "Poluição sonora, visual e impacto em aves"
+        ]
       ]
     }
   },
@@ -629,12 +929,32 @@
     "visual": {
       "type": "table",
       "title": "Métodos de Separação de Misturas Mais Cobrados",
-      "headers": ["Método", "Tipo de mistura", "Propriedade usada"],
+      "headers": [
+        "Método",
+        "Tipo de mistura",
+        "Propriedade usada"
+      ],
       "rows": [
-        ["Filtração simples", "Heterogênea (Sólido + Líquido)", "Tamanho das partículas (retidas no filtro)"],
-        ["Decantação", "Heterogênea (Sólido+Líq. ou Líq.+Líq.)", "Densidade (repouso e gravidade)"],
-        ["Destilação simples", "Homogênea (Sólido dissolvido + Líq.)", "Ponto de ebulição"],
-        ["Dissolução fracionada", "Heterogênea (Sólido + Sólido)", "Solubilidade em um líquido"]
+        [
+          "Filtração simples",
+          "Heterogênea (Sólido + Líquido)",
+          "Tamanho das partículas (retidas no filtro)"
+        ],
+        [
+          "Decantação",
+          "Heterogênea (Sólido+Líq. ou Líq.+Líq.)",
+          "Densidade (repouso e gravidade)"
+        ],
+        [
+          "Destilação simples",
+          "Homogênea (Sólido dissolvido + Líq.)",
+          "Ponto de ebulição"
+        ],
+        [
+          "Dissolução fracionada",
+          "Heterogênea (Sólido + Sólido)",
+          "Solubilidade em um líquido"
+        ]
       ]
     }
   },
@@ -697,12 +1017,32 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos Fenômenos da Questão 46",
-      "headers": ["Transformação", "Substância antes → depois", "Classificação"],
+      "headers": [
+        "Transformação",
+        "Substância antes → depois",
+        "Classificação"
+      ],
       "rows": [
-        ["1. Formação da ferrugem", "Ferro (Fe) + O₂ → Óxido de ferro", "Fenômeno Químico (b)"],
-        ["2. Derretimento das geleiras", "H₂O sólida → H₂O líquida", "Fenômeno Físico (a)"],
-        ["3. Lingote de ouro → aliança", "Ouro (Au) → Ouro (Au) moldado", "Fenômeno Físico (a)"],
-        ["4. Queima de fogos", "Pólvora/sais → gases, óxidos, luz e calor", "Fenômeno Químico (b)"]
+        [
+          "1. Formação da ferrugem",
+          "Ferro (Fe) + O₂ → Óxido de ferro",
+          "Fenômeno Químico (b)"
+        ],
+        [
+          "2. Derretimento das geleiras",
+          "H₂O sólida → H₂O líquida",
+          "Fenômeno Físico (a)"
+        ],
+        [
+          "3. Lingote de ouro → aliança",
+          "Ouro (Au) → Ouro (Au) moldado",
+          "Fenômeno Físico (a)"
+        ],
+        [
+          "4. Queima de fogos",
+          "Pólvora/sais → gases, óxidos, luz e calor",
+          "Fenômeno Químico (b)"
+        ]
       ]
     }
   },
@@ -731,12 +1071,42 @@
     "visual": {
       "type": "table",
       "title": "Evolução dos Grandes Grupos de Plantas",
-      "headers": ["Grupo vegetal", "Vasos condutores", "Semente", "Flor e Fruto", "Exemplo"],
+      "headers": [
+        "Grupo vegetal",
+        "Vasos condutores",
+        "Semente",
+        "Flor e Fruto",
+        "Exemplo"
+      ],
       "rows": [
-        ["Briófitas", "Não (avascular)", "Não", "Não", "Musgos"],
-        ["Pteridófitas", "Sim", "Não", "Não", "Samambaias"],
-        ["Gimnospermas", "Sim", "Sim (semente nua)", "Não", "Araucária (pinhão)"],
-        ["Angiospermas", "Sim", "Sim (protegida)", "Sim", "Laranjeira, milho"]
+        [
+          "Briófitas",
+          "Não (avascular)",
+          "Não",
+          "Não",
+          "Musgos"
+        ],
+        [
+          "Pteridófitas",
+          "Sim",
+          "Não",
+          "Não",
+          "Samambaias"
+        ],
+        [
+          "Gimnospermas",
+          "Sim",
+          "Sim (semente nua)",
+          "Não",
+          "Araucária (pinhão)"
+        ],
+        [
+          "Angiospermas",
+          "Sim",
+          "Sim (protegida)",
+          "Sim",
+          "Laranjeira, milho"
+        ]
       ]
     }
   },
@@ -747,7 +1117,7 @@
     "area": "Ciências da Natureza",
     "topicoCodigo": "N2f",
     "topico": "Evolução Biológica",
-    "textoApoio": "Tabela da questão:\nDescrição: A. Amamentação | B. Ecdise | C. Hibernação | D. Migração | E. Piracema\nAnimais: I. Andorinha | II. Baleia | III. Lagarto | IV. Lambari | V. Urso",
+    "textoApoio": "| Descrição (Estratégia) | Animais |\n| --- | --- |\n| A. Amamentação | I. Andorinha |\n| B. Ecdise | II. Baleia |\n| C. Hibernação | III. Lagarto |\n| D. Migração | IV. Lambari |\n| E. Piracema | V. Urso |",
     "imagem": null,
     "enunciado": "O comportamento dos animais é consequência de uma estratégia evolutiva, é uma adaptação do organismo às condições externas, que aumenta sua capacidade de sobrevivência.\n\nObservando a tabela abaixo e de acordo com os conhecimentos sobre as estratégias animais de sobrevivência é CORRETO associar:",
     "alternativas": {
@@ -765,13 +1135,37 @@
     "visual": {
       "type": "table",
       "title": "Estratégias Adaptativas de Sobrevivência",
-      "headers": ["Estratégia", "Animal associado", "Grupo / Explicação biológica"],
+      "headers": [
+        "Estratégia",
+        "Animal associado",
+        "Grupo / Explicação biológica"
+      ],
       "rows": [
-        ["A. Amamentação", "II. Baleia", "Mamífero aquático; presença de glândulas mamárias"],
-        ["B. Ecdise", "III. Lagarto", "Réptil; troca periódica da camada superficial da pele"],
-        ["C. Hibernação", "V. Urso", "Redução do metabolismo no inverno para poupar energia"],
-        ["D. Migração", "I. Andorinha", "Deslocamento sazonal em busca de clima e alimento"],
-        ["E. Piracema", "IV. Lambari", "Subida dos peixes rio acima para a desova"]
+        [
+          "A. Amamentação",
+          "II. Baleia",
+          "Mamífero aquático; presença de glândulas mamárias"
+        ],
+        [
+          "B. Ecdise",
+          "III. Lagarto",
+          "Réptil; troca periódica da camada superficial da pele"
+        ],
+        [
+          "C. Hibernação",
+          "V. Urso",
+          "Redução do metabolismo no inverno para poupar energia"
+        ],
+        [
+          "D. Migração",
+          "I. Andorinha",
+          "Deslocamento sazonal em busca de clima e alimento"
+        ],
+        [
+          "E. Piracema",
+          "IV. Lambari",
+          "Subida dos peixes rio acima para a desova"
+        ]
       ]
     }
   },
@@ -800,11 +1194,27 @@
     "visual": {
       "type": "table",
       "title": "Etapas da Fagocitose e Digestão Intracelular",
-      "headers": ["Etapa na figura", "Processo", "Organela / Estrutura envolvida"],
+      "headers": [
+        "Etapa na figura",
+        "Processo",
+        "Organela / Estrutura envolvida"
+      ],
       "rows": [
-        ["I", "Fagocitose", "Membrana plasmática emite pseudópodes e forma o fagossomo"],
-        ["II", "Digestão Celular", "Lisossomos fundem-se ao fagossomo (vacúolo digestivo)"],
-        ["III", "Exocitose (clasmocitose)", "Vacúolo residual libera restos para fora da célula"]
+        [
+          "I",
+          "Fagocitose",
+          "Membrana plasmática emite pseudópodes e forma o fagossomo"
+        ],
+        [
+          "II",
+          "Digestão Celular",
+          "Lisossomos fundem-se ao fagossomo (vacúolo digestivo)"
+        ],
+        [
+          "III",
+          "Exocitose (clasmocitose)",
+          "Vacúolo residual libera restos para fora da célula"
+        ]
       ]
     }
   },
@@ -815,7 +1225,7 @@
     "area": "Ciências da Natureza",
     "topicoCodigo": "N2a",
     "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
-    "textoApoio": "Tabela da questão:\nI — A dupla polaridade de sua molécula explica sua versatilidade como solvente, podendo associar-se com íons de carga elétrica positiva e negativa. Não dissolve substâncias orgânicas não polarizadas.\nII — É uma macromolécula presente nas células e é constituída por três tipos de componentes: glicídios, ácido fosfórico e bases nitrogenadas.\nIII — É uma substância orgânica necessária em pequeníssima quantidade e que o organismo não consegue produzir.",
+    "textoApoio": "| Código | Características da Substância / Molécula |\n| --- | --- |\n| **I** | A dupla polaridade de sua molécula explica sua versatilidade como solvente, podendo associar-se com íons de carga elétrica positiva e negativa. Não dissolve substâncias orgânicas não polarizadas. |\n| **II** | É uma macromolécula presente nas células e é constituída por três tipos de componentes: glicídios, ácido fosfórico e bases nitrogenadas. |\n| **III** | É uma substância orgânica necessária em pequeníssima quantidade e que o organismo não consegue produzir. |",
     "imagem": null,
     "enunciado": "A análise da tabela abaixo permite identificar as moléculas orgânicas em I, II e III como, respectivamente:",
     "alternativas": {
@@ -833,11 +1243,27 @@
     "visual": {
       "type": "table",
       "title": "Substâncias Biológicas e suas Funções Principais",
-      "headers": ["Substância", "Natureza / Estrutura", "Função principal"],
+      "headers": [
+        "Substância",
+        "Natureza / Estrutura",
+        "Função principal"
+      ],
       "rows": [
-        ["Água (H₂O)", "Inorgânica, molécula polar", "Solvente universal, transporte e regulação térmica"],
-        ["Ácidos Nucleicos", "Orgânica (açúcar + fosfato + base nitrogenada)", "Armazenamento e expressão genética (DNA e RNA)"],
-        ["Vitaminas", "Orgânica (micronutriente)", "Atuam como coenzimas/reguladoras em pequenas doses"]
+        [
+          "Água (H₂O)",
+          "Inorgânica, molécula polar",
+          "Solvente universal, transporte e regulação térmica"
+        ],
+        [
+          "Ácidos Nucleicos",
+          "Orgânica (açúcar + fosfato + base nitrogenada)",
+          "Armazenamento e expressão genética (DNA e RNA)"
+        ],
+        [
+          "Vitaminas",
+          "Orgânica (micronutriente)",
+          "Atuam como coenzimas/reguladoras em pequenas doses"
+        ]
       ]
     }
   }

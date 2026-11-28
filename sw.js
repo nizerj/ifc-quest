@@ -1,4 +1,4 @@
-const CACHE_NAME = "ifc-quest-v2";
+const CACHE_NAME = "ifc-quest-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",

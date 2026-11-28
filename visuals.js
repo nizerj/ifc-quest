@@ -13,18 +13,110 @@
       .replace(/"/g, "&quot;");
   }
 
+  /**
+   * Rich text formatter for question stems, supporting texts, alternatives and corrections.
+   * Safe (escapes HTML first) and renders:
+   *  - Pipe tables (| col | col |) into responsive styled HTML tables
+   *  - **bold** -> <strong class="hl-bold">
+   *  - __underlined__ -> <u class="hl-under">
+   *  - *italic* -> <em>
+   *  - `code` -> <code class="inline-code">
+   *  - ____ (3+ underscores) -> styled fill-in-the-blank line
+   */
+  function formatInline(raw) {
+    let s = esc(raw);
+    // Inline code first (protect content inside backticks)
+    const codeTokens = [];
+    s = s.replace(/`([^`\n]+)`/g, (_, inner) => {
+      const idx = codeTokens.length;
+      codeTokens.push(`<code class="inline-code">${inner}</code>`);
+      return `\u0000CODE${idx}\u0000`;
+    });
+    // Fill-in-the-blank lines (3 or more underscores)
+    s = s.replace(/_{3,}/g, '<span class="blank-line" aria-label="lacuna"></span>');
+    // Combined bold+underline ***__text__*** or __**text**__
+    // Bold: **text**
+    s = s.replace(/\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*/g, '<strong class="hl-bold">$1</strong>');
+    // Underline: __text__ (strictly 2 underscores around non-underscore text)
+    s = s.replace(/(?<!_)__([^\s_](?:[^_\n]*?[^\s_])?)__(?!_)/g, '<u class="hl-under">$1</u>');
+    // Italic: *text* (avoid math multiplication like 2 * 3)
+    s = s.replace(/(^|[\s([{"'“—-])\*([^\s*](?:[^*\n]*?[^\s*])?)\*(?=[\s.,;:!?)\]}"'”]|$)/g, '$1<em>$2</em>');
+    // Restore code tokens
+    s = s.replace(/\u0000CODE(\d+)\u0000/g, (_, idx) => codeTokens[Number(idx)]);
+    return s;
+  }
+
+  function isPipeRow(line) {
+    const t = line.trim();
+    if (!t.includes("|")) return false;
+    // Must have at least 2 cells separated by |
+    const cells = t.replace(/^\||\|$/g, "").split("|");
+    return cells.length >= 2 && cells.some(c => c.trim().length > 0);
+  }
+
+  function isSepRow(line) {
+    const t = line.trim().replace(/^\||\|$/g, "");
+    const parts = t.split("|").map(p => p.trim());
+    return parts.length >= 2 && parts.every(p => /^:?-{2,}:?$/.test(p));
+  }
+
+  function buildInlineTable(lines) {
+    const cleaned = lines.filter(l => !isSepRow(l));
+    if (!cleaned.length) return "";
+    const parseRow = (l) => l.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+    const headerCells = parseRow(cleaned[0]);
+    const bodyRows = cleaned.slice(1).map(parseRow);
+    return `<div class="inline-table-wrap"><table class="v-table inline-table">
+      <thead><tr>${headerCells.map(h => `<th>${formatInline(h)}</th>`).join("")}</tr></thead>
+      <tbody>${bodyRows.map(r => `<tr>${r.map(c => `<td>${formatInline(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+    </table></div>`;
+  }
+
+  function formatRichText(text) {
+    if (text === null || text === undefined) return "";
+    const lines = String(text).replace(/\r\n/g, "\n").split("\n");
+    const out = [];
+    let i = 0;
+    while (i < lines.length) {
+      // Detect a contiguous block of >= 2 pipe rows as a real HTML table
+      if (isPipeRow(lines[i]) && i + 1 < lines.length && (isPipeRow(lines[i + 1]) || isSepRow(lines[i + 1]))) {
+        const tblLines = [];
+        while (i < lines.length && (isPipeRow(lines[i]) || isSepRow(lines[i]))) {
+          tblLines.push(lines[i]);
+          i++;
+        }
+        out.push(buildInlineTable(tblLines));
+      } else {
+        out.push(formatInline(lines[i]));
+        i++;
+      }
+    }
+    // Join non-table lines with <br>, avoiding extra <br> directly around tables
+    let html = "";
+    for (let k = 0; k < out.length; k++) {
+      const cur = out[k];
+      const isTbl = cur.startsWith('<div class="inline-table-wrap">');
+      if (k > 0) {
+        const prevIsTbl = out[k - 1].startsWith('<div class="inline-table-wrap">');
+        if (!isTbl && !prevIsTbl) html += "<br>";
+      }
+      html += cur;
+    }
+    return html;
+  }
+
   function renderTable(v) {
     const headers = Array.isArray(v.headers) ? v.headers : [];
     const rows = Array.isArray(v.rows) ? v.rows : [];
     if (!headers.length && !rows.length) return "";
     return `
       <div class="visual-card">
-        <div class="visual-title">📋 ${esc(v.title || "Tabela Explicativa")}</div>
-        <div style="overflow-x:auto;">
+        <div class="visual-title">📋 ${formatInline(v.title || "Tabela Explicativa")}</div>
+        <div class="inline-table-wrap">
           <table class="v-table">
-            ${headers.length ? `<thead><tr>${headers.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : ""}
+            ${headers.length ? `<thead><tr>${headers.map(h => `<th>${formatInline(h)}</th>`).join("")}</tr></thead>` : ""}
             <tbody>
-              ${rows.map(r => `<tr>${(Array.isArray(r) ? r : [r]).map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}
+              ${rows.map(r => `<tr>${(Array.isArray(r) ? r : [r]).map(c => `<td>${formatInline(c)}</td>`).join("")}</tr>`).join("")}
             </tbody>
           </table>
         </div>
@@ -37,32 +129,35 @@
     if (!labels.length || !values.length) return "";
     const maxVal = Math.max(...values.map(x => Math.abs(x) || 0), 1);
     const unit = v.unit ? ` ${v.unit}` : "";
-    const rowH = 30;
-    const padL = 148;
-    const padR = 72;
-    const barMaxW = 340;
-    const svgW = padL + barMaxW + padR;
+    const maxLblLen = Math.max(...labels.map(l => String(l).length), 8);
+    const padL = Math.min(220, Math.max(125, maxLblLen * 6.5 + 14));
+    const padR = 84;
+    const barMaxW = 300;
+    const rowH = 32;
+    const svgW = Math.round(padL + barMaxW + padR);
     const svgH = labels.length * rowH + 22;
 
     const bars = labels.map((lbl, i) => {
       const val = values[i] ?? 0;
-      const w = Math.max(4, (Math.abs(val) / maxVal) * barMaxW);
+      const w = Math.max(6, (Math.abs(val) / maxVal) * barMaxW);
       const y = 10 + i * rowH;
       const isHL = v.highlight === i;
-      const fill = isHL ? "#16a34a" : "#3b82f6";
-      const shortLbl = lbl.length > 22 ? lbl.slice(0, 21) + "…" : lbl;
+      const fill = isHL ? "#16a34a" : "#2563eb";
+      const sLbl = String(lbl);
+      const shortLbl = sLbl.length > 32 ? sLbl.slice(0, 31) + "…" : sLbl;
+      const valStr = Number.isInteger(val) ? String(val) : String(val).replace(".", ",");
       return `
-        <text x="${padL - 8}" y="${y + 15}" text-anchor="end" font-size="11" font-weight="${isHL ? "700" : "500"}" fill="#334155">${esc(shortLbl)}</text>
-        <rect x="${padL}" y="${y + 3}" width="${w.toFixed(1)}" height="18" rx="4" fill="${fill}" opacity="${isHL ? "1" : "0.8"}"/>
-        <text x="${(padL + w + 6).toFixed(1)}" y="${y + 16}" font-size="11" font-weight="700" fill="${isHL ? "#15803d" : "#1e293b"}">${esc(val)}${esc(unit)}</text>
+        <text x="${padL - 10}" y="${y + 16}" text-anchor="end" font-size="11" font-weight="${isHL ? "700" : "500"}" fill="#1e293b">${esc(shortLbl)}</text>
+        <rect x="${padL}" y="${y + 3}" width="${w.toFixed(1)}" height="19" rx="5" fill="${fill}" opacity="${isHL ? "1" : "0.82"}"/>
+        <text x="${(padL + w + 7).toFixed(1)}" y="${y + 17}" font-size="11" font-weight="700" fill="${isHL ? "#15803d" : "#0f172a"}">${esc(valStr)}${esc(unit)}</text>
       `;
     }).join("");
 
     return `
       <div class="visual-card">
-        <div class="visual-title">📊 ${esc(v.title || "Gráfico Comparativo")}</div>
+        <div class="visual-title">📊 ${formatInline(v.title || "Gráfico Comparativo")}</div>
         <div class="v-svg-wrap">
-          <svg viewBox="0 0 ${svgW} ${svgH}" width="${svgW}" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border-radius:8px;padding:4px;">
+          <svg viewBox="0 0 ${svgW} ${svgH}" width="${svgW}" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border-radius:8px;padding:6px;border:1px solid #e2e8f0;">
             ${bars}
           </svg>
         </div>
@@ -298,5 +393,5 @@
     }
   }
 
-  global.IFCVisuals = { renderVisual, esc };
+  global.IFCVisuals = { renderVisual, esc, formatRichText, formatInline };
 })(window);

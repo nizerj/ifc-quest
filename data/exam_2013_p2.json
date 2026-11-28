@@ -24,15 +24,55 @@
     "visual": {
       "type": "table",
       "title": "Faturamento Mensal no 1º Semestre de 2012 (R$ milhões)",
-      "headers": ["Mês", "Empresa A", "Empresa B", "Diferença (B − A)"],
+      "headers": [
+        "Mês",
+        "Empresa A",
+        "Empresa B",
+        "Diferença (B − A)"
+      ],
       "rows": [
-        ["Janeiro", "20", "30", "10"],
-        ["Fevereiro", "40", "50", "10"],
-        ["Março", "30", "30", "0"],
-        ["Abril", "60", "70", "10"],
-        ["Maio", "50", "60", "10"],
-        ["Junho", "80", "90", "10"],
-        ["Total Semestre", "280", "330", "50"]
+        [
+          "Janeiro",
+          "20",
+          "30",
+          "10"
+        ],
+        [
+          "Fevereiro",
+          "40",
+          "50",
+          "10"
+        ],
+        [
+          "Março",
+          "30",
+          "30",
+          "0"
+        ],
+        [
+          "Abril",
+          "60",
+          "70",
+          "10"
+        ],
+        [
+          "Maio",
+          "50",
+          "60",
+          "10"
+        ],
+        [
+          "Junho",
+          "80",
+          "90",
+          "10"
+        ],
+        [
+          "Total Semestre",
+          "280",
+          "330",
+          "50"
+        ]
       ]
     }
   },
@@ -61,12 +101,32 @@
     "visual": {
       "type": "table",
       "title": "Fluxo de Riquezas no Tratado de Methuen (1703)",
-      "headers": ["Etapa do Circuito", "Origem → Destino", "Efeito Histórico"],
+      "headers": [
+        "Etapa do Circuito",
+        "Origem → Destino",
+        "Efeito Histórico"
+      ],
       "rows": [
-        ["1. Mineração Colonial", "Brasil → Portugal", "Extração de ouro e diamantes (século XVIII)"],
-        ["2. Troca Desigual", "Inglaterra ↔ Portugal", "Portugal importa tecidos de lã e exporta vinhos (déficit luso)"],
-        ["3. Escoamento de Capitais", "Portugal → Inglaterra", "Ouro brasileiro paga as dívidas comerciais portuguesas"],
-        ["4. Acumulação Primitiva", "Burguesia Britânica", "Financia inovações técnicas e a Revolução Industrial inglesa"]
+        [
+          "1. Mineração Colonial",
+          "Brasil → Portugal",
+          "Extração de ouro e diamantes (século XVIII)"
+        ],
+        [
+          "2. Troca Desigual",
+          "Inglaterra ↔ Portugal",
+          "Portugal importa tecidos de lã e exporta vinhos (déficit luso)"
+        ],
+        [
+          "3. Escoamento de Capitais",
+          "Portugal → Inglaterra",
+          "Ouro brasileiro paga as dívidas comerciais portuguesas"
+        ],
+        [
+          "4. Acumulação Primitiva",
+          "Burguesia Britânica",
+          "Financia inovações técnicas e a Revolução Industrial inglesa"
+        ]
       ]
     }
   },
@@ -77,7 +137,7 @@
     "area": "Ciências Humanas",
     "topicoCodigo": "H3a",
     "topico": "Brasil Colônia, Império e Escravidão",
-    "textoApoio": "Participação em porcentagem da Inglaterra e dos Estados Unidos no comércio exterior do Brasil\n\nDatas | Inglaterra (Exportação / Importação) | Estados Unidos (Exportação / Importação)\n1854-1858 | Exp: 32,9% | Imp: 54,8% || Exp: 28,1% | Imp: 7,0%\n1870-1874 | Exp: 39,4% | Imp: 53,4% || Exp: 28,8% | Imp: 5,4%\n1920 | Exp: 8,2% | Imp: 21,4% || Exp: 42,0% | Imp: 40,6%\n1928 | Exp: 3,4% | Imp: 21,0% || Exp: 44,6% | Imp: 26,2%\n\nFonte: SINGER. O Brasil no contexto do capitalismo internacional 1889-1930. In: HOLANDA, S.B.; FAUSTO, B. (Orgs). História Geral da Civilização Brasileira. 2ª ed. São Paulo, Difel, 1977, tomo III, v.1. p. 369. [adaptado].",
+    "textoApoio": "Participação em porcentagem da Inglaterra e dos Estados Unidos no comércio exterior do Brasil\n\n| Período | Inglaterra (Exp.) | Inglaterra (Imp.) | EUA (Exp.) | EUA (Imp.) |\n| --- | --- | --- | --- | --- |\n| 1854–1858 | 32,9% | 54,8% | 28,1% | 7,0% |\n| 1870–1874 | 39,4% | 53,4% | 28,8% | 5,4% |\n| 1920 | 8,2% | 21,4% | 42,0% | 40,6% |\n| 1928 | 3,4% | 21,0% | 44,6% | 26,2% |\n\nFonte: SINGER. O Brasil no contexto do capitalismo internacional 1889–1930 (Adaptado).",
     "imagem": null,
     "enunciado": "Com base na tabela acima é possível afirmar que:",
     "alternativas": {
@@ -95,12 +155,37 @@
     "visual": {
       "type": "table",
       "title": "Comércio Exterior do Brasil: Império × República",
-      "headers": ["Período", "Anos", "Inglaterra (Exp / Imp)", "EUA (Exp / Imp)"],
+      "headers": [
+        "Período",
+        "Anos",
+        "Inglaterra (Exp / Imp)",
+        "EUA (Exp / Imp)"
+      ],
       "rows": [
-        ["Império (2º Reinado)", "1854–1858", "32,9% / 54,8%", "28,1% / 7,0%"],
-        ["Império (2º Reinado)", "1870–1874", "39,4% / 53,4%", "28,8% / 5,4%"],
-        ["República Velha", "1920", "8,2% / 21,4%", "42,0% / 40,6%"],
-        ["República Velha", "1928", "3,4% / 21,0%", "44,6% / 26,2%"]
+        [
+          "Império (2º Reinado)",
+          "1854–1858",
+          "32,9% / 54,8%",
+          "28,1% / 7,0%"
+        ],
+        [
+          "Império (2º Reinado)",
+          "1870–1874",
+          "39,4% / 53,4%",
+          "28,8% / 5,4%"
+        ],
+        [
+          "República Velha",
+          "1920",
+          "8,2% / 21,4%",
+          "42,0% / 40,6%"
+        ],
+        [
+          "República Velha",
+          "1928",
+          "3,4% / 21,0%",
+          "44,6% / 26,2%"
+        ]
       ]
     }
   },
@@ -129,12 +214,27 @@
     "visual": {
       "type": "table",
       "title": "Engrenagem Política da República Velha (1889–1930)",
-      "headers": ["Mecanismo", "Como Funcionava"],
+      "headers": [
+        "Mecanismo",
+        "Como Funcionava"
+      ],
       "rows": [
-        ["Coronelismo", "Poder local dos grandes proprietários rurais sobre trabalhadores e dependentes"],
-        ["Voto de Cabresto", "Voto aberto e controlado; eleitor pressionado ou comprado com bens e favores"],
-        ["Curral Eleitoral", "Confinamento de eleitores na véspera da votação, vigiados por capangas/sentinelas"],
-        ["Fraude Eleitoral", "Analfabetos treinados apenas a assinar o nome, atas falsas ('bico de pena') e 'degola'"]
+        [
+          "Coronelismo",
+          "Poder local dos grandes proprietários rurais sobre trabalhadores e dependentes"
+        ],
+        [
+          "Voto de Cabresto",
+          "Voto aberto e controlado; eleitor pressionado ou comprado com bens e favores"
+        ],
+        [
+          "Curral Eleitoral",
+          "Confinamento de eleitores na véspera da votação, vigiados por capangas/sentinelas"
+        ],
+        [
+          "Fraude Eleitoral",
+          "Analfabetos treinados apenas a assinar o nome, atas falsas ('bico de pena') e 'degola'"
+        ]
       ]
     }
   },
@@ -164,10 +264,22 @@
       "type": "timeline",
       "title": "Segundo Governo Vargas e Crise de 1954",
       "events": [
-        {"year": "1951", "label": "Posse de Getúlio Vargas como presidente eleito (linha nacionalista)"},
-        {"year": "1953", "label": "Criação da Petrobras (Lei nº 2.004 — monopólio estatal do petróleo)"},
-        {"year": "Mai/1954", "label": "Aumento de 100% no salário mínimo agrava oposição da UDN e do empresariado"},
-        {"year": "Ago/1954", "label": "Atentado da Rua Tonelero, pressão militar pela renúncia e suicídio (24/08/1954)"}
+        {
+          "year": "1951",
+          "label": "Posse de Getúlio Vargas como presidente eleito (linha nacionalista)"
+        },
+        {
+          "year": "1953",
+          "label": "Criação da Petrobras (Lei nº 2.004 — monopólio estatal do petróleo)"
+        },
+        {
+          "year": "Mai/1954",
+          "label": "Aumento de 100% no salário mínimo agrava oposição da UDN e do empresariado"
+        },
+        {
+          "year": "Ago/1954",
+          "label": "Atentado da Rua Tonelero, pressão militar pela renúncia e suicídio (24/08/1954)"
+        }
       ]
     }
   },
@@ -178,7 +290,7 @@
     "area": "Ciências Humanas",
     "topicoCodigo": "H3b",
     "topico": "Brasil República",
-    "textoApoio": "Distribuição de Renda no Brasil\n\nPopulação Remunerada | Participação na Renda Produzida (1960) | Participação na Renda Produzida (1976)\n50% mais pobres | 17,71% | 11,80%\n5% mais ricos | 27,69% | 39,00%\n\nFonte: GUIMARÃES, A.P. As Classes Perigosas. Rio de Janeiro, Graal, 1981, p. 150 [Adaptado].",
+    "textoApoio": "Distribuição de Renda no Brasil (1960 × 1976)\n\n| População Remunerada | Participação na Renda (1960) | Participação na Renda (1976) |\n| --- | --- | --- |\n| 50% mais pobres | 17,71% | 11,80% |\n| 5% mais ricos | 27,69% | 39,00% |\n\nFonte: GUIMARÃES, A. P. As Classes Perigosas (1982).",
     "imagem": null,
     "enunciado": "Com base na tabela acima, que retrata a situação da distribuição de renda no Brasil entre 1960 e 1976, assinale a alternativa CORRETA:",
     "alternativas": {
@@ -196,10 +308,25 @@
     "visual": {
       "type": "table",
       "title": "Concentração de Renda no Brasil (1960 → 1976)",
-      "headers": ["Grupo da População", "1960", "1976", "Variação"],
+      "headers": [
+        "Grupo da População",
+        "1960",
+        "1976",
+        "Variação"
+      ],
       "rows": [
-        ["50% mais pobres", "17,71%", "11,80%", "−5,91 pontos percentuais (perda)"],
-        ["5% mais ricos", "27,69%", "39,00%", "+11,31 pontos percentuais (concentração)"]
+        [
+          "50% mais pobres",
+          "17,71%",
+          "11,80%",
+          "−5,91 pontos percentuais (perda)"
+        ],
+        [
+          "5% mais ricos",
+          "27,69%",
+          "39,00%",
+          "+11,31 pontos percentuais (concentração)"
+        ]
       ]
     }
   },
@@ -263,10 +390,22 @@
       "type": "timeline",
       "title": "Marcos da Corrida Armamentista na Guerra Fria",
       "events": [
-        {"year": "1945", "label": "EUA detonam as primeiras bombas atômicas (Hiroshima e Nagasaki)"},
-        {"year": "1949", "label": "URSS testa sua primeira bomba atômica, quebrando o monopólio dos EUA"},
-        {"year": "1952–1953", "label": "EUA e URSS desenvolvem a bomba de hidrogênio (Bomba-H)"},
-        {"year": "1957", "label": "URSS lança o primeiro míssil balístico intercontinental (ICBM) e o Sputnik"}
+        {
+          "year": "1945",
+          "label": "EUA detonam as primeiras bombas atômicas (Hiroshima e Nagasaki)"
+        },
+        {
+          "year": "1949",
+          "label": "URSS testa sua primeira bomba atômica, quebrando o monopólio dos EUA"
+        },
+        {
+          "year": "1952–1953",
+          "label": "EUA e URSS desenvolvem a bomba de hidrogênio (Bomba-H)"
+        },
+        {
+          "year": "1957",
+          "label": "URSS lança o primeiro míssil balístico intercontinental (ICBM) e o Sputnik"
+        }
       ]
     }
   },
@@ -295,10 +434,22 @@
     "visual": {
       "type": "table",
       "title": "Elementos Climáticos × Fatores Climáticos",
-      "headers": ["Categoria", "O que são?", "Exemplos"],
+      "headers": [
+        "Categoria",
+        "O que são?",
+        "Exemplos"
+      ],
       "rows": [
-        ["Elementos Climáticos", "Grandezas atmosféricas medidas no tempo e no clima", "Temperatura, umidade, pressão atmosférica, precipitação, ventos"],
-        ["Fatores Climáticos", "Condições geográficas que modificam os elementos", "Latitude, altitude, maritimidade, continentalidade, relevo, vegetação, massas de ar, correntes marítimas, atividades humanas"]
+        [
+          "Elementos Climáticos",
+          "Grandezas atmosféricas medidas no tempo e no clima",
+          "Temperatura, umidade, pressão atmosférica, precipitação, ventos"
+        ],
+        [
+          "Fatores Climáticos",
+          "Condições geográficas que modificam os elementos",
+          "Latitude, altitude, maritimidade, continentalidade, relevo, vegetação, massas de ar, correntes marítimas, atividades humanas"
+        ]
       ]
     }
   },
@@ -327,10 +478,25 @@
     "visual": {
       "type": "table",
       "title": "Movimentos Principais da Terra",
-      "headers": ["Movimento", "Eixo / Trajetória", "Duração", "Principal Consequência"],
+      "headers": [
+        "Movimento",
+        "Eixo / Trajetória",
+        "Duração",
+        "Principal Consequência"
+      ],
       "rows": [
-        ["Rotação", "Em torno do próprio eixo", "~24 horas (1 dia)", "Sucessão dos dias e noites; fusos horários"],
-        ["Translação", "Em torno do Sol (órbita elíptica)", "~365 dias e 6h (1 ano)", "Estações do ano (combinada à inclinação de 23°27')"]
+        [
+          "Rotação",
+          "Em torno do próprio eixo",
+          "~24 horas (1 dia)",
+          "Sucessão dos dias e noites; fusos horários"
+        ],
+        [
+          "Translação",
+          "Em torno do Sol (órbita elíptica)",
+          "~365 dias e 6h (1 ano)",
+          "Estações do ano (combinada à inclinação de 23°27')"
+        ]
       ]
     }
   },
@@ -359,12 +525,32 @@
     "visual": {
       "type": "table",
       "title": "Principais Bacias Hidrográficas Citadas",
-      "headers": ["Bacia", "% do Território", "Destaques Geográficos"],
+      "headers": [
+        "Bacia",
+        "% do Território",
+        "Destaques Geográficos"
+      ],
       "rows": [
-        ["1. Amazônica", "56%", "Maior do planeta; nascentes nos Andes; maior volume de água"],
-        ["4. Tocantins-Araguaia", "11%", "Maior totalmente brasileira; escoa grãos; UHE Tucuruí (PA)"],
-        ["3. São Francisco", "7,5%", "Nasce na Serra da Canastra (MG); foz entre SE e AL; perene no sertão"],
-        ["2. Parnaíba", "3,9%", "2ª mais importante do Nordeste; corta Teresina (PI)"]
+        [
+          "1. Amazônica",
+          "56%",
+          "Maior do planeta; nascentes nos Andes; maior volume de água"
+        ],
+        [
+          "4. Tocantins-Araguaia",
+          "11%",
+          "Maior totalmente brasileira; escoa grãos; UHE Tucuruí (PA)"
+        ],
+        [
+          "3. São Francisco",
+          "7,5%",
+          "Nasce na Serra da Canastra (MG); foz entre SE e AL; perene no sertão"
+        ],
+        [
+          "2. Parnaíba",
+          "3,9%",
+          "2ª mais importante do Nordeste; corta Teresina (PI)"
+        ]
       ]
     }
   },
@@ -393,10 +579,28 @@
     "visual": {
       "type": "table",
       "title": "Latitude × Longitude",
-      "headers": ["Coordenada", "Linhas de Referência", "Marco 0°", "Variação", "Sentidos"],
+      "headers": [
+        "Coordenada",
+        "Linhas de Referência",
+        "Marco 0°",
+        "Variação",
+        "Sentidos"
+      ],
       "rows": [
-        ["Latitude", "Paralelos (horizontais)", "Linha do Equador", "0° a 90°", "Norte (N) e Sul (S)"],
-        ["Longitude", "Meridianos (verticais)", "Meridiano de Greenwich", "0° a 180°", "Leste (L) e Oeste (O)"]
+        [
+          "Latitude",
+          "Paralelos (horizontais)",
+          "Linha do Equador",
+          "0° a 90°",
+          "Norte (N) e Sul (S)"
+        ],
+        [
+          "Longitude",
+          "Meridianos (verticais)",
+          "Meridiano de Greenwich",
+          "0° a 180°",
+          "Leste (L) e Oeste (O)"
+        ]
       ]
     }
   },
@@ -425,13 +629,31 @@
     "visual": {
       "type": "table",
       "title": "Os Elementos Essenciais de um Mapa",
-      "headers": ["Elemento", "Função na Leitura Cartográfica"],
+      "headers": [
+        "Elemento",
+        "Função na Leitura Cartográfica"
+      ],
       "rows": [
-        ["Título", "Indica o assunto, o local e o período retratados"],
-        ["Legenda", "Decodifica cores, linhas, pontos e símbolos do mapa"],
-        ["Escala", "Relação numérica ou gráfica entre distância no mapa e distância real"],
-        ["Orientação (Norte)", "Mostra a direção dos pontos cardeais (Rosa dos Ventos)"],
-        ["Projeção e Fonte", "Técnica de planificação do globo e origem dos dados"]
+        [
+          "Título",
+          "Indica o assunto, o local e o período retratados"
+        ],
+        [
+          "Legenda",
+          "Decodifica cores, linhas, pontos e símbolos do mapa"
+        ],
+        [
+          "Escala",
+          "Relação numérica ou gráfica entre distância no mapa e distância real"
+        ],
+        [
+          "Orientação (Norte)",
+          "Mostra a direção dos pontos cardeais (Rosa dos Ventos)"
+        ],
+        [
+          "Projeção e Fonte",
+          "Técnica de planificação do globo e origem dos dados"
+        ]
       ]
     }
   },
@@ -460,12 +682,32 @@
     "visual": {
       "type": "table",
       "title": "Principais Blocos Econômicos",
-      "headers": ["Bloco", "Região", "Países-Chave / Origem"],
+      "headers": [
+        "Bloco",
+        "Região",
+        "Países-Chave / Origem"
+      ],
       "rows": [
-        ["1. ASEAN", "Sudeste Asiático", "Tailândia, Indonésia, Malásia, Filipinas, Cingapura (1967)"],
-        ["4. União Europeia", "Europa", "Tratado de Roma (1957) / Maastricht (1992); França, Alemanha, Itália, Benelux"],
-        ["2. NAFTA", "América do Norte", "EUA, Canadá e México (assinado em 1992)"],
-        ["3. SADC", "África Austral", "África do Sul e países vizinhos do sul africano"]
+        [
+          "1. ASEAN",
+          "Sudeste Asiático",
+          "Tailândia, Indonésia, Malásia, Filipinas, Cingapura (1967)"
+        ],
+        [
+          "4. União Europeia",
+          "Europa",
+          "Tratado de Roma (1957) / Maastricht (1992); França, Alemanha, Itália, Benelux"
+        ],
+        [
+          "2. NAFTA",
+          "América do Norte",
+          "EUA, Canadá e México (assinado em 1992)"
+        ],
+        [
+          "3. SADC",
+          "África Austral",
+          "África do Sul e países vizinhos do sul africano"
+        ]
       ]
     }
   },
@@ -494,11 +736,23 @@
     "visual": {
       "type": "table",
       "title": "Manejo do Solo: Causas da Erosão × Conservação",
-      "headers": ["Aceleram a Erosão", "Contêm a Erosão (Conservação)"],
+      "headers": [
+        "Aceleram a Erosão",
+        "Contêm a Erosão (Conservação)"
+      ],
       "rows": [
-        ["Desmatamento e solo exposto", "Manutenção da cobertura vegetal / plantio direto"],
-        ["Plantio no sentido do declive ('morro abaixo')", "Plantio em curvas de nível e terraceamento (degraus)"],
-        ["Queimadas frequentes e compactação pelo gado", "Matas ciliares e rotação de culturas"]
+        [
+          "Desmatamento e solo exposto",
+          "Manutenção da cobertura vegetal / plantio direto"
+        ],
+        [
+          "Plantio no sentido do declive ('morro abaixo')",
+          "Plantio em curvas de nível e terraceamento (degraus)"
+        ],
+        [
+          "Queimadas frequentes e compactação pelo gado",
+          "Matas ciliares e rotação de culturas"
+        ]
       ]
     }
   },
@@ -556,13 +810,37 @@
     "visual": {
       "type": "table",
       "title": "Integração dos Sistemas do Corpo Humano",
-      "headers": ["Sistema", "Função Principal", "Dependência Integrada"],
+      "headers": [
+        "Sistema",
+        "Função Principal",
+        "Dependência Integrada"
+      ],
       "rows": [
-        ["Respiratório", "Captação de O₂ e eliminação de CO₂", "Entrega gases ao sangue (cardiovascular)"],
-        ["Digestório", "Quebra e absorção de nutrientes", "Fornece glicose e aminoácidos ao sangue"],
-        ["Cardiovascular", "Transporte de O₂, nutrientes e hormônios", "Alimenta todas as células (inclusive cérebro e pulmões)"],
-        ["Nervoso e Endócrino", "Coordenação elétrica e hormonal", "Regulam batimentos, respiração, fome e temperatura"],
-        ["Excretor (Urinário)", "Filtragem do sangue e eliminação de excretas", "Mantém o equilíbrio hídrico e químico (homeostase)"]
+        [
+          "Respiratório",
+          "Captação de O₂ e eliminação de CO₂",
+          "Entrega gases ao sangue (cardiovascular)"
+        ],
+        [
+          "Digestório",
+          "Quebra e absorção de nutrientes",
+          "Fornece glicose e aminoácidos ao sangue"
+        ],
+        [
+          "Cardiovascular",
+          "Transporte de O₂, nutrientes e hormônios",
+          "Alimenta todas as células (inclusive cérebro e pulmões)"
+        ],
+        [
+          "Nervoso e Endócrino",
+          "Coordenação elétrica e hormonal",
+          "Regulam batimentos, respiração, fome e temperatura"
+        ],
+        [
+          "Excretor (Urinário)",
+          "Filtragem do sangue e eliminação de excretas",
+          "Mantém o equilíbrio hídrico e químico (homeostase)"
+        ]
       ]
     }
   },
@@ -591,13 +869,31 @@
     "visual": {
       "type": "table",
       "title": "Características dos Insetos (Filo Arthropoda)",
-      "headers": ["Critério", "Insetos"],
+      "headers": [
+        "Critério",
+        "Insetos"
+      ],
       "rows": [
-        ["Coluna vertebral", "Ausente — são animais INVERTEBRADOS"],
-        ["Esqueleto", "Exoesqueleto externo de quitina"],
-        ["Divisão corporal", "Cabeça, tórax e abdômen (corpo segmentado)"],
-        ["Patas e antenas", "3 pares de patas articuladas (6 patas) e 1 par de antenas"],
-        ["Diversidade e papel", "Grupo animal mais diverso (~900 mil+ espécies); polinização e equilíbrio ecológico"]
+        [
+          "Coluna vertebral",
+          "Ausente — são animais INVERTEBRADOS"
+        ],
+        [
+          "Esqueleto",
+          "Exoesqueleto externo de quitina"
+        ],
+        [
+          "Divisão corporal",
+          "Cabeça, tórax e abdômen (corpo segmentado)"
+        ],
+        [
+          "Patas e antenas",
+          "3 pares de patas articuladas (6 patas) e 1 par de antenas"
+        ],
+        [
+          "Diversidade e papel",
+          "Grupo animal mais diverso (~900 mil+ espécies); polinização e equilíbrio ecológico"
+        ]
       ]
     }
   },
@@ -626,10 +922,25 @@
     "visual": {
       "type": "table",
       "title": "Reflexão Seletiva de Cores (Modelo Monocromático)",
-      "headers": ["Trecho da Palavra", "Cor sob Luz Branca", "Sob Luz Monocromática Verde", "Cor Percebida"],
+      "headers": [
+        "Trecho da Palavra",
+        "Cor sob Luz Branca",
+        "Sob Luz Monocromática Verde",
+        "Cor Percebida"
+      ],
       "rows": [
-        ["FELICI", "Amarela (reflete amarelo)", "Absorve a luz verde", "Preta (escura)"],
-        ["DADE", "Vermelha (reflete vermelho)", "Absorve a luz verde", "Preta (escura)"]
+        [
+          "FELICI",
+          "Amarela (reflete amarelo)",
+          "Absorve a luz verde",
+          "Preta (escura)"
+        ],
+        [
+          "DADE",
+          "Vermelha (reflete vermelho)",
+          "Absorve a luz verde",
+          "Preta (escura)"
+        ]
       ]
     }
   },
@@ -692,11 +1003,27 @@
     "visual": {
       "type": "table",
       "title": "As 3 Qualidades Fisiológicas do Som",
-      "headers": ["Qualidade Sonora", "Grandeza Física Ligada", "O que Diferencia"],
+      "headers": [
+        "Qualidade Sonora",
+        "Grandeza Física Ligada",
+        "O que Diferencia"
+      ],
       "rows": [
-        ["Altura", "Frequência (Hz)", "Som agudo (alto) × som grave (baixo)"],
-        ["Intensidade", "Amplitude da onda", "Som forte (alto volume) × som fraco (baixo volume)"],
-        ["Timbre", "Forma da onda / Harmônicos", "Distingue a fonte (piano × violino na mesma nota)"]
+        [
+          "Altura",
+          "Frequência (Hz)",
+          "Som agudo (alto) × som grave (baixo)"
+        ],
+        [
+          "Intensidade",
+          "Amplitude da onda",
+          "Som forte (alto volume) × som fraco (baixo volume)"
+        ],
+        [
+          "Timbre",
+          "Forma da onda / Harmônicos",
+          "Distingue a fonte (piano × violino na mesma nota)"
+        ]
       ]
     }
   },
@@ -758,11 +1085,27 @@
     "visual": {
       "type": "table",
       "title": "Componentes × Fases da Mistura",
-      "headers": ["Componente(s)", "Estado / Solubilidade", "Nº de Fases"],
+      "headers": [
+        "Componente(s)",
+        "Estado / Solubilidade",
+        "Nº de Fases"
+      ],
       "rows": [
-        ["Água líquida + Sal de cozinha dissolvido", "Solução aquosa uniforme", "1 fase (líquida)"],
-        ["Pedaço de ferro", "Sólido insolúvel no fundo", "1 fase (sólida)"],
-        ["Sistema completo", "Mistura HETEROGÊNEA", "2 fases no total"]
+        [
+          "Água líquida + Sal de cozinha dissolvido",
+          "Solução aquosa uniforme",
+          "1 fase (líquida)"
+        ],
+        [
+          "Pedaço de ferro",
+          "Sólido insolúvel no fundo",
+          "1 fase (sólida)"
+        ],
+        [
+          "Sistema completo",
+          "Mistura HETEROGÊNEA",
+          "2 fases no total"
+        ]
       ]
     }
   },
@@ -791,13 +1134,37 @@
     "visual": {
       "type": "table",
       "title": "Substância Simples × Substância Composta",
-      "headers": ["Fórmula", "Elementos Presentes", "Classificação"],
+      "headers": [
+        "Fórmula",
+        "Elementos Presentes",
+        "Classificação"
+      ],
       "rows": [
-        ["H₂", "Apenas Hidrogênio (H)", "1 — Substância simples"],
-        ["O₃", "Apenas Oxigênio (O)", "1 — Substância simples"],
-        ["NaCl", "Sódio (Na) e Cloro (Cl)", "2 — Substância composta"],
-        ["CO₂", "Carbono (C) e Oxigênio (O)", "2 — Substância composta"],
-        ["N₂", "Apenas Nitrogênio (N)", "1 — Substância simples"]
+        [
+          "H₂",
+          "Apenas Hidrogênio (H)",
+          "1 — Substância simples"
+        ],
+        [
+          "O₃",
+          "Apenas Oxigênio (O)",
+          "1 — Substância simples"
+        ],
+        [
+          "NaCl",
+          "Sódio (Na) e Cloro (Cl)",
+          "2 — Substância composta"
+        ],
+        [
+          "CO₂",
+          "Carbono (C) e Oxigênio (O)",
+          "2 — Substância composta"
+        ],
+        [
+          "N₂",
+          "Apenas Nitrogênio (N)",
+          "1 — Substância simples"
+        ]
       ]
     }
   },
@@ -826,13 +1193,43 @@
     "visual": {
       "type": "table",
       "title": "Identificação das Fórmulas Estruturais",
-      "headers": ["Alternativa", "Estrutura", "Substância / Fórmula", "Tipo"],
+      "headers": [
+        "Alternativa",
+        "Estrutura",
+        "Substância / Fórmula",
+        "Tipo"
+      ],
       "rows": [
-        ["A", "F — F", "Gás flúor (F₂)", "Simples (1 ligação simples)"],
-        ["B", "H — S — H", "Sulfeto de hidrogênio (H₂S)", "Composta (enxofre central)"],
-        ["C", "H — O — O — H", "Peróxido de hidrogênio (H₂O₂)", "Composta (água oxigenada)"],
-        ["D", "O = O", "Gás oxigênio (O₂)", "Simples (1 ligação dupla)"],
-        ["E", "H — O — H", "Água (H₂O)", "Composta (2 ligações covalentes simples)"]
+        [
+          "A",
+          "F — F",
+          "Gás flúor (F₂)",
+          "Simples (1 ligação simples)"
+        ],
+        [
+          "B",
+          "H — S — H",
+          "Sulfeto de hidrogênio (H₂S)",
+          "Composta (enxofre central)"
+        ],
+        [
+          "C",
+          "H — O — O — H",
+          "Peróxido de hidrogênio (H₂O₂)",
+          "Composta (água oxigenada)"
+        ],
+        [
+          "D",
+          "O = O",
+          "Gás oxigênio (O₂)",
+          "Simples (1 ligação dupla)"
+        ],
+        [
+          "E",
+          "H — O — H",
+          "Água (H₂O)",
+          "Composta (2 ligações covalentes simples)"
+        ]
       ]
     }
   }

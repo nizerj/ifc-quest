@@ -30,11 +30,27 @@
     "visual": {
       "type": "table",
       "title": "Comparativo da pesquisa (Harvard Business School)",
-      "headers": ["Grupo analisado", "Filhos(as) de mães que trabalham fora", "Filhos(as) de mães que ficam em casa"],
+      "headers": [
+        "Grupo analisado",
+        "Filhos(as) de mães que trabalham fora",
+        "Filhos(as) de mães que ficam em casa"
+      ],
       "rows": [
-        ["Filhas — Salário", "23% mais alto", "Referência (menor)"],
-        ["Filhas — Cargos de supervisão", "33%", "25%"],
-        ["Filhos — Cuidados com casa/família", "16 horas/semana", "8 horas/semana"]
+        [
+          "Filhas — Salário",
+          "23% mais alto",
+          "Referência (menor)"
+        ],
+        [
+          "Filhas — Cargos de supervisão",
+          "33%",
+          "25%"
+        ],
+        [
+          "Filhos — Cuidados com casa/família",
+          "16 horas/semana",
+          "8 horas/semana"
+        ]
       ]
     }
   },
@@ -69,11 +85,31 @@
     "visual": {
       "type": "table",
       "title": "As três formas nominais dos verbos",
-      "headers": ["Forma nominal", "Terminação típica", "Exemplo no texto", "Valor / função"],
+      "headers": [
+        "Forma nominal",
+        "Terminação típica",
+        "Exemplo no texto",
+        "Valor / função"
+      ],
       "rows": [
-        ["Infinitivo", "-ar, -er, -ir", "ter", "Nomeia o processo verbal (valor de substantivo)"],
-        ["Gerúndio", "-ndo", "cuidando", "Ação em andamento (valor adverbial/adjetivo)"],
-        ["Particípio", "-ado(a), -ido(a)", "liderada", "Ação concluída / voz passiva (valor de adjetivo)"]
+        [
+          "Infinitivo",
+          "-ar, -er, -ir",
+          "ter",
+          "Nomeia o processo verbal (valor de substantivo)"
+        ],
+        [
+          "Gerúndio",
+          "-ndo",
+          "cuidando",
+          "Ação em andamento (valor adverbial/adjetivo)"
+        ],
+        [
+          "Particípio",
+          "-ado(a), -ido(a)",
+          "liderada",
+          "Ação concluída / voz passiva (valor de adjetivo)"
+        ]
       ]
     }
   },
@@ -84,9 +120,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2a",
     "topico": "Morfossintaxe, Fonologia e Ortografia",
-    "textoApoio": "[Trecho do texto \"Trabalhar Fora\", com destaque na palavra \"pela\"]:\n\"A pesquisa, liderada pela professora Kathleen McGinn...\"",
+    "textoApoio": "Trecho do texto \"Trabalhar Fora\":\n\"A pesquisa, liderada __pela__ professora Kathleen McGinn...\"",
     "imagem": null,
-    "enunciado": "Na frase “A pesquisa, liderada pela professora Kathleen McGinn”, a palavra grifada [\"pela\"] é:",
+    "enunciado": "Na frase “A pesquisa, liderada __pela__ professora Kathleen McGinn”, a palavra grifada é:",
     "alternativas": {
       "A": "contração da preposição com pronome",
       "B": "contração da preposição com artigo",
@@ -108,10 +144,22 @@
     "visual": {
       "type": "table",
       "title": "Combinação × Contração de preposições",
-      "headers": ["Processo", "Definição", "Exemplos"],
+      "headers": [
+        "Processo",
+        "Definição",
+        "Exemplos"
+      ],
       "rows": [
-        ["Combinação", "Preposição + outra palavra sem perda sonora", "a + o = ao | a + os = aos | a + onde = aonde"],
-        ["Contração", "Preposição + outra palavra com perda/alteração sonora", "per + a = pela | de + o = do | em + a = na | a + a = à"]
+        [
+          "Combinação",
+          "Preposição + outra palavra sem perda sonora",
+          "a + o = ao | a + os = aos | a + onde = aonde"
+        ],
+        [
+          "Contração",
+          "Preposição + outra palavra com perda/alteração sonora",
+          "per + a = pela | de + o = do | em + a = na | a + a = à"
+        ]
       ]
     }
   },
@@ -122,9 +170,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L3",
     "topico": "Coesão, Intertextualidade e Argumentação",
-    "textoApoio": "DAS UTOPIAS\n\nSe as coisas são inatingíveis... ora!\nNão é motivo para não querê-las\nQue tristes os caminhos, se não fora\nA presença distante das estrelas!\n\n[No segundo verso, o pronome destacado é \"-las\" em \"querê-las\".]\nFonte: QUINTANA, Mario. Rua dos cataventos e outros poemas, L&PM. Porto Alegre, 2008.",
+    "textoApoio": "DAS UTOPIAS\n\nSe as coisas são inatingíveis... ora!\nNão é motivo para não querê__-las__\nQue tristes os caminhos, se não fora\nA presença distante das estrelas!\nFonte: QUINTANA, Mario. Rua dos cataventos e outros poemas, L&PM. Porto Alegre, 2008.",
     "imagem": null,
-    "enunciado": "Observe o verso “Não é motivo para não querê-las”. O elemento grifado [\"-las\"] é um pronome e se refere a qual palavra?",
+    "enunciado": "Observe o verso “Não é motivo para não querê__-las__”. O elemento grifado é um pronome e se refere a qual palavra?",
     "alternativas": {
       "A": "caminhos",
       "B": "estrelas",
@@ -185,11 +233,27 @@
     "visual": {
       "type": "table",
       "title": "Relação Adjetivo × Substantivo no poema",
-      "headers": ["Adjetivo", "Substantivo caracterizado", "Verso no poema"],
+      "headers": [
+        "Adjetivo",
+        "Substantivo caracterizado",
+        "Verso no poema"
+      ],
       "rows": [
-        ["inatingíveis", "coisas", "\"Se as coisas são inatingíveis...\""],
-        ["tristes", "caminhos", "\"Que tristes os caminhos...\""],
-        ["distante", "presença", "\"A presença distante das estrelas!\""]
+        [
+          "inatingíveis",
+          "coisas",
+          "\"Se as coisas são inatingíveis...\""
+        ],
+        [
+          "tristes",
+          "caminhos",
+          "\"Que tristes os caminhos...\""
+        ],
+        [
+          "distante",
+          "presença",
+          "\"A presença distante das estrelas!\""
+        ]
       ]
     }
   },
@@ -224,13 +288,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação morfológica das opções no trecho",
-      "headers": ["Palavra", "Classe gramatical", "Subtipo / sentido"],
+      "headers": [
+        "Palavra",
+        "Classe gramatical",
+        "Subtipo / sentido"
+      ],
       "rows": [
-        ["ou", "Conjunção", "Alternativa (ligação entre cidades)"],
-        ["linda", "Adjetivo", "Qualifica \"menina\""],
-        ["talvez", "Advérbio", "Dúvida / hipótese"],
-        ["lá", "Advérbio", "Lugar (distante do falante)"],
-        ["menina", "Substantivo", "Nomeia o ser"]
+        [
+          "ou",
+          "Conjunção",
+          "Alternativa (ligação entre cidades)"
+        ],
+        [
+          "linda",
+          "Adjetivo",
+          "Qualifica \"menina\""
+        ],
+        [
+          "talvez",
+          "Advérbio",
+          "Dúvida / hipótese"
+        ],
+        [
+          "lá",
+          "Advérbio",
+          "Lugar (distante do falante)"
+        ],
+        [
+          "menina",
+          "Substantivo",
+          "Nomeia o ser"
+        ]
       ]
     }
   },
@@ -241,9 +329,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2a",
     "topico": "Morfossintaxe, Fonologia e Ortografia",
-    "textoApoio": "QUEM TEM MEDO DE DIZER NÃO?\n\nA gente vive aprendendo\nA ser bonzinho, legal,\nA dizer que sim pra tudo,\nA ser sempre cordial...\nA concordar, a ceder,\nA não causar confusão,\nA ser vaca-de-presépio\nQue não sabe dizer não!\nAcontece todo dia,\nPois eu mesma não escapo.\nDe tanto ser boazinha,\n“Tô” sempre engolindo sapo […]\n\n[Destaque no 1º verso: \"A gente\"]\nFonte: ROCHA, Ruth. Quem tem medo de dizer não? São Paulo: Editora Salamandra, 2012.",
+    "textoApoio": "QUEM TEM MEDO DE DIZER NÃO?\n\n**__A gente__** vive aprendendo\nA ser bonzinho, legal,\nA dizer que sim pra tudo,\nA ser sempre cordial...\nA concordar, a ceder,\nA não causar confusão,\nA ser vaca-de-presépio\nQue não sabe dizer não!\nAcontece todo dia,\nPois eu mesma não escapo.\nDe tanto ser boazinha,\n“Tô” sempre engolindo sapo […]\n\n[Destaque no 1º verso: \"A gente\"]\nFonte: ROCHA, Ruth. Quem tem medo de dizer não? São Paulo: Editora Salamandra, 2012.",
     "imagem": null,
-    "enunciado": "No enunciado “A gente vive aprendendo [...]”, trocando a expressão em destaque [\"A gente\"] por um pronome equivalente e fazendo as devidas adequações, teremos:",
+    "enunciado": "No enunciado “**__A gente__** vive aprendendo [...]”, trocando a expressão em destaque por um pronome equivalente e fazendo as devidas adequações, teremos:",
     "alternativas": {
       "A": "Vós viveis aprendendo",
       "B": "Nós vive aprendendo",
@@ -265,11 +353,27 @@
     "visual": {
       "type": "table",
       "title": "Equivalência e concordância verbal",
-      "headers": ["Sujeito", "Pessoa gramatical", "Concordância correta"],
+      "headers": [
+        "Sujeito",
+        "Pessoa gramatical",
+        "Concordância correta"
+      ],
       "rows": [
-        ["A gente", "3ª pessoa do singular (forma)", "A gente vive aprendendo"],
-        ["Nós", "1ª pessoa do plural (equivalente em sentido)", "Nós vivemos aprendendo"],
-        ["Eles", "3ª pessoa do plural (exclui o falante)", "Eles vivem aprendendo"]
+        [
+          "A gente",
+          "3ª pessoa do singular (forma)",
+          "A gente vive aprendendo"
+        ],
+        [
+          "Nós",
+          "1ª pessoa do plural (equivalente em sentido)",
+          "Nós vivemos aprendendo"
+        ],
+        [
+          "Eles",
+          "3ª pessoa do plural (exclui o falante)",
+          "Eles vivem aprendendo"
+        ]
       ]
     }
   },
@@ -304,11 +408,23 @@
     "visual": {
       "type": "table",
       "title": "Leitura das metáforas na tirinha",
-      "headers": ["Elemento da tirinha", "Sentido figurado"],
+      "headers": [
+        "Elemento da tirinha",
+        "Sentido figurado"
+      ],
       "rows": [
-        ["\"Caminho do bem\"", "Atitudes éticas, honestas e solidárias (estrada vazia)"],
-        ["\"Estrada do mal\"", "Egoísmo, injustiça e maldade humana"],
-        ["\"Engarrafamento\"", "Grande quantidade de pessoas trafegando nela (maioria má)"]
+        [
+          "\"Caminho do bem\"",
+          "Atitudes éticas, honestas e solidárias (estrada vazia)"
+        ],
+        [
+          "\"Estrada do mal\"",
+          "Egoísmo, injustiça e maldade humana"
+        ],
+        [
+          "\"Engarrafamento\"",
+          "Grande quantidade de pessoas trafegando nela (maioria má)"
+        ]
       ]
     }
   },
@@ -346,12 +462,30 @@
       "xLabel": "Horário",
       "yLabel": "°C",
       "points": [
-        {"x": "14h", "y": 18},
-        {"x": "15h", "y": 14},
-        {"x": "16h", "y": 10},
-        {"x": "17h", "y": 6},
-        {"x": "18h", "y": 2},
-        {"x": "19h", "y": -2}
+        {
+          "x": "14h",
+          "y": 18
+        },
+        {
+          "x": "15h",
+          "y": 14
+        },
+        {
+          "x": "16h",
+          "y": 10
+        },
+        {
+          "x": "17h",
+          "y": 6
+        },
+        {
+          "x": "18h",
+          "y": 2
+        },
+        {
+          "x": "19h",
+          "y": -2
+        }
       ]
     }
   },
@@ -504,11 +638,27 @@
     "visual": {
       "type": "table",
       "title": "Todos os 6 anagramas de \"ALÔ\" (3! = 3 × 2 × 1)",
-      "headers": ["1ª letra", "Anagrama 1", "Anagrama 2"],
+      "headers": [
+        "1ª letra",
+        "Anagrama 1",
+        "Anagrama 2"
+      ],
       "rows": [
-        ["Começa com A", "ALÔ", "AÔL"],
-        ["Começa com L", "LAÔ", "LÔA"],
-        ["Começa com Ô", "ÔAL", "ÔLA"]
+        [
+          "Começa com A",
+          "ALÔ",
+          "AÔL"
+        ],
+        [
+          "Começa com L",
+          "LAÔ",
+          "LÔA"
+        ],
+        [
+          "Começa com Ô",
+          "ÔAL",
+          "ÔLA"
+        ]
       ]
     }
   },
@@ -544,8 +694,16 @@
       "type": "bar",
       "title": "Comparação de preço entre os laboratórios (R$)",
       "unit": "R$",
-      "labels": ["Laboratório A (base)", "Laboratório B (-20% de A)", "Laboratório C (-10% de B)"],
-      "values": [60, 48, 43.2],
+      "labels": [
+        "Laboratório A (base)",
+        "Laboratório B (-20% de A)",
+        "Laboratório C (-10% de B)"
+      ],
+      "values": [
+        60,
+        48,
+        43.2
+      ],
       "highlight": 2
     }
   },
@@ -583,11 +741,26 @@
       "xLabel": "Data",
       "yLabel": "R$/US$",
       "points": [
-        {"x": "28/Set", "y": 4.01},
-        {"x": "29/Set", "y": 4.05},
-        {"x": "30/Set", "y": 3.96},
-        {"x": "01/Out", "y": 4.0},
-        {"x": "02/Out", "y": 3.95}
+        {
+          "x": "28/Set",
+          "y": 4.01
+        },
+        {
+          "x": "29/Set",
+          "y": 4.05
+        },
+        {
+          "x": "30/Set",
+          "y": 3.96
+        },
+        {
+          "x": "01/Out",
+          "y": 4.0
+        },
+        {
+          "x": "02/Out",
+          "y": 3.95
+        }
       ]
     }
   },
@@ -661,13 +834,37 @@
     "visual": {
       "type": "table",
       "title": "Órgãos do Sistema Digestório e suas funções",
-      "headers": ["Órgão", "Secreção / ação principal", "Alvo principal"],
+      "headers": [
+        "Órgão",
+        "Secreção / ação principal",
+        "Alvo principal"
+      ],
       "rows": [
-        ["Boca", "Mastigação + saliva (amilase salivar)", "Carboidratos (amido)"],
-        ["Estômago", "Suco gástrico (HCl + pepsina)", "Proteínas"],
-        ["Fígado", "Produz bile (sem enzimas)", "Emulsifica lipídios (gorduras)"],
-        ["Intestino delgado", "Suco entérico + pancreático + vilosidades", "Digestão final e absorção"],
-        ["Intestino grosso", "Reabsorção de água e sais", "Formação das fezes"]
+        [
+          "Boca",
+          "Mastigação + saliva (amilase salivar)",
+          "Carboidratos (amido)"
+        ],
+        [
+          "Estômago",
+          "Suco gástrico (HCl + pepsina)",
+          "Proteínas"
+        ],
+        [
+          "Fígado",
+          "Produz bile (sem enzimas)",
+          "Emulsifica lipídios (gorduras)"
+        ],
+        [
+          "Intestino delgado",
+          "Suco entérico + pancreático + vilosidades",
+          "Digestão final e absorção"
+        ],
+        [
+          "Intestino grosso",
+          "Reabsorção de água e sais",
+          "Formação das fezes"
+        ]
       ]
     }
   },
@@ -702,10 +899,28 @@
     "visual": {
       "type": "table",
       "title": "Dengue × Doença de Chagas (pegadinha clássica de vetores)",
-      "headers": ["Doença", "Agente causador", "Vetor", "Onde se aloja / reproduz", "Prevenção principal"],
+      "headers": [
+        "Doença",
+        "Agente causador",
+        "Vetor",
+        "Onde se aloja / reproduz",
+        "Prevenção principal"
+      ],
       "rows": [
-        ["Dengue", "Vírus (arbovírus)", "Mosquito Aedes aegypti", "Água limpa e parada", "Eliminar focos de água parada"],
-        ["Doença de Chagas", "Protozoário (Trypanosoma cruzi)", "Percevejo barbeiro", "Frestas de casas de pau-a-pique", "Substituir casas de taipa por alvenaria"]
+        [
+          "Dengue",
+          "Vírus (arbovírus)",
+          "Mosquito Aedes aegypti",
+          "Água limpa e parada",
+          "Eliminar focos de água parada"
+        ],
+        [
+          "Doença de Chagas",
+          "Protozoário (Trypanosoma cruzi)",
+          "Percevejo barbeiro",
+          "Frestas de casas de pau-a-pique",
+          "Substituir casas de taipa por alvenaria"
+        ]
       ]
     }
   },
@@ -774,13 +989,37 @@
     "visual": {
       "type": "table",
       "title": "Mudanças de estado físico da matéria",
-      "headers": ["Transformação", "Processo", "Troca térmica"],
+      "headers": [
+        "Transformação",
+        "Processo",
+        "Troca térmica"
+      ],
       "rows": [
-        ["Sólido → Líquido", "Fusão", "Recebe calor (aquecimento)"],
-        ["Líquido → Gasoso", "Vaporização", "Recebe calor (aquecimento)"],
-        ["Gasoso → Líquido", "Condensação / Liquefação", "Perde calor (resfriamento)"],
-        ["Líquido → Sólido", "Solidificação", "Perde calor (resfriamento)"],
-        ["Sólido ↔ Gasoso", "Sublimação", "Direta sem passar pelo líquido"]
+        [
+          "Sólido → Líquido",
+          "Fusão",
+          "Recebe calor (aquecimento)"
+        ],
+        [
+          "Líquido → Gasoso",
+          "Vaporização",
+          "Recebe calor (aquecimento)"
+        ],
+        [
+          "Gasoso → Líquido",
+          "Condensação / Liquefação",
+          "Perde calor (resfriamento)"
+        ],
+        [
+          "Líquido → Sólido",
+          "Solidificação",
+          "Perde calor (resfriamento)"
+        ],
+        [
+          "Sólido ↔ Gasoso",
+          "Sublimação",
+          "Direta sem passar pelo líquido"
+        ]
       ]
     }
   },
@@ -854,11 +1093,31 @@
     "visual": {
       "type": "table",
       "title": "As 3 Leis de Newton aplicadas ao cotidiano",
-      "headers": ["Lei de Newton", "Nome", "Conceito central", "Exemplo clássico"],
+      "headers": [
+        "Lei de Newton",
+        "Nome",
+        "Conceito central",
+        "Exemplo clássico"
+      ],
       "rows": [
-        ["1ª Lei", "Lei da Inércia", "Tendência de manter repouso ou MRU", "Cinto de segurança na freada brusca"],
-        ["2ª Lei", "Princípio da Dinâmica", "F = m · a (força gera aceleração)", "Empurrar um carrinho cheio exige mais força"],
-        ["3ª Lei", "Ação e Reação", "Forças em pares, sentidos opostos, corpos distintos", "Propulsão de foguete / remo na água"]
+        [
+          "1ª Lei",
+          "Lei da Inércia",
+          "Tendência de manter repouso ou MRU",
+          "Cinto de segurança na freada brusca"
+        ],
+        [
+          "2ª Lei",
+          "Princípio da Dinâmica",
+          "F = m · a (força gera aceleração)",
+          "Empurrar um carrinho cheio exige mais força"
+        ],
+        [
+          "3ª Lei",
+          "Ação e Reação",
+          "Forças em pares, sentidos opostos, corpos distintos",
+          "Propulsão de foguete / remo na água"
+        ]
       ]
     }
   },
@@ -894,11 +1153,26 @@
       "type": "timeline",
       "title": "Marcos da Guerra Fria (1945–1991)",
       "events": [
-        {"year": "1945", "label": "Fim da 2ª Guerra Mundial e início da bipolaridade EUA × URSS"},
-        {"year": "1949", "label": "Criação da OTAN e primeiro teste nuclear soviético"},
-        {"year": "1961", "label": "Construção do Muro de Berlim"},
-        {"year": "1962", "label": "Crise dos Mísseis em Cuba (pico da tensão nuclear)"},
-        {"year": "1989–1991", "label": "Queda do Muro de Berlim e dissolução da URSS"}
+        {
+          "year": "1945",
+          "label": "Fim da 2ª Guerra Mundial e início da bipolaridade EUA × URSS"
+        },
+        {
+          "year": "1949",
+          "label": "Criação da OTAN e primeiro teste nuclear soviético"
+        },
+        {
+          "year": "1961",
+          "label": "Construção do Muro de Berlim"
+        },
+        {
+          "year": "1962",
+          "label": "Crise dos Mísseis em Cuba (pico da tensão nuclear)"
+        },
+        {
+          "year": "1989–1991",
+          "label": "Queda do Muro de Berlim e dissolução da URSS"
+        }
       ]
     }
   },
@@ -933,10 +1207,22 @@
     "visual": {
       "type": "table",
       "title": "Orientação geográfica entre as regiões de Santa Catarina",
-      "headers": ["Cidade", "Posição no mapa de SC", "Sentido do voo"],
+      "headers": [
+        "Cidade",
+        "Posição no mapa de SC",
+        "Sentido do voo"
+      ],
       "rows": [
-        ["Chapecó (Origem)", "Oeste catarinense (esquerda)", "Ponto de partida"],
-        ["Florianópolis (Destino)", "Litoral / Leste (direita)", "Rumo ao LESTE (ponto cardeal)"]
+        [
+          "Chapecó (Origem)",
+          "Oeste catarinense (esquerda)",
+          "Ponto de partida"
+        ],
+        [
+          "Florianópolis (Destino)",
+          "Litoral / Leste (direita)",
+          "Rumo ao LESTE (ponto cardeal)"
+        ]
       ]
     }
   },
@@ -972,8 +1258,24 @@
       "type": "bar",
       "title": "Consumo de água potável (Litros por habitante/dia)",
       "unit": "L",
-      "labels": ["Canadá", "Estados Unidos", "Japão", "Europa", "Brasil", "Recomendado (OMS)", "África Subsaariana"],
-      "values": [600, 350, 350, 200, 187, 50, 20],
+      "labels": [
+        "Canadá",
+        "Estados Unidos",
+        "Japão",
+        "Europa",
+        "Brasil",
+        "Recomendado (OMS)",
+        "África Subsaariana"
+      ],
+      "values": [
+        600,
+        350,
+        350,
+        200,
+        187,
+        50,
+        20
+      ],
       "highlight": 0
     }
   },
@@ -1008,12 +1310,32 @@
     "visual": {
       "type": "table",
       "title": "Panorama real dos principais solos brasileiros",
-      "headers": ["Região / Área", "Característica real do solo", "Cultura / observação"],
+      "headers": [
+        "Região / Área",
+        "Característica real do solo",
+        "Cultura / observação"
+      ],
       "rows": [
-        ["Sul e SP (manchas de basalto)", "Terra Roxa — muito fértil (origem vulcânica)", "Café (SP/PR), soja, milho; divide espaço com outros solos no Sul"],
-        ["Norte (Amazônia)", "Baixa fertilidade natural (ácido e lixiviado)", "Floresta se mantém pela ciclagem da serrapilheira"],
-        ["Centro-Oeste (Cerrado)", "Naturalmente ácido e pobre", "Corrigido por calagem para soja, milho e pecuária"],
-        ["Litoral do Nordeste", "Massapê — fértil, clima tropical úmido", "Histórico cultivo da cana-de-açúcar (Zona da Mata)"]
+        [
+          "Sul e SP (manchas de basalto)",
+          "Terra Roxa — muito fértil (origem vulcânica)",
+          "Café (SP/PR), soja, milho; divide espaço com outros solos no Sul"
+        ],
+        [
+          "Norte (Amazônia)",
+          "Baixa fertilidade natural (ácido e lixiviado)",
+          "Floresta se mantém pela ciclagem da serrapilheira"
+        ],
+        [
+          "Centro-Oeste (Cerrado)",
+          "Naturalmente ácido e pobre",
+          "Corrigido por calagem para soja, milho e pecuária"
+        ],
+        [
+          "Litoral do Nordeste",
+          "Massapê — fértil, clima tropical úmido",
+          "Histórico cultivo da cana-de-açúcar (Zona da Mata)"
+        ]
       ]
     }
   },
@@ -1049,11 +1371,26 @@
       "type": "timeline",
       "title": "Principais marcos da Ditadura Militar no Brasil (1964–1985)",
       "events": [
-        {"year": "1964", "label": "Golpe Militar e AI-1 (eleição indireta de Castelo Branco)"},
-        {"year": "1965", "label": "AI-2 institui o bipartidarismo (ARENA e MDB)"},
-        {"year": "1968", "label": "AI-5 (Costa e Silva): auge da repressão, censura e sem habeas corpus"},
-        {"year": "1979", "label": "Revogação do AI-5 entra em vigor e aprovação da Lei da Anistia"},
-        {"year": "1983–1985", "label": "Campanha Diretas Já e eleição de Tancredo Neves (fim da ditadura)"}
+        {
+          "year": "1964",
+          "label": "Golpe Militar e AI-1 (eleição indireta de Castelo Branco)"
+        },
+        {
+          "year": "1965",
+          "label": "AI-2 institui o bipartidarismo (ARENA e MDB)"
+        },
+        {
+          "year": "1968",
+          "label": "AI-5 (Costa e Silva): auge da repressão, censura e sem habeas corpus"
+        },
+        {
+          "year": "1979",
+          "label": "Revogação do AI-5 entra em vigor e aprovação da Lei da Anistia"
+        },
+        {
+          "year": "1983–1985",
+          "label": "Campanha Diretas Já e eleição de Tancredo Neves (fim da ditadura)"
+        }
       ]
     }
   },
@@ -1089,11 +1426,26 @@
       "type": "timeline",
       "title": "Linha do tempo do conceito de genocídio",
       "events": [
-        {"year": "1915", "label": "Genocídio Armênio no Império Otomano (durante a 1ª Guerra Mundial)"},
-        {"year": "1939–1945", "label": "Segunda Guerra Mundial e Holocausto nazista"},
-        {"year": "1944", "label": "Raphael Lemkin cria o termo \"genocídio\" (geno + cídio)"},
-        {"year": "1945–1946", "label": "Tribunal de Nuremberg julga líderes nazistas"},
-        {"year": "1948", "label": "ONU aprova a Convenção contra o Genocídio"}
+        {
+          "year": "1915",
+          "label": "Genocídio Armênio no Império Otomano (durante a 1ª Guerra Mundial)"
+        },
+        {
+          "year": "1939–1945",
+          "label": "Segunda Guerra Mundial e Holocausto nazista"
+        },
+        {
+          "year": "1944",
+          "label": "Raphael Lemkin cria o termo \"genocídio\" (geno + cídio)"
+        },
+        {
+          "year": "1945–1946",
+          "label": "Tribunal de Nuremberg julga líderes nazistas"
+        },
+        {
+          "year": "1948",
+          "label": "ONU aprova a Convenção contra o Genocídio"
+        }
       ]
     }
   },
@@ -1128,12 +1480,32 @@
     "visual": {
       "type": "table",
       "title": "Metrópoles europeias e colônias citadas na questão",
-      "headers": ["País americano", "Metrópole colonizadora principal", "Legado e políticas atuais"],
+      "headers": [
+        "País americano",
+        "Metrópole colonizadora principal",
+        "Legado e políticas atuais"
+      ],
       "rows": [
-        ["Brasil", "Portugal (colônia portuguesa)", "Escravidão africana até 1888; cotas raciais nas universidades"],
-        ["Estados Unidos (EUA)", "Inglaterra (Treze Colônias inglesas)", "Escravidão até 1865 e segregação; ações afirmativas"],
-        ["México", "Espanha (Vice-Reino da Nova Espanha)", "Colonização espanhola, não francesa"],
-        ["Jamaica", "Espanha (até 1655) e Inglaterra (após 1655)", "Colonização britânica (língua inglesa), não portuguesa"]
+        [
+          "Brasil",
+          "Portugal (colônia portuguesa)",
+          "Escravidão africana até 1888; cotas raciais nas universidades"
+        ],
+        [
+          "Estados Unidos (EUA)",
+          "Inglaterra (Treze Colônias inglesas)",
+          "Escravidão até 1865 e segregação; ações afirmativas"
+        ],
+        [
+          "México",
+          "Espanha (Vice-Reino da Nova Espanha)",
+          "Colonização espanhola, não francesa"
+        ],
+        [
+          "Jamaica",
+          "Espanha (até 1655) e Inglaterra (após 1655)",
+          "Colonização britânica (língua inglesa), não portuguesa"
+        ]
       ]
     }
   },
@@ -1168,13 +1540,43 @@
     "visual": {
       "type": "table",
       "title": "Principais revoltas do Período Regencial (1831–1840)",
-      "headers": ["Revolta", "Local (Região)", "Período", "Características principais"],
+      "headers": [
+        "Revolta",
+        "Local (Região)",
+        "Período",
+        "Características principais"
+      ],
       "rows": [
-        ["Farroupilha (Farrapos)", "RS e SC (Sul)", "1835–1845", "Impostos sobre o charque; Bento Gonçalves; Repúblicas do Piratini e Juliana"],
-        ["Cabanagem", "Grão-Pará (Norte)", "1835–1840", "Forte participação popular/indígena; tomada de Belém"],
-        ["Revolta dos Malês", "Salvador-BA (Nordeste)", "1835", "Escravizados africanos muçulmanos contra a escravidão"],
-        ["Sabinada", "Bahia (Nordeste)", "1837–1838", "República provisória até D. Pedro II atingir a maioridade"],
-        ["Balaiada", "Maranhão (Nordeste)", "1838–1841", "Revolta popular de sertanejos, artesãos e quilombolas"]
+        [
+          "Farroupilha (Farrapos)",
+          "RS e SC (Sul)",
+          "1835–1845",
+          "Impostos sobre o charque; Bento Gonçalves; Repúblicas do Piratini e Juliana"
+        ],
+        [
+          "Cabanagem",
+          "Grão-Pará (Norte)",
+          "1835–1840",
+          "Forte participação popular/indígena; tomada de Belém"
+        ],
+        [
+          "Revolta dos Malês",
+          "Salvador-BA (Nordeste)",
+          "1835",
+          "Escravizados africanos muçulmanos contra a escravidão"
+        ],
+        [
+          "Sabinada",
+          "Bahia (Nordeste)",
+          "1837–1838",
+          "República provisória até D. Pedro II atingir a maioridade"
+        ],
+        [
+          "Balaiada",
+          "Maranhão (Nordeste)",
+          "1838–1841",
+          "Revolta popular de sertanejos, artesãos e quilombolas"
+        ]
       ]
     }
   }

@@ -30,11 +30,27 @@
     "visual": {
       "type": "table",
       "title": "Construção do sentido e do humor na tirinha",
-      "headers": ["Quadrinho", "Fala de Susanita", "Interpretação"],
+      "headers": [
+        "Quadrinho",
+        "Fala de Susanita",
+        "Interpretação"
+      ],
       "rows": [
-        ["2º quadrinho", "\"a gente deste país não quer trabalhar\"", "Parece crítica geral; gramaticalmente, \"a gente\" = \"nós\""],
-        ["3º quadrinho", "\"Percebeu qual é o meu drama?\"", "Cria expectativa de que ela se sinta prejudicada pelos outros"],
-        ["4º quadrinho", "\"É que eu sou gente demais\"", "Quebra de expectativa: ela se inclui no grupo dos preguiçosos"]
+        [
+          "2º quadrinho",
+          "\"a gente deste país não quer trabalhar\"",
+          "Parece crítica geral; gramaticalmente, \"a gente\" = \"nós\""
+        ],
+        [
+          "3º quadrinho",
+          "\"Percebeu qual é o meu drama?\"",
+          "Cria expectativa de que ela se sinta prejudicada pelos outros"
+        ],
+        [
+          "4º quadrinho",
+          "\"É que eu sou gente demais\"",
+          "Quebra de expectativa: ela se inclui no grupo dos preguiçosos"
+        ]
       ]
     }
   },
@@ -45,9 +61,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Trecho da música “Dias de luta, dias de glória” (Banda Charlie Brown Jr):\n\nEu sou feliz e _rodo_ pelo mundo\nSou correria mas também sou vagabundo\n_Mas_ hoje dou valor de verdade pra minha saúde\npra minha liberdade\nQue bom te encontrar nessa cidade\nEsse brilho intenso me lembra você\nHistória, nossas histórias\nDias de luta, dias de glória […]\n\n[Palavras sublinhadas no texto original: \"rodo\" (verso 1) e \"Mas\" (verso 3)]\nFonte: Vagalume (acesso em 20 ago. 2014).",
+    "textoApoio": "Trecho da música “Dias de luta, dias de glória” (Banda Charlie Brown Jr):\n\nEu sou feliz e __rodo__ pelo mundo\nSou correria mas também sou vagabundo\n__Mas__ hoje dou valor de verdade pra minha saúde\npra minha liberdade\nQue bom te encontrar nessa cidade\nEsse brilho intenso me lembra você\nHistória, nossas histórias\nDias de luta, dias de glória […]\n\n[Palavras sublinhadas no texto original: \"rodo\" (verso 1) e \"Mas\" (verso 3)]\nFonte: Vagalume (acesso em 20 ago. 2014).",
     "imagem": null,
-    "enunciado": "A palavra “rodo”, sublinhada no texto, pode ser substituída, sem alteração de sentido, por:",
+    "enunciado": "A palavra “__rodo__”, sublinhada no texto, pode ser substituída, sem alteração de sentido, por:",
     "alternativas": {
       "A": "Construo esse mundo.",
       "B": "Brinco pelo mundo.",
@@ -69,10 +85,22 @@
     "visual": {
       "type": "table",
       "title": "Sentidos do verbo \"rodar\" no contexto",
-      "headers": ["Uso", "Exemplo", "Significado"],
+      "headers": [
+        "Uso",
+        "Exemplo",
+        "Significado"
+      ],
       "rows": [
-        ["Literal (denotativo)", "O pião roda no chão.", "Girar em torno do próprio eixo"],
-        ["Figurado (na música)", "\"... e rodo pelo mundo\"", "Circular, viajar, andar por vários lugares"]
+        [
+          "Literal (denotativo)",
+          "O pião roda no chão.",
+          "Girar em torno do próprio eixo"
+        ],
+        [
+          "Figurado (na música)",
+          "\"... e rodo pelo mundo\"",
+          "Circular, viajar, andar por vários lugares"
+        ]
       ]
     }
   },
@@ -83,9 +111,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L2b",
     "topico": "Semântica, Conectivos e Figuras",
-    "textoApoio": "Trecho da música “Dias de luta, dias de glória” (Banda Charlie Brown Jr):\n\nEu sou feliz e _rodo_ pelo mundo\nSou correria mas também sou vagabundo\n_Mas_ hoje dou valor de verdade pra minha saúde\npra minha liberdade\nQue bom te encontrar nessa cidade\nEsse brilho intenso me lembra você\nHistória, nossas histórias\nDias de luta, dias de glória […]\n\n[Palavras sublinhadas no texto original: \"rodo\" (verso 1) e \"Mas\" (verso 3)]\nFonte: Vagalume (acesso em 20 ago. 2014).",
+    "textoApoio": "Trecho da música “Dias de luta, dias de glória” (Banda Charlie Brown Jr):\n\nEu sou feliz e __rodo__ pelo mundo\nSou correria mas também sou vagabundo\n__Mas__ hoje dou valor de verdade pra minha saúde\npra minha liberdade\nQue bom te encontrar nessa cidade\nEsse brilho intenso me lembra você\nHistória, nossas histórias\nDias de luta, dias de glória […]\n\n[Palavras sublinhadas no texto original: \"rodo\" (verso 1) e \"Mas\" (verso 3)]\nFonte: Vagalume (acesso em 20 ago. 2014).",
     "imagem": null,
-    "enunciado": "Em relação à música da Banda Charlie Brow Jr, na frase “Mas hoje dou valor de verdade pra minha saúde”, a palavra sublinhada dá ideia de:",
+    "enunciado": "Em relação à música da Banda Charlie Brown Jr., na frase “__Mas__ hoje dou valor de verdade pra minha saúde”, a palavra sublinhada dá ideia de:",
     "alternativas": {
       "A": "Alternância.",
       "B": "Finalidade.",
@@ -107,13 +135,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos conectivos cobrados na questão",
-      "headers": ["Relação de sentido", "Principais conectivos", "Exemplo"],
+      "headers": [
+        "Relação de sentido",
+        "Principais conectivos",
+        "Exemplo"
+      ],
       "rows": [
-        ["Oposição (Adversativa)", "mas, porém, contudo, todavia, entretanto", "Mas hoje dou valor pra minha saúde."],
-        ["Alternância", "ou, ou... ou, ora... ora", "Ou estuda agora, ou revisa depois."],
-        ["Finalidade", "para, a fim de, para que", "Estudou para passar na prova."],
-        ["Conclusão", "logo, portanto, por isso", "Estudou muito, portanto passou."],
-        ["Comparação", "como, assim como, mais que", "Correu como um atleta."]
+        [
+          "Oposição (Adversativa)",
+          "mas, porém, contudo, todavia, entretanto",
+          "Mas hoje dou valor pra minha saúde."
+        ],
+        [
+          "Alternância",
+          "ou, ou... ou, ora... ora",
+          "Ou estuda agora, ou revisa depois."
+        ],
+        [
+          "Finalidade",
+          "para, a fim de, para que",
+          "Estudou para passar na prova."
+        ],
+        [
+          "Conclusão",
+          "logo, portanto, por isso",
+          "Estudou muito, portanto passou."
+        ],
+        [
+          "Comparação",
+          "como, assim como, mais que",
+          "Correu como um atleta."
+        ]
       ]
     }
   },
@@ -126,7 +178,7 @@
     "topico": "Coesão, Intertextualidade e Argumentação",
     "textoApoio": "Os lobos e os cordeiros\n\nAlguns lobos queriam surpreender um rebanho de cordeiros. Como não podiam pegá-los, porque havia cães tomando conta deles, **viram** que seria preciso usar de uma artimanha para fazer isso. E, tendo enviado representantes deles aos cordeiros, diziam que os cães eram os culpados de sua inimizade e que, se eles lhes entregassem os cães, haveria paz entre os lobos e os cordeiros. Os cordeiros, sem imaginar o que lhes iria acontecer, entregaram os cães aos lobos, que, desse modo, facilmente acabaram com o rebanho, que ficara sem guarda.\n\n[Palavra destacada em negrito na prova original: \"viram\"]\nFonte: Esopo: Fábulas completas. Trad. de Neide Smolka. In: FERNANDES, M. T. Fábula. FTD: São Paulo, 2011.",
     "imagem": null,
-    "enunciado": "Na frase “[...] viram que seria preciso usar de uma artimanha para fazer isso [...], a palavra destacada refere-se:",
+    "enunciado": "Na frase “[...] **viram** que seria preciso usar de uma artimanha para fazer isso [...], a palavra destacada refere-se:",
     "alternativas": {
       "A": "Aos lobos.",
       "B": "Aos cordeiros.",
@@ -148,12 +200,32 @@
     "visual": {
       "type": "table",
       "title": "Cadeia de coesão referencial na fábula",
-      "headers": ["Termo no texto", "Tipo de coesão", "A quem se refere"],
+      "headers": [
+        "Termo no texto",
+        "Tipo de coesão",
+        "A quem se refere"
+      ],
       "rows": [
-        ["pegá-los", "Pronome oblíquo", "Os cordeiros (rebanho)"],
-        ["deles (tomando conta deles)", "Contração de + eles", "Os cordeiros"],
-        ["viram (sujeito oculto)", "Elipse / Desinência verbal", "Alguns lobos"],
-        ["fazer isso", "Pronome demonstrativo", "Surpreender / pegar os cordeiros"]
+        [
+          "pegá-los",
+          "Pronome oblíquo",
+          "Os cordeiros (rebanho)"
+        ],
+        [
+          "deles (tomando conta deles)",
+          "Contração de + eles",
+          "Os cordeiros"
+        ],
+        [
+          "viram (sujeito oculto)",
+          "Elipse / Desinência verbal",
+          "Alguns lobos"
+        ],
+        [
+          "fazer isso",
+          "Pronome demonstrativo",
+          "Surpreender / pegar os cordeiros"
+        ]
       ]
     }
   },
@@ -188,11 +260,23 @@
     "visual": {
       "type": "table",
       "title": "Interlocutores mencionados no trecho do diário",
-      "headers": ["Trecho do texto", "A quem se dirige"],
+      "headers": [
+        "Trecho do texto",
+        "A quem se dirige"
+      ],
       "rows": [
-        ["\"Querido ser que está lendo meu diário,\" (início)", "Ao leitor eventual do diário (interlocutor principal)"],
-        ["\"Mas, se você é a Angelina...\"", "Hipótese específica 1 (colega/amiga)"],
-        ["\"Se você é meu pai ou minha mãe...\"", "Hipótese específica 2 (pais)"]
+        [
+          "\"Querido ser que está lendo meu diário,\" (início)",
+          "Ao leitor eventual do diário (interlocutor principal)"
+        ],
+        [
+          "\"Mas, se você é a Angelina...\"",
+          "Hipótese específica 1 (colega/amiga)"
+        ],
+        [
+          "\"Se você é meu pai ou minha mãe...\"",
+          "Hipótese específica 2 (pais)"
+        ]
       ]
     }
   },
@@ -203,9 +287,9 @@
     "area": "Linguagens",
     "topicoCodigo": "L3",
     "topico": "Coesão, Intertextualidade e Argumentação",
-    "textoApoio": "(…) Não posso trair o leitor. É esse jovem que precisa chegar a Vidas Secas. O Brasil tem grandes escritores, Guimarães Rosa é superior a Saramago. Eu não gosto de hierarquias. Simplesmente Guimarães Rosa e Drummond mereceram um Nobel também. E Saramago chegou a dizer _isso_. Milhões e milhões de jovens vão se tornar adultos sem ler nada da nossa boa literatura. São tempos de predomínio da imagem, da comunicação veloz. Nos anos 60, 70, 80, o que predominava era a língua escrita. Hoje não sei se a literatura pertence ao campo simbólico de uma nação. E isso me preocupa. Há muito lixo na televisão. É desanimador para quem escreve com uma perspectiva de trabalhar com a linguagem. Para escrever um romance, não basta escrever bem. Depende da arquitetura, da forma, linguagem e camadas, passagens de tempo. Escrever bem já é uma coisa difícil. Os meios de comunicação trabalham com a imagem, muitas vezes trabalham com coisas muito vulgares. Programas de TV não ajudam a civilizar o Brasil.(...)\n\n[Palavra sublinhada no texto original: \"isso\" em \"E Saramago chegou a dizer isso.\"]\nFonte: HATOUM, Milton. As traduções de um escritor. Revista Língua Portuguesa, São Paulo, n. 58, p. 13, agosto de 2010. Entrevista concedida à Terciane Alves.",
+    "textoApoio": "(…) Não posso trair o leitor. É esse jovem que precisa chegar a Vidas Secas. O Brasil tem grandes escritores, Guimarães Rosa é superior a Saramago. Eu não gosto de hierarquias. Simplesmente Guimarães Rosa e Drummond mereceram um Nobel também. E Saramago chegou a dizer __isso__. Milhões e milhões de jovens vão se tornar adultos sem ler nada da nossa boa literatura. São tempos de predomínio da imagem, da comunicação veloz. Nos anos 60, 70, 80, o que predominava era a língua escrita. Hoje não sei se a literatura pertence ao campo simbólico de uma nação. E isso me preocupa. Há muito lixo na televisão. É desanimador para quem escreve com uma perspectiva de trabalhar com a linguagem. Para escrever um romance, não basta escrever bem. Depende da arquitetura, da forma, linguagem e camadas, passagens de tempo. Escrever bem já é uma coisa difícil. Os meios de comunicação trabalham com a imagem, muitas vezes trabalham com coisas muito vulgares. Programas de TV não ajudam a civilizar o Brasil.(...)\nFonte: HATOUM, Milton. As traduções de um escritor. Revista Língua Portuguesa, São Paulo, n. 58, p. 13, agosto de 2010. Entrevista concedida à Terciane Alves.",
     "imagem": null,
-    "enunciado": "A palavra “isso” sublinhada no texto, refere-se a:",
+    "enunciado": "A palavra “__isso__”, sublinhada no texto, refere-se a:",
     "alternativas": {
       "A": "Guimarães Rosa e Drummond mereceram um Nobel.",
       "B": "Eu não gosto de hierarquias.",
@@ -227,9 +311,17 @@
     "visual": {
       "type": "table",
       "title": "Mecanismo de anáfora no texto de Milton Hatoum",
-      "headers": ["Frase antecedente (referente)", "Elemento coesivo", "Sentido completo"],
+      "headers": [
+        "Frase antecedente (referente)",
+        "Elemento coesivo",
+        "Sentido completo"
+      ],
       "rows": [
-        ["\"Guimarães Rosa e Drummond mereceram um Nobel também.\"", "\"E Saramago chegou a dizer isso.\"", "Saramago chegou a dizer que Guimarães Rosa e Drummond mereceram um Nobel."]
+        [
+          "\"Guimarães Rosa e Drummond mereceram um Nobel também.\"",
+          "\"E Saramago chegou a dizer isso.\"",
+          "Saramago chegou a dizer que Guimarães Rosa e Drummond mereceram um Nobel."
+        ]
       ]
     }
   },
@@ -264,13 +356,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação morfológica dos trechos das alternativas",
-      "headers": ["Alternativa", "Palavras principais", "Tem adjetivo?"],
+      "headers": [
+        "Alternativa",
+        "Palavras principais",
+        "Tem adjetivo?"
+      ],
       "rows": [
-        ["(A) como em um prisma", "conjunção + prep. + art. + substantivo", "Não"],
-        ["(B) o esplendor das suas cores", "art. + subst. + prep.+art. + pron. poss. + subst.", "Não"],
-        ["(C) assim é o amor", "advérbio + verbo + art. + substantivo", "Não"],
-        ["(D) a luz de teu olhar", "art. + subst. + prep. + pron. poss. + subst.", "Não"],
-        ["(E) é um luxo imperial", "verbo + art. + substantivo + ADJETIVO", "Sim (imperial)"]
+        [
+          "(A) como em um prisma",
+          "conjunção + prep. + art. + substantivo",
+          "Não"
+        ],
+        [
+          "(B) o esplendor das suas cores",
+          "art. + subst. + prep.+art. + pron. poss. + subst.",
+          "Não"
+        ],
+        [
+          "(C) assim é o amor",
+          "advérbio + verbo + art. + substantivo",
+          "Não"
+        ],
+        [
+          "(D) a luz de teu olhar",
+          "art. + subst. + prep. + pron. poss. + subst.",
+          "Não"
+        ],
+        [
+          "(E) é um luxo imperial",
+          "verbo + art. + substantivo + ADJETIVO",
+          "Sim (imperial)"
+        ]
       ]
     }
   },
@@ -305,12 +421,32 @@
     "visual": {
       "type": "table",
       "title": "Diferenciando os gêneros das alternativas",
-      "headers": ["Gênero", "Estrutura", "Característica em \"O Pavão\""],
+      "headers": [
+        "Gênero",
+        "Estrutura",
+        "Característica em \"O Pavão\""
+      ],
       "rows": [
-        ["Crônica (Correto)", "Prosa curta reflexiva", "Parte da observação do pavão (água + luz) para falar de arte e amor"],
-        ["Carta", "Local, data, vocativo, despedida", "Ausente — não há estrutura epistolar"],
-        ["Poema/Poesia", "Versos e estrofes", "O texto está em parágrafos (prosa)"],
-        ["Conto", "Narrativa com enredo e conflito", "Não há sequência de ações nem conflito dramático"]
+        [
+          "Crônica (Correto)",
+          "Prosa curta reflexiva",
+          "Parte da observação do pavão (água + luz) para falar de arte e amor"
+        ],
+        [
+          "Carta",
+          "Local, data, vocativo, despedida",
+          "Ausente — não há estrutura epistolar"
+        ],
+        [
+          "Poema/Poesia",
+          "Versos e estrofes",
+          "O texto está em parágrafos (prosa)"
+        ],
+        [
+          "Conto",
+          "Narrativa com enredo e conflito",
+          "Não há sequência de ações nem conflito dramático"
+        ]
       ]
     }
   },
@@ -620,8 +756,16 @@
       "type": "bar",
       "title": "Comparação das alturas dos monumentos (em metros)",
       "unit": "m",
-      "labels": ["Cristo Redentor", "Estátua da Liberdade", "Torre Eiffel"],
-      "values": [38, 93, 323],
+      "labels": [
+        "Cristo Redentor",
+        "Estátua da Liberdade",
+        "Torre Eiffel"
+      ],
+      "values": [
+        38,
+        93,
+        323
+      ],
       "highlight": 2
     }
   },
@@ -659,11 +803,26 @@
       "xLabel": "Tempo (min)",
       "yLabel": "Temp. (°C)",
       "points": [
-        {"x": "0 min", "y": 20},
-        {"x": "2 min", "y": 40},
-        {"x": "4 min", "y": 60},
-        {"x": "6 min", "y": 80},
-        {"x": "8 min", "y": 100}
+        {
+          "x": "0 min",
+          "y": 20
+        },
+        {
+          "x": "2 min",
+          "y": 40
+        },
+        {
+          "x": "4 min",
+          "y": 60
+        },
+        {
+          "x": "6 min",
+          "y": 80
+        },
+        {
+          "x": "8 min",
+          "y": 100
+        }
       ]
     }
   },
@@ -698,12 +857,32 @@
     "visual": {
       "type": "table",
       "title": "Unidades e escalas de medida no dia a dia",
-      "headers": ["Trecho", "Medida / Escala", "Fenômeno / Grandeza"],
+      "headers": [
+        "Trecho",
+        "Medida / Escala",
+        "Fenômeno / Grandeza"
+      ],
       "rows": [
-        ["I", "mm (milímetros)", "Quantidade de chuva (1 mm = 1 L/m²)"],
-        ["II", "°C (graus Celsius)", "Temperatura ambiente"],
-        ["III", "Escala Richter", "Magnitude de terremoto (abalo sísmico)"],
-        ["IV", "dB (decibéis)", "Intensidade sonora (ruído/barulho)"]
+        [
+          "I",
+          "mm (milímetros)",
+          "Quantidade de chuva (1 mm = 1 L/m²)"
+        ],
+        [
+          "II",
+          "°C (graus Celsius)",
+          "Temperatura ambiente"
+        ],
+        [
+          "III",
+          "Escala Richter",
+          "Magnitude de terremoto (abalo sísmico)"
+        ],
+        [
+          "IV",
+          "dB (decibéis)",
+          "Intensidade sonora (ruído/barulho)"
+        ]
       ]
     }
   },
@@ -773,13 +952,43 @@
     "visual": {
       "type": "table",
       "title": "Fórmulas e nomes das bases das alternativas",
-      "headers": ["Fórmula", "Metal (Cátion)", "Nome oficial", "Uso / Nome popular"],
+      "headers": [
+        "Fórmula",
+        "Metal (Cátion)",
+        "Nome oficial",
+        "Uso / Nome popular"
+      ],
       "rows": [
-        ["LiOH", "Lítio (Li⁺)", "Hidróxido de lítio", "Baterias e purificação de ar"],
-        ["Mg(OH)₂", "Magnésio (Mg²⁺)", "Hidróxido de magnésio", "Leite de magnésia (antiácido)"],
-        ["KOH", "Potássio (K⁺)", "Hidróxido de potássio", "Potassa cáustica (sabões)"],
-        ["NaOH", "Sódio (Na⁺)", "Hidróxido de sódio", "Soda cáustica (correta)"],
-        ["Be(OH)₂", "Berílio (Be²⁺)", "Hidróxido de berílio", "Composto anfótero de berílio"]
+        [
+          "LiOH",
+          "Lítio (Li⁺)",
+          "Hidróxido de lítio",
+          "Baterias e purificação de ar"
+        ],
+        [
+          "Mg(OH)₂",
+          "Magnésio (Mg²⁺)",
+          "Hidróxido de magnésio",
+          "Leite de magnésia (antiácido)"
+        ],
+        [
+          "KOH",
+          "Potássio (K⁺)",
+          "Hidróxido de potássio",
+          "Potassa cáustica (sabões)"
+        ],
+        [
+          "NaOH",
+          "Sódio (Na⁺)",
+          "Hidróxido de sódio",
+          "Soda cáustica (correta)"
+        ],
+        [
+          "Be(OH)₂",
+          "Berílio (Be²⁺)",
+          "Hidróxido de berílio",
+          "Composto anfótero de berílio"
+        ]
       ]
     }
   },
@@ -814,12 +1023,37 @@
     "visual": {
       "type": "table",
       "title": "Comparação entre métodos anticoncepcionais",
-      "headers": ["Método", "Tipo", "Evita gravidez?", "Previne HIV/AIDS e ISTs?"],
+      "headers": [
+        "Método",
+        "Tipo",
+        "Evita gravidez?",
+        "Previne HIV/AIDS e ISTs?"
+      ],
       "rows": [
-        ["Camisinha (masc./fem.)", "Barreira física", "Sim", "Sim (único!)"],
-        ["Pílula anticoncepcional", "Hormonal", "Sim", "Não"],
-        ["DIU", "Intrauterino", "Sim", "Não"],
-        ["Tabelinha", "Comportamental", "Baixa eficácia", "Não"]
+        [
+          "Camisinha (masc./fem.)",
+          "Barreira física",
+          "Sim",
+          "Sim (único!)"
+        ],
+        [
+          "Pílula anticoncepcional",
+          "Hormonal",
+          "Sim",
+          "Não"
+        ],
+        [
+          "DIU",
+          "Intrauterino",
+          "Sim",
+          "Não"
+        ],
+        [
+          "Tabelinha",
+          "Comportamental",
+          "Baixa eficácia",
+          "Não"
+        ]
       ]
     }
   },
@@ -854,12 +1088,32 @@
     "visual": {
       "type": "table",
       "title": "Órgãos das plantas e suas funções principais",
-      "headers": ["Órgão", "Função principal", "Exemplos / Estruturas"],
+      "headers": [
+        "Órgão",
+        "Função principal",
+        "Exemplos / Estruturas"
+      ],
       "rows": [
-        ["Raiz", "Absorção de água/sais e fixação", "Pelos absorventes; reservas: mandioca, beterraba, nabo"],
-        ["Caule", "Sustentação e condução de seiva", "Tubérculo: batatinha; fotossíntese: cactos"],
-        ["Folha", "Fotossíntese, respiração e transpiração", "Cloroplastos e estômatos"],
-        ["Flor", "Reprodução sexuada (gametas)", "Estames (masculino) e carpelo/pistilo (feminino)"]
+        [
+          "Raiz",
+          "Absorção de água/sais e fixação",
+          "Pelos absorventes; reservas: mandioca, beterraba, nabo"
+        ],
+        [
+          "Caule",
+          "Sustentação e condução de seiva",
+          "Tubérculo: batatinha; fotossíntese: cactos"
+        ],
+        [
+          "Folha",
+          "Fotossíntese, respiração e transpiração",
+          "Cloroplastos e estômatos"
+        ],
+        [
+          "Flor",
+          "Reprodução sexuada (gametas)",
+          "Estames (masculino) e carpelo/pistilo (feminino)"
+        ]
       ]
     }
   },
@@ -894,11 +1148,23 @@
     "visual": {
       "type": "table",
       "title": "Estereótipos × Realidade sobre os povos indígenas",
-      "headers": ["Visão estereotipada (Falsa)", "Realidade histórica e social (Correta)"],
+      "headers": [
+        "Visão estereotipada (Falsa)",
+        "Realidade histórica e social (Correta)"
+      ],
       "rows": [
-        ["\"Só vivem na Amazônia\"", "Presentes em todas as regiões do Brasil (inclusive SC)"],
-        ["\"Indígena de verdade não usa tecnologia\"", "Culturas são dinâmicas; computador/celular não anulam a etnia"],
-        ["\"Todos falam a mesma língua e vivem igual\"", "Mais de 300 povos e centenas de línguas distintas no Brasil"]
+        [
+          "\"Só vivem na Amazônia\"",
+          "Presentes em todas as regiões do Brasil (inclusive SC)"
+        ],
+        [
+          "\"Indígena de verdade não usa tecnologia\"",
+          "Culturas são dinâmicas; computador/celular não anulam a etnia"
+        ],
+        [
+          "\"Todos falam a mesma língua e vivem igual\"",
+          "Mais de 300 povos e centenas de línguas distintas no Brasil"
+        ]
       ]
     }
   },
@@ -933,12 +1199,32 @@
     "visual": {
       "type": "table",
       "title": "Colônia de Exploração × Colônia de Povoamento",
-      "headers": ["Característica", "Colônia de Exploração (ex.: Brasil)", "Colônia de Povoamento (ex.: Norte dos EUA)"],
+      "headers": [
+        "Característica",
+        "Colônia de Exploração (ex.: Brasil)",
+        "Colônia de Povoamento (ex.: Norte dos EUA)"
+      ],
       "rows": [
-        ["Tamanho da terra", "Latifúndio (grandes fazendas)", "Pequena/média propriedade (minifúndio)"],
-        ["Produção agrícola", "Monocultura (ex.: cana-de-açúcar)", "Policultura diversificada"],
-        ["Mão de obra", "Sistema escravista (indígena/africana)", "Predomínio do trabalho livre/familiar"],
-        ["Destino da produção", "Exportação (lucro da metrópole)", "Consumo interno e comércio local"]
+        [
+          "Tamanho da terra",
+          "Latifúndio (grandes fazendas)",
+          "Pequena/média propriedade (minifúndio)"
+        ],
+        [
+          "Produção agrícola",
+          "Monocultura (ex.: cana-de-açúcar)",
+          "Policultura diversificada"
+        ],
+        [
+          "Mão de obra",
+          "Sistema escravista (indígena/africana)",
+          "Predomínio do trabalho livre/familiar"
+        ],
+        [
+          "Destino da produção",
+          "Exportação (lucro da metrópole)",
+          "Consumo interno e comércio local"
+        ]
       ]
     }
   },
@@ -973,11 +1259,27 @@
     "visual": {
       "type": "table",
       "title": "Democracia em Atenas Antiga × Brasil Atual",
-      "headers": ["Critério", "Atenas Antiga", "Brasil Contemporâneo (CF/1988)"],
+      "headers": [
+        "Critério",
+        "Atenas Antiga",
+        "Brasil Contemporâneo (CF/1988)"
+      ],
       "rows": [
-        ["Forma", "Democracia direta (Ágora / Eclésia)", "Democracia representativa (eleições)"],
-        ["Quem participa", "Homens livres, adultos, filhos de pai e mãe atenienses", "Homens e mulheres com 16 anos ou mais"],
-        ["Quem era excluído", "Mulheres, escravizados e estrangeiros (metecos)", "Sufrágio universal (menores de 16 e estrangeiros não votam)"]
+        [
+          "Forma",
+          "Democracia direta (Ágora / Eclésia)",
+          "Democracia representativa (eleições)"
+        ],
+        [
+          "Quem participa",
+          "Homens livres, adultos, filhos de pai e mãe atenienses",
+          "Homens e mulheres com 16 anos ou mais"
+        ],
+        [
+          "Quem era excluído",
+          "Mulheres, escravizados e estrangeiros (metecos)",
+          "Sufrágio universal (menores de 16 e estrangeiros não votam)"
+        ]
       ]
     }
   },
@@ -1013,11 +1315,26 @@
       "type": "timeline",
       "title": "Principais marcos da Ditadura Militar (1964–1985)",
       "events": [
-        {"year": "1964", "label": "Golpe Militar depõe o presidente João Goulart"},
-        {"year": "1965", "label": "AI-2 extingue partidos e impõe bipartidarismo (ARENA e MDB)"},
-        {"year": "1968", "label": "AI-5 inaugura os 'anos de chumbo' (censura, cassações, repressão)"},
-        {"year": "1979", "label": "Lei da Anistia e retorno gradual ao pluripartidarismo"},
-        {"year": "1985", "label": "Fim do regime militar e transição à Nova República"}
+        {
+          "year": "1964",
+          "label": "Golpe Militar depõe o presidente João Goulart"
+        },
+        {
+          "year": "1965",
+          "label": "AI-2 extingue partidos e impõe bipartidarismo (ARENA e MDB)"
+        },
+        {
+          "year": "1968",
+          "label": "AI-5 inaugura os 'anos de chumbo' (censura, cassações, repressão)"
+        },
+        {
+          "year": "1979",
+          "label": "Lei da Anistia e retorno gradual ao pluripartidarismo"
+        },
+        {
+          "year": "1985",
+          "label": "Fim do regime militar e transição à Nova República"
+        }
       ]
     }
   },
@@ -1052,10 +1369,22 @@
     "visual": {
       "type": "table",
       "title": "Leitura da charge: espaços centrais × periféricos",
-      "headers": ["Região na charge", "Representação visual", "Papel na globalização desigual"],
+      "headers": [
+        "Região na charge",
+        "Representação visual",
+        "Papel na globalização desigual"
+      ],
       "rows": [
-        ["América do Norte e Europa", "Grandes pilhas de moedas", "Espaços que concentram capital, tecnologia e decisões"],
-        ["América do Sul e África", "Solo árido / ausência de moedas", "Espaços periféricos ou excluídos dos benefícios econômicos"]
+        [
+          "América do Norte e Europa",
+          "Grandes pilhas de moedas",
+          "Espaços que concentram capital, tecnologia e decisões"
+        ],
+        [
+          "América do Sul e África",
+          "Solo árido / ausência de moedas",
+          "Espaços periféricos ou excluídos dos benefícios econômicos"
+        ]
       ]
     }
   },
@@ -1090,10 +1419,25 @@
     "visual": {
       "type": "table",
       "title": "Mundo Bipolar na Guerra Fria (1945–1991)",
-      "headers": ["Bloco", "Superpotência líder", "Sistema", "Aliança militar"],
+      "headers": [
+        "Bloco",
+        "Superpotência líder",
+        "Sistema",
+        "Aliança militar"
+      ],
       "rows": [
-        ["Ocidental (West)", "Estados Unidos (EUA)", "Capitalista", "OTAN"],
-        ["Oriental (Ost)", "União Soviética (URSS)", "Socialista", "Pacto de Varsóvia"]
+        [
+          "Ocidental (West)",
+          "Estados Unidos (EUA)",
+          "Capitalista",
+          "OTAN"
+        ],
+        [
+          "Oriental (Ost)",
+          "União Soviética (URSS)",
+          "Socialista",
+          "Pacto de Varsóvia"
+        ]
       ]
     }
   },
@@ -1128,11 +1472,27 @@
     "visual": {
       "type": "table",
       "title": "Áreas de risco retratadas na charge",
-      "headers": ["Elemento na imagem", "Risco associado", "Fatores agravantes"],
+      "headers": [
+        "Elemento na imagem",
+        "Risco associado",
+        "Fatores agravantes"
+      ],
       "rows": [
-        ["Casas sobre encosta íngreme", "Deslizamento de encosta", "Desmatamento + chuvas intensas + cortes no terreno"],
-        ["Base próxima ao nível da água", "Enchente / inundação", "Ocupação de margens e várzeas sem drenagem"],
-        ["Irônia do morador na charge", "Desigualdade socioespacial", "População vulnerável ocupa áreas perigosas por falta de moradia segura"]
+        [
+          "Casas sobre encosta íngreme",
+          "Deslizamento de encosta",
+          "Desmatamento + chuvas intensas + cortes no terreno"
+        ],
+        [
+          "Base próxima ao nível da água",
+          "Enchente / inundação",
+          "Ocupação de margens e várzeas sem drenagem"
+        ],
+        [
+          "Irônia do morador na charge",
+          "Desigualdade socioespacial",
+          "População vulnerável ocupa áreas perigosas por falta de moradia segura"
+        ]
       ]
     }
   },
@@ -1167,12 +1527,37 @@
     "visual": {
       "type": "table",
       "title": "Comparação de fontes de energia (destaque para Santa Catarina)",
-      "headers": ["Fonte", "Origem", "Classificação", "Observação"],
+      "headers": [
+        "Fonte",
+        "Origem",
+        "Classificação",
+        "Observação"
+      ],
       "rows": [
-        ["Solar (Tubarão/SC)", "Radiação do Sol", "Renovável e limpa", "Sem emissão de GEE na geração"],
-        ["Eólica", "Força dos ventos", "Renovável e limpa", "Forte crescimento no Nordeste e Sul"],
-        ["Hidrelétrica", "Queda d'água", "Renovável", "Principal fonte elétrica do Brasil"],
-        ["Carvão mineral (Sul de SC)", "Combustível fóssil", "Não renovável", "Poluente; emite gases de efeito estufa"]
+        [
+          "Solar (Tubarão/SC)",
+          "Radiação do Sol",
+          "Renovável e limpa",
+          "Sem emissão de GEE na geração"
+        ],
+        [
+          "Eólica",
+          "Força dos ventos",
+          "Renovável e limpa",
+          "Forte crescimento no Nordeste e Sul"
+        ],
+        [
+          "Hidrelétrica",
+          "Queda d'água",
+          "Renovável",
+          "Principal fonte elétrica do Brasil"
+        ],
+        [
+          "Carvão mineral (Sul de SC)",
+          "Combustível fóssil",
+          "Não renovável",
+          "Poluente; emite gases de efeito estufa"
+        ]
       ]
     }
   }

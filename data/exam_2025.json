@@ -6,7 +6,7 @@
     "area": "Linguagens",
     "topicoCodigo": "L2a",
     "topico": "Morfossintaxe, Fonologia e Ortografia",
-    "textoApoio": "TEXTO I — TDAH: O QUE O TIKTOK NÃO CONTA\n\n[...] Nos EUA, vídeos com a hashtag “#adhd” (sigla em inglês do transtorno) somaram 35 bilhões de visualizações nos últimos três anos no TikTok. A plataforma virou palco para milhares de pessoas com Transtorno de Déficit de Atenção com Hiperatividade, TDAH, que compartilham ali suas experiências de vida e as técnicas que desenvolveram para vencer as dificuldades impostas pelo transtorno na escola, no trabalho e dentro e casa. [...]\nMas a ascensão do TDAH no TikTok e em outras redes tem um lado indigesto: não faltam vídeos que prometem um diagnóstico em poucos minutos, supostas curas ou que apresentam testes sem validade científica. Em 2022, uma pesquisa canadense analisou os 100 vídeos mais populares sobre o transtorno na plataforma e concluiu que metade continha informações falsas. [...]\n\n[Expressões destacadas no texto original: \"Nos EUA\" e \"Em 2022\"]\nFonte adaptada: BATTAGLIA, Rafael. Superinteressante, 16 ago. 2024.",
+    "textoApoio": "TEXTO I — TDAH: O QUE O TIKTOK NÃO CONTA\n\n[...] **__Nos EUA__**, vídeos com a hashtag “#adhd” (sigla em inglês do transtorno) somaram 35 bilhões de visualizações nos últimos três anos no TikTok. A plataforma virou palco para milhares de pessoas com Transtorno de Déficit de Atenção com Hiperatividade, TDAH, que compartilham ali suas experiências de vida e as técnicas que desenvolveram para vencer as dificuldades impostas pelo transtorno na escola, no trabalho e dentro e casa. [...]\nMas a ascensão do TDAH no TikTok e em outras redes tem um lado indigesto: não faltam vídeos que prometem um diagnóstico em poucos minutos, supostas curas ou que apresentam testes sem validade científica. **__Em 2022__**, uma pesquisa canadense analisou os 100 vídeos mais populares sobre o transtorno na plataforma e concluiu que metade continha informações falsas. [...]\nFonte adaptada: BATTAGLIA, Rafael. Superinteressante, 16 ago. 2024.",
     "imagem": null,
     "enunciado": "As expressões destacadas no Texto I são locuções adverbiais e têm função de acrescentar informações de circunstância. As informações que essas expressões oferecem são, respectivamente, de:",
     "alternativas": {
@@ -30,10 +30,25 @@
     "visual": {
       "type": "table",
       "title": "Classificação das locuções adverbiais no Texto I",
-      "headers": ["Expressão destacada", "Pergunta ao verbo", "Circunstância", "Outros exemplos"],
+      "headers": [
+        "Expressão destacada",
+        "Pergunta ao verbo",
+        "Circunstância",
+        "Outros exemplos"
+      ],
       "rows": [
-        ["Nos EUA", "Onde?", "Lugar", "na escola, no trabalho, em casa"],
-        ["Em 2022", "Quando?", "Tempo", "nos últimos três anos, em poucos minutos"]
+        [
+          "Nos EUA",
+          "Onde?",
+          "Lugar",
+          "na escola, no trabalho, em casa"
+        ],
+        [
+          "Em 2022",
+          "Quando?",
+          "Tempo",
+          "nos últimos três anos, em poucos minutos"
+        ]
       ]
     }
   },
@@ -68,12 +83,32 @@
     "visual": {
       "type": "table",
       "title": "Comparação entre gêneros textuais cobrados no IFC",
-      "headers": ["Gênero", "Forma predominante", "Foco principal"],
+      "headers": [
+        "Gênero",
+        "Forma predominante",
+        "Foco principal"
+      ],
       "rows": [
-        ["Crônica", "Prosa curta", "Cotidiano urbano + reflexão lírica ou crítica"],
-        ["Conto", "Prosa curta", "Enredo ficcional com conflito único e clímax"],
-        ["Poema", "Versos e estrofes", "Ritmo, imagens poéticas e sonoridade"],
-        ["Artigo de opinião", "Prosa argumentativa", "Defesa explícita de tese com argumentos formais"]
+        [
+          "Crônica",
+          "Prosa curta",
+          "Cotidiano urbano + reflexão lírica ou crítica"
+        ],
+        [
+          "Conto",
+          "Prosa curta",
+          "Enredo ficcional com conflito único e clímax"
+        ],
+        [
+          "Poema",
+          "Versos e estrofes",
+          "Ritmo, imagens poéticas e sonoridade"
+        ],
+        [
+          "Artigo de opinião",
+          "Prosa argumentativa",
+          "Defesa explícita de tese com argumentos formais"
+        ]
       ]
     }
   },
@@ -84,7 +119,7 @@
     "area": "Linguagens",
     "topicoCodigo": "L4",
     "topico": "Variação e Preconceito Linguístico",
-    "textoApoio": "TEXTO III — Engano\n\nPor que será que ele não liga? Disse que precisava falar comigo um lance, que ia combinar de a gente se ver, de comer uma pizza, pegar um cineminha ou algo do tipo. Vai ver está preso no trânsito caótico de sexta-feira, dentro de um túnel onde o telefone não pega. Tenho sorte de ter encontrado um cara sensível, ainda mais nos dias de hoje, quando se pode confiar em tão poucas pessoas. Inesquecível aquele dia em que nos encontramos por acaso num shopping e de cara rolou um clima ao entrarmos quase juntos na escada rolante e gargalhamos enquanto nos atrapalhávamos na subida do primeiro degrau. Naquela mesma tarde tomamos um café e nos conhecemos melhor trocando contatos e até inventamos um programinha para dali a uns dias. [...]\n\n[Expressões destacadas no texto original: \"um lance\", \"pegar um cineminha\", \"um cara\", \"de cara\", \"rolou um clima\", \"um programinha\"]\nFonte adaptada: LEE, Rita. Dropz. São Paulo: Globo Livros, 2017, p. 117.",
+    "textoApoio": "TEXTO III — Engano\n\nPor que será que ele não liga? Disse que precisava falar comigo **__um lance__**, que ia combinar de a gente se ver, de comer uma pizza, **__pegar um cineminha__** ou algo do tipo. Vai ver está preso no trânsito caótico de sexta-feira, dentro de um túnel onde o telefone não pega. Tenho sorte de ter encontrado **__um cara__** sensível, ainda mais nos dias de hoje, quando se pode confiar em tão poucas pessoas. Inesquecível aquele dia em que nos encontramos por acaso num shopping e **__de cara__** **__rolou um clima__** ao entrarmos quase juntos na escada rolante e gargalhamos enquanto nos atrapalhávamos na subida do primeiro degrau. Naquela mesma tarde tomamos um café e nos conhecemos melhor trocando contatos e até inventamos **__um programinha__** para dali a uns dias. [...]\nFonte adaptada: LEE, Rita. Dropz. São Paulo: Globo Livros, 2017, p. 117.",
     "imagem": null,
     "enunciado": "Sobre as expressões destacadas no Texto III, é correto afirmar que:",
     "alternativas": {
@@ -108,13 +143,31 @@
     "visual": {
       "type": "table",
       "title": "Registro coloquial × Registro formal",
-      "headers": ["Expressão coloquial (Texto III)", "Equivalente em registro formal"],
+      "headers": [
+        "Expressão coloquial (Texto III)",
+        "Equivalente em registro formal"
+      ],
       "rows": [
-        ["falar comigo um lance", "conversar comigo sobre um assunto"],
-        ["pegar um cineminha", "ir ao cinema"],
-        ["um cara sensível", "um rapaz / um homem sensível"],
-        ["de cara rolou um clima", "imediatamente surgiu uma afinidade"],
-        ["um programinha", "um passeio / um encontro"]
+        [
+          "falar comigo um lance",
+          "conversar comigo sobre um assunto"
+        ],
+        [
+          "pegar um cineminha",
+          "ir ao cinema"
+        ],
+        [
+          "um cara sensível",
+          "um rapaz / um homem sensível"
+        ],
+        [
+          "de cara rolou um clima",
+          "imediatamente surgiu uma afinidade"
+        ],
+        [
+          "um programinha",
+          "um passeio / um encontro"
+        ]
       ]
     }
   },
@@ -149,11 +202,31 @@
     "visual": {
       "type": "table",
       "title": "Concordância das três lacunas do Texto IV",
-      "headers": ["Lacuna", "Termo referente / Sujeito", "Gênero / Número", "Forma correta"],
+      "headers": [
+        "Lacuna",
+        "Termo referente / Sujeito",
+        "Gênero / Número",
+        "Forma correta"
+      ],
       "rows": [
-        ["(1)", "a maioria da população", "Feminino singular", "formada"],
-        ["(2)", "os portugueses", "3ª pessoa do plural", "precisavam"],
-        ["(3)", "o Marquês de Pombal", "3ª pessoa do singular", "proibiu"]
+        [
+          "(1)",
+          "a maioria da população",
+          "Feminino singular",
+          "formada"
+        ],
+        [
+          "(2)",
+          "os portugueses",
+          "3ª pessoa do plural",
+          "precisavam"
+        ],
+        [
+          "(3)",
+          "o Marquês de Pombal",
+          "3ª pessoa do singular",
+          "proibiu"
+        ]
       ]
     }
   },
@@ -189,8 +262,14 @@
       "type": "bar",
       "title": "Transplantes no Brasil em 2023 (Total: 29,2 mil)",
       "unit": "%",
-      "labels": ["Rede Pública (SUS) ~9 em 10", "Rede Particular / Outros ~1 em 10"],
-      "values": [90, 10],
+      "labels": [
+        "Rede Pública (SUS) ~9 em 10",
+        "Rede Particular / Outros ~1 em 10"
+      ],
+      "values": [
+        90,
+        10
+      ],
       "highlight": 0
     }
   },
@@ -225,11 +304,27 @@
     "visual": {
       "type": "table",
       "title": "Figuras de linguagem no poema \"Voo\"",
-      "headers": ["Trecho do poema", "Figura presente", "Por quê?"],
+      "headers": [
+        "Trecho do poema",
+        "Figura presente",
+        "Por quê?"
+      ],
       "rows": [
-        ["Alto e baixo", "Antítese", "Aproxima termos opostos (antônimos)"],
-        ["como águias imensas", "Comparação", "Usa o conectivo comparativo \"como\""],
-        ["Bando de borboletas... as palavras voam", "Metáfora", "Associa palavras a aves/insetos sem \"como\""]
+        [
+          "Alto e baixo",
+          "Antítese",
+          "Aproxima termos opostos (antônimos)"
+        ],
+        [
+          "como águias imensas",
+          "Comparação",
+          "Usa o conectivo comparativo \"como\""
+        ],
+        [
+          "Bando de borboletas... as palavras voam",
+          "Metáfora",
+          "Associa palavras a aves/insetos sem \"como\""
+        ]
       ]
     }
   },
@@ -264,12 +359,37 @@
     "visual": {
       "type": "table",
       "title": "Julgamento dos itens da Questão 07",
-      "headers": ["Item", "Afirmação resumida", "Status", "Justificativa"],
+      "headers": [
+        "Item",
+        "Afirmação resumida",
+        "Status",
+        "Justificativa"
+      ],
       "rows": [
-        ["I", "\"levado\" e \"sabido\" são substantivos", "Falso", "São adjetivos (caracterizam pepino e menino)"],
-        ["II", "Imagem I depende do personagem do Texto VII", "Verdadeiro", "Intertextualidade com O Menino Maluquinho"],
-        ["III", "\"tinha vento nos pés\" é metáfora", "Verdadeiro", "Sentido figurado para agilidade/inquietude"],
-        ["IV", "\"maluquinho\" tem valor pejorativo", "Falso", "Diminutivo com valor afetivo e bem-humorado"]
+        [
+          "I",
+          "\"levado\" e \"sabido\" são substantivos",
+          "Falso",
+          "São adjetivos (caracterizam pepino e menino)"
+        ],
+        [
+          "II",
+          "Imagem I depende do personagem do Texto VII",
+          "Verdadeiro",
+          "Intertextualidade com O Menino Maluquinho"
+        ],
+        [
+          "III",
+          "\"tinha vento nos pés\" é metáfora",
+          "Verdadeiro",
+          "Sentido figurado para agilidade/inquietude"
+        ],
+        [
+          "IV",
+          "\"maluquinho\" tem valor pejorativo",
+          "Falso",
+          "Diminutivo com valor afetivo e bem-humorado"
+        ]
       ]
     }
   },
@@ -305,8 +425,20 @@
       "type": "bar",
       "title": "Distribuição do tempo diário (% de 24 horas)",
       "unit": "%",
-      "labels": ["Sono", "Estudo", "Lazer", "Alimentação", "Outros"],
-      "values": [33, 25, 20, 12, 10],
+      "labels": [
+        "Sono",
+        "Estudo",
+        "Lazer",
+        "Alimentação",
+        "Outros"
+      ],
+      "values": [
+        33,
+        25,
+        20,
+        12,
+        10
+      ],
       "highlight": 1
     }
   },
@@ -420,11 +552,31 @@
     "visual": {
       "type": "table",
       "title": "Consumo total nos 18 kits de lanche",
-      "headers": ["Alimento", "Por kit", "Cálculo (× 18 kits)", "Total consumido"],
+      "headers": [
+        "Alimento",
+        "Por kit",
+        "Cálculo (× 18 kits)",
+        "Total consumido"
+      ],
       "rows": [
-        ["Pão caseiro", "4/3", "(18 ÷ 3) × 4 = 6 × 4", "24 pães"],
-        ["Queijo serrano", "2/3", "(18 ÷ 3) × 2 = 6 × 2", "12 queijos"],
-        ["Bolo de milho", "5/6", "(18 ÷ 6) × 5 = 3 × 5", "15 bolos"]
+        [
+          "Pão caseiro",
+          "4/3",
+          "(18 ÷ 3) × 4 = 6 × 4",
+          "24 pães"
+        ],
+        [
+          "Queijo serrano",
+          "2/3",
+          "(18 ÷ 3) × 2 = 6 × 2",
+          "12 queijos"
+        ],
+        [
+          "Bolo de milho",
+          "5/6",
+          "(18 ÷ 6) × 5 = 3 × 5",
+          "15 bolos"
+        ]
       ]
     }
   },
@@ -460,8 +612,14 @@
       "type": "bar",
       "title": "Comparação das opções de pagamento da TV",
       "unit": "R$",
-      "labels": ["À vista (15% de desconto)", "Parcelado (8× R$ 300)"],
-      "values": [2040, 2400],
+      "labels": [
+        "À vista (15% de desconto)",
+        "Parcelado (8× R$ 300)"
+      ],
+      "values": [
+        2040,
+        2400
+      ],
       "highlight": 0
     }
   },
@@ -578,10 +736,22 @@
       "type": "timeline",
       "title": "Ascensão e consolidação do nazismo na Alemanha",
       "events": [
-        {"year": "1923", "label": "Putsch de Munique (golpe fracassado)"},
-        {"year": "1933", "label": "Hitler torna-se chanceler; fim dos partidos e 1ºs campos de concentração"},
-        {"year": "1935", "label": "Leis de Nuremberg (antissemitismo oficial) e rearmamento"},
-        {"year": "1939", "label": "Invasão da Polônia e início da 2ª Guerra Mundial"}
+        {
+          "year": "1923",
+          "label": "Putsch de Munique (golpe fracassado)"
+        },
+        {
+          "year": "1933",
+          "label": "Hitler torna-se chanceler; fim dos partidos e 1ºs campos de concentração"
+        },
+        {
+          "year": "1935",
+          "label": "Leis de Nuremberg (antissemitismo oficial) e rearmamento"
+        },
+        {
+          "year": "1939",
+          "label": "Invasão da Polônia e início da 2ª Guerra Mundial"
+        }
       ]
     }
   },
@@ -616,11 +786,27 @@
     "visual": {
       "type": "table",
       "title": "Leitura conjunta do Texto X e da ilustração",
-      "headers": ["Elemento", "Situação anterior à lei", "Objetivo da nova lei"],
+      "headers": [
+        "Elemento",
+        "Situação anterior à lei",
+        "Objetivo da nova lei"
+      ],
       "rows": [
-        ["Salários na mesma função", "Diferentes entre homens e mulheres", "Equiparação salarial obrigatória"],
-        ["Fiscalização e punição", "Insuficientes contra discriminação", "Aumento da fiscalização e multas pesadas"],
-        ["Caracterização geral", "Desigualdade de gênero", "Avanço civilizatório e justiça laboral"]
+        [
+          "Salários na mesma função",
+          "Diferentes entre homens e mulheres",
+          "Equiparação salarial obrigatória"
+        ],
+        [
+          "Fiscalização e punição",
+          "Insuficientes contra discriminação",
+          "Aumento da fiscalização e multas pesadas"
+        ],
+        [
+          "Caracterização geral",
+          "Desigualdade de gênero",
+          "Avanço civilizatório e justiça laboral"
+        ]
       ]
     }
   },
@@ -655,11 +841,23 @@
     "visual": {
       "type": "table",
       "title": "Formas de resistência escrava (Nei Lopes)",
-      "headers": ["Eixo de resistência", "Exemplos citados no Texto XI"],
+      "headers": [
+        "Eixo de resistência",
+        "Exemplos citados no Texto XI"
+      ],
       "rows": [
-        ["Confronto direto e ruptura", "Fugas, revoltas, aquilombamentos, sabotagens"],
-        ["Resistência cotidiana e pacífica", "Pequenos atos de desobediência, dissimulação, negociação"],
-        ["Afirmação cultural e identitária", "Preservação de línguas, religiões, festas e laços comunitários"]
+        [
+          "Confronto direto e ruptura",
+          "Fugas, revoltas, aquilombamentos, sabotagens"
+        ],
+        [
+          "Resistência cotidiana e pacífica",
+          "Pequenos atos de desobediência, dissimulação, negociação"
+        ],
+        [
+          "Afirmação cultural e identitária",
+          "Preservação de línguas, religiões, festas e laços comunitários"
+        ]
       ]
     }
   },
@@ -694,10 +892,22 @@
     "visual": {
       "type": "table",
       "title": "Contraste de visões na tirinha da Mafalda",
-      "headers": ["Personagem", "Reação diante da pobreza", "Significado na crítica de Quino"],
+      "headers": [
+        "Personagem",
+        "Reação diante da pobreza",
+        "Significado na crítica de Quino"
+      ],
       "rows": [
-        ["Mafalda", "Propõe casa, trabalho, proteção e bem-estar", "Defesa dos direitos humanos e justiça social"],
-        ["Susanita", "Propõe apenas \"escondê-los\"", "Hipocrisia, aporofobia e invisibilização social"]
+        [
+          "Mafalda",
+          "Propõe casa, trabalho, proteção e bem-estar",
+          "Defesa dos direitos humanos e justiça social"
+        ],
+        [
+          "Susanita",
+          "Propõe apenas \"escondê-los\"",
+          "Hipocrisia, aporofobia e invisibilização social"
+        ]
       ]
     }
   },
@@ -732,11 +942,27 @@
     "visual": {
       "type": "table",
       "title": "Elementos da condição escravizada segundo Achille Mbembe",
-      "headers": ["Dimensão", "Expressão no Texto XII", "Significado histórico"],
+      "headers": [
+        "Dimensão",
+        "Expressão no Texto XII",
+        "Significado histórico"
+      ],
       "rows": [
-        ["Coisificação", "\"instrumento de trabalho\", \"propriedade\"", "Desumanização do ser humano tratado como mercadoria"],
-        ["Violência estrutural", "\"espetáculo de sofrimentos\", \"incutir o terror\"", "Castigos físicos e psicológicos como método de controle"],
-        ["\"Morte em vida\"", "\"estado de injúria\", \"mundo espectral\"", "Negação de cidadania, autonomia e dignidade"]
+        [
+          "Coisificação",
+          "\"instrumento de trabalho\", \"propriedade\"",
+          "Desumanização do ser humano tratado como mercadoria"
+        ],
+        [
+          "Violência estrutural",
+          "\"espetáculo de sofrimentos\", \"incutir o terror\"",
+          "Castigos físicos e psicológicos como método de controle"
+        ],
+        [
+          "\"Morte em vida\"",
+          "\"estado de injúria\", \"mundo espectral\"",
+          "Negação de cidadania, autonomia e dignidade"
+        ]
       ]
     }
   },
@@ -771,11 +997,23 @@
     "visual": {
       "type": "table",
       "title": "Fatores da expansão da dengue no Brasil (Fiocruz)",
-      "headers": ["Fator citado no Texto XIII", "Efeito na transmissão"],
+      "headers": [
+        "Fator citado no Texto XIII",
+        "Efeito na transmissão"
+      ],
       "rows": [
-        ["Mudanças climáticas (ondas de calor, secas e cheias)", "Permitem a sobrevivência do mosquito no Sul e Centro-Oeste"],
-        ["Urbanização incompleta / caótica", "Falta de saneamento e acúmulo de água parada"],
-        ["Degradação ambiental (desmatamento no Cerrado)", "Desequilíbrio ecológico e avanço para o interior"]
+        [
+          "Mudanças climáticas (ondas de calor, secas e cheias)",
+          "Permitem a sobrevivência do mosquito no Sul e Centro-Oeste"
+        ],
+        [
+          "Urbanização incompleta / caótica",
+          "Falta de saneamento e acúmulo de água parada"
+        ],
+        [
+          "Degradação ambiental (desmatamento no Cerrado)",
+          "Desequilíbrio ecológico e avanço para o interior"
+        ]
       ]
     }
   },
@@ -810,13 +1048,43 @@
     "visual": {
       "type": "table",
       "title": "Panorama dos principais biomas citados na questão",
-      "headers": ["Bioma", "Localização principal", "Clima / Vegetação", "Pressão ambiental"],
+      "headers": [
+        "Bioma",
+        "Localização principal",
+        "Clima / Vegetação",
+        "Pressão ambiental"
+      ],
       "rows": [
-        ["Cerrado (Hotspot)", "Centro-Oeste / Matopiba", "Savana tropical; berço das águas", "Expansão agrícola acelerada"],
-        ["Mata Atlântica (Hotspot)", "Faixa litorânea e Sul", "Floresta tropical e araucárias", "Mais devastado (>75% desmatado)"],
-        ["Caatinga", "Nordeste", "Semiárido; vegetação xerófita", "Desertificação e queimadas"],
-        ["Amazônia", "Norte", "Floresta equatorial úmida (maior)", "Desmatamento, garimpo, grilagem"],
-        ["Pampa", "Rio Grande do Sul", "Campos sulinos (gramíneas)", "Pecuária extensiva e soja"]
+        [
+          "Cerrado (Hotspot)",
+          "Centro-Oeste / Matopiba",
+          "Savana tropical; berço das águas",
+          "Expansão agrícola acelerada"
+        ],
+        [
+          "Mata Atlântica (Hotspot)",
+          "Faixa litorânea e Sul",
+          "Floresta tropical e araucárias",
+          "Mais devastado (>75% desmatado)"
+        ],
+        [
+          "Caatinga",
+          "Nordeste",
+          "Semiárido; vegetação xerófita",
+          "Desertificação e queimadas"
+        ],
+        [
+          "Amazônia",
+          "Norte",
+          "Floresta equatorial úmida (maior)",
+          "Desmatamento, garimpo, grilagem"
+        ],
+        [
+          "Pampa",
+          "Rio Grande do Sul",
+          "Campos sulinos (gramíneas)",
+          "Pecuária extensiva e soja"
+        ]
       ]
     }
   },
@@ -928,12 +1196,32 @@
     "visual": {
       "type": "table",
       "title": "Fungo (produtor) × Bactéria (alvo da penicilina)",
-      "headers": ["Característica", "Fungo (Penicillium)", "Bactéria"],
+      "headers": [
+        "Característica",
+        "Fungo (Penicillium)",
+        "Bactéria"
+      ],
       "rows": [
-        ["Reino", "Fungi", "Monera"],
-        ["Organização celular", "Eucarionte (tem núcleo)", "Procarionte (sem carioteca)"],
-        ["Nº de células", "Uni ou pluricelular", "Sempre unicelular"],
-        ["Nutrição", "Heterótrofo (absorção)", "Autótrofo ou heterótrofo"]
+        [
+          "Reino",
+          "Fungi",
+          "Monera"
+        ],
+        [
+          "Organização celular",
+          "Eucarionte (tem núcleo)",
+          "Procarionte (sem carioteca)"
+        ],
+        [
+          "Nº de células",
+          "Uni ou pluricelular",
+          "Sempre unicelular"
+        ],
+        [
+          "Nutrição",
+          "Heterótrofo (absorção)",
+          "Autótrofo ou heterótrofo"
+        ]
       ]
     }
   },
@@ -968,12 +1256,27 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos agentes etiológicos citados",
-      "headers": ["Grupo causador", "Doenças da questão"],
+      "headers": [
+        "Grupo causador",
+        "Doenças da questão"
+      ],
       "rows": [
-        ["Vírus (Alternativa C)", "Sarampo, Dengue, Febre amarela, Covid-19 (e Rubéola, Herpes, Hepatite, Caxumba, Raiva)"],
-        ["Bactérias", "Difteria, Coqueluche, Tétano"],
-        ["Protozoários", "Doença de Chagas, Balantidiose"],
-        ["Vermes / Ácaros / Fungos", "Esquistossomose e Ascaridíase (vermes); Sarna (ácaro); Micose (fungo)"]
+        [
+          "Vírus (Alternativa C)",
+          "Sarampo, Dengue, Febre amarela, Covid-19 (e Rubéola, Herpes, Hepatite, Caxumba, Raiva)"
+        ],
+        [
+          "Bactérias",
+          "Difteria, Coqueluche, Tétano"
+        ],
+        [
+          "Protozoários",
+          "Doença de Chagas, Balantidiose"
+        ],
+        [
+          "Vermes / Ácaros / Fungos",
+          "Esquistossomose e Ascaridíase (vermes); Sarna (ácaro); Micose (fungo)"
+        ]
       ]
     }
   },
@@ -985,8 +1288,8 @@
     "topicoCodigo": "N2a",
     "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
     "textoApoio": "TEXTO XVII — Desafios biológicos para a supervelocidade do Flash\n\nNas histórias em quadrinhos, seriados e filmes, a fonte de poder do Flash vem da chamada ‘força de aceleração’, uma espécie de energia cósmica que alimenta os poderes de diversos super-heróis da DC Comics (principalmente os velocistas).\nAo contrário do Flash, não temos no mundo real uma fonte que nos forneça energia rápida e em quantidade suficiente para corrermos em velocidades inimagináveis e não cansarmos.\nNossa fonte de energia é o ATP (sigla para adenosina trifosfato), uma molécula que armazena e fornece energia química para ser usada nas mais diversas reações que ocorrem em nosso organismo. É considerada uma ‘moeda’ energética, porque é essa molécula que nosso corpo precisa gastar para realizar qualquer ação [...]. Para que tivéssemos energia suficiente para usar a supervelocidade (sem recorrermos à energia ficcional da força de aceleração), precisaríamos de uma quantidade inimaginável de ATP. E considerando que a formação dessas moléculas depende da nossa alimentação, precisaríamos de uma dieta de milhões de calorias diárias.\n\nFonte: Ciência Hoje, 13 fev. 2025.",
-    "imagem": null,
-    "enunciado": "O processo responsável pela produção do ATP (energia), mencionado no Texto XVII, é conhecido como respiração celular e pode ser resumido pelo esquema abaixo.\n\nglicose + oxigênio ──▶ gás carbônico + água + energia\n\nA este respeito, assinale a afirmativa CORRETA.",
+    "imagem": "img/2025/p22_esquema.png",
+    "enunciado": "O processo responsável pela produção do ATP (energia), mencionado no Texto XVII, é conhecido como respiração celular e pode ser resumido pelo esquema acima. A este respeito, assinale a afirmativa CORRETA.",
     "alternativas": {
       "A": "Para produzir ATP suficiente para usar a supervelocidade, bastaria ingerir bastante vitaminas, já que elas são usadas na respiração celular.",
       "B": "Uma supervelocidade exigiria a ingestão de uma quantidade enorme de glicose pela alimentação, já que ela é utilizada na respiração celular.",
@@ -1047,12 +1350,32 @@
     "visual": {
       "type": "table",
       "title": "Transformações de energia em diferentes sistemas",
-      "headers": ["Sistema / Fonte", "Energia inicial", "Energia útil final"],
+      "headers": [
+        "Sistema / Fonte",
+        "Energia inicial",
+        "Energia útil final"
+      ],
       "rows": [
-        ["Motor a gasolina / álcool", "Energia química", "Energia mecânica (movimento)"],
-        ["Usina hidrelétrica", "Energia potencial gravitacional da água", "Energia cinética → Energia elétrica"],
-        ["Usina eólica", "Energia cinética dos ventos", "Energia elétrica"],
-        ["Carrinho de rolimã (tirinha)", "Energia potencial gravitacional (no morro)", "Energia cinética (descida)"]
+        [
+          "Motor a gasolina / álcool",
+          "Energia química",
+          "Energia mecânica (movimento)"
+        ],
+        [
+          "Usina hidrelétrica",
+          "Energia potencial gravitacional da água",
+          "Energia cinética → Energia elétrica"
+        ],
+        [
+          "Usina eólica",
+          "Energia cinética dos ventos",
+          "Energia elétrica"
+        ],
+        [
+          "Carrinho de rolimã (tirinha)",
+          "Energia potencial gravitacional (no morro)",
+          "Energia cinética (descida)"
+        ]
       ]
     }
   },
@@ -1087,13 +1410,37 @@
     "visual": {
       "type": "table",
       "title": "Classificação dos fenômenos citados na Questão 28",
-      "headers": ["Transformação", "Tipo", "Justificativa"],
+      "headers": [
+        "Transformação",
+        "Tipo",
+        "Justificativa"
+      ],
       "rows": [
-        ["Formação de bolhas de CO₂ na casca", "Química", "Reação CaCO₃ + ácido acético gera nova substância (CO₂)"],
-        ["Diluição do vinagre na água", "Física", "Mistura homogênea sem alteração molecular"],
-        ["Fervura da água", "Física", "Mudança de estado físico (H₂O líquida → vapor)"],
-        ["Quebra da casca do ovo", "Física", "Ruptura mecânica sem formar novas substâncias"],
-        ["Dilatação da casca ao aquecer", "Física", "Expansão térmica sem mudança de composição"]
+        [
+          "Formação de bolhas de CO₂ na casca",
+          "Química",
+          "Reação CaCO₃ + ácido acético gera nova substância (CO₂)"
+        ],
+        [
+          "Diluição do vinagre na água",
+          "Física",
+          "Mistura homogênea sem alteração molecular"
+        ],
+        [
+          "Fervura da água",
+          "Física",
+          "Mudança de estado físico (H₂O líquida → vapor)"
+        ],
+        [
+          "Quebra da casca do ovo",
+          "Física",
+          "Ruptura mecânica sem formar novas substâncias"
+        ],
+        [
+          "Dilatação da casca ao aquecer",
+          "Física",
+          "Expansão térmica sem mudança de composição"
+        ]
       ]
     }
   }

@@ -28,7 +28,7 @@
 
   const ALL_QUESTIONS = Array.isArray(window.IFC_QUESTIONS) ? window.IFC_QUESTIONS : [];
   const STUDY_GUIDE = Array.isArray(window.IFC_STUDY_GUIDE) ? window.IFC_STUDY_GUIDE : [];
-  const { renderVisual, esc } = window.IFCVisuals;
+  const { renderVisual, esc, formatRichText, formatInline } = window.IFCVisuals;
 
   // ==================== PERSISTENT STATE ====================
   let store = loadStore();
@@ -463,13 +463,13 @@
               <span class="q-badge qb-${meta.cls}">Gab: ${esc(q.gabarito)}</span>
             </summary>
             <div class="study-ex-body">
-              ${q.textoApoio ? `<div class="texto-apoio" style="margin-bottom:4px;max-height:200px;">${esc(q.textoApoio)}</div>` : ""}
+              ${q.textoApoio ? `<div class="texto-apoio" style="margin-bottom:4px;max-height:220px;">${formatRichText(q.textoApoio)}</div>` : ""}
               ${q.imagem ? `<div class="q-img-wrap" style="margin:4px 0;"><img src="${esc(q.imagem)}" class="zoomable-img" alt="Figura IFC ${q.ano} Q${q.numero}" /><span class="q-img-hint">🔍 Clique para ampliar</span></div>` : ""}
-              <p><strong>Enunciado:</strong> ${esc(q.enunciado)}</p>
-              <p><strong>Alternativa correta (${esc(q.gabarito)}):</strong> ${esc(q.alternativas[q.gabarito])}</p>
-              <div class="corr-block"><h4>✅ Resolução Passo a Passo</h4><p>${esc(q.correcao)}</p></div>
+              <div class="rich-p"><strong>Enunciado:</strong> ${formatRichText(q.enunciado)}</div>
+              <div class="rich-p"><strong>Alternativa correta (${esc(q.gabarito)}):</strong> ${formatInline(q.alternativas[q.gabarito])}</div>
+              <div class="corr-block"><h4>✅ Resolução Passo a Passo</h4><div class="rich-p">${formatRichText(q.correcao)}</div></div>
               ${renderVisual(q.visual)}
-              <div class="corr-tip"><strong>💡 Dica:</strong> ${esc(q.dica)}</div>
+              <div class="corr-tip"><strong>💡 Dica:</strong> ${formatInline(q.dica)}</div>
             </div>
           </details>`).join("")
       : `<p class="small-muted">Este tópico está previsto explicitamente no Anexo III do Edital 2027 como foco de atenção para a próxima prova.</p>`;
@@ -567,7 +567,7 @@
       return `
         <button class="${cls}" data-letter="${L}" ${opts.locked ? "disabled" : ""}>
           <span class="opt-letter">${L}</span>
-          <span class="opt-text">${esc(text)}</span>
+          <span class="opt-text">${formatInline(text)}</span>
         </button>`;
     }).join("");
 
@@ -586,13 +586,13 @@
           <span class="q-topic-label">${esc(q.topicoCodigo)} • ${esc(q.topico)}</span>
         </div>
         <div class="q-body">
-          ${q.textoApoio ? `<div class="texto-apoio">${esc(q.textoApoio)}</div>` : ""}
+          ${q.textoApoio ? `<div class="texto-apoio">${formatRichText(q.textoApoio)}</div>` : ""}
           ${q.imagem ? `
             <div class="q-img-wrap">
               <img src="${esc(q.imagem)}" alt="Figura oficial da questão ${esc(q.id)}" class="zoomable-img" />
               <span class="q-img-hint">🔍 Clique na imagem para ampliar</span>
             </div>` : ""}
-          <div class="q-enunciado">${esc(q.enunciado)}</div>
+          <div class="q-enunciado">${formatRichText(q.enunciado)}</div>
           <div class="options-list">${optHtml}</div>
           ${opts.mode === "practice" && !opts.locked ? `
             <div class="q-actions">
@@ -632,23 +632,23 @@
         <div class="corr-body">
           <div class="corr-block">
             <h4>✅ Correção Passo a Passo</h4>
-            <p>${esc(q.correcao)}</p>
+            <div class="rich-p">${formatRichText(q.correcao)}</div>
           </div>
 
           ${visualHtml}
 
           <div class="corr-block">
             <h4>📖 Explicação do Conteúdo (Base Edital 2027)</h4>
-            <p>${esc(q.explicacaoConteudo)}</p>
+            <div class="rich-p">${formatRichText(q.explicacaoConteudo)}</div>
           </div>
 
           <div class="corr-block">
             <h4>🔎 Análise das Alternativas</h4>
-            <p>${esc(q.analiseAlternativas)}</p>
+            <div class="rich-p">${formatRichText(q.analiseAlternativas)}</div>
           </div>
 
           <div class="corr-tip">
-            <strong>💡 Dica de Prova IFC:</strong> ${esc(q.dica)}
+            <strong>💡 Dica de Prova IFC:</strong> ${formatInline(q.dica)}
           </div>
 
           ${showNextBtn ? `
