@@ -1,4 +1,4 @@
-const CACHE_NAME = "ifc-quest-v1";
+const CACHE_NAME = "ifc-quest-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,7 @@ const CORE_ASSETS = [
   "./visuals.js",
   "./app.js",
   "./data/questions_bundle.js",
+  "./data/study_guide.js",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png"

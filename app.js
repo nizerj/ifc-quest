@@ -27,6 +27,7 @@
   ];
 
   const ALL_QUESTIONS = Array.isArray(window.IFC_QUESTIONS) ? window.IFC_QUESTIONS : [];
+  const STUDY_GUIDE = Array.isArray(window.IFC_STUDY_GUIDE) ? window.IFC_STUDY_GUIDE : [];
   const { renderVisual, esc } = window.IFCVisuals;
 
   // ==================== PERSISTENT STATE ====================
@@ -39,6 +40,7 @@
       bestStreak: 0,
       answered: {}, // { [qId]: { chosen, correct: bool, attempts: n } }
       simulados: [], // [{ date, score, total, pct, durationSec, areaStats }]
+      reviewedTopics: {}, // { [topicCode]: true }
     };
   }
 
@@ -59,6 +61,9 @@
   // ==================== SESSION STATE ====================
   let currentView = "home";
   let activeTopicTab = "Linguagens";
+  let activeStudyArea = "ALL";
+  let activeStudySearch = "";
+  let activeStudyCode = null;
 
   // Practice mode state
   let practice = {
@@ -118,10 +123,10 @@
     document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
     const el = $(`view-${name}`);
     if (el) el.classList.add("active");
-    // Show mobile bottom dock only on Home & Topics views
+    // Show mobile bottom dock only on Home, Topics & Study views
     const dock = $("mobile-dock");
     if (dock) {
-      const showDock = (name === "home" || name === "topics");
+      const showDock = (name === "home" || name === "topics" || name === "study");
       dock.classList.toggle("visible-dock", showDock);
       document.body.classList.toggle("has-mobile-dock", showDock);
       dock.querySelectorAll(".dock-btn").forEach(b => {
@@ -177,6 +182,11 @@
     $("stat-answered").textContent = ansCount;
     $("stat-accuracy").textContent = ansCount ? `${Math.round((hitCount / ansCount) * 100)}%` : "0%";
     $("stat-sims").textContent = store.simulados.length;
+    const revPill = $("home-reviewed-pill");
+    if (revPill) {
+      const revCnt = Object.keys(store.reviewedTopics || {}).filter(k => store.reviewedTopics[k]).length;
+      revPill.textContent = `${revCnt} / ${STUDY_GUIDE.length} revisados`;
+    }
 
     // Area counts on Topic Mode card
     const shortNames = {
@@ -322,6 +332,10 @@
             <span>Feitas: ${done}/${g.qs.length}</span>
             <span>Acerto: ${done ? Math.round((right / done) * 100) + "%" : "—"}</span>
           </div>
+          <div class="study-card-actions">
+            <button class="btn btn-ghost btn-sm" data-open-lesson="${esc(g.code)}">📖 Ver Teoria</button>
+            <button class="btn btn-primary btn-sm" data-start-topic="${esc(g.code)}">🎯 Praticar</button>
+          </div>
         </div>`;
     }).join("");
 
@@ -330,6 +344,19 @@
     container.querySelector("[data-all-area]").onclick = () => {
       startPractice(`${activeTopicTab} (Todos os Tópicos)`, shuffle(areaQs));
     };
+    container.querySelectorAll("[data-open-lesson]").forEach(btn => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        openStudyGuide(btn.dataset.openLesson);
+      };
+    });
+    container.querySelectorAll("[data-start-topic]").forEach(btn => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        const g = groups.get(btn.dataset.startTopic);
+        if (g) startPractice(`${g.code} • ${g.name}`, shuffle(g.qs));
+      };
+    });
     container.querySelectorAll("[data-topic-code]").forEach(card => {
       card.onclick = () => {
         const code = card.dataset.topicCode;
@@ -337,6 +364,187 @@
         if (g) startPractice(`${g.code} • ${g.name}`, shuffle(g.qs));
       };
     });
+  }
+
+  // ==================== STUDY GUIDE MODE (DIRECT TOPIC EXPLANATIONS) ====================
+  function openStudyGuide(topicCode = null) {
+    activeStudyCode = topicCode;
+    showView("study");
+    if (topicCode) renderStudyDetail(topicCode);
+    else renderStudyBrowse();
+  }
+
+  function renderStudyBrowse() {
+    activeStudyCode = null;
+    $("study-browse-wrap").classList.remove("hidden");
+    $("study-detail-wrap").classList.add("hidden");
+
+    const revCnt = Object.keys(store.reviewedTopics || {}).filter(k => store.reviewedTopics[k]).length;
+    $("study-progress-label").textContent = `${revCnt} de ${STUDY_GUIDE.length} tópicos do Edital 2027 marcados como revisados.`;
+
+    document.querySelectorAll("#study-area-tabs .tab-btn").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.sarea === activeStudyArea);
+    });
+
+    const term = activeStudySearch.trim().toLowerCase();
+    const filtered = STUDY_GUIDE.filter(item => {
+      if (activeStudyArea !== "ALL" && item.area !== activeStudyArea) return false;
+      if (!term) return true;
+      const hay = [item.code, item.title, item.area, item.resumo, item.pegadinhas, ...(item.pontos || [])].join(" ").toLowerCase();
+      return hay.includes(term);
+    });
+
+    const grid = $("study-cards-grid");
+    if (!filtered.length) {
+      grid.innerHTML = `<p class="empty-msg">Nenhum conteúdo encontrado para "${esc(activeStudySearch)}".</p>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map(item => {
+      const meta = AREA_META[item.area] || AREA_META["Linguagens"];
+      const qCount = ALL_QUESTIONS.filter(q => q.topicoCodigo === item.code).length;
+      const isRev = Boolean(store.reviewedTopics?.[item.code]);
+      return `
+        <div class="topic-card ${isRev ? "study-card-reviewed" : ""}" data-study-open="${esc(item.code)}">
+          <div class="topic-top">
+            <span class="topic-code qb-${meta.cls}">${esc(item.code)} • ${esc(item.area.replace("Ciências ", ""))}</span>
+            ${isRev ? `<span class="reviewed-pill">✓ Revisado</span>` : `<span class="topic-count">${qCount} questões IFC</span>`}
+          </div>
+          <div class="topic-title">${esc(item.title)}</div>
+          <div class="study-card-snippet">${esc(item.resumo)}</div>
+          <div class="study-card-actions">
+            <button class="btn btn-teal btn-sm" data-study-read="${esc(item.code)}">📖 Ler Explicação</button>
+            ${qCount ? `<button class="btn btn-ghost btn-sm" data-study-prac="${esc(item.code)}">🎯 ${qCount} Q</button>` : ""}
+          </div>
+        </div>`;
+    }).join("");
+
+    grid.querySelectorAll("[data-study-open]").forEach(card => {
+      card.onclick = () => renderStudyDetail(card.dataset.studyOpen);
+    });
+    grid.querySelectorAll("[data-study-read]").forEach(btn => {
+      btn.onclick = (e) => { e.stopPropagation(); renderStudyDetail(btn.dataset.studyRead); };
+    });
+    grid.querySelectorAll("[data-study-prac]").forEach(btn => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        const code = btn.dataset.studyPrac;
+        const item = STUDY_GUIDE.find(x => x.code === code);
+        const qs = shuffle(ALL_QUESTIONS.filter(q => q.topicoCodigo === code));
+        if (qs.length) startPractice(`${code} • ${item?.title || code}`, qs);
+      };
+    });
+  }
+
+  function renderStudyDetail(code) {
+    const item = STUDY_GUIDE.find(x => x.code === code);
+    if (!item) { renderStudyBrowse(); return; }
+    activeStudyCode = code;
+
+    $("study-browse-wrap").classList.add("hidden");
+    const wrap = $("study-detail-wrap");
+    wrap.classList.remove("hidden");
+
+    const meta = AREA_META[item.area] || AREA_META["Linguagens"];
+    const topicQs = ALL_QUESTIONS.filter(q => q.topicoCodigo === code);
+    const validQs = topicQs.filter(q => q.gabarito !== "ANULADA");
+    // Pick up to 3 most recent real IFC questions as solved examples
+    const sampleQs = validQs.slice().sort((a, b) => b.ano - a.ano).slice(0, 3);
+    const isRev = Boolean(store.reviewedTopics?.[code]);
+    const areaTotal = ALL_QUESTIONS.filter(q => q.area === item.area).length || 1;
+    const incidence = ((topicQs.length / areaTotal) * 100).toFixed(1).replace(".", ",");
+
+    const visualHtml = renderVisual(item.visual);
+    const examplesHtml = sampleQs.length
+      ? sampleQs.map(q => `
+          <details class="study-ex-item">
+            <summary>
+              <span>📝 IFC ${q.ano} • Q${String(q.numero).padStart(2, "0")} — ${esc(q.enunciado.slice(0, 95))}${q.enunciado.length > 95 ? "…" : ""}</span>
+              <span class="q-badge qb-${meta.cls}">Gab: ${esc(q.gabarito)}</span>
+            </summary>
+            <div class="study-ex-body">
+              ${q.textoApoio ? `<div class="texto-apoio" style="margin-bottom:4px;max-height:200px;">${esc(q.textoApoio)}</div>` : ""}
+              ${q.imagem ? `<div class="q-img-wrap" style="margin:4px 0;"><img src="${esc(q.imagem)}" class="zoomable-img" alt="Figura IFC ${q.ano} Q${q.numero}" /><span class="q-img-hint">🔍 Clique para ampliar</span></div>` : ""}
+              <p><strong>Enunciado:</strong> ${esc(q.enunciado)}</p>
+              <p><strong>Alternativa correta (${esc(q.gabarito)}):</strong> ${esc(q.alternativas[q.gabarito])}</p>
+              <div class="corr-block"><h4>✅ Resolução Passo a Passo</h4><p>${esc(q.correcao)}</p></div>
+              ${renderVisual(q.visual)}
+              <div class="corr-tip"><strong>💡 Dica:</strong> ${esc(q.dica)}</div>
+            </div>
+          </details>`).join("")
+      : `<p class="small-muted">Este tópico está previsto explicitamente no Anexo III do Edital 2027 como foco de atenção para a próxima prova.</p>`;
+
+    // Prev / Next lesson navigation
+    const idx = STUDY_GUIDE.findIndex(x => x.code === code);
+    const prevItem = idx > 0 ? STUDY_GUIDE[idx - 1] : null;
+    const nextItem = idx < STUDY_GUIDE.length - 1 ? STUDY_GUIDE[idx + 1] : null;
+
+    wrap.innerHTML = `
+      <div class="study-reader">
+        <div class="study-reader-head srh-${meta.cls}">
+          <div class="study-reader-top">
+            <button class="btn btn-sm" style="background:rgba(255,255,255,0.2);color:#fff;" id="btn-study-all">← Todos os Tópicos</button>
+            <button class="btn btn-sm" style="background:${isRev ? "#22c55e" : "rgba(255,255,255,0.2)"};color:#fff;" id="btn-study-toggle-rev">
+              ${isRev ? "✓ Tópico Revisado" : "○ Marcar como Revisado"}
+            </button>
+          </div>
+          <h2>${meta.icon} ${esc(item.code)} — ${esc(item.title)}</h2>
+          <div class="study-reader-meta">
+            <span>📌 ${esc(item.editalRef)}</span>
+            <span>📊 ${topicQs.length} questões nas provas do IFC (${incidence}% de ${esc(item.area)})</span>
+          </div>
+        </div>
+
+        <div class="study-reader-body">
+          <div class="study-section">
+            <h4>📖 Resumo Direto ao Ponto</h4>
+            <p>${esc(item.resumo)}</p>
+          </div>
+
+          <div class="study-section">
+            <h4>🔑 Pontos-Chave, Fórmulas e Regras</h4>
+            <ul class="study-bullets">
+              ${item.pontos.map(pt => `<li>${esc(pt)}</li>`).join("")}
+            </ul>
+          </div>
+
+          ${visualHtml}
+
+          <div class="study-trap">
+            <strong>⚠️ Pegadinhas Clássicas do IFC:</strong> ${esc(item.pegadinhas)}
+          </div>
+
+          <div class="study-section">
+            <h4>🧪 Exemplos Reais Resolvidos do IFC (Clique para abrir)</h4>
+            <div class="study-examples-list">${examplesHtml}</div>
+          </div>
+
+          <div class="study-cta-bar">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              ${prevItem ? `<button class="btn btn-ghost btn-sm" id="btn-study-prev">← ${esc(prevItem.code)}</button>` : ""}
+              ${nextItem ? `<button class="btn btn-ghost btn-sm" id="btn-study-next">${esc(nextItem.code)} →</button>` : ""}
+            </div>
+            ${topicQs.length ? `<button class="btn btn-primary" id="btn-study-practice-now">🎯 Praticar as ${topicQs.length} Questões de ${esc(item.code)} →</button>` : ""}
+          </div>
+        </div>
+      </div>`;
+
+    bindImageZoom(wrap);
+    $("btn-study-all").onclick = renderStudyBrowse;
+    $("btn-study-toggle-rev").onclick = () => {
+      if (!store.reviewedTopics) store.reviewedTopics = {};
+      store.reviewedTopics[code] = !store.reviewedTopics[code];
+      if (store.reviewedTopics[code]) store.xp += 10;
+      saveStore();
+      updateHUD();
+      renderStudyDetail(code);
+    };
+    if ($("btn-study-prev")) $("btn-study-prev").onclick = () => { renderStudyDetail(prevItem.code); window.scrollTo({ top: 0, behavior: "smooth" }); };
+    if ($("btn-study-next")) $("btn-study-next").onclick = () => { renderStudyDetail(nextItem.code); window.scrollTo({ top: 0, behavior: "smooth" }); };
+    if ($("btn-study-practice-now")) {
+      $("btn-study-practice-now").onclick = () => startPractice(`${item.code} • ${item.title}`, shuffle(topicQs));
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   // ==================== SHARED QUESTION & CORRECTION RENDERERS ====================
@@ -927,6 +1135,22 @@
       };
     });
 
+    // Study Guide Mode (Direct Topic Explanations)
+    if ($("btn-open-study")) $("btn-open-study").onclick = () => openStudyGuide(null);
+    if ($("btn-study-back")) $("btn-study-back").onclick = () => { renderHome(); showView("home"); };
+    if ($("study-search")) {
+      $("study-search").addEventListener("input", (e) => {
+        activeStudySearch = e.target.value;
+        renderStudyBrowse();
+      });
+    }
+    document.querySelectorAll("#study-area-tabs .tab-btn").forEach(btn => {
+      btn.onclick = () => {
+        activeStudyArea = btn.dataset.sarea;
+        renderStudyBrowse();
+      };
+    });
+
     // Practice exit
     $("btn-practice-exit").onclick = () => { renderHome(); showView("home"); };
 
@@ -989,6 +1213,7 @@
         if (dest === "home") { renderHome(); showView("home"); }
         else if (dest === "random") { $("btn-start-random").click(); }
         else if (dest === "topics") { renderTopicSelector(); showView("topics"); }
+        else if (dest === "study") { openStudyGuide(null); }
         else if (dest === "simulado") { startSimulado(); }
       };
     });

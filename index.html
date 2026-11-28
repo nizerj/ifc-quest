@@ -116,19 +116,33 @@
           <button class="btn btn-primary btn-full" id="btn-start-random">Iniciar Modo Aleatório →</button>
         </article>
 
-        <!-- MODO POR CONTEÚDO -->
+        <!-- MODO POR CONTEÚDO (PRATICAR) -->
         <article class="mode-card mode-topic">
-          <div class="mode-badge">Edital 2027 • Anexo III</div>
-          <div class="mode-icon">📚</div>
-          <h3>Modo por Conteúdo</h3>
-          <p>Foque exatamente nas disciplinas e tópicos que mais caem no IFC. Acompanhe sua porcentagem de domínio por assunto e reforce pontos fracos.</p>
+          <div class="mode-badge">Prática Direcionada</div>
+          <div class="mode-icon">🎯</div>
+          <h3>Praticar por Conteúdo</h3>
+          <p>Resolva questões filtradas por disciplina, por tópico específico do Edital 2027 ou por edição completa da prova (2012–2025), acompanhando seu domínio.</p>
           <div class="mode-mini-pills" id="home-area-counts">
             <span class="mini-pill p-ling">Linguagens</span>
             <span class="mini-pill p-mat">Matemática</span>
             <span class="mini-pill p-hum">Humanas</span>
             <span class="mini-pill p-nat">Natureza</span>
           </div>
-          <button class="btn btn-blue btn-full" id="btn-open-topics">Explorar Conteúdos e Provas →</button>
+          <button class="btn btn-blue btn-full" id="btn-open-topics">Praticar por Tópico ou Prova →</button>
+        </article>
+
+        <!-- MODO ESTUDO / GUIA DE CONTEÚDOS -->
+        <article class="mode-card mode-study">
+          <div class="mode-badge badge-teal">Edital 2027 • 34 Tópicos</div>
+          <div class="mode-icon">📖</div>
+          <h3>Guia de Conteúdos (Teoria)</h3>
+          <p>Acesse diretamente as explicações completas de cada tópico do edital: resumos, fórmulas, tabelas, diagramas, pegadinhas e exemplos resolvidos do IFC.</p>
+          <div class="mode-mini-pills">
+            <span class="mini-pill p-nat" id="home-reviewed-pill">0 / 34 revisados</span>
+            <span class="mini-pill p-mat">Gráficos e Tabelas</span>
+            <span class="mini-pill p-hum">Pegadinhas IFC</span>
+          </div>
+          <button class="btn btn-teal btn-full" id="btn-open-study">Abrir Guia de Conteúdos →</button>
         </article>
 
         <!-- MODO SIMULADO OFICIAL -->
@@ -197,6 +211,33 @@
       </div>
 
       <div id="topic-list-container" class="topics-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 2B: STUDY GUIDE (DIRECT TOPIC EXPLANATIONS) ==================== -->
+    <section id="view-study" class="view">
+      <div class="sub-header">
+        <button class="btn btn-ghost" id="btn-study-back">← Voltar ao Início</button>
+        <div>
+          <h2>Guia de Conteúdos — Edital IFC 2027</h2>
+          <p class="small-muted" id="study-progress-label">Acesse explicações diretas, fórmulas, diagramas e exemplos reais por tópico.</p>
+        </div>
+      </div>
+
+      <div id="study-browse-wrap">
+        <div class="study-controls">
+          <input type="search" id="study-search" class="study-search-input" placeholder="🔍 Buscar conteúdo, fórmula, bioma, guerra, gramática..." />
+          <div class="tabs-bar" id="study-area-tabs" style="margin-bottom:0;">
+            <button class="tab-btn active" data-sarea="ALL">✨ Todos (34)</button>
+            <button class="tab-btn" data-sarea="Linguagens">📘 Linguagens</button>
+            <button class="tab-btn" data-sarea="Matemática">📗 Matemática</button>
+            <button class="tab-btn" data-sarea="Ciências Humanas">📕 Humanas</button>
+            <button class="tab-btn" data-sarea="Ciências da Natureza">🧪 Natureza</button>
+          </div>
+        </div>
+        <div id="study-cards-grid" class="topics-grid"></div>
+      </div>
+
+      <div id="study-detail-wrap" class="hidden"></div>
     </section>
 
     <!-- ==================== VIEW 3: PRACTICE ARENA (RANDOM & TOPIC) ==================== -->
@@ -333,7 +374,7 @@
     </div>
   </div>
 
-  <!-- MOBILE BOTTOM NAVIGATION DOCK (HOME / TOPICS) -->
+  <!-- MOBILE BOTTOM NAVIGATION DOCK (HOME / TOPICS / STUDY) -->
   <nav class="mobile-dock" id="mobile-dock" aria-label="Navegação mobile">
     <button class="dock-btn active" data-dock="home">
       <span class="dock-ico">🏠</span><span>Início</span>
@@ -342,15 +383,19 @@
       <span class="dock-ico">🎲</span><span>Aleatório</span>
     </button>
     <button class="dock-btn" data-dock="topics">
-      <span class="dock-ico">📚</span><span>Conteúdos</span>
+      <span class="dock-ico">🎯</span><span>Praticar</span>
+    </button>
+    <button class="dock-btn" data-dock="study">
+      <span class="dock-ico">📖</span><span>Guia</span>
     </button>
     <button class="dock-btn" data-dock="simulado">
       <span class="dock-ico">⏱️</span><span>Simulado</span>
     </button>
   </nav>
 
-  <!-- DATA BUNDLE + VISUAL ENGINE + APP LOGIC -->
+  <!-- DATA BUNDLE + STUDY GUIDE + VISUAL ENGINE + APP LOGIC -->
   <script src="data/questions_bundle.js"></script>
+  <script src="data/study_guide.js"></script>
   <script src="visuals.js"></script>
   <script src="app.js"></script>
 </body>
