@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "2023-Q01",
+    "ano": 2023,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "O vaivém dos barcos\nCinthia Ramos de Andrade\n\nSentada no barco, reflito sobre o trajeto até a escola. O barco a que me refiro, faz o percurso que liga a Costa da Lagoa ao centrinho da Lagoa da Conceição, bairros localizados na Ilha da Magia, Florianópolis, Santa Catarina. Olhando pela janela percebo a beleza do lugar onde vivo e por um momento contemplo a natureza e reflito: “Será que diante da rotina diária do vaivém dos barcos há lugar para a contemplação da natureza?”.\n[...]\nPercebo, ao meu lado, uma menina sentada que aparenta ter uns doze anos. Vejo que carrega numa mão um pedaço de pão e na outra um aparelho celular ligado ao seu corpo por um fone de ouvido. Nos quarenta e cinco minutos de trajeto nenhuma palavra me disse, mas parece ter conversado muito com amigos virtuais. Paisagens lindas ficaram para trás, o som das águas, a dança dos peixes, o cantar dos pássaros... Nada disso fez aquela menina se desligar por um momento de seu aparelho celular. A individualidade tomou conta daquele momento.\n[...]\nUltimamente as pessoas estão vivendo sozinhas em meio à multidão. No vaivém dos barcos percebo que isso não é diferente. O resultado parece inevitável: O que é belo está se tornando comum porque o olhar está voltado para a mesmice de uma tela de celular. Tudo está realmente se modificando. Resta saber se o vaivém dos barcos permanecerá nas próximas gerações.\n\n(Texto adaptado - extraído da coletânea de autores finalistas da edição 2016 da Olimpíada de Língua Portuguesa Escrevendo o Futuro)",
+    "imagem": null,
+    "enunciado": "Trata-se de um gênero que, em suas múltiplas facetas, traz um olhar singular para o cotidiano. A autora ilumina situações, fatos, atribuindo-lhes novo sentido. Sensações, observações, lembranças e casualidades se misturam. O que poderia passar despercebido torna-se encantador, envolvente, surpreendente, marcante.\n(coletânea de textos de autores finalistas da edição 2016 da Olimpíada de Língua Portuguesa Escrevendo o Futuro).\n\nConsiderando a definição acima, o gênero predominante no texto “O vaivém dos barcos” é:",
+    "alternativas": {
+      "A": "Artigo de opinião.",
+      "B": "Memórias literárias.",
+      "C": "Resenha.",
+      "D": "Relato pessoal.",
+      "E": "Crônica."
+    },
+    "gabarito": "E",
+    "correcao": "O texto “O vaivém dos barcos” apresenta uma cena simples e rotineira — uma viagem de barco até a escola na Lagoa da Conceição (Florianópolis/SC) — e a transforma em uma reflexão poética e crítica sobre o uso excessivo do celular e a desconexão com a natureza. Essa característica de extrair sensibilidade, observação e reflexão de um acontecimento banal do dia a dia define exatamente o gênero crônica, conforme descrito no próprio enunciado.",
+    "explicacaoConteudo": "A crônica é um gênero textual híbrido (entre o jornalismo e a literatura) que parte de fatos cotidianos, geralmente observados pelo narrador em tempo presente ou recente, para construir uma narrativa breve, leve, reflexiva ou bem-humorada. Diferente do artigo de opinião (que defende uma tese com argumentos formais) e das memórias literárias (voltadas para a reconstrução de um passado distante), a crônica ilumina o instante presente do dia a dia.",
+    "analiseAlternativas": "A) Incorreta — O artigo de opinião é um texto dissertativo-argumentativo focado em defender uma tese sobre um tema polêmico, sem foco narrativo poético sobre cenas cotidianas.\nB) Incorreta — Memórias literárias resgatam lembranças de um passado distante vivido pelo autor ou entrevistado, enquanto o texto narra observações no presente (“Sentada no barco, reflito...”).\nC) Incorreta — A resenha é um texto crítico que resume e avalia uma obra cultural (livro, filme, peça).\nD) Incorreta — Embora haja relato em 1ª pessoa, o texto não se limita a contar um fato vivido; ele mistura narrativa, lirismo e crítica social sobre o cotidiano, traços típicos da crônica literária (e foi premiado nessa categoria na Olimpíada de Língua Portuguesa).\nE) Correta — A crônica transforma um trajeto corriqueiro de barco em objeto de contemplação estética e reflexão crítica sobre o comportamento humano contemporâneo.",
+    "dica": "Sempre que o enunciado mencionar “olhar singular para o cotidiano”, “fatos comuns que ganham novo sentido” e mistura de observação com reflexão lírica, pense imediatamente em CRÔNICA.",
+    "visual": {
+      "type": "table",
+      "title": "Comparativo de Gêneros Textuais",
+      "headers": ["Gênero", "Foco Principal", "Tempo / Linguagem"],
+      "rows": [
+        ["Crônica", "Fato cotidiano transformado em reflexão/poesia", "Presente/recente; literária e leve"],
+        ["Artigo de opinião", "Defesa de tese sobre tema polêmico", "Dissertativo-argumentativo"],
+        ["Memórias literárias", "Resgate de lembranças de um passado distante", "Passado; tom nostálgico"],
+        ["Resenha", "Síntese e avaliação crítica de uma obra", "Expositivo-argumentativo"],
+        ["Relato pessoal", "Narração direta de uma experiência vivida", "Descritivo-narrativo sem foco literário"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q02",
+    "ano": 2023,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Coesão, Intertextualidade e Argumentação",
+    "textoApoio": "O vaivém dos barcos\nCinthia Ramos de Andrade\n\nSentada no barco, reflito sobre o trajeto até a escola. O barco a que me refiro, faz o percurso que liga a Costa da Lagoa ao centrinho da Lagoa da Conceição, bairros localizados na Ilha da Magia, Florianópolis, Santa Catarina. Olhando pela janela percebo a beleza do lugar onde vivo e por um momento contemplo a natureza e reflito: “Será que diante da rotina diária do vaivém dos barcos há lugar para a contemplação da natureza?”.\n[...]\nPercebo, ao meu lado, uma menina sentada que aparenta ter uns doze anos. Vejo que carrega numa mão um pedaço de pão e na outra um aparelho celular ligado ao seu corpo por um fone de ouvido. Nos quarenta e cinco minutos de trajeto nenhuma palavra me disse, mas parece ter conversado muito com amigos virtuais. Paisagens lindas ficaram para trás, o som das águas, a dança dos peixes, o cantar dos pássaros... Nada disso fez aquela menina se desligar por um momento de seu aparelho celular. A individualidade tomou conta daquele momento.\n[...]\nUltimamente as pessoas estão vivendo sozinhas em meio à multidão. No vaivém dos barcos percebo que isso não é diferente. O resultado parece inevitável: O que é belo está se tornando comum porque o olhar está voltado para a mesmice de uma tela de celular. Tudo está realmente se modificando. Resta saber se o vaivém dos barcos permanecerá nas próximas gerações.\n\n(Texto adaptado - extraído da coletânea de autores finalistas da edição 2016 da Olimpíada de Língua Portuguesa Escrevendo o Futuro)",
+    "imagem": null,
+    "enunciado": "A respeito do texto “O vaivém dos barcos”, considere as afirmativas a seguir acerca dos elementos da narrativa:\n\nI. O título do texto contém uma palavra que possui sentido de movimento, a qual ao longo do texto, relaciona-se ao olhar contemplativo do narrador.\nII. Há o predomínio de narração em 3ª pessoa.\nIII. O uso das formas verbais nominais olhando, vivendo, tornando, modificando reforçam o sentido de movimento na narrativa cuja semântica dá uma ideia de continuidade, ou seja, de ações que estão em andamento.\nIV. O texto conduz o leitor à reflexão de que o uso cotidiano das tecnologias dificulta às pessoas se conectarem à natureza.\n\nEstão corretas:",
+    "alternativas": {
+      "A": "I, III e IV.",
+      "B": "I e II.",
+      "C": "II, III e IV.",
+      "D": "I, II e III.",
+      "E": "I e III."
+    },
+    "gabarito": "A",
+    "correcao": "Analisando cada afirmativa: (I) Verdadeira — “vaivém” indica movimento contínuo (ida e volta) e simboliza a rotina do trajeto observada pela narradora; (II) Falsa — o texto é narrado em 1ª pessoa (narrador-personagem), como comprovam verbos e pronomes como “reflito”, “me refiro”, “percebo”, “Vejo”, “me disse”; (III) Verdadeira — as formas terminadas em -ndo são gerúndios, que expressam ações contínuas, em curso; (IV) Verdadeira — o texto critica o fato de a menina e as pessoas em geral voltarem o olhar para a tela do celular em vez de contemplar a paisagem natural. Portanto, apenas I, III e IV estão corretas.",
+    "explicacaoConteudo": "Nos elementos da narrativa, o foco narrativo pode ser de 1ª pessoa (narrador-personagem, que participa da cena e usa verbos/pronomes na primeira pessoa) ou de 3ª pessoa (narrador-observador ou onisciente). Quanto às formas nominais do verbo, o gerúndio (terminado em -ndo) indica processo em desenvolvimento, duração e continuidade.",
+    "analiseAlternativas": "A) Correta — As afirmativas I, III e IV são verdadeiras, enquanto a II é falsa por afirmar haver predomínio de 3ª pessoa.\nB) Incorreta — Inclui a afirmativa II (falsa) e omite III e IV (verdadeiras).\nC) Incorreta — Inclui a afirmativa II (falsa).\nD) Incorreta — Inclui a afirmativa II (falsa) e omite IV (verdadeira).\nE) Incorreta — Omite a afirmativa IV, que sintetiza a crítica central da crônica.",
+    "dica": "Em questões com itens romanos (I, II, III, IV), basta identificar um item claramente falso — aqui a II, pois o texto começa com “Sentada no barco, reflito” (1ª pessoa) — para eliminar imediatamente as alternativas B, C e D!",
+    "visual": {
+      "type": "table",
+      "title": "Verificação das Afirmativas (Q02)",
+      "headers": ["Item", "Status", "Evidência no Texto"],
+      "rows": [
+        ["I. Sentido de movimento em 'vaivém'", "Verdadeira", "Liga a rotina dos barcos ao olhar da narradora"],
+        ["II. Narração em 3ª pessoa", "Falsa", "Predomina a 1ª pessoa: 'reflito', 'percebo', 'Vejo'"],
+        ["III. Gerúndios (-ndo) e continuidade", "Verdadeira", "'olhando', 'vivendo', 'tornando', 'modificando'"],
+        ["IV. Tecnologia × conexão com a natureza", "Verdadeira", "O olhar na tela impede de ver peixes, águas e pássaros"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q03",
+    "ano": 2023,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Coesão, Intertextualidade e Argumentação",
+    "textoApoio": "TEXTO I\nQuadrilha\n(Carlos Drummond de Andrade)\n\nJoão amava Teresa que amava Raimundo\nque amava Maria que amava Joaquim que amava Lili\nque não amava ninguém.\nJoão foi pra os Estados Unidos, Teresa para o convento,\nRaimundo morreu de desastre, Maria ficou para tia,\nJoaquim suicidou-se e Lili casou com J. Pinto Fernandes\nque não tinha entrado na história.\n\n(ANDRADE, Carlos Drummond. Antologia Poética – 12ª edição – Rio de Janeiro: José Olympio, 1978, p. 136.)\n\nTEXTO II\nQuadrilha\n(Zack Magiezi)\n\nJoão amava Teresa que curtia as fotos de Raimundo\nque seguia todos os posts da Maria que adorava\nconversar no Whatsapp com Joaquim que acha\nperfeita a vida fotográfica de Lili,\nque na verdade era uma solitária.\nJoão foi para os Estados Unidos,\nTeresa deletou sua conta,\nRaimundo criou um perfil falso\npara continuar seguidor, Maria foi bloqueada,\nJoaquim se sentia cada vez mais invisível\ne Lili cansou de falsificar felicidade\nque às vezes está no encontro com o real.\n\n(MAGIEZI, Zack. Quadrilha. Disponível em: https://www.facebook.com/zackmagiezi/. Acesso em: 11 jun. 2019.)",
+    "imagem": null,
+    "enunciado": "Analise as alternativas e assinale a que relaciona corretamente os dois textos.",
+    "alternativas": {
+      "A": "O TEXTO II é uma imitação do poema Quadrilha, de Carlos Drummond de Andrade, o que pode ser comprovado pela repetição do título e dos nomes citados no poema de Drummond e pela falta de originalidade na reprodução deste texto.",
+      "B": "O poema de Magiezi retoma o TEXTO I, inclusive mantém a estrutura apresentada no poema de Drummond, estabelecendo, assim, uma relação de intertextualidade, porém os desencontros que caracterizam o texto de Drummond não se apresentam no texto de Magiezi.",
+      "C": "O TEXTO II faz uma releitura do poema de Drummond (TEXTO I), estabelecendo com este uma relação de intertextualidade. O poema de Magiezi não se caracteriza como imitação ou plágio, porque apresenta originalidade ao tratar dos desencontros nas redes sociais, dando um toque de contemporaneidade ao poema, apesar de usar o mesmo título e os mesmos nomes próprios utilizados por Drummond.",
+      "D": "O TEXTO II pode ser considerado um plágio do poema Quadrilha, de Drummond, porque repete elementos importantes como o título e os nomes dos personagens que protagonizam a história apresentada pelo TEXTO I e porque nada de novo é agregado na retomada do texto de Drummond.",
+      "E": "O poema Quadrilha, de Zack Magiezi, estabelece uma relação de intertextualidade com o poema Quadrilha, de Drummond, pois se apresenta como uma paródia do TEXTO I, ridicularizando-o."
+    },
+    "gabarito": "C",
+    "correcao": "Zack Magiezi cria uma releitura contemporânea do clássico modernista “Quadrilha”, de Carlos Drummond de Andrade, mantendo o título, os nomes dos personagens e a cadeia de desencontros amorosos, mas atualizando o contexto para o universo digital (curtir fotos, seguir posts, WhatsApp, perfil falso, ser bloqueado). Isso configura intertextualidade criativa (paráfrase/atualização temática), e não plágio nem paródia ridicularizadora.",
+    "explicacaoConteudo": "Intertextualidade é o diálogo entre textos, no qual um texto novo retoma elementos de um texto prévio (fonte). Quando há atualização criativa de sentido sem copiar integralmente nem ridicularizar o original, temos uma releitura legítima. Já o plágio ocorre quando alguém se apropria da obra alheia como se fosse sua, sem transformação criativa; e a paródia busca subverter o sentido original por meio da ironia, crítica ou humor/ridicularização.",
+    "analiseAlternativas": "A) Incorreta — Não há “falta de originalidade”; Magiezi ressignifica os desencontros amorosos para a era das redes sociais.\nB) Incorreta — Os desencontros amorosos e afetivos continuam presentes no Texto II (conta deletada, perfil falso, bloqueio, solidão).\nC) Correta — Descreve com precisão a relação de intertextualidade por releitura contemporânea, destacando a originalidade temática sobre as redes sociais.\nD) Incorreta — Não é plágio, pois cria novos versos, novo contexto e nova crítica social (aparência × realidade nas redes).\nE) Incorreta — O Texto II não ridiculariza o poema de Drummond; ao contrário, dialoga seriamente com ele para refletir sobre a solidão na era digital.",
+    "dica": "Na prova do IFC, quando um texto moderno dialoga com um clássico famoso trazendo o tema para a atualidade (redes sociais, internet), a resposta certa costuma destacar “intertextualidade”, “releitura” e “originalidade/contemporaneidade” — nunca “plágio”.",
+    "visual": {
+      "type": "table",
+      "title": "Diálogo Intertextual: Drummond × Magiezi",
+      "headers": ["Elemento", "Texto I (Drummond, 1930)", "Texto II (Magiezi, 2019)"],
+      "rows": [
+        ["Personagens", "João, Teresa, Raimundo, Maria, Joaquim, Lili", "Mesmos nomes (retomada direta)"],
+        ["Ligação afetiva", "Cadeia de amores não correspondidos", "Curtir fotos, seguir posts, WhatsApp"],
+        ["Desfecho", "Convento, desastre, suicídio, casamento surpresa", "Conta deletada, perfil falso, bloqueio, solidão"],
+        ["Relação", "Texto-fonte (Modernismo)", "Releitura intertextual contemporânea"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q04",
+    "ano": 2023,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "A bola\nLuis Fernando Verissimo\n\nO pai deu uma bola de presente ao filho. Lembrando o prazer que sentira ao ganhar sua primeira bola do pai. Uma número 5, oficial de couro. Agora não era mais de couro, era de plástico. Mas era uma bola. O garoto agradeceu, desembrulhou a bola e disse “legal”, ou o que os garotos dizem hoje em dia quando não gostam do presente ou não querem magoar o velho. Depois começou a girar a bola, à procura de alguma coisa.\n- Como é que liga? - Perguntou.\n- Como, como é que liga? Não se liga.\nO garoto procurou dentro do papel de embrulho.\n- Não tem manual de instrução?\nO pai começou a desanimar e pensar que os tempos são outros. Que os tempos são decididamente outros.\n- Não precisa manual de instrução\n- Ela não faz nada, você é que faz coisas com ela\n- O quê?\n- O que é que ela faz?\n- Controla, chuta…\n- Ah, então é uma bola.\n- Uma bola, bola. Uma bola mesmo. Você pensou que fosse o quê?\n- Nada não,\nO garoto agradeceu, disse \"legal\" de novo, e dali a pouco o pai o encontrou na frente da TV, com a bola do seu lado, manejando os controles do video game. Algo chamado Monster Ball, em que times de monstrinhos disputavam a posse de uma bola em forma de Blip eletrônico na tela ao mesmo tempo em que tentavam se destruir mutuamente. O garoto era bom no jogo. Tinha coordenação e raciocínio. Estava ganhando da máquina. O pai pegou a bola nova e ensinou algumas embaixadinhas. Conseguiu equilibrar a bola no peito do pé, como antigamente, e chamou o garoto.\n- Filho, olha.\nO garoto disse “Legal” mas não desviou os olhos da tela. O pai segurou a bola com as mãos e a cheirou, tentando recapturar mentalmente o cheiro de couro. A bola cheirava a nada. Talvez um manual de instrução fosse uma boa ideia, pensou. Mas em inglês, para a garotada se interessar.\n\n(VERISSIMO, Luis Fernando. A bola. In: Comédias da vida privada, edição especial para as escolas. Porto Alegre: L&PM, 1996.)",
+    "imagem": null,
+    "enunciado": "Observe a frase do último parágrafo: “Talvez um manual de instrução fosse uma boa ideia, pensou. Mas em inglês, para a garotada se interessar”. A alternativa que apresenta a reescrita dessa frase, mantendo o sentido original é:",
+    "alternativas": {
+      "A": "Um manual de instrução deveria ser uma boa ideia, desde que escrito em inglês para a garotada que se interessar.",
+      "B": "Um manual de instrução deve ser uma boa ideia, porém em inglês para a garotada que se interessar.",
+      "C": "Quiçá um manual de instrução fosse boa ideia. Escrito, portanto, em inglês, demonstrando interesse da garotada.",
+      "D": "Um manual de instrução escrito em inglês é uma boa ideia para a garotada.",
+      "E": "Quem sabe um manual de instrução fosse boa ideia. Escrito, no entanto, em inglês para a garotada se interessar."
+    },
+    "gabarito": "E",
+    "correcao": "Na frase original, há três relações semânticas fundamentais: (1) dúvida/hipótese com o advérbio “Talvez” e o verbo no pretérito imperfeito do subjuntivo (“fosse”); (2) oposição/ressalva com a conjunção adversativa “Mas”; (3) finalidade com a preposição “para” (“para a garotada se interessar”). A alternativa E substitui exatamente “Talvez” por “Quem sabe” (mantendo o modo subjuntivo “fosse”) e “Mas” pela locução conjuntiva adversativa “no entanto”, preservando a ideia de finalidade no final.",
+    "explicacaoConteudo": "Questões de reescrita exigem atenção ao valor semântico dos conectivos e ao modo verbal. Advérbios de dúvida (“talvez”, “quiçá”, “quem sabe”) pedem o modo subjuntivo (hipótese). Conjunções adversativas (“mas”, “porém”, “todavia”, “contudo”, “no entanto”, “entretanto”) indicam oposição/ressalva, não podendo ser trocadas por conclusivas (“portanto”) ou condicionais (“desde que”).",
+    "analiseAlternativas": "A) Incorreta — Troca a oposição (“Mas”) por condição (“desde que”) e altera o sentido final (“para a garotada que se interessar”).\nB) Incorreta — Troca a dúvida/hipótese (“Talvez... fosse”) por certeza/obrigação (“deve ser”) e altera o final.\nC) Incorreta — Troca a conjunção adversativa “Mas” pela conclusiva “portanto” e muda “para a garotada se interessar” (finalidade) para “demonstrando interesse”.\nD) Incorreta — Transforma uma hipótese duvidosa com ressalva em uma afirmação categórica no presente (“é uma boa ideia”), perdendo “talvez” e “mas”.\nE) Correta — “Quem sabe” equivale a “Talvez”, mantém o verbo “fosse” (hipótese), usa “no entanto” (equivalente a “Mas”) e preserva a oração final “para a garotada se interessar”.",
+    "dica": "Em questões de reescrita, faça um checklist de três pontos: 1) Manteve o tempo/modo verbal (certeza × hipótese)? 2) Trocou o conectivo por um sinônimo da mesma família (ex.: Mas = no entanto)? 3) Manteve o sentido da segunda parte da frase?",
+    "visual": {
+      "type": "table",
+      "title": "Mapeamento de Sentido na Reescrita (Q04)",
+      "headers": ["Trecho Original", "Valor Semântico", "Substituição Equivalente (E)"],
+      "rows": [
+        ["Talvez ... fosse", "Dúvida / Hipótese (subjuntivo)", "Quem sabe ... fosse"],
+        ["Mas", "Oposição / Ressalva (adversativa)", "no entanto"],
+        ["para a garotada se interessar", "Finalidade / Objetivo", "para a garotada se interessar"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q05",
+    "ano": 2023,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": null,
+    "imagem": "img/2023/p07_0.jpeg",
+    "enunciado": "Leia a tira a seguir:\n(Disponível em: https://tirasarmandinho.tumblr.com/post/159508797739/tirinha-original. Acesso em 21 jun. 2022.)\n\nConsiderando o texto, analise as proposições abaixo e marque (V) para as verdadeiras e (F) para as falsas.\n\n(    ) No 2° quadrinho, o garoto Armandinho faz um uso incorreto do por que. A forma correta a ser utilizada neste caso é: por quê.\n(    ) A forma porque, utilizada pelo personagem adulto no 3º quadrinho, está incorretamente empregada. A forma adequada para apresentar uma explicação seria porquê.\n(    ) Percebe-se que houve uma falha na comunicação entre Armandinho e o personagem adulto (seu pai), porque este fez uso de palavras de difícil compreensão para o garoto, como “corrompendo” e “paradoxo”.\n(    ) O efeito de humor na tira é decorrente da incompreensão de Armandinho quanto à pergunta \"Morou?\", feita por seu pai no 3º quadrinho. O homem usou o termo “morou” enquanto gíria, que significa “entendeu?”; mas o garoto entendeu o termo “morou?” no sentido de residir, habitar.\n\nAgora, assinale a alternativa que apresenta a sequência correta de V e F:",
+    "alternativas": {
+      "A": "V – F – V – F",
+      "B": "F – F – F – V",
+      "C": "V – F – F – V",
+      "D": "F – V – F – V",
+      "E": "F – F – V – F"
+    },
+    "gabarito": "B",
+    "correcao": "1ª proposição (F): No 2º quadrinho, Armandinho pergunta “Mas por que não?”. Como “por que” não está imediatamente antes de ponto final ou pausa final (há o advérbio “não” depois), a forma correta é exatamente “por que” (separado e sem acento).\n2ª proposição (F): No 3º quadrinho, o pai responde “Porque é um paradoxo... uma contradição!”. Trata-se de conjunção explicativa/causal em resposta, logo “porque” (junto e sem acento) está perfeito. “Porquê” (junto e com acento) só é usado como substantivo (= o motivo).\n3ª proposição (F): A quebra na comunicação não ocorreu por causa de “corrompendo” ou “paradoxo” (o próprio pai traduz paradoxo como “uma contradição!”), mas pela gíria “Morou?”.\n4ª proposição (V): O humor nasce da polissemia/ambiguidade de “Morou?”: o pai usou como gíria (“entendeu?”, “sacou?”), e Armandinho interpretou literalmente como verbo morar/residir (“Morei onde?”).",
+    "explicacaoConteudo": "Emprego dos quatro porquês:\n• por que (separado, sem acento): início ou meio de perguntas diretas/indiretas, ou equivalente a “pelo qual / pela qual”.\n• por quê (separado, com acento): antes de pontuação final (fim de frase ou isolado).\n• porque (junto, sem acento): conjunção explicativa ou causal (respostas, justificativas).\n• porquê (junto, com acento): substantivo (“o porquê”, “um porquê”), sinônimo de “motivo/razão”.",
+    "analiseAlternativas": "A) Incorreta — Erra a 1ª (o uso de “por que” por Armandinho está correto) e a 3ª (a falha ocorre pela gíria “Morou?”, não por “paradoxo”).\nB) Correta — Sequência exata: F – F – F – V.\nC) Incorreta — Erra a 1ª ao considerar incorreto “Mas por que não?”.\nD) Incorreta — Erra a 2ª (“porque” explicativo é junto e sem acento).\nE) Incorreta — Erra a 3ª e a 4ª.",
+    "dica": "Cuidado clássico de prova: em “Mas por que não?”, o ponto de interrogação vem DEPOIS do “não”, não logo após o “que”. Só vai acento em “por quê” quando ele encosta na pontuação!",
+    "visual": {
+      "type": "table",
+      "title": "Guia Prático dos 4 Porquês",
+      "headers": ["Forma", "Uso / Regra", "Exemplo na Tira / Caso"],
+      "rows": [
+        ["por que", "Pergunta (início ou meio de frase) / 'pelo qual'", "'Mas por que não?' (correto na tira)"],
+        ["por quê", "Antes de ponto final, interrogação ou exclamação", "'Não pode fazer isso por quê?'"],
+        ["porque", "Conjunção explicativa ou causal (respostas)", "'Porque é um paradoxo...' (correto na tira)"],
+        ["porquê", "Substantivo (= o motivo), vem com artigo/pronome", "'Não entendi o porquê disso.'"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q06",
+    "ano": 2023,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O uso adequado da pontuação evita ambiguidades, incompreensões e contribui com a coesão textual. A vírgula é um dos sinais de pontuação que costuma gerar mais dúvidas quanto ao seu uso. A respeito dela, Terra (2002, p. 445) explica situações em que o sinal não deve ser utilizado:\n\n\"Quando a oração está na ordem direta, não se separam por vírgulas seus termos imediatos. Assim, não se usa vírgula entre o sujeito e o seu predicado, entre o verbo e seu complemento e entre o nome e seu complemento ou adjunto.\" (TERRA, Ernani. Minigramática. São Paulo: Scipione, 2002)\n\nLevando-se em conta a explicação e as regras do emprego da vírgula, em qual dos casos a seguir a vírgula está empregada incorretamente?",
+    "alternativas": {
+      "A": "A questão que tem incomodado grande parte dos adolescentes residentes em nossa localidade, é a necessidade de escolher uma profissão ainda tão jovens.",
+      "B": "Vem, menino! Vem tomar banho!",
+      "C": "Quando penso naquela tarde, tenho muita vontade de voltar no tempo.",
+      "D": "Acordei, tomei café, peguei todo o material espalhado pelo quarto e sai correndo para a escola.",
+      "E": "Todo feriado é a mesma coisa: sofá, televisão e pipoca!"
+    },
+    "gabarito": "A",
+    "correcao": "Na alternativa A, todo o trecho “A questão que tem incomodado grande parte dos adolescentes residentes em nossa localidade” funciona como sujeito do verbo de ligação “é”. Por ser um sujeito longo, muitas pessoas colocam uma vírgula por conta da pausa na fala, mas essa vírgula separa o sujeito do seu predicado (“é a necessidade de escolher uma profissão ainda tão jovens”), o que é gramaticalmente incorreto.",
+    "explicacaoConteudo": "Regra de ouro da pontuação na língua portuguesa: nunca se coloca uma única vírgula separando sujeito e verbo (predicado), nem verbo e complemento (objeto direto/indireto), mesmo quando o sujeito é muito extenso. Os casos corretos de vírgula incluem: isolar vocativo, marcar oração adverbial deslocada no início da frase e separar itens de uma enumeração.",
+    "analiseAlternativas": "A) Correta (emprego INCORRETO da vírgula) — A vírgula após “localidade” separa ilegalmente o sujeito do verbo “é”.\nB) Incorreta (vírgula correta) — Isola o vocativo “menino”.\nC) Incorreta (vírgula correta) — Marca a oração subordinada adverbial temporal anteposta (“Quando penso naquela tarde,”).\nD) Incorreta (vírgula correta) — Separa orações coordenadas assindéticas numa sequência de ações.\nE) Incorreta (vírgula correta) — Separa termos de mesma função sintática em uma enumeração (“sofá, televisão e pipoca”).",
+    "dica": "Sujeito longo é a maior armadilha de vírgula! Leia perguntando “O que é?” ou “Quem faz?”. Se tudo antes da vírgula responder a isso e logo depois vier o verbo, essa vírgula está ERRADA.",
+    "visual": {
+      "type": "table",
+      "title": "Análise do Uso da Vírgula nas Alternativas",
+      "headers": ["Alternativa", "Função da Vírgula", "Avaliação"],
+      "rows": [
+        ["A) ...em nossa localidade, é a necessidade...", "Separa sujeito longo do verbo 'é'", "INCORRETA (proibida)"],
+        ["B) Vem, menino!", "Isola o vocativo (chamamento)", "Correta"],
+        ["C) Quando penso naquela tarde, tenho...", "Oração adverbial temporal deslocada", "Correta"],
+        ["D) Acordei, tomei café, peguei...", "Enumeração de ações / orações coordenadas", "Correta"],
+        ["E) ...sofá, televisão e pipoca!", "Enumeração de substantivos", "Correta"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q07",
+    "ano": 2023,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": null,
+    "imagem": "img/2023/p08_0.jpeg",
+    "enunciado": "(Disponível em: https://revistatrip.uol.com.br/trip/o-pai-do-armandinho-o-menino-de-cabelo-azul-que-reflete-sobre-arte-a-politica-e-direitos-humanos. Acesso em 21 jun. 2022.)\n\nSobre o uso de hoje, aqui e nunca - no 2° e no 3° quadrinho - pode-se afirmar que exercem função de:",
+    "alternativas": {
+      "A": "Substantivo.",
+      "B": "Conjunção.",
+      "C": "Adjetivo.",
+      "D": "Pronome.",
+      "E": "Advérbio."
+    },
+    "gabarito": "E",
+    "correcao": "Nos balões da tirinha, lê-se no 2º quadrinho “Hoje estamos aqui, mas... até quando?” e no 3º quadrinho “A gente nunca sabe quando será a última tirinha...”. As palavras “hoje” (circunstância de tempo), “aqui” (circunstância de lugar) e “nunca” (circunstância de negação/tempo) são palavras invariáveis que modificam os verbos (“estamos” e “sabe”), exercendo a função morfológica de advérbios.",
+    "explicacaoConteudo": "Advérbio é a classe de palavras invariável que modifica um verbo, um adjetivo ou outro advérbio, acrescentando uma circunstância: tempo (hoje, ontem, nunca, sempre), lugar (aqui, ali, lá), negação (não, nunca, jamais), modo (bem, mal, rapidamente), intensidade (muito, pouco), dúvida (talvez) ou afirmação (sim).",
+    "analiseAlternativas": "A) Incorreta — Substantivo nomeia seres, objetos ou conceitos (ex.: “vida”, “mistério”, “tirinha”).\nB) Incorreta — Conjunção liga orações ou termos (ex.: “mas” no 2º quadrinho).\nC) Incorreta — Adjetivo qualifica ou caracteriza um substantivo (ex.: “última” em “última tirinha”).\nD) Incorreta — Pronome substitui ou acompanha um nome (ex.: “quando” relativo/interrogativo ou pronomes pessoais).\nE) Correta — “Hoje” (advérbio de tempo), “aqui” (advérbio de lugar) e “nunca” (advérbio de negação/tempo) modificam os verbos das frases.",
+    "dica": "Teste rápido para advérbio: pergunte ao verbo “Quando?” (hoje, nunca), “Onde?” (aqui) ou “Como?”. E observe que essas palavras nunca vão para o plural!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos Advérbios na Tirinha",
+      "headers": ["Palavra", "Oração na Tirinha", "Circunstância", "Classe Gramatical"],
+      "rows": [
+        ["hoje", "'Hoje estamos aqui...'", "Tempo", "Advérbio de tempo"],
+        ["aqui", "'Hoje estamos aqui...'", "Lugar", "Advérbio de lugar"],
+        ["nunca", "'A gente nunca sabe...'", "Negação / Tempo", "Advérbio de negação"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q08",
+    "ano": 2023,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Coesão, Intertextualidade e Argumentação",
+    "textoApoio": null,
+    "imagem": "img/2023/p09_0.jpeg",
+    "enunciado": "Leia atentamente o anúncio abaixo:\n(Fonte: https://grandesnomesdapropaganda.com.br/anunciantes/instituto-avon-orienta-mulheres-nao-maquiarem-violencia-domestica/. Acesso em 21 jun. 2022)\n\nConsiderando os elementos verbais e visuais do anúncio, analise as proposições abaixo e marque (V) para as verdadeiras e (F) para as falsas.\n\n(    ) A palavra \"maquiada\" foi usada no sentido de escondida/silenciada, fazendo referência a situações em que mulheres vítimas de violência escondem as marcas das agressões com maquiagem.\n(    ) O anúncio do Instituto Avon tem o objetivo de incentivar mulheres vítimas de violência a silenciarem diante das agressões sofridas, escondendo as marcas por meio dos produtos de maquiagem.\n(    ) O conjunto de produtos anunciado pelo Instituto Avon, cujo nome é Linha 180, faz menção ao Ligue 180, uma central telefônica do Governo que recebe denúncias de violações aos direitos das mulheres.\n(    ) As figuras femininas que protagonizam o anúncio não apresentam um mínimo de diversidade quanto aos perfis de mulheres vítimas de violência.\n\nAgora, assinale a alternativa que apresenta a sequência correta de V e F:",
+    "alternativas": {
+      "A": "F – F – V – F",
+      "B": "V – F – V – V",
+      "C": "F – V – F – V",
+      "D": "V – F – V – F",
+      "E": "V – F – F – V"
+    },
+    "gabarito": "D",
+    "correcao": "1ª proposição (V): A frase “A violência não pode ser MAQUIADA” explora o duplo sentido de maquiar — tanto o sentido literal (usar cosméticos para cobrir hematomas no rosto) quanto o sentido figurado (disfarçar, esconder, silenciar).\n2ª proposição (F): O objetivo é exatamente o oposto — conscientizar e encorajar a denúncia, afirmando que a violência NÃO pode ser escondida.\n3ª proposição (V): O nome “Linha 180” faz referência direta à Central de Atendimento à Mulher (Ligue 180).\n4ª proposição (F): A peça traz três mulheres com diferentes características fenotípicas e étnicas (cabelos, tons de pele e traços distintos), justamente para mostrar que a violência doméstica atinge mulheres de todos os perfis.",
+    "explicacaoConteudo": "Em campanhas publicitárias de utilidade pública (leitura verbo-visual), texto e imagem trabalham juntos por meio de metáforas e jogos de palavras. Aqui, uma marca de cosméticos subverte o conceito de “linha de maquiagem” (“Linha 180 – seu brilho natural de volta”) para combater o ocultamento da violência doméstica e divulgar o canal de denúncia.",
+    "analiseAlternativas": "A) Incorreta — A 1ª proposição é verdadeira, não falsa.\nB) Incorreta — A 4ª proposição é falsa, pois há diversidade nos perfis representados.\nC) Incorreta — Erra a 1ª, a 2ª e a 4ª.\nD) Correta — Sequência exata: V – F – V – F.\nE) Incorreta — Erra a 3ª e a 4ª.",
+    "dica": "Em textos publicitários sociais, observe a palavra de negação (“NÃO pode ser maquiada”) e os detalhes visuais (rostos com marcas, diversidade de perfis, número 180). Isso evita cair em interpretações invertidas como a da 2ª proposição.",
+    "visual": {
+      "type": "table",
+      "title": "Leitura Verbo-Visual da Campanha (Q08)",
+      "headers": ["Proposição", "V/F", "Análise dos Elementos"],
+      "rows": [
+        ["'Maquiada' = escondida/silenciada", "V", "Jogo entre maquiagem literal e ocultamento da agressão"],
+        ["Incentiva mulheres a silenciarem", "F", "A frase afirma que a violência NÃO pode ser maquiada"],
+        ["Linha 180 remete ao Ligue 180", "V", "Alusão direta à Central de Atendimento à Mulher"],
+        ["Não há diversidade nos perfis", "F", "Três mulheres com etnias, tons de pele e cabelos diferentes"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q09",
+    "ano": 2023,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma escada de 13 metros de comprimento se apoia em uma parede vertical. O pé da escada se encontra a 5 metros de distância dessa parede. O valor da altura, em metros, que alcança essa escada é igual a:",
+    "alternativas": {
+      "A": "18",
+      "B": "12",
+      "C": "8",
+      "D": "11",
+      "E": "0"
+    },
+    "gabarito": "B",
+    "correcao": "A parede vertical e o chão horizontal formam um ângulo reto (90°), e a escada inclinada funciona como a hipotenusa de um triângulo retângulo. Aplicando o Teorema de Pitágoras:\n\nc² = a² + b²\n13² = 5² + h²\n169 = 25 + h²\nh² = 169 - 25\nh² = 144\nh = √144 = 12 metros.",
+    "explicacaoConteudo": "O Teorema de Pitágoras afirma que, em qualquer triângulo retângulo, o quadrado da hipotenusa (o maior lado, oposto ao ângulo de 90°) é igual à soma dos quadrados dos catetos (a² + b² = c²). É muito útil memorizar os principais ternos pitagóricos usados em provas: (3, 4, 5) e (5, 12, 13).",
+    "analiseAlternativas": "A) Incorreta — Soma simples 13 + 5 = 18.\nB) Correta — Pelo Teorema de Pitágoras: √(13² - 5²) = √(169 - 25) = √144 = 12 m.\nC) Incorreta — Subtração simples 13 - 5 = 8.\nD) Incorreta — Valor aproximado/aleatório sem relação com o triângulo retângulo.\nE) Incorreta — Altura nula implicaria escada deitada no chão.",
+    "dica": "Memorize os dois ternos pitagóricos mais famosos das provas do IFC: (3, 4, 5) e (5, 12, 13). Viu hipotenusa 13 e cateto 5? O outro cateto é 12 na hora!",
+    "visual": {
+      "type": "diagram",
+      "kind": "pitagoras",
+      "title": "Triângulo Retângulo: Escada na Parede (5, 12, 13)",
+      "params": {
+        "a": 5,
+        "b": 12,
+        "c": 13,
+        "unknown": "b",
+        "unit": "m"
+      }
+    }
+  },
+  {
+    "id": "2023-Q10",
+    "ano": 2023,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Os lados de um triângulo medem 0,3 m, 3/10 m, 0,6/2 m. Quanto aos lados, esse triângulo é classificado como:",
+    "alternativas": {
+      "A": "retângulo",
+      "B": "equilátero",
+      "C": "obtusângulo",
+      "D": "esférico",
+      "E": "escaleno"
+    },
+    "gabarito": "B",
+    "correcao": "Convertendo todas as medidas dos lados para a forma decimal:\n• Lado 1: 0,3 m\n• Lado 2: 3/10 m = 0,3 m\n• Lado 3: 0,6/2 m = 0,3 m\n\nComo os três lados têm exatamente a mesma medida (0,3 m), o triângulo é classificado quanto aos lados como equilátero.",
+    "explicacaoConteudo": "Classificação dos triângulos:\n• Quanto aos lados: equilátero (3 lados iguais), isósceles (pelo menos 2 lados iguais) e escaleno (3 lados diferentes).\n• Quanto aos ângulos: acutângulo (3 ângulos agudos < 90°), retângulo (1 ângulo reto = 90°) e obtusângulo (1 ângulo obtuso > 90°).",
+    "analiseAlternativas": "A) Incorreta — “Retângulo” é classificação quanto aos ângulos, não quanto aos lados (além disso, todo triângulo equilátero tem ângulos de 60°, sendo acutângulo).\nB) Correta — Todas as expressões valem 0,3 m (3 lados iguais = equilátero).\nC) Incorreta — “Obtusângulo” refere-se aos ângulos.\nD) Incorreta — “Esférico” não pertence à classificação euclidiana plana quanto aos lados.\nE) Incorreta — Triângulo escaleno possui todos os lados com medidas diferentes.",
+    "dica": "Sempre que medidas vierem misturadas (decimal e fração), passe tudo para decimal antes de comparar! E atenção ao comando: “Quanto aos lados” elimina na hora “retângulo” e “obtusângulo”, que são quanto aos ângulos.",
+    "visual": {
+      "type": "table",
+      "title": "Conversão dos Lados do Triângulo",
+      "headers": ["Lado", "Forma no Enunciado", "Valor em Decimal"],
+      "rows": [
+        ["Lado 1", "0,3 m", "0,3 m"],
+        ["Lado 2", "3/10 m", "0,3 m"],
+        ["Lado 3", "0,6/2 m", "0,3 m"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q11",
+    "ano": 2023,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": null,
+    "imagem": "img/2023/p11_0.jpeg",
+    "enunciado": "A localização de pontos no plano cartesiano é uma ferramenta importante no estudo da Geometria. Na figura a seguir, estão localizados três pontos: A=(1,2), B=(5,2) e C=(1,6). Unindo esses pontos, tem-se representada a figura de um triângulo, no qual o ângulo A mede 90°.\n\nCom base nisso, o referido triângulo pode ser classificado como:",
+    "alternativas": {
+      "A": "Acutângulo e Equilátero",
+      "B": "Acutângulo e Escaleno",
+      "C": "Retângulo e Isósceles",
+      "D": "Obtusângulo e Equilátero",
+      "E": "Retângulo e Escaleno"
+    },
+    "gabarito": "C",
+    "correcao": "1) Quanto aos ângulos: o enunciado informa que o ângulo A mede 90° (ângulo reto), logo o triângulo é RETÂNGULO.\n2) Quanto aos lados: calculando os comprimentos pelos quadradinhos do plano cartesiano:\n• Segmento AB (de x=1 até x=5, ambos em y=2): mede 5 - 1 = 4 unidades.\n• Segmento AC (de y=2 até y=6, ambos em x=1): mede 6 - 2 = 4 unidades.\n• Hipotenusa BC: √(4² + 4²) = √32 = 4√2 ≈ 5,66 unidades.\nComo possui dois lados iguais (AB = AC = 4) e um diferente (BC = 4√2), o triângulo é ISÓSCELES.",
+    "explicacaoConteudo": "No plano cartesiano, a distância horizontal entre dois pontos de mesma ordenada y é |x₂ - x₁|, e a distância vertical entre dois pontos de mesma abscissa x é |y₂ - y₁|. Um triângulo com um ângulo de 90° (retângulo) pode ser isósceles (dois catetos iguais) ou escaleno (catetos diferentes), mas nunca equilátero.",
+    "analiseAlternativas": "A) Incorreta — Um triângulo equilátero tem todos os ângulos de 60°, não podendo ter ângulo de 90°.\nB) Incorreta — Tem ângulo de 90° (não é acutângulo) e dois lados iguais (não é escaleno).\nC) Correta — Tem ângulo reto em A (Retângulo) e catetos iguais AB = AC = 4 (Isósceles).\nD) Incorreta — Não tem ângulo > 90° nem os três lados iguais.\nE) Incorreta — É retângulo, mas não é escaleno, pois AB e AC medem ambos 4 unidades.",
+    "dica": "No plano cartesiano, conte as unidades nos eixos para achar os catetos rapidinho: de 1 a 5 são 4 passos; de 2 a 6 são 4 passos. Catetos iguais + ângulo de 90° = Retângulo e Isósceles!",
+    "visual": {
+      "type": "formula",
+      "title": "Medidas dos Lados no Plano Cartesiano",
+      "steps": [
+        "1) Lado c (AB): horizontal de x = 1 até x = 5 → 5 - 1 = 4 unidades",
+        "2) Lado b (AC): vertical de y = 2 até y = 6 → 6 - 2 = 4 unidades",
+        "3) Lado a (BC): hipotenusa = √(4² + 4²) = √32 = 4√2 ≈ 5,66 unidades",
+        "4) Ângulo Â = 90° → Retângulo | Dois lados iguais (4 e 4) → Isósceles"
+      ],
+      "highlight": "Triângulo Retângulo e Isósceles"
+    }
+  },
+  {
+    "id": "2023-Q12",
+    "ano": 2023,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Analise as proposições abaixo e marque com (V) as verdadeiras e com (F) as falsas.\n\n(    ) A Multiplicação de dois números reais negativos produz como resultado um número real positivo\n(    ) 0,3 . (3 . 10) é igual a 9\n(    ) Se (x+2) . x = 8 + x², então x = 4\n(    ) Se x² = 36, então x = 6 ou x = -6\n(    ) Se 180 . (x – 2) = 720, então x = 8\n\nAssinale a alternativa que contém a sequência correta:",
+    "alternativas": {
+      "A": "F – F – F – V – V",
+      "B": "F – V – F – V – V",
+      "C": "V – V – V – F – V",
+      "D": "V – V – V – V – F",
+      "E": "V – V – F – F – V"
+    },
+    "gabarito": "D",
+    "correcao": "1ª (V): Na regra de sinais da multiplicação, o produto de dois números negativos é positivo: (-) · (-) = (+).\n2ª (V): 0,3 · (3 · 10) = 0,3 · 30 = 9.\n3ª (V): Aplicando a distributiva em (x + 2) · x = 8 + x² → x² + 2x = 8 + x². Cancelando x² dos dois lados, fica 2x = 8 → x = 4.\n4ª (V): Tanto (+6)² = 36 quanto (-6)² = 36, logo x = 6 ou x = -6.\n5ª (F): Dividindo 720 por 180 em 180 · (x - 2) = 720 → x - 2 = 4 → x = 6 (e não 8).",
+    "explicacaoConteudo": "Essa questão combina operações básicas nos reais (regra de sinais e multiplicação de decimais) com resolução de equações simples do 1º e 2º graus. Um ponto fundamental é lembrar que equações incompletas do tipo x² = k (com k > 0) sempre admitem duas soluções reais opostas: +√k e -√k.",
+    "analiseAlternativas": "A) Incorreta — Erra as três primeiras e a última.\nB) Incorreta — Erra a 1ª, a 3ª e a 5ª.\nC) Incorreta — Erra a 4ª (esquece que (-6)² também é 36) e a 5ª.\nD) Correta — Sequência exata: V – V – V – V – F.\nE) Incorreta — Erra a 3ª, a 4ª e a 5ª.",
+    "dica": "Na última proposição, passe o 180 dividindo antes de aplicar a distributiva: 720 ÷ 180 = 4, então x - 2 = 4 → x = 6! Fica muito mais rápido e evita erros de conta.",
+    "visual": {
+      "type": "table",
+      "title": "Conferência Passo a Passo (Q12)",
+      "headers": ["Proposição", "Cálculo", "Resultado"],
+      "rows": [
+        ["(-) × (-) = (+)", "Regra de sinais do produto", "V"],
+        ["0,3 × (3 × 10)", "0,3 × 30 = 9", "V"],
+        ["(x + 2)x = 8 + x²", "x² + 2x = 8 + x² → 2x = 8 → x = 4", "V"],
+        ["x² = 36", "x = ±√36 → x = 6 ou x = -6", "V"],
+        ["180(x - 2) = 720", "x - 2 = 4 → x = 6 (não 8)", "F"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q13",
+    "ano": 2023,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Gabriela tem R$2.000,00 e aplicou 30% desse valor em sua poupança. Sendo assim, Gabriela aplicou, em reais, o valor de:",
+    "alternativas": {
+      "A": "600,00",
+      "B": "60,00",
+      "C": "6000,00",
+      "D": "100,00",
+      "E": "6,00"
+    },
+    "gabarito": "A",
+    "correcao": "Para calcular 30% de R$ 2.000,00:\n\n30% de 2.000 = (30 / 100) × 2.000 = 30 × 20 = R$ 600,00.\n\nOu mentalmente: 10% de 2.000 é 200; logo, 30% é 3 × 200 = R$ 600,00.",
+    "explicacaoConteudo": "Porcentagem representa uma razão de denominador 100 (p% = p/100). Para calcular p% de um valor V, basta multiplicar (p/100) · V. Uma técnica mental muito útil é achar primeiro 10% (dividindo por 10) e multiplicar pelo fator desejado.",
+    "analiseAlternativas": "A) Correta — 30% de 2.000 = 0,30 × 2.000 = R$ 600,00.\nB) Incorreta — Corresponde a 3% de R$ 2.000,00 (erro de uma casa decimal).\nC) Incorreta — É maior que o valor total que Gabriela possui (seria 300%).\nD) Incorreta — Corresponde a 5% de R$ 2.000,00.\nE) Incorreta — Corresponde a 0,3% de R$ 2.000,00.",
+    "dica": "Macete dos 10%: corte um zero de R$ 2.000 para achar 10% (R$ 200). Como você quer 30%, faça 3 × 200 = R$ 600 em 3 segundos!",
+    "visual": {
+      "type": "bar",
+      "title": "Divisão do Dinheiro de Gabriela (R$ 2.000,00)",
+      "unit": " R$",
+      "labels": ["Aplicado na Poupança (30%)", "Restante (70%)"],
+      "values": [600, 1400],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2023-Q14",
+    "ano": 2023,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equações e Sistemas do 1º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Visando obter resultados mais satisfatórios dos alunos na Olimpíada Brasileira de Matemática, o professor propôs a seguinte atividade como desafio preparatório:\n\nUm número somado com o dobro de sua terça parte resulta em 10. Qual o quadrado desse número?\n\nDiante disso, determine a alternativa que representa a solução do problema.",
+    "alternativas": {
+      "A": "4",
+      "B": "6",
+      "C": "9",
+      "D": "25",
+      "E": "36"
+    },
+    "gabarito": "E",
+    "correcao": "Chamando o número desconhecido de x:\n• A terça parte desse número é x/3.\n• O dobro da terça parte é 2 · (x/3) = 2x/3.\n\nMontando a equação:\nx + 2x/3 = 10\nMultiplicando toda a equação por 3 para eliminar o denominador:\n3x + 2x = 30\n5x = 30\nx = 6.\n\nAtenção ao que o problema pede: “Qual o quadrado desse número?”.\nx² = 6² = 36.",
+    "explicacaoConteudo": "Na tradução da linguagem verbal para a algébrica, “um número” é x, “sua terça parte” é x/3 e “o dobro de...” multiplica por 2. Em equações com frações, multiplicar todos os termos pelo MMC dos denominadores elimina a fração rapidamente. Por fim, sempre releia a pergunta final para não parar em x quando o enunciado pede x², 2x ou x+1.",
+    "analiseAlternativas": "A) Incorreta — Seria o quadrado de 2.\nB) Incorreta — Pegadinha clássica! 6 é o valor do número x, mas a pergunta pede o QUADRADO desse número.\nC) Incorreta — Seria o quadrado de 3.\nD) Incorreta — Seria o quadrado de 5.\nE) Correta — O número é x = 6, e seu quadrado é 6² = 36.",
+    "dica": "Sempre sublinhe a pergunta final antes de marcar o gabarito! Aqui, achar x = 6 é apenas metade do caminho; o comando final exige x² = 36.",
+    "visual": {
+      "type": "formula",
+      "title": "Resolução da Equação do 1º Grau (Q14)",
+      "steps": [
+        "1) Tradução algébrica: x + 2 · (x / 3) = 10",
+        "2) Multiplicando tudo por 3: 3x + 2x = 30",
+        "3) 5x = 30 → x = 6",
+        "4) Quadrado do número: x² = 6² = 36"
+      ],
+      "highlight": "x² = 36"
+    }
+  },
+  {
+    "id": "2023-Q15",
+    "ano": 2023,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma torneira pinga 40 gotas/minuto. Nessas condições, o número de gotas que ela pinga em 1 hora é igual a:",
+    "alternativas": {
+      "A": "2400",
+      "B": "1500",
+      "C": "150",
+      "D": "240",
+      "E": "24000"
+    },
+    "gabarito": "A",
+    "correcao": "Sabendo que 1 hora equivale a 60 minutos e a torneira pinga numa taxa constante de 40 gotas por minuto, temos uma proporção direta:\n\nTotal de gotas = 40 gotas/min × 60 min = 2.400 gotas.",
+    "explicacaoConteudo": "Em problemas de grandezas diretamente proporcionais com taxas (gotas/minuto, km/hora, L/minuto), é indispensável igualar as unidades de tempo antes de multiplicar: 1 hora = 60 minutos; 1 minuto = 60 segundos.",
+    "analiseAlternativas": "A) Correta — 40 × 60 = 2.400 gotas.\nB) Incorreta — Resultaria de dividir 60 por 0,04 ou multiplicar 25 × 60.\nC) Incorreta — Valor incompatível (seria 60 ÷ 0,4).\nD) Incorreta — Erro de um zero (40 × 6 = 240, como se 1 hora tivesse 6 minutos).\nE) Incorreta — Erro de um zero a mais (40 × 600 = 24.000).",
+    "dica": "Faça 4 × 6 = 24 e depois acrescente os dois zeros (um do 40 e um do 60) → 2.400. Nunca erre zeros em multiplicações de dezenas!",
+    "visual": {
+      "type": "line",
+      "title": "Acúmulo de Gotas ao Longo de 1 Hora (40 gotas/min)",
+      "xLabel": "Tempo (minutos)",
+      "yLabel": "Gotas acumuladas",
+      "points": [
+        {"x": "0 min", "y": 0},
+        {"x": "15 min", "y": 600},
+        {"x": "30 min", "y": 1200},
+        {"x": "45 min", "y": 1800},
+        {"x": "60 min (1h)", "y": 2400}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q16",
+    "ano": 2023,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M1a",
+    "topico": "Naturais/Inteiros: MMC, MDC, Sequências",
+    "textoApoio": null,
+    "imagem": "img/2023/p13_0.jpeg",
+    "enunciado": "Um número triangular é um número natural que pode ser representado na forma de um triângulo equilátero. A sequência dos números triangulares, começando pelo primeiro termo, é: 1, 3, 6, 10…\n\nA figura abaixo exemplifica esta representação. Observe que, para conseguir o primeiro número triangular, usamos apenas um ponto. Para o segundo, adicionamos ao primeiro dois pontos. Para o terceiro, adicionamos ao segundo três pontos. Para o quarto, adicionamos ao terceiro quatro pontos e assim sucessivamente.\n\nConsiderando o enunciado, a alternativa que apresenta o próximo termo dessa sequência é:",
+    "alternativas": {
+      "A": "16",
+      "B": "10",
+      "C": "19",
+      "D": "15",
+      "E": "12"
+    },
+    "gabarito": "D",
+    "correcao": "Observando a lei de formação explicada no enunciado:\n• 1º termo: 1\n• 2º termo: 1 + 2 = 3\n• 3º termo: 3 + 3 = 6\n• 4º termo: 6 + 4 = 10\n• 5º termo (próximo): 10 + 5 = 15.\n\n(Pela fórmula geral dos números triangulares: Tₙ = n(n+1)/2 → T₅ = 5·6/2 = 15.)",
+    "explicacaoConteudo": "Em questões de sequências numéricas, devemos identificar o padrão de variação entre termos consecutivos. Nos números triangulares, a diferença entre termos sucessivos cresce de 1 em 1 (+2, +3, +4, +5...), o que corresponde à soma dos n primeiros números naturais: 1 + 2 + 3 + ... + n = n(n+1)/2.",
+    "analiseAlternativas": "A) Incorreta — 16 seria 4² (um número quadrado perfeito, não triangular).\nB) Incorreta — 10 é o 4º termo já dado na sequência.\nC) Incorreta — Resultaria de somar 9 em vez de 5.\nD) Correta — Somando 5 pontos ao 4º termo (10), obtemos 10 + 5 = 15.\nE) Incorreta — Resultaria de somar apenas 2 ao termo 10.",
+    "dica": "Sempre escreva as diferenças entre os termos embaixo da sequência: 1 →(+2)→ 3 →(+3)→ 6 →(+4)→ 10 →(+5)→ 15. Fica visual e impossível errar!",
+    "visual": {
+      "type": "line",
+      "title": "Sequência dos Números Triangulares",
+      "xLabel": "Posição (n)",
+      "yLabel": "Quantidade de pontos",
+      "points": [
+        {"x": "1º", "y": 1},
+        {"x": "2º (+2)", "y": 3},
+        {"x": "3º (+3)", "y": 6},
+        {"x": "4º (+4)", "y": 10},
+        {"x": "5º (+5)", "y": 15}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q17",
+    "ano": 2023,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": "Tem açúcar, vinagre e até “pedaço” de proteína no espaço.\n\nPor meio da astroquímica, cientistas conseguem identificar átomos e moléculas existentes no espaço interestelar – inclusive as orgânicas. A astroquímica, define o professor João Steiner, estuda as moléculas que existem nas estrelas mais frias (onde não são destruídas pelo calor), mas principalmente no espaço entre as estrelas. A ciência já se desenvolveu de maneira a nos mostrar que lá existe inclusive moléculas orgânicas como álcool, vinagre, açúcar e moléculas que fazem parte de proteínas.\n\n(Disponível em: https://jornal.usp.br/atualidades/tem-acucar-vinagre-e-ate-pedaco-de-proteina-no-espaco/ Acesso em 22 jun 2022)",
+    "imagem": null,
+    "enunciado": "O álcool mais conhecido é o álcool etílico ou etanol, utilizado em bebidas alcoólicas, em materiais de limpeza e como combustível. O etanol apresenta a fórmula estrutural representada abaixo:\n\nH₃C – CH₂ – OH\n\nEm relação à molécula do etanol assinale a alternativa correta:",
+    "alternativas": {
+      "A": "Apresenta um átomo de carbono, seis átomos de hidrogênio e dois átomos de oxigênio.",
+      "B": "Apresenta um átomo de carbono, cinco átomos de hidrogênio e um átomo de oxigênio.",
+      "C": "Apresenta um átomo de carbono, seis átomos de hidrogênio e um átomo de oxigênio.",
+      "D": "Apresenta dois átomos de carbono, cinco átomos de hidrogênio e um átomo de oxigênio.",
+      "E": "Apresenta dois átomos de carbono, seis átomos de hidrogênio e um átomo de oxigênio."
+    },
+    "gabarito": "E",
+    "correcao": "Contando cada elemento químico na fórmula estrutural condensada H₃C – CH₂ – OH:\n• Carbono (C): 1 no grupo H₃C + 1 no grupo CH₂ = 2 átomos de carbono.\n• Hidrogênio (H): 3 + 2 + 1 (do OH) = 6 átomos de hidrogênio.\n• Oxigênio (O): 1 no grupo OH = 1 átomo de oxigênio.\nPortanto, a fórmula molecular é C₂H₆O.",
+    "explicacaoConteudo": "Na fórmula química, o índice subscrito à direita de um símbolo indica quantos átomos daquele elemento estão presentes (quando não há número, subentende-se 1). Atenção especial ao grupo H₃C–: o “3” pertence ao H (que está à esquerda do 3), e não ao C! Assim, H₃C possui 3 hidrogênios e 1 carbono.",
+    "analiseAlternativas": "A) Incorreta — Erra a contagem de carbonos (2, não 1) e de oxigênios (1, não 2).\nB) Incorreta — Erra o carbono (2) e esquece o hidrogênio da hidroxila (–OH), contando 5 em vez de 6.\nC) Incorreta — Erra a contagem de carbonos (há dois átomos de C).\nD) Incorreta — Esquece o 6º átomo de hidrogênio ligado ao oxigênio (–OH).\nE) Correta — C₂H₆O: 2 átomos de carbono, 6 de hidrogênio e 1 de oxigênio.",
+    "dica": "Em fórmulas orgânicas com “OH” na ponta, nunca se esqueça de somar o H do “OH” ao total de hidrogênios! E lembre: o número subscrito sempre se refere ao símbolo imediatamente à sua esquerda.",
+    "visual": {
+      "type": "bar",
+      "title": "Composição Atômica do Etanol (H₃C – CH₂ – OH)",
+      "unit": " átomos",
+      "labels": ["Carbono (C)", "Hidrogênio (H)", "Oxigênio (O)"],
+      "values": [2, 6, 1],
+      "highlight": 1
+    }
+  },
+  {
+    "id": "2023-Q18",
+    "ano": 2023,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Considere as seguintes situações do cotidiano\n\nI. Preparação de um cafezinho;\nII. Vidro quebrado;\nIII. Crescimento de um bolo no forno;\nIV. Queima de fogos de artifício;\nV. Fotossíntese de uma planta;\nVI. Fabricação do sabão.\n\nDentre eles, são processos químicos:",
+    "alternativas": {
+      "A": "Apenas III, IV, V e VI.",
+      "B": "Apenas II, III, IV e VI.",
+      "C": "Apenas III, IV e VI.",
+      "D": "Apenas I, II, V e VI.",
+      "E": "Apenas I, III e IV."
+    },
+    "gabarito": "A",
+    "correcao": "• I. Preparação de um cafezinho: processo FÍSICO (extração/dissolução dos componentes solúveis do pó em água quente e filtração, sem formar novas substâncias).\n• II. Vidro quebrado: processo FÍSICO (alteração apenas de forma e tamanho, continua sendo vidro).\n• III. Crescimento de um bolo no forno: processo QUÍMICO (reação de fermentação que libera gás carbônico CO₂ e reações de cozimento).\n• IV. Queima de fogos de artifício: processo QUÍMICO (combustão com liberação de luz, calor e gases).\n• V. Fotossíntese de uma planta: processo QUÍMICO (transformação de CO₂ e água em glicose e O₂).\n• VI. Fabricação do sabão: processo QUÍMICO (reação de saponificação entre óleos/gorduras e uma base forte, como soda cáustica).",
+    "explicacaoConteudo": "Transformação física altera a forma, o tamanho ou o estado físico (fusão, ebulição, dissolução, filtração, fragmentação) sem mudar a composição química das substâncias. Já a transformação química (reação química) forma novas substâncias, com propriedades diferentes das originais — frequentemente evidenciada por queima, liberação de gás, mudança permanente de cor/odor ou reação biológica.",
+    "analiseAlternativas": "A) Correta — Apenas III, IV, V e VI são reações químicas.\nB) Incorreta — Inclui II (vidro quebrado é físico) e omite V (fotossíntese é química).\nC) Incorreta — Omite V (fotossíntese).\nD) Incorreta — Inclui I e II (ambos físicos) e omite III e IV.\nE) Incorreta — Inclui I (físico) e omite V e VI.",
+    "dica": "Quebrar, amassar, dissolver, filtrar e mudar de estado físico (derreter/ferver) NÃO cria substância nova → é fenômeno FÍSICO. Queimar, fermentar, enferrujar, apodrecer, fazer fotossíntese e produzir sabão → é fenômeno QUÍMICO.",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos Processos do Cotidiano (Q18)",
+      "headers": ["Item", "Situação", "Tipo de Processo", "Justificativa"],
+      "rows": [
+        ["I", "Preparação de um cafezinho", "Físico", "Dissolução e filtração sem reação química"],
+        ["II", "Vidro quebrado", "Físico", "Apenas fragmentação; material continua vidro"],
+        ["III", "Crescimento de um bolo", "Químico", "Fermentação química/biológica libera CO₂"],
+        ["IV", "Queima de fogos", "Químico", "Combustão com formação de novas substâncias"],
+        ["V", "Fotossíntese", "Químico", "CO₂ + H₂O geram glicose + O₂"],
+        ["VI", "Fabricação do sabão", "Químico", "Reação de saponificação"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q19",
+    "ano": 2023,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": "img/2023/p15_0.jpeg",
+    "enunciado": "A figura abaixo apresenta diferentes exemplos de transformações químicas:\n(Disponível em: https://slideplayer.com.br/slide/4902837/. Acesso em: 22 jun. 2022.)\n\nAssinale a alternativa que apresenta somente processos de transformações químicas:",
+    "alternativas": {
+      "A": "Sublimação da naftalina, dissolução do açúcar em água e fermentação do pão.",
+      "B": "Dissolução do açúcar em água, um papel que se rasga, sublimação da naftalina.",
+      "C": "Evaporação da água, queima da madeira e fermentação do pão.",
+      "D": "Formação de Ferrugem em um prego, fusão do gelo e apodrecimento de uma fruta.",
+      "E": "Fermentação do pão, apodrecimento de uma fruta e queima da madeira."
+    },
+    "gabarito": "E",
+    "correcao": "Na alternativa E, todos os três fenômenos alteram a composição química da matéria: na fermentação do pão há produção de CO₂ e álcool; no apodrecimento de uma fruta há decomposição da matéria orgânica por microrganismos; e na queima da madeira ocorre combustão com formação de cinzas, CO₂ e vapor d'água. Todas as demais opções contêm pelo menos um fenômeno físico.",
+    "explicacaoConteudo": "Mudanças de estado físico (fusão do gelo, evaporação da água, sublimação da naftalina), fragmentação mecânica (papel rasgado) e misturas/dissoluções simples (açúcar em água) são transformações físicas reversíveis na composição química. Já combustão, oxidação (ferrugem), fermentação e decomposição (apodrecimento) são reações químicas.",
+    "analiseAlternativas": "A) Incorreta — Sublimação da naftalina (sólido → gás) e dissolução do açúcar são processos físicos.\nB) Incorreta — Todos os três exemplos (dissolução, rasgar papel e sublimação) são processos físicos.\nC) Incorreta — Evaporação da água (líquido → gás) é processo físico.\nD) Incorreta — Fusão do gelo (sólido → líquido) é processo físico.\nE) Correta — Fermentação, apodrecimento e queima são todos transformações químicas (ilustradas também na figura).",
+    "dica": "Para resolver rápido, procure em cada alternativa o “intruso físico”: A (sublimação/dissolução), B (rasgar papel), C (evaporação), D (fusão do gelo). Só sobra a E!",
+    "visual": {
+      "type": "table",
+      "title": "Físico vs. Químico nas Alternativas (Q19)",
+      "headers": ["Transformação", "Classificação", "Motivo"],
+      "rows": [
+        ["Sublimação da naftalina / Fusão do gelo / Evaporação", "Físico", "Apenas mudança de estado físico"],
+        ["Dissolução do açúcar / Rasgar papel", "Físico", "Não altera a natureza das moléculas"],
+        ["Fermentação do pão", "Químico", "Reação produz gás carbônico (CO₂)"],
+        ["Apodrecimento de fruta / Ferrugem", "Químico", "Decomposição orgânica / Oxidação do ferro"],
+        ["Queima da madeira", "Químico", "Combustão forma cinzas e gases"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q20",
+    "ano": 2023,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Unidades de medida são utilizadas para identificar grandezas físicas a partir de uma determinada referência. Quando se apresenta um número e uma unidade, tem-se a indicação da quantidade de uma grandeza física. Na frase: “Pedro chegará em 10 minutos”, sabe-se que o valor numérico \"10\" está relacionado ao tempo que Pedro irá demorar para chegar, porque minuto é uma unidade tempo. Para cada grandeza física, tem-se uma unidade de medida correspondente. Observando essa relação, assinale a alternativa que contém, respectivamente, unidades de comprimento, temperatura e massa:",
+    "alternativas": {
+      "A": "Centímetro, grama e kelvin.",
+      "B": "Joule, metro e celsius.",
+      "C": "Newton, joule e grama.",
+      "D": "Kelvin, celsius e newton.",
+      "E": "Metro, celsius e quilograma."
+    },
+    "gabarito": "E",
+    "correcao": "A ordem pedida pelo enunciado é, respectivamente: (1) comprimento, (2) temperatura e (3) massa.\nNa alternativa E:\n• Metro → unidade de comprimento (SI);\n• Celsius → unidade usual de temperatura;\n• Quilograma → unidade de massa (SI).\nTodas correspondem exatamente na ordem solicitada.",
+    "explicacaoConteudo": "Principais grandezas físicas e suas unidades:\n• Comprimento: metro (m — SI), centímetro (cm), quilômetro (km).\n• Massa: quilograma (kg — SI), grama (g), tonelada (t).\n• Tempo: segundo (s — SI), minuto (min), hora (h).\n• Temperatura: kelvin (K — SI), grau Celsius (°C), grau Fahrenheit (°F).\n• Força: newton (N).\n• Energia / Trabalho / Calor: joule (J), caloria (cal).",
+    "analiseAlternativas": "A) Incorreta — Trocou a ordem de massa e temperatura: grama é massa e kelvin é temperatura.\nB) Incorreta — Joule é unidade de energia/trabalho, não de comprimento.\nC) Incorreta — Newton é força e joule é energia.\nD) Incorreta — Kelvin e celsius são ambos de temperatura, e newton é força.\nE) Correta — Metro (comprimento), celsius (temperatura) e quilograma (massa), na ordem exata.",
+    "dica": "Sempre numere a ordem pedida na palavra “respectivamente”: 1-Comprimento, 2-Temperatura, 3-Massa. Na opção A as unidades existem, mas estão fora de ordem!",
+    "visual": {
+      "type": "table",
+      "title": "Grandezas Físicas e Unidades de Medida",
+      "headers": ["Grandeza Física", "Unidade Oficial (SI)", "Outras Unidades Comuns"],
+      "rows": [
+        ["Comprimento", "metro (m)", "centímetro (cm), quilômetro (km)"],
+        ["Temperatura", "kelvin (K)", "grau Celsius (°C), Fahrenheit (°F)"],
+        ["Massa", "quilograma (kg)", "grama (g), miligrama (mg)"],
+        ["Força", "newton (N)", "quilograma-força (kgf)"],
+        ["Energia / Trabalho", "joule (J)", "caloria (cal), kWh"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q21",
+    "ano": 2023,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A densidade de uma substância é determinada pela razão entre sua massa, em gramas, e seu volume, em mL. Sabendo que a densidade da gasolina é em torno de 0,72 g/mL, determine a massa, em gramas, do combustível utilizada para encher um tanque de uma motocicleta com capacidade de 10 litros.",
+    "alternativas": {
+      "A": "138",
+      "B": "7,2",
+      "C": "7200",
+      "D": "10000",
+      "E": "13,88"
+    },
+    "gabarito": "C",
+    "correcao": "1º passo — Converter o volume de litros para mililitros (mL), para compatibilizar com a unidade da densidade (g/mL):\n1 litro = 1.000 mL → 10 litros = 10 × 1.000 = 10.000 mL.\n\n2º passo — Aplicar a fórmula da densidade (d = m / V):\nm = d × V\nm = 0,72 g/mL × 10.000 mL = 7.200 g.",
+    "explicacaoConteudo": "Densidade absoluta (d = m / V) é uma propriedade específica da matéria que relaciona a massa de um corpo ao volume que ele ocupa. Antes de substituir os números na fórmula, é obrigatório verificar se as unidades combinam: se d está em g/mL, o volume V deve estar em mL (lembrando que 1 L = 1.000 mL e 1 mL = 1 cm³).",
+    "analiseAlternativas": "A) Incorreta — Resulta de cálculo invertido/errado envolvendo divisão por 0,72.\nB) Incorreta — Multiplicou 0,72 × 10 sem converter litros para mililitros (7,2 seria em kg, não em gramas).\nC) Correta — 0,72 × 10.000 = 7.200 gramas.\nD) Incorreta — É apenas o volume em mL (10.000 mL), válido apenas para água (d = 1 g/mL).\nE) Incorreta — Resulta de dividir 10 por 0,72 (V/d).",
+    "dica": "Pegadinha clássica: 0,72 × 10 = 7,2, mas o enunciado pediu em GRAMAS e deu o tanque em LITROS! Lembre: 1 L = 1.000 mL → 7,2 kg = 7.200 g.",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo da Massa pela Densidade",
+      "steps": [
+        "1) Conversão de volume: V = 10 L × 1.000 = 10.000 mL",
+        "2) Fórmula da densidade: d = m / V  ⇒  m = d × V",
+        "3) Substituição: m = 0,72 g/mL × 10.000 mL",
+        "4) Resultado: m = 7.200 g (equivalente a 7,2 kg)"
+      ],
+      "highlight": "7.200 g"
+    }
+  },
+  {
+    "id": "2023-Q22",
+    "ano": 2023,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N3",
+    "topico": "Terra e Universo: Astronomia",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Nosso sistema solar é um dos muitos sistemas existentes no universo. Ele é composto por uma estrela, oito planetas, satélites naturais, asteroides e cometas. Também possui uma grande quantidade de gases e poeira. Os planetas, dependendo de sua constituição, podem ser pequenos e rochosos ou gigantes gasosos. Assinale a alternativa que contém apenas planetas rochosos.",
+    "alternativas": {
+      "A": "Urano, Marte, Terra.",
+      "B": "Terra, Júpiter, Urano.",
+      "C": "Júpiter, Saturno, Urano.",
+      "D": "Mercúrio, Marte, Terra.",
+      "E": "Mercúrio, Júpiter, Saturno."
+    },
+    "gabarito": "D",
+    "correcao": "Os oito planetas do Sistema Solar, em ordem a partir do Sol, dividem-se em dois grupos:\n• Planetas rochosos (telúricos/internos): Mercúrio, Vênus, Terra e Marte.\n• Planetas gasosos/gelosos (jovianos/externos): Júpiter, Saturno, Urano e Netuno.\nLogo, a única alternativa composta apenas por planetas rochosos é a D (Mercúrio, Marte, Terra).",
+    "explicacaoConteudo": "Os planetas internos (mais próximos do Sol, antes do cinturão de asteroides) são formados principalmente por rochas e metais, possuindo superfície sólida e maior densidade: Mercúrio, Vênus, Terra e Marte. Os quatro planetas externos (Júpiter, Saturno, Urano e Netuno) são muito maiores, compostos sobretudo por gases (H₂, He) e gelos, sem superfície rochosa sólida.",
+    "analiseAlternativas": "A) Incorreta — Urano é um gigante gasoso/geloso.\nB) Incorreta — Júpiter e Urano são gigantes gasosos.\nC) Incorreta — Todos os três são gigantes gasosos.\nD) Correta — Mercúrio, Marte e Terra são planetas rochosos.\nE) Incorreta — Júpiter e Saturno são gigantes gasosos.",
+    "dica": "Lembre a ordem do Sol para fora: os 4 primeiros (Me-Vê-Te-Ma: Mercúrio, Vênus, Terra, Marte) são rochosos; os 4 últimos (Jú-Sa-U-Ne: Júpiter, Saturno, Urano, Netuno) são gasosos!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos Planetas do Sistema Solar",
+      "headers": ["Grupo", "Planetas (na ordem do Sol)", "Características"],
+      "rows": [
+        ["Rochosos (Telúricos)", "Mercúrio, Vênus, Terra, Marte", "Menores, densos, crosta sólida rochosa"],
+        ["Gasosos / Gelosos (Jovianos)", "Júpiter, Saturno, Urano, Netuno", "Gigantes, compostos por gases e gelos, com anéis"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q23",
+    "ano": 2023,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5a",
+    "topico": "História Geral: Antiga à Rev. Francesa",
+    "textoApoio": "A idade moderna é o período histórico que tem como marco inicial a queda de Constantinopla em 1453 e vai até a revolução francesa que ocorre no ano de 1789. Segundo Cambi (1999), a modernidade se apresenta com características revolucionárias e de transformações em relação à organização econômica, social e cultural da Idade Média. Essas transformações estavam ligadas ao fim do feudalismo e início do modo de produção capitalista, bem como ao fim de uma visão de mundo emblemática, que tinha a igreja como elemento agregador e universalizador. A idade moderna é marcada também pela chegada dos Portugueses ao Brasil. Portugal foi o primeiro a empreender as Grandes Navegações no século XV.\n\n(CAMBI F. História da pedagogia. São Paulo: Unesp, 1999, p. 195)",
+    "imagem": null,
+    "enunciado": "Sobre o assunto Grandes Navegações, assinale alternativa que indica os motivos para esse pioneirismo português.",
+    "alternativas": {
+      "A": "Os motivos para o pioneirismo português foram: posição estratégica, apoio militar e tecnológico da Inglaterra e França para a construção de caravelas, além do apoio do Papa, que queria combater as reformas protestantes.",
+      "B": "O pioneirismo marítimo português ocorreu devido a fatores como a centralização administrativa, o interesse de diferentes grupos sociais, a ausência de guerras e a posição estratégica do reino.",
+      "C": "As grandes navegações contaram com o apoio do Rei da Inglaterra Henrique VIII, que foi o fundador da Escola de Sagres para os marinheiros. Os ingleses desenvolveram o calendário gregoriano, que foi utilizado pela marinha portuguesa.",
+      "D": "Um dos maiores expoentes do renascimento científico e cultural, ocorrido na Europa durante os séculos IV, V e VI, foi o físico Albert Einstein. Os portugueses se destacaram nas Grandes Navegações em virtude das pesquisas realizadas por Einstein.",
+      "E": "Portugal se destacou nas grandes navegações apenas por ser um país de maioria cristã. Os cristãos apoiaram as navegações para poder ter mais fiéis."
+    },
+    "gabarito": "B",
+    "correcao": "Portugal lançou-se antes das demais potências europeias na expansão marítima do século XV graças a uma combinação de fatores: (1) centralização política e administrativa precoce (consolidada com a Revolução de Avis em 1385); (2) ausência de guerras externas prolongadas naquele momento (ao contrário de França e Inglaterra na Guerra dos Cem Anos, ou da Espanha na Reconquista); (3) convergência de interesses da Coroa, burguesia mercantil, nobreza e Igreja; e (4) posição geográfica privilegiada na Península Ibérica, de frente para o Oceano Atlântico.",
+    "explicacaoConteudo": "O pioneirismo português nas Grandes Navegações (século XV) envolveu também o desenvolvimento náutico (caravela, astrolábio, bússola, portulanos) e a busca por uma nova rota marítima para as Índias (especiarias), contornando o monopólio árabe-italiano no Mar Mediterrâneo após a ascensão otomana.",
+    "analiseAlternativas": "A) Incorreta — As Reformas Protestantes só começam em 1517 (século XVI), após o início das navegações portuguesas (século XV), e França/Inglaterra estavam envolvidas na Guerra dos Cem Anos.\nB) Correta — Reúne os quatro pilares históricos do pioneirismo lusitano.\nC) Incorreta — Henrique VIII foi rei da Inglaterra no século XVI (nada teve com Sagres), e o calendário gregoriano foi instituído pelo Papa Gregório XIII em 1582.\nD) Incorreta — Anacronismo absurdo: o Renascimento ocorreu nos séculos XIV–XVI, e Albert Einstein viveu entre 1879 e 1955.\nE) Incorreta — Reduz um processo econômico, político e tecnológico complexo a um fator “apenas” religioso.",
+    "dica": "Em História, desconfie de anacronismos (Einstein no século XV, Reforma Protestante antes de 1500) e de palavras restritivas como “apenas”. Os 4 clássicos do pioneirismo português: Estado centralizado + paz interna + aliança burguesia-Estado + posição atlântica.",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos da Expansão Marítima Portuguesa",
+      "events": [
+        {"year": "1385", "label": "Revolução de Avis consolida o Estado centralizado português"},
+        {"year": "1415", "label": "Conquista de Ceuta (início da expansão ultramarina)"},
+        {"year": "1488", "label": "Bartolomeu Dias dobra o Cabo da Boa Esperança"},
+        {"year": "1498", "label": "Vasco da Gama alcança Calicute (Índias)"},
+        {"year": "1500", "label": "Esquadra de Pedro Álvares Cabral chega ao Brasil"}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q24",
+    "ano": 2023,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "No início de junho de 2013, o preço das passagens de ônibus, trens e metrôs sofreram aumento na maior parte do país, fato que causou uma comoção social e que levou o povo às ruas para protestar, inicialmente por esse motivo e que, dias depois, por muitos outros que estão ligados ao futuro do país. No dia 6 de junho, na região central de São Paulo, uma manifestação contra o aumento do preço das passagens do transporte público na cidade acabou em confronto. O ato, organizado pelo Movimento Passe Livre, começou às 18 horas em frente ao Teatro Municipal, cerca de 2.000 pessoas (segundo informações da Polícia Militar) seguiram em passeata pelas ruas do centro. Entre as palavras de ordem, estavam \"se a tarifa não baixar a cidade vai parar\" e \"O motorista, o cobrador: o seu salário também não aumentou.\"\n\n(DOLCI, Mariana de Carvalho. Revoltas, motins e revoluções no Brasil novecentista. Disponível em: https://revistas.pucsp.br/index.php/revph/article/viewFile/15548/14216. Acesso em: 22 jun. de 2022.)",
+    "imagem": null,
+    "enunciado": "A história do Brasil é marcada por revoltas, rebeliões e guerras, como relata o trecho citado acima, que trata de acontecimentos contemporâneos. Algumas destas revoltas, rebeliões e guerras, que ocorreram em diferentes períodos históricos, demonstram distintas formas de resistência e tiveram como resultado a morte de seus lideres e seguidores.\n\nAssinale a alternativa que apresenta rebeliões, revoltas e guerras ocorridas durante o período colonial brasileiro (1500-1822).",
+    "alternativas": {
+      "A": "Revolta dos Beckman, Guerra dos Mascates, Conjuração Mineira, Conjuração Baiana e Revolução Pernambucana.",
+      "B": "Confederação do Equador, Guerra da Cisplatina, Revolta dos Mercenários, Noite das Garrafadas, Cabanagem e Federação do Guanais.",
+      "C": "Revolta da Vacina, Revolta da Chibata, Guerra do Contestado e Guerra de Canudos.",
+      "D": "Tenentismo, Revolta do Forte de Copacabana, Guerra do Contestado e Guerra de Canudos.",
+      "E": "Cabanagem, Sabinada, Guerra dos Farrapos, Balaiada e Revolta dos Malês."
+    },
+    "gabarito": "A",
+    "correcao": "Todas as cinco revoltas da alternativa A ocorreram antes da Independência (1822), durante o Brasil Colônia:\n• Revolta dos Beckman (Maranhão, 1684) — nativista;\n• Guerra dos Mascates (Pernambuco, 1710–1711) — nativista;\n• Conjuração/Inconfidência Mineira (MG, 1789) — separatista;\n• Conjuração Baiana / Revolta dos Alfaiates (BA, 1798) — separatista;\n• Revolução Pernambucana (PE, 1817) — separatista (durante o Período Joanino).",
+    "explicacaoConteudo": "Para dominar a periodização das revoltas brasileiras:\n• Colônia (1500–1822): Nativistas (Beckman, Emboabas, Mascates, Filipe dos Santos) e Emancipacionistas/Separatistas (Inconfidência Mineira, Conjuração Baiana, Revolução Pernambucana de 1817).\n• Império (1822–1889): 1º Reinado (Confederação do Equador, Cisplatina, Garrafadas) e Regencial (Cabanagem, Sabinada, Balaiada, Farroupilha, Malês).\n• República Velha (1889–1930): Canudos, Vacina, Chibata, Contestado, Tenentismo.",
+    "analiseAlternativas": "A) Correta — Todas ocorreram entre 1684 e 1817 (período colonial).\nB) Incorreta — São conflitos do Primeiro Reinado e do Período Regencial (Brasil Império, pós-1822).\nC) Incorreta — Todas são da Primeira República (1896–1916).\nD) Incorreta — Todas são da Primeira República (Canudos, Contestado e Tenentismo dos anos 1920).\nE) Incorreta — São as grandes revoltas do Período Regencial (décadas de 1830 e 1840, no Império).",
+    "dica": "Memorize um “marco eliminatório” por período: viu Canudos/Vacina/Contestado = República; viu Cabanagem/Balaiada/Sabinada/Farrapos = Império (Regência); viu Beckman/Mascates/Conjurações/1817 = Colônia!",
+    "visual": {
+      "type": "timeline",
+      "title": "Revoltas do Período Colonial (1500–1822)",
+      "events": [
+        {"year": "1684", "label": "Revolta dos Beckman (MA) — conflito nativista"},
+        {"year": "1710", "label": "Guerra dos Mascates (PE) — Olinda × Recife"},
+        {"year": "1789", "label": "Conjuração Mineira (MG) — Tiradentes"},
+        {"year": "1798", "label": "Conjuração Baiana (BA) — Revolta dos Alfaiates"},
+        {"year": "1817", "label": "Revolução Pernambucana (PE) — governo republicano"}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q25",
+    "ano": 2023,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "\"Ícone da Guerra Fria e um dos maiores símbolos arquitetônicos (e ideológicos) de controle sobre uma nação, o Muro de Berlim parece tão vivo quanto o número crescente de visitantes estrangeiros que desembarcam em Berlim.\nRuínas repousam ao lado de fotos de mortos homenageados em memoriais: trilhos de ferro contornam o antigo trajeto do muro; artistas fazem arte sobre a história no maior trecho preservado daquela construção; e estrangeiros lotam as dezenas de salas de exposição dedicados a esse capítulo recente do país.\"\n\n(Disponível em: https://catracalivre.com.br/viagem-livre/30-anos-depois-da-queda-muro-de-berlim-ainda-e-atracao-turistica. Acesso em 22 jun 2022.)",
+    "imagem": null,
+    "enunciado": "Em 2019, a queda do Muro de Berlim completou 30 anos. Sobre sua construção, suas características e seu contexto histórico, é correto afirmar que:",
+    "alternativas": {
+      "A": "Estando entre os vencedores na I e na II Guerra Mundial, a Alemanha esteve dividida por quase toda a segunda metade do século XX, sendo reunificada logo após a queda do muro de Berlim.",
+      "B": "O muro, construído do norte ao sul da Alemanha, é considerado um ícone arquitetônico porque dividiu geograficamente todo o país, impedindo o livre acesso de sua população entre os lados opostos.",
+      "C": "A queda do muro se deu em 1989 e causou inúmeras vítimas. Atualmente, existem muitas homenagens em memoriais junto às ruínas do muro.",
+      "D": "O muro é considerado um ícone ideológico porque dividiu a cidade de Berlim em duas, uma sob controle estadunidense (capitalista) e outra sob controle soviético (socialista).",
+      "E": "Uma das consequências da construção deste muro foi a separação de parentes e amigos por décadas a fio. Enquanto Berlim Oriental teve amplo desenvolvimento econômico, sua vizinha ocidental enfrentou atraso tecnológico e pobreza."
+    },
+    "gabarito": "D",
+    "correcao": "Ergido em agosto de 1961 pela República Democrática Alemã (Alemanha Oriental), o Muro de Berlim cercava Berlim Ocidental (enclave capitalista influenciado pelos EUA, Reino Unido e França dentro do território oriental) para conter a fuga de cidadãos para o lado ocidental. Ele tornou-se o maior símbolo físico e ideológico da bipolaridade da Guerra Fria (capitalismo × socialismo), caindo apenas em 9 de novembro de 1989.",
+    "explicacaoConteudo": "Após a derrota da Alemanha na 2ª Guerra Mundial (1945), o país foi dividido em quatro zonas de ocupação, dando origem em 1949 a dois países: a República Federal da Alemanha (RFA, capitalista) e a República Democrática Alemã (RDA, socialista). A capital, Berlim, ficava dentro da zona soviética, mas também foi dividida em Berlim Ocidental e Berlim Oriental. O muro (1961–1989) dividia a cidade de Berlim — não o país inteiro de norte a sul.",
+    "analiseAlternativas": "A) Incorreta — A Alemanha foi DERROTADA tanto na 1ª quanto na 2ª Guerra Mundial, não vencedora.\nB) Incorreta — O muro não ia de norte a sul do país inteiro; ele cercava Berlim Ocidental dentro da cidade de Berlim (o restante da fronteira entre RFA e RDA tinha cercas/postos, mas o Muro propriamente dito era em Berlim).\nC) Incorreta — A queda em 9/11/1989 foi pacífica, sem inúmeras vítimas; as vítimas homenageadas nos memoriais morreram tentando atravessar o muro entre 1961 e 1989.\nD) Correta — Sintetiza a divisão ideológica e geopolítica de Berlim durante a Guerra Fria.\nE) Incorreta — Inverte os lados: quem teve maior prosperidade econômica e tecnológica foi Berlim Ocidental (com apoio do Plano Marshall/bloco capitalista), enquanto o lado oriental enfrentou estagnação e escassez.",
+    "dica": "Lembre sempre: (1) A Alemanha perdeu as duas Guerras; (2) O Muro cercava Berlim Ocidental (dentro de Berlim), não cortava o país de norte a sul; (3) O muro caiu em 1989 de forma pacífica!",
+    "visual": {
+      "type": "timeline",
+      "title": "A Alemanha na Guerra Fria e o Muro de Berlim",
+      "events": [
+        {"year": "1945", "label": "Derrota alemã na 2ª Guerra e divisão em zonas de ocupação"},
+        {"year": "1949", "label": "Criação da RFA (Ocidental/Capitalista) e RDA (Oriental/Socialista)"},
+        {"year": "1961", "label": "Construção do Muro de Berlim (13 de agosto)"},
+        {"year": "1989", "label": "Queda do Muro de Berlim (9 de novembro)"},
+        {"year": "1990", "label": "Reunificação oficial da Alemanha"}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q26",
+    "ano": 2023,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5a",
+    "topico": "História Geral: Antiga à Rev. Francesa",
+    "textoApoio": "“E com as tripas do último padre, estrangulemos o pescoço do último rei” (Frase atribuída a Denis Diderot por Jean-François de la Harpe).\n(Disponível em: https://www.anarquista.net/a-lanterna-periodico-jornal-anarquista. Acesso em: 22 jun. 2022.)\n\n“A carruagem chegou às 10h15 aos pés da guilhotina erguida na Praça da Revolução, anteriormente Praça Luís XV, em frente ao pedestal do qual a estátua do tirano com esse nome havia sido derrubada. As estradas de acesso eram defendidas por inúmeras peças de artilharia. Chegando a esse lugar terrível, Luís Capeto foi entregue aos carrascos. Eles tomaram posse dele, cortaram-lhe os cabelos, tiraram-lhe as roupas e amarraram-lhe as mãos atrás das costas.”\n(Disponível em: https://aventurasnahistoria.uol.com.br/noticias/reportagem/a-vida-e-a-morte-de-luis-xvi.phtml. Acesso em: 22 jun. 2022.)",
+    "imagem": null,
+    "enunciado": "A partir de análise dos trechos acima, julgue as afirmativas:\n\nI. A decapitação do rei Luís XVI e sua esposa Maria Antonieta foi uma ação imediata à queda da Bastilha, devido ao governo despótico do casal.\nII. A Revolução Francesa ocorreu por uma série de motivos políticos, econômicos e sociais, inspirada pelos ideais iluministas propagados na Europa nos anos anteriores ao seu início.\nIII. O Iluminismo propôs uma sociedade justa e igualitária construída pela união do Estado Absolutista e da religião Católica.\nIV. Luís XVI e Maria Antonieta, condenados como traidores da revolução tiveram suas cabeças guilhotinadas, sendo esses alguns dos eventos mais importantes da Revolução Francesa.\nV. Os filósofos iluministas teceram críticas à religião institucional sobretudo à Igreja Católica.\n\nA alternativa que contém todas as afirmativas corretas é:",
+    "alternativas": {
+      "A": "III e IV, apenas.",
+      "B": "I, III e V, apenas.",
+      "C": "I, II e IV, apenas.",
+      "D": "II, IV e V, apenas.",
+      "E": "I e II, apenas."
+    },
+    "gabarito": "D",
+    "correcao": "• I (Falsa): A Queda da Bastilha ocorreu em 14 de julho de 1789, iniciando inicialmente uma monarquia constitucional. Luís XVI só foi guilhotinado mais de três anos depois, em janeiro de 1793 (e Maria Antonieta em outubro de 1793), após a proclamação da República.\n• II (Verdadeira): Crise fiscal/econômica, fome, privilégios do 1º e 2º Estados (clero e nobreza) e os ideais iluministas de liberdade e igualdade impulsionaram a Revolução de 1789.\n• III (Falsa): O Iluminismo combateu exatamente o Estado Absolutista e os privilégios da Igreja Católica, propondo separação de poderes e laicidade/liberdade de consciência.\n• IV (Verdadeira): Acusados de traição (tentativa de fuga e conspiração com potências estrangeiras), Luís XVI e Maria Antonieta foram julgados e guilhotinados em 1793.\n• V (Verdadeira): Como ilustra a própria frase atribuída a Diderot, os iluministas criticavam o poder político e dogmático da Igreja institucional.",
+    "explicacaoConteudo": "O Iluminismo (século XVIII) defendeu a razão, a liberdade, a divisão dos três poderes (Montesquieu), a soberania popular (Rousseau) e a crítica ao absolutismo e ao clericalismo (Voltaire, Diderot). Na Revolução Francesa, a primeira fase (1789–1792) tentou manter o rei com poderes limitados por uma Constituição; somente na fase radical/jacobina da República (1793) ocorreu a execução dos monarcas.",
+    "analiseAlternativas": "A) Incorreta — Inclui a afirmativa III (o Iluminismo opunha-se ao Absolutismo e à aliança Estado-Igreja).\nB) Incorreta — Inclui I e III (ambas falsas).\nC) Incorreta — Inclui I (falsa) e omite V (verdadeira).\nD) Correta — Apenas II, IV e V estão corretas.\nE) Incorreta — Inclui I (falsa) e omite IV e V.",
+    "dica": "A afirmativa III é o maior absurdo conceitual da questão: o Iluminismo é justamente o oposto da aliança entre Absolutismo e Igreja Católica! Eliminando III (e lembrando que o rei morreu só em 1793, não em 1789), sobra apenas a D.",
+    "visual": {
+      "type": "timeline",
+      "title": "Do Iluminismo à Execução de Luís XVI",
+      "events": [
+        {"year": "Séc. XVIII", "label": "Iluminismo (Diderot, Voltaire, Rousseau, Montesquieu)"},
+        {"year": "14/07/1789", "label": "Queda da Bastilha (início da Revolução Francesa)"},
+        {"year": "1791", "label": "Fuga frustrada do rei (Varennes) e Constituição"},
+        {"year": "09/1792", "label": "Proclamação da República Francesa"},
+        {"year": "1793", "label": "Execução na guilhotina de Luís XVI (jan.) e Maria Antonieta (out.)"}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q27",
+    "ano": 2023,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H2",
+    "topico": "História e Geografia de Santa Catarina",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "“Em julho de 1839 o corsário italiano Giuseppe Garibaldi recebe uma missão de seu general, David Canabarro: avançar rumo ao norte pelo litoral brasileiro e levar os ideais da ________________________________________________ para a então província de Santa Catarina. (...) Antes da chegada a Laguna, porta de entrada para a conquista da região, o barco de Garibaldi naufraga. Ao fundo vão seus maiores amigos. Mas dessa tragédia ele encontraria um destino feliz: sua companheira definitiva, Anita Garibaldi.”\n\n(Disponível em: https://aventurasnahistoria.uol.com.br/noticias/reportagem/historia-anita-garibaldi.phtml. Acesso em: 22 jun 2022)\n\nO evento relacionado ao texto, para preenchimento correto da lacuna, é:",
+    "alternativas": {
+      "A": "Guerra da Cisplatina",
+      "B": "República Juliana",
+      "C": "Revolução Federalista",
+      "D": "Revolução Farroupilha",
+      "E": "Guerra do Contestado"
+    },
+    "gabarito": "D",
+    "correcao": "Em 1839, durante o Período Regencial, os líderes farroupilhas David Canabarro e Giuseppe Garibaldi partiram do Rio Grande do Sul para expandir a Revolução Farroupilha (1835–1845) até a província vizinha de Santa Catarina. Foi justamente após essa expedição e a tomada da vila de Laguna (julho de 1839) que eles proclamaram a República Juliana em solo catarinense.",
+    "explicacaoConteudo": "A Revolução Farroupilha (ou Guerra dos Farrapos, 1835–1845) foi a mais longa rebelião do Período Regencial no Brasil. Motivada pelos altos impostos sobre o charque gaúcho e pelo centralismo imperial, levou à proclamação da República Rio-Grandense (1836) e, com a expedição de Garibaldi e Canabarro em 1839 a Laguna (SC), à proclamação da República Juliana (que durou de julho a novembro de 1839). Foi em Laguna que Giuseppe conheceu Ana Maria de Jesus Ribeiro — Anita Garibaldi.",
+    "analiseAlternativas": "A) Incorreta — A Guerra da Cisplatina ocorreu entre 1825 e 1828 (1º Reinado), envolvendo a independência do Uruguai.\nB) Incorreta — Pegadinha temporal! A República Juliana foi PROCLAMADA depois que eles conquistaram Laguna; antes de chegar lá, os ideais que eles levavam do RS eram os da Revolução Farroupilha.\nC) Incorreta — A Revolução Federalista ocorreu bem depois, na República (1893–1895).\nD) Correta — Os farroupilhas levaram os ideais da Revolução Farroupilha para Santa Catarina em 1839.\nE) Incorreta — A Guerra do Contestado ocorreu no oeste/meio-oeste de SC entre 1912 e 1916 (República Velha).",
+    "dica": "Cuidado com a pegadinha entre B e D: leia a frase completa! “levar os ideais da [Revolução Farroupilha] para a então província de Santa Catarina. Antes da chegada a Laguna...”. A República Juliana só nasceu DEPOIS da chegada e tomada de Laguna!",
+    "visual": {
+      "type": "timeline",
+      "title": "Farroupilha e República Juliana em Santa Catarina",
+      "events": [
+        {"year": "1835", "label": "Eclode a Revolução Farroupilha no Rio Grande do Sul"},
+        {"year": "1836", "label": "Proclamada a República Rio-Grandense"},
+        {"year": "07/1839", "label": "Garibaldi e Canabarro avançam para SC e tomam Laguna"},
+        {"year": "29/07/1839", "label": "Proclamação da República Juliana em Laguna (SC)"},
+        {"year": "1845", "label": "Tratado de Ponche Verde encerra a Revolução Farroupilha"}
+      ]
+    }
+  },
+  {
+    "id": "2023-Q28",
+    "ano": 2023,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": "img/2023/p20_0.jpeg",
+    "enunciado": "O mapa acima versa acerca da produção mundial de minério de ferro e demonstra que a maior concentração da produção do referido minério está na:",
+    "alternativas": {
+      "A": "Ásia;",
+      "B": "Europa;",
+      "C": "África;",
+      "D": "América;",
+      "E": "Oceania."
+    },
+    "gabarito": "A",
+    "correcao": "Observando o mapa temático de círculos proporcionais do IBGE:\n• Ásia: concentra o maior círculo do planeta na China (900 milhões de toneladas), somado a um grande círculo na Índia (200 a 400 milhões) e outro no Irã (26 a 50 milhões), além de parte asiática da Rússia.\n• América: Brasil e Canadá (200 a 400 milhões cada) e EUA (26 a 50 milhões).\n• Oceania: Austrália (200 a 400 milhões).\n• Europa: Ucrânia e Rússia (50 a 100 milhões).\n• África: África do Sul (50 a 100 milhões).\nPortanto, a maior concentração da produção mundial encontra-se na Ásia.",
+    "explicacaoConteudo": "Nos mapas quantitativos de símbolos proporcionais (círculos), o tamanho da área de cada círculo é proporcional à grandeza representada — quanto maior o círculo, maior a produção. Na leitura do mapa, é essencial conferir a legenda e somar os círculos pertencentes a cada continente.",
+    "analiseAlternativas": "A) Correta — China (900 milhões) + Índia (200–400 milhões) + Irã garantem à Ásia a liderança absoluta.\nB) Incorreta — A Europa apresenta apenas círculos pequenos/médios (Ucrânia e Rússia, 50–100 milhões).\nC) Incorreta — A África tem apenas a África do Sul destacada (50–100 milhões).\nD) Incorreta — A América tem Brasil, Canadá e EUA, cujo total fica bem abaixo do conjunto China + Índia.\nE) Incorreta — A Oceania tem apenas a Austrália (200–400 milhões).",
+    "dica": "Em mapas de círculos proporcionais, olhe sempre para o maior círculo da legenda primeiro! Aqui o círculo gigante de 900 milhões está na China (Ásia), e logo ao lado está a Índia (200–400 milhões).",
+    "visual": {
+      "type": "table",
+      "title": "Distribuição por Continente no Mapa do IBGE",
+      "headers": ["Continente", "Países Destacados", "Faixas de Produção (toneladas)"],
+      "rows": [
+        ["Ásia", "China, Índia, Irã", "900 mi (China) + 200–400 mi (Índia) + 26–50 mi (Irã)"],
+        ["América", "Brasil, Canadá, EUA", "200–400 mi (Brasil/Canadá) + 26–50 mi (EUA)"],
+        ["Oceania", "Austrália", "200–400 mi"],
+        ["Europa", "Ucrânia, Rússia", "50–100 mi cada"],
+        ["África", "África do Sul", "50–100 mi"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q29",
+    "ano": 2023,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil: Biomas, Urbanização, Campo",
+    "textoApoio": null,
+    "imagem": "img/2023/p21_0.jpeg",
+    "enunciado": "Em cada uma das áreas demarcadas no mapa abaixo, concentram-se 70 milhões de habitantes. A atenta observância do mapa nos permite afirmar que:",
+    "alternativas": {
+      "A": "A área branca concentra a maior densidade demográfica representada na figura e corresponde aos estados de São Paulo, Rio de Janeiro e Espírito Santo, os quais são considerados polos de atração populacional devido a processos históricos oriundos de determinações políticas e econômicas.",
+      "B": "A área listrada concentra a menor densidade demográfica representada na figura e representa os estados de Roraima, Amapá, Pará e Tocantins, na região Norte, e os nove estados da região Nordeste;",
+      "C": "A área preta concentra a menor densidade demográfica decorrente de baixa taxa de natalidade, em função do maior desenvolvimento econômico e de como se deu a colonização na região representada;",
+      "D": "A área branca concentra média densidade demográfica se comparada à dimensão territorial ocupada representada pelas áreas listradas e preta, cujas densidades demográficas são respectivamente maiores que a da área branca.",
+      "E": "A área branca concentra a menor densidade demográfica do país, devido aos recentes processos de desindustrialização, o qual tem estimulado migrações para os estados do Sul do país, particularmente, para a região do Vale do Itajaí, estado de Santa Catarina."
+    },
+    "gabarito": "A",
+    "correcao": "Densidade demográfica é a razão entre a população total e a área territorial (hab/km²). Como todas as três regiões demarcadas têm exatamente a mesma população (70 milhões de habitantes), a maior densidade demográfica pertence à região com a MENOR área territorial.\nNo mapa, a área branca corresponde apenas aos estados de São Paulo, Rio de Janeiro e Espírito Santo — uma área minúscula comparada às outras duas —, concentrando, portanto, a maior densidade demográfica do país, fruto da concentração histórica de café, indústria, serviços e infraestrutura no Sudeste.",
+    "explicacaoConteudo": "Não confunda população absoluta (número total de habitantes) com densidade demográfica ou população relativa (habitantes por km²). Se duas regiões têm a mesma população, aquela com território menor será mais densamente povoada (mais gente por km²). O Brasil é um país populoso (grande população absoluta), mas com distribuição desigual: o litoral e o eixo SP–RJ possuem altíssima densidade demográfica, enquanto o Centro-Oeste e a Amazônia têm grandes vazios demográficos.",
+    "analiseAlternativas": "A) Correta — Identifica os estados corretos (SP, RJ, ES), aplica corretamente o conceito de densidade demográfica e explica os fatores histórico-econômicos da atração populacional.\nB) Incorreta — A área listrada (RR, AP, PA, TO + Nordeste) é menor em território que a área cinza/escura (AM, AC, RO, MT, MS, GO, DF, MG, PR, SC, RS), logo sua densidade é intermediária, não a menor.\nC) Incorreta — Embora a área escura/cinza tenha a menor densidade demográfica (por ter a maior extensão territorial, incluindo a Amazônia e o Centro-Oeste), não é por “baixa taxa de natalidade e maior desenvolvimento econômico”.\nD) Incorreta — Inverte completamente a relação: a área branca tem a MAIOR densidade, não média ou menor.\nE) Incorreta — A área branca (SP, RJ, ES) tem a maior densidade demográfica do país, não a menor.",
+    "dica": "Fórmula da densidade demográfica: D = População / Área. Como o numerador é igual nos três casos (70 milhões), quanto MENOR o denominador (área no mapa), MAIOR a densidade!",
+    "visual": {
+      "type": "table",
+      "title": "Comparação Demográfica das 3 Áreas do Mapa",
+      "headers": ["Área no Mapa", "Estados / Regiões", "População", "Tamanho Territorial", "Densidade (hab/km²)"],
+      "rows": [
+        ["Branca", "SP, RJ e ES", "70 milhões", "Menor território", "MAIOR densidade"],
+        ["Listrada", "RR, AP, PA, TO + 9 estados do NE", "70 milhões", "Território intermediário", "Densidade intermediária"],
+        ["Cinza / Escura", "AM, AC, RO, CO, MG e Sul (PR, SC, RS)", "70 milhões", "Maior território", "MENOR densidade"]
+      ]
+    }
+  },
+  {
+    "id": "2023-Q30",
+    "ano": 2023,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "A globalização é o estágio supremo da internacionalização. O processo de intercâmbio entre países, que marcou o desenvolvimento do capitalismo desde o período mercantil dos séculos 17 e 18, expande-se com a industrialização, ganha novas bases com a grande indústria, nos fins do século 19, e, agora, adquire mais intensidade, mais amplitude e novas feições. O mundo inteiro torna-se envolvido em todo tipo de troca: técnica, comercial, financeira, cultural.\n\n(SANTOS, Milton. Por uma Globalização mais humana. Disponível em: <https://www1.folha.uol.com.br/fsp/1995/11/30/fovest/6.html>. Acesso em 22 jun. de 2022.)",
+    "imagem": null,
+    "enunciado": "Agora, assinale a alternativa que explora corretamente as características da globalização:",
+    "alternativas": {
+      "A": "No contexto da economia mundial globalizada, a disputa econômica entre as empresas têm como palco somente o mercado regional.",
+      "B": "As transformações decorrentes do processo de globalização não dependem fundamentalmente de complexos sistemas de comunicação, transportes, energia e produção.",
+      "C": "O desenvolvimento da técnica, da ciência e da informação passou a estar igualmente distribuído pelo espaço geográfico mundial.",
+      "D": "A globalização ganhou importância na economia mundial a partir dos anos 2000 com impactos em poucas regiões do mundo.",
+      "E": "Esse processo definiu uma nova organização do espaço geográfico e teve uma ampliação significativa das redes de transportes e telecomunicações interligando diferentes pontos do mundo, intensificando a circulação de capitais, informações mercadorias e pessoas."
+    },
+    "gabarito": "E",
+    "correcao": "A globalização contemporânea apoia-se no meio técnico-científico-informacional (conceito de Milton Santos): a expansão acelerada das redes de telecomunicações (internet, satélites, fibra óptica) e transportes (portos, aeroportos, logística multimodal) reorganizou o espaço geográfico, permitindo a rápida circulação global de capitais financeiros, informações, mercadorias e pessoas — ainda que de forma desigual entre países e regiões.",
+    "explicacaoConteudo": "Para Milton Santos, a globalização atual é um processo histórico ligado à evolução do capitalismo (mercantil → industrial → financeiro/informacional). Suas marcas principais são a integração em rede, o encurtamento relativo das distâncias (compressão espaço-tempo), a atuação de empresas transnacionais em escala planetária e a concentração desigual da técnica e da riqueza.",
+    "analiseAlternativas": "A) Incorreta — Na globalização, a competição entre empresas transnacionais ocorre em escala GLOBAL, não “somente regional”.\nB) Incorreta — A globalização DEPENDE fundamentalmente dos sistemas de comunicação, transportes, energia e produção.\nC) Incorreta — A ciência, a técnica e a informação são distribuídas de forma DESIGUAL pelo mundo, concentrando-se em polos centrais.\nD) Incorreta — O texto mostra raízes históricas desde os séculos XVII–XIX e forte aceleração na segunda metade do século XX (pós-2ª Guerra e anos 1970–1990), impactando o mundo inteiro.\nE) Correta — Descreve com rigor a reorganização do espaço geográfico e o papel das redes de transportes e telecomunicações nos fluxos globais.",
+    "dica": "Em questões sobre globalização (especialmente citando Milton Santos), desconfie de afirmações que digam que a tecnologia é “igualmente distribuída” ou que a disputa é “somente regional”. A globalização conecta o planeta via redes, mas de modo desigual!",
+    "visual": {
+      "type": "timeline",
+      "title": "Fases do Intercâmbio Global segundo Milton Santos",
+      "events": [
+        {"year": "Séc. XVII–XVIII", "label": "Capitalismo mercantil e primeiras trocas intercontinentais"},
+        {"year": "Séc. XIX", "label": "Expansão com a industrialização e a grande indústria"},
+        {"year": "Final séc. XX–XXI", "label": "Globalização atual: redes de telecomunicações, transportes e fluxos globais"}
+      ]
+    }
+  }
+]

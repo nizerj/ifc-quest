@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "2020-Q01",
+    "ano": 2020,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L4",
+    "topico": "Variação e Preconceito Linguístico",
+    "textoApoio": "Título da tira: \"Chico Bento em BOM PORTUGUÊS\"\nQuadro 1: Chico Bento: \"INTÃO, FESSORA... QUAR SÃO MINHAS NOTA?\" | Professora: \"COMO?\"\nQuadro 2: Chico Bento: \"QUAR SÃO MINHAS NOTA?\" | Professora: \"QUAIS SÃO AS MINHAS NOTAS, CHICO!\"\nQuadro 3: Chico Bento: \"I EU QUI VÔ SABÊ?\" | Professora: \"OCÊ TAMBÉM FEIZ PROVA?\" (nota: erro de revisão na tira original ou fala de Chico continuada; na sequência, a professora reage indignada).\nQuadro 4: Professora: \"ISSO É LÁ PORTUGUÊS QUE SE FALE? JÁ PRO CASTIGO!\" | Chico Bento: \"MAIS...\"\nQuadro 5: Professora: \"E AMANHÃ QUERO VOCÊ O FINO NO PORTUGUÊS!\"\nFonte: SOUSA, M. Chico Bento. 1995.",
+    "imagem": "img/2020/p03_0.jpeg",
+    "enunciado": "Leia atentamente a tira abaixo e, considerando o texto e as variações de uso da linguagem, assinale a alternativa que apresenta a interpretação mais adequada:",
+    "alternativas": {
+      "A": "A professora demonstrou respeito à variante linguística usada por Chico Bento, mas colocou-o de castigo, porque o garoto se negou a aprender outra variante que ela tentou, pacientemente, ensinar-lhe.",
+      "B": "A professora de Chico Bento reclamou com ele, colocando-o de castigo porque ele foi inconveniente ao cobrar as suas notas.",
+      "C": "Chico Bento foi castigado pela professora porque discordou das notas recebidas.",
+      "D": "A professora demonstra uma postura preconceituosa em relação à fala de Chico Bento, que utiliza uma linguagem característica de regiões rurais.",
+      "E": "Chico saiu feliz da escola, porque recebeu suas notas e ainda aprendeu o “bom português” ensinado pela professora."
+    },
+    "gabarito": "D",
+    "correcao": "Na tira, Chico Bento utiliza a variedade linguística caipira/rural (\"Intão, fessora... quar são minhas nota?\"). Em vez de valorizar a diversidade linguística e ensinar a norma-padrão de forma respeitosa e contextualizada, a professora reage com indignação (\"Isso é lá português que se fale?\") e o coloca de castigo. Isso caracteriza claramente o preconceito linguístico contra a fala rural.",
+    "explicacaoConteudo": "Variação linguística é a capacidade da língua de se adaptar a fatores regionais (diatópicos), sociais (diastráticos), históricos (diacrônicos) e situacionais (diafásicos). Nenhuma variante é linguisticamente \"inferior\" ou \"errada\". O preconceito linguístico ocorre quando se desvaloriza ou ridiculariza um falante por usar uma variedade diferente da norma-padrão urbana prestigiada.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A professora não demonstrou respeito nem paciência; ela repreendeu o aluno e o puniu imediatamente.",
+      "B": "Incorreta. O castigo não foi por inconveniência ao cobrar notas, mas pela forma de falar de Chico Bento (\"Isso é lá português que se fale?\").",
+      "C": "Incorreta. Chico sequer chegou a saber quais eram suas notas.",
+      "D": "Correta. A reação punitiva da professora evidencia preconceito linguístico diante da variante regional/rural falada por Chico Bento.",
+      "E": "Incorreta. Chico sai cabisbaixo e de castigo, sem receber as notas e sob ameaça de cobrança para o dia seguinte."
+    },
+    "dica": "Em tiras do Chico Bento no IFC, quase sempre o tema é variação linguística regional (rural/caipira) versus preconceito linguístico. Desconfie de alternativas que chamem a fala do personagem de 'errada' ou a professora de 'compreensiva'.",
+    "visual": {
+      "type": "table",
+      "title": "Variação Linguística na Tira",
+      "headers": ["Aspecto", "Variante Rural (Chico Bento)", "Norma-Padrão Escolar"],
+      "rows": [
+        ["Exemplo na tira", "\"Quar são minhas nota?\"", "\"Quais são as minhas notas?\""],
+        ["Natureza linguística", "Variante regional legítima", "Variante de prestígio formal"],
+        ["Postura adequada", "Respeitar e ampliar repertório", "Ensinar sem estigmatizar"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q02",
+    "ano": 2020,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Fonte: https://www.tribunaribeirao.com.br/site/charge-18-de-maio-de-2019/. Acesso em 13 jun. 2019.",
+    "imagem": "img/2020/p04_0.jpeg",
+    "enunciado": "Normalmente fazendo uso do humor, para realizar uma crítica ou provocar reflexão acerca de algum tema da atualidade, as charges utilizam tanto a linguagem verbal quanto a não verbal na transmissão da mensagem. Considere a ilustração a seguir e assinale a alternativa que melhor caracterize sua crítica central:",
+    "alternativas": {
+      "A": "O desemprego e suas consequências.",
+      "B": "O estresse da vida moderna nas grandes metrópoles.",
+      "C": "A proibição quanto a soltar balões juninos.",
+      "D": "O alto preço do gás de cozinha na atualidade.",
+      "E": "A criatividade do brasileiro para se locomover nas grandes cidades."
+    },
+    "gabarito": "D",
+    "correcao": "A charge apresenta uma linguagem visual metafórica: um cidadão aparece segurando um botijão de gás de cozinha como se fosse um balão que o leva para o alto, acima dos prédios da cidade. Essa imagem traduz visualmente a expressão popular \"preço nas alturas\", criticando a alta expressiva do preço do gás de cozinha.",
+    "explicacaoConteudo": "Charges são textos opinativos de gênero jornalístico que combinam linguagem verbal e não verbal para criticar acontecimentos sociais, políticos ou econômicos recentes. Muitas vezes utilizam metáforas visuais — transformando expressões figuradas (como 'preço nas alturas') em cenas literais e humorísticas.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Não há elementos visuais que remetam diretamente ao desemprego.",
+      "B": "Incorreta. Embora haja prédios ao fundo, o elemento central da crítica é o botijão de gás flutuando.",
+      "C": "Incorreta. O objeto não é um balão junino, e sim um botijão de gás doméstico usado como metáfora.",
+      "D": "Correta. O botijão subindo aos céus simboliza o preço do gás 'nas alturas', crítica recorrente à inflação desse item básico.",
+      "E": "Incorreta. A cena não retrata um meio de transporte criativo, mas uma metáfora econômica."
+    },
+    "dica": "Em charges sem texto verbal, identifique o objeto principal (aqui, o botijão de gás) e a ação metafórica (subir aos céus = estar nas alturas).",
+    "visual": {
+      "type": "formula",
+      "title": "Decodificação da Metáfora Visual",
+      "steps": [
+        "1) Elemento central: botijão de gás de cozinha (GLP)",
+        "2) Ação visual: botijão erguendo o cidadão acima dos prédios",
+        "3) Expressão idiomática associada: 'preço nas alturas'"
+      ],
+      "highlight": "Crítica central: encarecimento do gás de cozinha"
+    }
+  },
+  {
+    "id": "2020-Q03",
+    "ano": 2020,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Apagão atinge 47,4 milhões de pessoas na Argentina e no Uruguai\n\nUm apagão deixou sem luz na manhã de hoje (16) a Argentina e o Uruguai. De acordo com a empresa de distribuição de energia uruguaia, UTE (Administração Nacional de Usinas e Transmissões Elétricas), o apagão teve início pouco depois das 7h.\n“Às 7h06 um defeito na rede argentina afetou o sistema interligado, deixando todo o território nacional sem serviço, assim como várias províncias do país vizinho”, informou a empresa por meio do Twitter.\nA UTE disse ainda que está levantando as causas, que já existem cidades do litoral uruguaio com o serviço de energia restabelecido e que segue trabalhando para o restabelecimento total do serviço.\nA empresa argentina Edesur informou que houve uma “falha maciça no sistema de interconexão elétrica”. O apagão afetou a capital, Buenos Aires, e diversas províncias do país. A empresa disse que a energia já começou a retornar em Buenos Aires, mas que o processo de normalização do serviço “exigirá várias horas.”\n“Nosso centro de controle iniciou as demandas de padronização e lentamente começa a restaurar o serviço de energia para a rede”, disse a empresa. Entramos nos primeiros 34 mil clientes.\nA Argentina e o Uruguai compartilham um sistema interconectado de energia elétrica, centralizado na Usina Binacional de Salto Grande, localizada a cerca de 450 quilômetros ao norte de Buenos Aires. O apagão afetou cerca de 47,4 milhões de habitantes, 44 milhões na Argentina e 3,4 milhões no Uruguai.\n\nFonte: NASCIMENTO, L. Apagão atinge 47,4 milhões de pessoas na Argentina e no Uruguai. 16 de junho de 2019. Disponível em: http://agenciabrasil.ebc.com.br/internacional/noticia/2019-06/apagao-atinge-474-milhoes-de-pessoas-na-argentina-e-no-uruguai. Acesso em: 18 jun. 2019.",
+    "imagem": null,
+    "enunciado": "Levando-se em conta as características do texto, como linguagem, suporte da publicação, público-alvo e assunto tratado, é possível caracterizá-lo como pertencente ao gênero textual:",
+    "alternativas": {
+      "A": "Crônica, uma vez que um assunto do cotidiano é tratado.",
+      "B": "Notícia, já que informa sobre um acontecimento real com linguagem clara e objetiva.",
+      "C": "Conto, pois a linguagem é formal e o texto possui um narrador-observador.",
+      "D": "Resenha, pois apresenta uma síntese da situação acompanhada de um posicionamento crítico de seu autor.",
+      "E": "Artigo de opinião, porque prevalece o caráter argumentativo no trecho."
+    },
+    "gabarito": "B",
+    "correcao": "O texto apresenta manchete objetiva, registro em 3ª pessoa, linguagem clara e impessoal, uso de fontes oficiais (UTE e Edesur) em discurso direto e indireto, além de dados precisos (horário, local, número de afetados) sobre um fato real e recente. Publicado em agência jornalística (Agência Brasil), trata-se tipicamente de uma notícia.",
+    "explicacaoConteudo": "A notícia é um gênero textual jornalístico de caráter informativo. Sua estrutura básica responde às perguntas do lide (o quê, quem, quando, onde, como e por quê), priorizando a objetividade, a veracidade dos fatos e a imparcialidade — sem juízo de valor explícito do repórter.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A crônica tem caráter literário, subjetivo e reflexivo sobre o cotidiano, não sendo um relato jornalístico factual com declarações de empresas.",
+      "B": "Correta. Informa um acontecimento real de interesse público com objetividade, clareza e citações de fontes oficiais.",
+      "C": "Incorreta. O conto é uma narrativa ficcional literária, enquanto o texto trata de um evento real documentado.",
+      "D": "Incorreta. A resenha avalia criticamente obras culturais (livros, filmes, peças) ou científicas, o que não ocorre aqui.",
+      "E": "Incorreta. Não há tese defendida nem tom argumentativo-opinativo do autor, mas sim relato informativo."
+    },
+    "dica": "Olhe sempre para o suporte/fonte do texto (aqui, Agência Brasil e URL contendo '/noticia/') e verifique se há opinião do autor ou apenas relato de fatos com dados numéricos.",
+    "visual": {
+      "type": "table",
+      "title": "Elementos da Notícia no Texto",
+      "headers": ["Pergunta do Lide", "Informação no Texto"],
+      "rows": [
+        ["O quê?", "Apagão no sistema interconectado"],
+        ["Quem?", "47,4 milhões de pessoas (Argentina e Uruguai)"],
+        ["Quando?", "Manhã de 16 de junho de 2019, às 7h06"],
+        ["Onde?", "Argentina e Uruguai (Usina de Salto Grande)"],
+        ["Fontes", "UTE (Uruguai) e Edesur (Argentina)"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q04",
+    "ano": 2020,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "1º quadrinho (texto de abertura): \"AS 100 FOTOS QUE NÃO ABALARAM O INSTAGRAM\"\n2º quadrinho: \"PRIMEIRO DIA DE AULA DO FILHO\"\n3º quadrinho: \"TATUAGEM QUE TODO MUNDO JÁ TEM\"\n4º quadrinho: \"ÍDOLOS MINÚSCULOS\"\nPor André Dahmer. Fonte: https://deposito-de-tirinhas.tumblr.com/. Acesso em: 19 ago. 2019.",
+    "imagem": "img/2020/p06_0.png",
+    "enunciado": "Considerando o 1º quadrinho da tirinha, o termo Instagram, na organização sintática da oração, funciona como:",
+    "alternativas": {
+      "A": "verbo",
+      "B": "adjunto adnominal",
+      "C": "complemento nominal",
+      "D": "complemento verbal",
+      "E": "sujeito"
+    },
+    "gabarito": "D",
+    "correcao": "Na oração \"que não abalaram o Instagram\", o núcleo do predicado é o verbo transitivo direto \"abalaram\". Quem pratica a ação de abalar (sujeito) é o pronome relativo \"que\" (retomando \"As 100 fotos\"). Quem sofre a ação de ser abalado é \"o Instagram\", que completa o sentido do verbo \"abalar\" sem preposição obrigatória — exercendo, portanto, a função sintática de objeto direto, que é um tipo de complemento verbal.",
+    "explicacaoConteudo": "Os complementos verbais são os termos que completam o sentido de verbos transitivos. Dividem-se em objeto direto (sem preposição obrigatória, ligado a verbo transitivo direto) e objeto indireto (com preposição obrigatória, ligado a verbo transitivo indireto). Não se deve confundir complemento verbal (liga-se a verbo) com complemento nominal (liga-se a substantivo, adjetivo ou advérbio) nem com classe gramatical (verbo).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Verbo' é classe gramatical (morfologia), não função sintática, e 'Instagram' é substantivo próprio.",
+      "B": "Incorreta. O termo não modifica um substantivo, mas completa o sentido do verbo 'abalaram'.",
+      "C": "Incorreta. Complemento nominal completa nomes (substantivos, adjetivos ou advérbios) com preposição, e não verbos.",
+      "D": "Correta. 'O Instagram' completa o verbo transitivo direto 'abalaram', funcionando como objeto direto (complemento verbal).",
+      "E": "Incorreta. O sujeito da oração é 'que' (= as 100 fotos); 'o Instagram' recebe a ação verbal."
+    },
+    "dica": "Para achar a função sintática, faça a pergunta ao verbo: 'O que não abalaram?' -> 'As 100 fotos' (sujeito) não abalaram O QUÊ? -> 'o Instagram' (objeto direto = complemento verbal).",
+    "visual": {
+      "type": "formula",
+      "title": "Análise Sintática da Oração",
+      "steps": [
+        "Oração: '... que não abalaram o Instagram'",
+        "Sujeito (quem abala): 'que' (retoma 'As 100 fotos')",
+        "Verbo Transitivo Direto: 'abalaram'",
+        "Pergunta ao verbo: abalaram O QUÊ?"
+      ],
+      "highlight": "'o Instagram' = Objeto Direto (Complemento Verbal)"
+    }
+  },
+  {
+    "id": "2020-Q05",
+    "ano": 2020,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "A bola\n\nO pai deu uma bola de presente ao filho. Lembrando o prazer que sentira ao ganhar sua primeira bola do pai. Uma número 5, oficial de couro. Agora não era mais de couro, era de plástico. Mas era uma bola. O garoto agradeceu, desembrulhou a bola e disse “Legal!”. Ou o que os garotos dizem hoje em dia quando não gostam do presente ou não querem magoar o velho. Depois começou a girar a bola, à procura de alguma coisa.\n— Como é que liga? – Perguntou.\n— Como, como é que liga? Não se liga.\nO garoto procurou dentro do papel de embrulho.\n— Não tem manual de instrução?\nO pai começou a desanimar e pensar que os tempos são outros. Que os tempos são decididamente outros.\n— Não precisa manual de instrução.\n— O que é que ela faz?\n— Ela não faz nada, você é que faz coisas com ela.\n— O quê?\n— Controla, chuta...\n— Ah, então é uma bola.\n— Claro que é uma bola.\n— Uma bola, bola. Uma bola mesmo. Você pensou que fosse o quê?\n— Nada, não.\nO garoto agradeceu, disse “legal” de novo, e dali a pouco o pai o encontrou na frente da tevê, com a bola do seu lado, manejando os controles do videogame. Algo chamado Monster Ball, em que times de monstrinhos disputavam a posse de uma bola em forma de blip eletrônico na tela ao mesmo tempo em que tentavam se destruir mutuamente. O garoto era bom no jogo. Tinha coordenação e raciocínio. Estava ganhando da máquina.\nO pai pegou a bola nova e ensinou algumas embaixadinhas. Conseguiu equilibrar a bola no peito do pé, como antigamente, e chamou o garoto.\n— Filho, olha.\nO garoto disse “Legal” mas não desviou os olhos da tela. O pai segurou a bola com as mãos e a cheirou, tentando recapturar mentalmente o cheiro de couro. A bola cheirava a nada. Talvez um manual de instrução fosse uma boa ideia, pensou. Mas em inglês, para a garotada se interessar.\n\nFonte: Veríssimo, L. F. A bola. Comédias da vida privada; edição especial para as escolas. Porto Alegre: L&PM, 1996.",
+    "imagem": null,
+    "enunciado": "Na crônica “A bola”, o menino verbaliza a expressão “Legal!” ao desembrulhar o presente. Sobre o uso dessa expressão no texto, podemos afirmar que ela:",
+    "alternativas": {
+      "A": "sugere o desinteresse do filho por brinquedos eletrônicos.",
+      "B": "expressa o interesse do filho em aprender a usar a bola.",
+      "C": "revela a indignação do filho em receber o presente do pai.",
+      "D": "demonstra o entusiasmo do filho ao receber o presente dado pelo pai.",
+      "E": "manifesta o descaso do filho pelo presente que seu pai lhe deu."
+    },
+    "gabarito": "E",
+    "correcao": "O próprio narrador explica o sentido irônico e protocolar da fala do menino logo após ele dizer \"Legal!\": \"Ou o que os garotos dizem hoje em dia quando não gostam do presente ou não querem magoar o velho\". Ao longo da crônica, a expressão se repete de forma automática, inclusive enquanto o garoto nem tira os olhos do videogame, confirmando seu desinteresse e descaso pelo presente analógico.",
+    "explicacaoConteudo": "Na interpretação de textos literários (como a crônica), o sentido real de uma palavra ou expressão depende do contexto e da voz do narrador, não apenas de seu significado literal no dicionário. Palavras aparentemente positivas como 'Legal!' podem expressar indiferença ou polidez vazia.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O texto mostra justamente o oposto: o filho prefere o videogame eletrônico (Monster Ball) à bola tradicional.",
+      "B": "Incorreta. Quando o pai faz embaixadinhas para ensiná-lo, o menino nem olha para ele.",
+      "C": "Incorreta. Não há indignação nem grosseria, mas sim frieza e desinteresse disfarçado de educação.",
+      "D": "Incorreta. Essa é a leitura literal ingênua, contrariada explicitamente pelo narrador ('quando não gostam do presente').",
+      "E": "Correta. O uso repetido e mecânico de 'Legal!' evidencia falta de entusiasmo e descaso pela bola."
+    },
+    "dica": "Sempre leia a frase imediatamente seguinte à fala do personagem! Nela o narrador costuma revelar a real intenção por trás do diálogo.",
+    "visual": {
+      "type": "table",
+      "title": "O Sentido de 'Legal!' na Crônica",
+      "headers": ["Momento no Texto", "Comportamento do Filho", "Sentido Real"],
+      "rows": [
+        ["Ao desembrulhar", "Procura botão de ligar e manual", "Decepção disfarçada por educação"],
+        ["Após o diálogo", "Deixa a bola de lado e joga videogame", "Indiferença pelo brinquedo"],
+        ["Pai faz embaixadinhas", "Diz 'Legal' sem desviar os olhos da TV", "Descaso completo"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q06",
+    "ano": 2020,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Adolescentes que passam menos tempo na frente de telas são mais felizes\n\nSe você conhece algum adolescente é bem provável que tenha ficado incomodado com a frequência em que ele checa o celular. Agora, se você é um adolescente, é bem provável que tenha ficado incomodado com a frequência em que pessoas mais velhas reclamam do seu uso do celular. Agora a ciência revelou que um dos lados está certo. Má notícia para os mais jovens. Seus pais têm toda razão: aquele iPhone te deixa infeliz.\n[...] Entre os anos de 1991 e 2016, cientistas da Universidade de Michigan entrevistaram 1,1 milhão de alunos que estavam no nono ano do ensino fundamental, no primeiro e no terceiro ano do ensino médio.\n[...]\nOs resultados mostravam que, quanto mais tempo os jovens passavam na frente de uma tela, mais infelizes eles eram. Os adolescentes mais infelizes eram aqueles que usavam aparelhos eletrônicos por mais de 20 horas semanais. E os mais felizes, na outra ponta, eram aqueles que estavam acima da média nas interações ao vivo – e abaixo da média no uso de redes sociais.\nMas não adianta jogar o celular dos adolescentes pela janela. O estudo concluiu que o uso moderado é o melhor caminho. Os jovens que passaram pouco tempo na frente das telas – entre 1 e 5 horas semanais – eram mais felizes do que aqueles sem qualquer tipo de contato com meios digitais. “A razão pode ser porque eles acabam excluídos do contexto social de um colégio. Atualmente, é muito difícil manter uma amizade sem mandar mensagens, ou estar nas redes sociais”, afirma Twenge. [...]\n\nFonte: GERMANO, F. Adolescentes que passam menos tempo na frente de telas são mais felizes. Revista Superinteressante. 19 de fev. de 2018.",
+    "imagem": null,
+    "enunciado": "A notícia é um gênero textual presente no nosso dia a dia. Podemos afirmar que a função principal da notícia “Adolescentes que passam menos tempo na frente de telas são mais felizes” é:",
+    "alternativas": {
+      "A": "informar sobre a pesquisa, que envolveu jovens e o uso de telas.",
+      "B": "narrar o cotidiano de jovens que usam as telas exageradamente.",
+      "C": "convencer os leitores dos riscos do uso exagerado das telas.",
+      "D": "publicar todos os resultados da pesquisa da Universidade de Michigan.",
+      "E": "argumentar que a felicidade pode ser garantida pelo uso de telas."
+    },
+    "gabarito": "A",
+    "correcao": "O próprio enunciado já identifica o gênero como notícia, cujo propósito comunicativo central é informar o leitor sobre um fato ou descoberta relevante — neste caso, os achados da pesquisa da Universidade de Michigan sobre o uso de telas e a felicidade de adolescentes.",
+    "explicacaoConteudo": "Cada gênero textual possui uma função sociocomunicativa predominante: a notícia visa informar fatos recentes ou estudos de interesse público; a crônica ou o conto visam narrar/entreter; o artigo de opinião e a propaganda visam convencer/argumentar. Além disso, textos jornalísticos de divulgação científica trazem apenas os principais resultados de uma pesquisa, não 'todos' os dados.",
+    "analiseAlternativas": {
+      "A": "Correta. Resume com precisão o objetivo informativo da notícia de divulgação científica.",
+      "B": "Incorreta. O texto não é uma narrativa cotidiana de personagens específicos, mas relato de dados estatísticos.",
+      "C": "Incorreta. Convencer é função de textos argumentativos/publicitários; embora apresente recomendações do estudo, a função primária da notícia é informar.",
+      "D": "Incorreta. A palavra 'todos' invalida a opção: há inclusive reticências ([...]) indicando trechos omitidos e resumo jornalístico.",
+      "E": "Incorreta. O texto afirma que o excesso de telas causa infelicidade e que o uso moderado é melhor, não que telas 'garantem' felicidade."
+    },
+    "dica": "Cuidado com generalizações absolutas como 'todos os resultados' ou 'garantida'. Na função de uma notícia, o verbo-chave é quase sempre 'informar'.",
+    "visual": {
+      "type": "bar",
+      "title": "Relação Uso de Telas × Felicidade (Segundo o Estudo)",
+      "unit": "h/sem",
+      "labels": ["Sem contato (0h)", "Uso moderado (1–5h)", "Uso excessivo (>20h)"],
+      "values": [0, 3, 20],
+      "highlight": 1
+    }
+  },
+  {
+    "id": "2020-Q07",
+    "ano": 2020,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "Trechos da notícia “Adolescentes que passam menos tempo na frente de telas são mais felizes” (ver texto da Questão 6):\n- “Seus pais têm toda razão...”\n- “Mas não adianta jogar o celular dos adolescentes pela janela.”\n- “Os jovens que passaram pouco tempo na frente das telas – entre 1 e 5 horas semanais – eram mais felizes do que aqueles sem qualquer tipo de contato com meios digitais.”\n- “A razão pode ser porque eles acabam excluídos do contexto social de um colégio. Atualmente, é muito difícil manter uma amizade sem mandar mensagens, ou estar nas redes sociais”, afirma Twenge.",
+    "imagem": null,
+    "enunciado": "Em relação à notícia “Adolescentes que passam menos tempo na frente de telas são mais felizes”, marque a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Na frase “[...] é muito difícil manter uma amizade sem mandar mensagens, _ou_ estar nas redes sociais”, a conjunção em destaque tem sentido de exclusão.",
+      "B": "Caso o sujeito da sentença “Seus pais têm toda razão” fosse para o singular, manteríamos a forma verbal “_têm_”.",
+      "C": "Na frase “Mas não adianta _jogar o celular dos adolescentes pela janela_”, a expressão em destaque tem sentido figurado.",
+      "D": "Na frase “A razão _pode ser_ porque eles acabam excluídos do contexto social de um colégio”, a locução verbal em destaque confere um caráter de certeza à informação.",
+      "E": "Na frase “Os jovens que passaram pouco tempo na frente das telas eram _mais_ felizes _do que_ aqueles sem qualquer tipo de contato com meios digitais”, temos um comparativo de inferioridade."
+    },
+    "gabarito": "C",
+    "correcao": "A expressão \"jogar o celular dos adolescentes pela janela\" não deve ser interpretada literalmente (arremessar o aparelho pela vidraça), mas em sentido figurado (conotativo), indicando que não resolve proibir radicalmente ou se livrar por completo do celular.",
+    "explicacaoConteudo": "Sentido denotativo é o sentido literal, dicionarizado das palavras; sentido conotativo (figurado) é o sentido simbólico, expressivo, criado pelo contexto. Além disso, a questão cobra concordância do verbo 'ter' (ele tem / eles têm), modalidade verbal ('pode ser' = possibilidade) e graus do adjetivo ('mais ... do que' = superioridade).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A conjunção 'ou' aqui expressa alternância/equivalência semântica sem excluir a outra ação (pode fazer uma ou outra, ou ambas).",
+      "B": "Incorreta. No singular ('Seu pai'), o verbo perde o acento circunflexo diferencial, ficando 'tem'.",
+      "C": "Correta. Trata-se de uma expressão idiomática em sentido conotativo/figurado significando 'abolir ou confiscar radicalmente'.",
+      "D": "Incorreta. O verbo auxiliar 'poder' ('pode ser') expressa hipótese/possibilidade, jamais certeza.",
+      "E": "Incorreta. A estrutura 'mais [adjetivo] do que' forma o grau comparativo de superioridade (inferioridade seria 'menos ... do que')."
+    },
+    "dica": "Lembre da regra do verbo TER e VIR no presente do indicativo: 3ª pessoa do singular = sem acento (ele tem / ele vem); 3ª pessoa do plural = com acento circunflexo (eles têm / eles vêm).",
+    "visual": {
+      "type": "table",
+      "title": "Revisão Gramatical das 5 Alternativas",
+      "headers": ["Item", "Tópico Cobrado", "Correção"],
+      "rows": [
+        ["A", "Valor de 'ou'", "Alternância inclusiva, não exclusão"],
+        ["B", "Concordância de 'ter'", "Singular: 'tem' (sem acento); Plural: 'têm'"],
+        ["C", "Sentido figurado", "'Jogar pela janela' = proibir radicalmente (CORRETA)"],
+        ["D", "Locução 'pode ser'", "Indica hipótese/dúvida, não certeza"],
+        ["E", "'Mais ... do que'", "Comparativo de superioridade"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q08",
+    "ano": 2020,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "O Sr. e a Sra. Dursley, da rua dos Alfeneiros, nº 4, se orgulhavam de dizer que eram perfeitamente normais, muito bem, obrigado. Eram as últimas pessoas no mundo que se esperaria que se metessem em alguma coisa estranha ou misteriosa, _porque_ simplesmente não compactuavam com esse tipo de bobagem.\nO Sr. Dursley era diretor de uma firma chamada Grunnings, que fazia perfurações. Era um homem alto e corpulento quase sem pescoço, _embora_ tivesse enormes bigodes. [...]\nOs Dursley tinham tudo que queriam, _mas_ tinham também um segredo, e seu maior receio era que alguém o descobrisse.\n\nFonte: ROWLING, J. K. Harry Potter e a pedra filosofal. Rio de Janeiro: Rocco, 2000, p. 7.",
+    "imagem": null,
+    "enunciado": "Conjunções são palavras que ligam orações ou termos. No trecho lido, há três conjunções sublinhadas (destacadas entre sublinhados no texto: porque, embora, mas). Com relação ao valor semântico, isto é, o sentido que essas conjunções expressam nos períodos, é correto afirmar que os itens sublinhados transmitem, respectivamente, as ideias de:",
+    "alternativas": {
+      "A": "proporção, tempo e consequência.",
+      "B": "soma, alternância e explicação.",
+      "C": "conformidade, finalidade e condição.",
+      "D": "explicação, concessão e adição.",
+      "E": "conclusão, comparação e motivo."
+    },
+    "gabarito": "D",
+    "correcao": "1) \"porque\" justifica a afirmação anterior (por que ninguém esperaria que se metessem em coisas estranhas? Porque não compactuavam com bobagens) -> ideia de explicação/causa.\n2) \"embora\" introduz um fato contrário ao esperado (quase sem pescoço, ainda assim tinha enormes bigodes) -> ideia de concessão.\n3) \"mas\" aparece na locução \"mas... também\" (\"mas tinham também um segredo\"), que na análise da banca funciona com valor de adição/acréscimo (equivalente a \"e além disso tinham um segredo\", reforçando a soma ao que já tinham), sendo a única alternativa compatível com as duas primeiras classificações.",
+    "explicacaoConteudo": "Conjunções estabelecem relações lógicas entre orações: 'porque' (explicativa ou causal), 'embora' (concessiva — quebra de expectativa, seguida de subjuntivo) e 'mas' (tipicamente adversativa, porém na construção correlativa 'não só... mas também' ou acompanhada de 'também' assume valor aditivo/cumulativo).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Proporção (à medida que), tempo (quando) e consequência (tão... que) não correspondem a nenhuma das três.",
+      "B": "Incorreta. 'Porque' não indica soma, e 'embora' não indica alternância.",
+      "C": "Incorreta. Conformidade (conforme), finalidade (para que) e condição (se) estão ausentes.",
+      "D": "Correta. 'Porque' = explicação; 'embora' = concessão; e 'mas [também]' = adição no contexto do período.",
+      "E": "Incorreta. 'Porque' não é conclusivo (portanto), e 'embora' não é comparativo (como)."
+    },
+    "dica": "Mesmo quando houver dúvida na terceira conjunção ('mas' + 'também' = adição), valide sempre as primeiras com segurança: 'embora' é a conjunção concessiva mais clássica das provas do IFC, e só a letra D traz 'concessão' na segunda posição!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação das Conjunções no Trecho",
+      "headers": ["Conjunção", "Trecho", "Valor Semântico"],
+      "rows": [
+        ["porque", "...porque simplesmente não compactuavam...", "Explicação"],
+        ["embora", "...embora tivesse enormes bigodes.", "Concessão"],
+        ["mas (+ também)", "...mas tinham também um segredo...", "Adição (acréscimo)"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q09",
+    "ano": 2020,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana (Áreas, Pitágoras, Ângulos)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O valor do diâmetro de uma circunferência é de 2 cm. Se este mesmo diâmetro sofrer um acréscimo de 2 cm, podemos afirmar que a área da circunferência terá um aumento percentual de:",
+    "alternativas": {
+      "A": "400%",
+      "B": "300%",
+      "C": "50%",
+      "D": "100%",
+      "E": "200%"
+    },
+    "gabarito": "B",
+    "correcao": "1º passo: Calcular a área inicial.\nDiâmetro inicial d₁ = 2 cm ⇒ raio r₁ = 1 cm.\nÁrea inicial: A₁ = π · r₁² = π · 1² = π cm².\n\n2º passo: Calcular a nova área após o acréscimo de 2 cm no diâmetro.\nNovo diâmetro d₂ = 2 + 2 = 4 cm ⇒ novo raio r₂ = 2 cm.\nNova área: A₂ = π · r₂² = π · 2² = 4π cm².\n\n3º passo: Calcular o aumento percentual.\nAumento absoluto = A₂ - A₁ = 4π - π = 3π cm².\nAumento percentual = (3π / π) × 100% = 300%.",
+    "explicacaoConteudo": "A área de um círculo é dada por A = π · r², onde r é o raio (metade do diâmetro: r = d/2). Como o raio está elevado ao quadrado, dobrar o diâmetro (e portanto dobrar o raio) multiplica a área por 2² = 4 vezes — o que significa um aumento de 300% sobre o valor original (de 100% para 400%).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 400% é a razão da nova área pela antiga (4 vezes), mas o AUMENTO é 400% - 100% = 300%.",
+      "B": "Correta. A área passa de π para 4π, crescendo 3π em relação a π, ou seja, +300%.",
+      "C": "Incorreta. Erro ao confundir proporção linear ou dividir porcentagens incorretamente.",
+      "D": "Incorreta. 100% é o aumento do diâmetro e do raio (que dobraram), não da área.",
+      "E": "Incorreta. Erro aritmético ao calcular o fator quadrático."
+    },
+    "dica": "Pegadinha clássica: se uma figura tem suas dimensões multiplicadas por k, sua área fica multiplicada por k². Quando a área quadruplica (4x), o aumento percentual é (4 - 1) × 100% = 300%, e não 400%!",
+    "visual": {
+      "type": "diagram",
+      "kind": "circulo",
+      "title": "Comparação: r₁ = 1 cm vs r₂ = 2 cm (Área quadruplica = +300%)",
+      "params": {
+        "r1": 1,
+        "r2": 2,
+        "a1": "π cm²",
+        "a2": "4π cm²"
+      }
+    }
+  },
+  {
+    "id": "2020-Q10",
+    "ano": 2020,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um aluno dividiu um certo líquido de volume 4¹⁰ ml em frascos com capacidade de 2¹⁰ ml. Sabendo-se que cada frasco custou R$ 2,00, então, o valor gasto por ele foi de:",
+    "alternativas": {
+      "A": "R$ 4.040,00",
+      "B": "R$ 3.664,00",
+      "C": "R$ 1.024,00",
+      "D": "R$ 4,00",
+      "E": "R$ 2.048,00"
+    },
+    "gabarito": "E",
+    "correcao": "1º passo: Escrever o volume total na base 2.\nComo 4 = 2², temos: 4¹⁰ = (2²)¹⁰ = 2^(2×10) = 2²⁰ ml.\n\n2º passo: Dividir o volume total pela capacidade de cada frasco.\nNúmero de frascos = 2²⁰ ÷ 2¹⁰ = 2^(20-10) = 2¹⁰.\nSabendo que 2¹⁰ = 1.024, foram necessários 1.024 frascos.\n\n3º passo: Calcular o valor gasto.\nGasto = 1.024 × R$ 2,00 = R$ 2.048,00 (ou 2¹⁰ × 2¹ = 2¹¹ = 2.048).",
+    "explicacaoConteudo": "Propriedades fundamentais da potenciação: (1) Potência de potência: (a^m)^n = a^(m·n); (2) Divisão de potências de mesma base: a^m ÷ a^n = a^(m-n); (3) Multiplicação de potências de mesma base: a^m · a^n = a^(m+n). Além disso, vale memorizar 2¹⁰ = 1.024.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Valor sem correspondência com potências de base 2.",
+      "B": "Incorreta. Erro de cálculo numérico.",
+      "C": "Incorreta. 1.024 é a quantidade de frascos (2¹⁰), faltando multiplicar pelo preço de R$ 2,00 cada.",
+      "D": "Incorreta. Erro comum de dividir as bases e cancelar os expoentes (4¹⁰ ÷ 2¹⁰ ≠ 2¹).",
+      "E": "Correta. 2¹⁰ = 1.024 frascos × R$ 2,00 = R$ 2.048,00."
+    },
+    "dica": "Atenção à armadilha da letra C (1.024 = número de frascos) e da letra D (achar que 4¹⁰/2¹⁰ = 2, na verdade 4¹⁰/2¹⁰ = (4/2)¹⁰ = 2¹⁰ = 1.024!). Sempre releia o que a pergunta pede no final: o VALOR GASTO.",
+    "visual": {
+      "type": "formula",
+      "title": "Passo a Passo com Potências de Base 2",
+      "steps": [
+        "1) Volume total: 4¹⁰ = (2²)¹⁰ = 2²⁰ ml",
+        "2) Nº de frascos: 2²⁰ ÷ 2¹⁰ = 2¹⁰ = 1.024 frascos",
+        "3) Custo total: 1.024 × R$ 2,00 = 2¹¹"
+      ],
+      "highlight": "Valor gasto = R$ 2.048,00"
+    }
+  },
+  {
+    "id": "2020-Q11",
+    "ano": 2020,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana (Áreas, Pitágoras, Ângulos)",
+    "textoApoio": null,
+    "imagem": "img/2020/p12_0.png",
+    "enunciado": "Um estudante foi desafiado a percorrer o trajeto demarcado pelo triângulo equilátero ABC. Sabendo que o lado do triângulo ABC mede 10 cm e considerando que o deslocamento do estudante seguirá o sentido anti-horário, ou seja, de A para B, de B para C e de C para A, responda: Como descrevemos os movimentos realizados por ele?",
+    "alternativas": {
+      "A": "Girar para esquerda 60º – Andar para frente 10 cm – Girar para esquerda 60º – Andar para frente 10 cm – Girar para esquerda 60º – Andar para frente 10 cm",
+      "B": "Andar para frente 10 cm – Girar para esquerda 60º – Andar para frente 10 cm – Girar para esquerda 60º – Andar para frente 10 cm",
+      "C": "Girar para esquerda 60º – Andar para frente 10 cm – Girar para direita 120º – Andar para frente 10 cm – Girar para direita 120º",
+      "D": "Girar para esquerda 120º – Andar para frente 10 cm – Girar para esquerda 120º – Andar para frente 10 cm – Andar para frente 10 cm",
+      "E": "Andar para frente 10 cm – Girar para esquerda 120º – Andar para frente 10 cm – Girar para esquerda 120º – Andar para frente 10 cm"
+    },
+    "gabarito": "E",
+    "correcao": "Em um triângulo equilátero, cada ângulo interno mede 60°. Porém, quando o estudante caminha de A até B (10 cm) e continua seguindo em linha reta imaginária (linha pontilhada na figura), para virar rumo ao vértice C ele precisa girar pelo ÂNGULO EXTERNO, que é suplementar ao interno: 180° - 60° = 120° para a esquerda.\nSequência completa:\n1) Parte de A olhando para B: anda 10 cm até B.\n2) Em B: gira 120° para a esquerda.\n3) Anda 10 cm de B até C.\n4) Em C: gira 120° para a esquerda.\n5) Anda 10 cm de C até A.",
+    "explicacaoConteudo": "Em qualquer polígono convexo, a soma dos ângulos externos vale 360°. No triângulo equilátero (3 lados iguais, 3 ângulos internos de 60°), cada ângulo externo mede 360° ÷ 3 = 120° (ou 180° - 60°). Ao descrever trajetórias passo a passo (pensamento computacional / geometria da tartaruga), o giro do corpo corresponde sempre ao ângulo externo.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Além de começar girando antes de andar, usa 60° (ângulo interno) em vez de 120° (ângulo externo).",
+      "B": "Incorreta. Confunde ângulo de giro com o ângulo interno de 60°; girando 60°, formaria um hexágono, não um triângulo.",
+      "C": "Incorreta. Começa girando 60° e depois gira para a direita, saindo do sentido anti-horário.",
+      "D": "Incorreta. Começa girando 120° em A antes de andar e não gira em C (andaria 20 cm em linha reta).",
+      "E": "Correta. Percorre os três lados de 10 cm intercalando dois giros de 120° para a esquerda nos vértices B e C."
+    },
+    "dica": "Sempre observe o prolongamento pontilhado nos vértices da figura! A seta curva mostra exatamente o ângulo EXTERNO (120°), não o ângulo interno (60°).",
+    "visual": {
+      "type": "formula",
+      "title": "Ângulo Interno × Ângulo de Giro (Externo)",
+      "steps": [
+        "Triângulo equilátero → 3 ângulos internos = 60° cada",
+        "Ângulo de giro (externo) = 180° - 60° = 120°",
+        "Trajeto: Anda 10 cm (A→B) → Gira 120° esq. → Anda 10 cm (B→C) → Gira 120° esq. → Anda 10 cm (C→A)"
+      ],
+      "highlight": "Giro em cada vértice = 120° para a esquerda"
+    }
+  },
+  {
+    "id": "2020-Q12",
+    "ano": 2020,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": "Categorização da condição da saúde de uma pessoa adulta (homem e mulher) de acordo com o índice de massa corporal:\nCondição da saúde de uma pessoa de acordo com o seu peso | Mulheres | Homens\nAbaixo do peso | Menor do que 19,1 | Menor do que 20,7\nNo peso normal | 19,1–25,8 | 20,7–26,4\nMarginalmente acima do peso | 25,8–27,3 | 26,4–27,8\nAcima do peso ideal | 27,3–32,3 | 27,8–31,1\nObeso | Maior do que 32,3 | Maior do que 31,1\nFonte: Ministério da Saúde.",
+    "imagem": null,
+    "enunciado": "O índice (I) de massa corporal de uma pessoa adulta é expresso pela relação: I = m/h² em que m é a massa do corpo expressa em quilogramas, e h é a altura da pessoa, em metros. O índice (I) possibilita categorizar uma pessoa adulta segundo a tabela. Com base nas informações mencionadas anteriormente, uma mulher – cuja massa é de 72 quilogramas e cuja altura é de 1,6 metros – é considerada:",
+    "alternativas": {
+      "A": "acima do peso ideal",
+      "B": "obesa",
+      "C": "marginalmente acima do peso",
+      "D": "no peso normal",
+      "E": "abaixo do peso"
+    },
+    "gabarito": "A",
+    "correcao": "Substituindo os valores m = 72 kg e h = 1,6 m na fórmula I = m / h²:\n1) Calcular h²: 1,6² = 1,6 × 1,6 = 2,56.\n2) Dividir a massa por h²: I = 72 ÷ 2,56 = 7200 ÷ 256 = 28,125.\n3) Consultar a coluna 'Mulheres' na tabela: o valor 28,125 está no intervalo de 27,3 a 32,3, que corresponde à categoria 'Acima do peso ideal'.",
+    "explicacaoConteudo": "Para calcular expressões algébricas com números decimais, respeite a ordem das operações: primeiro a potenciação (h²), depois a divisão (m ÷ h²). Ao dividir por um número decimal como 2,56, multiplique dividendo e divisor por 100 (7200 ÷ 256) para eliminar a vírgula e facilitar a conta.",
+    "analiseAlternativas": {
+      "A": "Correta. I = 28,125 está entre 27,3 e 32,3 na coluna feminina ('Acima do peso ideal').",
+      "B": "Incorreta. Para ser considerada obesa na tabela, o IMC feminino deve ser maior que 32,3.",
+      "C": "Incorreta. 'Marginalmente acima do peso' vai de 25,8 a 27,3.",
+      "D": "Incorreta. 'No peso normal' vai de 19,1 a 25,8.",
+      "E": "Incorreta. 'Abaixo do peso' é menor que 19,1."
+    },
+    "dica": "Não se esqueça de elevar a altura ao quadrado antes de dividir! Um erro comum é fazer 72 ÷ 1,6 = 45 (que daria 'obesa' na letra B).",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo do IMC (I = m / h²)",
+      "steps": [
+        "1) Dados: m = 72 kg  |  h = 1,6 m",
+        "2) h² = 1,6 × 1,6 = 2,56 m²",
+        "3) I = 72 ÷ 2,56 = 7.200 ÷ 256 = 28,125",
+        "4) Tabela (Mulheres): 27,3 ≤ 28,125 ≤ 32,3"
+      ],
+      "highlight": "Classificação: Acima do peso ideal"
+    }
+  },
+  {
+    "id": "2020-Q13",
+    "ano": 2020,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M2c",
+    "topico": "Equações do 2º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Julgue as afirmativas abaixo:\nI. O produto das raízes da equação x² - 4x + 3 = 0 é igual a 3.\nII. A equação x² - 4x + 4 = 0 possui duas raízes reais e iguais.\nIII. A equação x² - 9 = 0 possui duas raízes negativas.\nIV. A soma das raízes da equação x² - 5x + 6 = 0 é igual a -5.\n\nAssinale a alternativa que apresenta as afirmativas CORRETAS:",
+    "alternativas": {
+      "A": "Apenas III e IV são verdadeiras",
+      "B": "Apenas I e IV são verdadeiras",
+      "C": "Apenas I, II e III são verdadeiras",
+      "D": "Apenas I, II e IV são verdadeiras",
+      "E": "Apenas I e II são verdadeiras"
+    },
+    "gabarito": "E",
+    "correcao": "Analisando cada afirmativa:\nI. VERDADEIRA. Em ax² + bx + c = 0, o produto das raízes é P = c/a. Aqui, a = 1 e c = 3 ⇒ P = 3/1 = 3 (as raízes são 1 e 3).\nII. VERDADEIRA. O discriminante é Δ = b² - 4ac = (-4)² - 4(1)(4) = 16 - 16 = 0. Quando Δ = 0, a equação tem duas raízes reais e iguais (x' = x'' = 2).\nIII. FALSA. x² - 9 = 0 ⇒ x² = 9 ⇒ x = ±3. Há uma raiz positiva (+3) e uma negativa (-3).\nIV. FALSA. A soma das raízes é S = -b/a = -(-5)/1 = +5 (as raízes são 2 e 3, soma = 5, e não -5).",
+    "explicacaoConteudo": "Para toda equação do 2º grau ax² + bx + c = 0 (com a ≠ 0): (1) O discriminante Δ = b² - 4ac determina a quantidade de raízes reais (Δ > 0: duas distintas; Δ = 0: duas iguais; Δ < 0: nenhuma real); (2) Relações de Girard: Soma S = -b/a e Produto P = c/a.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Tanto III quanto IV são falsas.",
+      "B": "Incorreta. IV erra o sinal da soma (-b/a = +5).",
+      "C": "Incorreta. III é falsa pois √9 gera raízes simétricas (+3 e -3), não duas negativas.",
+      "D": "Incorreta. IV é falsa pelo erro de sinal na soma.",
+      "E": "Correta. Apenas as afirmativas I e II são verdadeiras."
+    },
+    "dica": "Memorize o sinal negativo na fórmula da Soma: S = -b/a. Quando b = -5, temos S = -(-5)/1 = +5. Esquecer esse sinal de menos é o erro nº 1 na afirmativa IV!",
+    "visual": {
+      "type": "table",
+      "title": "Julgamento das Equações do 2º Grau",
+      "headers": ["Item", "Equação", "Verificação", "Status"],
+      "rows": [
+        ["I", "x² - 4x + 3 = 0", "Produto = c/a = 3/1 = 3", "Verdadeira"],
+        ["II", "x² - 4x + 4 = 0", "Δ = (-4)² - 4·1·4 = 0 (raízes iguais)", "Verdadeira"],
+        ["III", "x² - 9 = 0", "x = +3 e x = -3 (uma positiva)", "Falsa"],
+        ["IV", "x² - 5x + 6 = 0", "Soma = -b/a = -(-5)/1 = +5", "Falsa"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q14",
+    "ano": 2020,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": "Quadro promocional:\n\"ESTÁ COM PROBLEMAS PARA PAGAR SEUS BOLETOS? TEMOS UMA SOLUÇÃO\nPagamento feito 1 dia antes do vencimento – desconto de 5%\nPagamento feito 2 dias antes do vencimento – desconto de 10%\nPagamento feito 3 dias antes do vencimento – desconto de 15%\"",
+    "imagem": "img/2020/p14_0.png",
+    "enunciado": "Um boleto bancário no valor de R$ 120,00 tem vencimento para a data 09/08/2019. A empresa emissária do documento lançou a seguinte promoção na tentativa de evitar a inadimplência, e distribuiu aos seus clientes. Se o cliente decidir realizar o pagamento deste boleto na data 07/08/2019, de quanto será o valor do desconto?",
+    "alternativas": {
+      "A": "R$ 22,00",
+      "B": "R$ 12,00",
+      "C": "R$ 18,00",
+      "D": "R$ 20,00",
+      "E": "R$ 6,00"
+    },
+    "gabarito": "B",
+    "correcao": "1º passo: Calcular quantos dias antes do vencimento o pagamento foi feito.\nVencimento: 09/08/2019. Pagamento: 07/08/2019.\nDiferença: 9 - 7 = 2 dias antes do vencimento.\n\n2º passo: Verificar o percentual na tabela da promoção.\nPara 2 dias antes do vencimento, o desconto é de 10%.\n\n3º passo: Calcular 10% do valor do boleto (R$ 120,00).\nDesconto = 10/100 × 120 = 0,10 × 120 = R$ 12,00.",
+    "explicacaoConteudo": "Calcular p% de um valor V equivale a multiplicar V por p/100. No caso de 10%, basta dividir o valor por 10 (deslocar a vírgula uma casa para a esquerda). Fique sempre atento se o enunciado pede o VALOR DO DESCONTO ou o VALOR FINAL A PAGAR (que seria 120 - 12 = R$ 108,00).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Não corresponde a nenhum dos percentuais sobre R$ 120,00.",
+      "B": "Correta. 2 dias de antecedência dão 10% de desconto, e 10% de R$ 120,00 = R$ 12,00.",
+      "C": "Incorreta. R$ 18,00 equivale a 15% (3 dias antes).",
+      "D": "Incorreta. Não corresponde a nenhum cálculo válido sobre o boleto.",
+      "E": "Incorreta. R$ 6,00 equivale a 5% (1 dia antes)."
+    },
+    "dica": "Note que os distratores trazem exatamente os descontos para 1 dia (R$ 6,00) e 3 dias (R$ 18,00). Confira a subtração das datas com calma: 09 - 07 = 2 dias!",
+    "visual": {
+      "type": "bar",
+      "title": "Descontos Possíveis sobre R$ 120,00",
+      "unit": "R$",
+      "labels": ["1 dia antes (5%)", "2 dias antes (10%)", "3 dias antes (15%)"],
+      "values": [6, 12, 18],
+      "highlight": 1
+    }
+  },
+  {
+    "id": "2020-Q15",
+    "ano": 2020,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": "Tabela de notas de João:\nAvaliação | Nota\nPrimeira | 5,8\nSegunda | 6,5\nTerceira | 7,0\nQuarta | 8,2",
+    "imagem": null,
+    "enunciado": "Em um comunicado geral, no início do período letivo, a professora de Matemática informou que faria 5 (cinco) avaliações escritas durante o semestre e que a nota final da disciplina seria composta pela média aritmética dessas avaliações. Assim, a aprovação se daria pela média igual ou superior a 7,0 (sete) pontos. João, aluno desta turma, recebeu as notas das 4 (quatro) primeiras avaliações e organizou-as em uma sequência. Qual deverá ser a nota mínima de João, na quinta avaliação, para que ele obtenha aprovação no semestre?",
+    "alternativas": {
+      "A": "7,5",
+      "B": "8,0",
+      "C": "7,0",
+      "D": "6,0",
+      "E": "6,5"
+    },
+    "gabarito": "A",
+    "correcao": "Para obter média aritmética igual a 7,0 em 5 avaliações, a soma total das 5 notas deve ser:\nSoma necessária = 5 × 7,0 = 35,0 pontos.\n\nSomando as 4 primeiras notas da tabela:\n5,8 + 6,5 + 7,0 + 8,2 = 27,5 pontos.\n\nPortanto, a nota mínima na 5ª avaliação será:\nx = 35,0 - 27,5 = 7,5.",
+    "explicacaoConteudo": "A média aritmética simples de n valores é a soma de todos eles dividida por n: M = (x₁ + x₂ + ... + xₙ) / n. Quando falta encontrar um dos valores para atingir uma média desejada, o caminho mais rápido é multiplicar a média alvo pela quantidade total de termos (M × n) e subtrair a soma dos termos já conhecidos.",
+    "analiseAlternativas": {
+      "A": "Correta. (5,8 + 6,5 + 7,0 + 8,2 + 7,5) ÷ 5 = 35,0 ÷ 5 = 7,0.",
+      "B": "Incorreta. Com 8,0, a média ficaria 35,5 ÷ 5 = 7,1 (acima do mínimo necessário).",
+      "C": "Incorreta. Com 7,0, a soma seria 34,5 e a média ficaria 6,9 (reprovado).",
+      "D": "Incorreta. Com 6,0, a soma seria 33,5 e a média ficaria 6,7.",
+      "E": "Incorreta. Com 6,5, a soma seria 34,0 e a média ficaria 6,8."
+    },
+    "dica": "Método dos desvios em relação à meta 7,0: 5,8 (-1,2), 6,5 (-0,5), 7,0 (0), 8,2 (+1,2). Somando os desvios: -1,2 - 0,5 + 0 + 1,2 = -0,5. Logo a 5ª nota precisa compensar +0,5 acima de 7,0: 7,0 + 0,5 = 7,5!",
+    "visual": {
+      "type": "bar",
+      "title": "Notas de João × Meta (7,0)",
+      "unit": "pts",
+      "labels": ["1ª Av.", "2ª Av.", "3ª Av.", "4ª Av.", "5ª Av. (mín.)"],
+      "values": [5.8, 6.5, 7.0, 8.2, 7.5],
+      "highlight": 4
+    }
+  },
+  {
+    "id": "2020-Q16",
+    "ano": 2020,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana (Áreas, Pitágoras, Ângulos)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A área de um terreno quadrado é igual a 100m². Nessas condições, o perímetro desse terreno é igual a:",
+    "alternativas": {
+      "A": "50",
+      "B": "10",
+      "C": "20",
+      "D": "25",
+      "E": "40"
+    },
+    "gabarito": "E",
+    "correcao": "1º passo: Encontrar o lado (L) do quadrado a partir da área.\nÁrea do quadrado: A = L² = 100 m² ⇒ L = √100 = 10 m.\n\n2º passo: Calcular o perímetro (soma dos 4 lados iguais).\nPerímetro = 4 × L = 4 × 10 = 40 m.",
+    "explicacaoConteudo": "Para um quadrado de lado L: Área = L² e Perímetro = 4 · L. É fundamental não confundir o lado (10 m) com o perímetro (40 m), nem dividir a área por 4 achando que 100 ÷ 4 = 25 seria o lado.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Equivale à metade da área (100 ÷ 2), sem relação com o perímetro.",
+      "B": "Incorreta. 10 m é a medida de apenas UM lado do quadrado, não do perímetro.",
+      "C": "Incorreta. 20 m corresponde ao semiperímetro (apenas dois lados).",
+      "D": "Incorreta. Erro clássico de dividir a área por 4 (100 ÷ 4 = 25) em vez de extrair a raiz quadrada.",
+      "E": "Correta. L = √100 = 10 m ⇒ Perímetro = 4 × 10 = 40 m."
+    },
+    "dica": "Sempre que receber a ÁREA de um quadrado, a primeira operação é tirar a RAIZ QUADRADA para achar o lado; só depois multiplique o lado por 4 para achar o perímetro.",
+    "visual": {
+      "type": "diagram",
+      "kind": "retangulo",
+      "title": "Terreno Quadrado: Área = 100 m² → Lado = 10 m → Perímetro = 40 m",
+      "params": {
+        "base": 10,
+        "altura": 10,
+        "unidade": "m",
+        "area": 100,
+        "perimetro": 40
+      }
+    }
+  },
+  {
+    "id": "2020-Q17",
+    "ano": 2020,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica (Velocidade, Leis de Newton, SI)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Analise as afirmativas:\nI. A velocidade média de um móvel que percorre 80m em 5s é de 16m/s.\nII. 72km/h equivalem a 20m/s.\nIII. 1,0 newton equivale a 10 metros.\n\nAssinale a alternativa que apresenta a(s) afirmativa(s) CORRETA(S):",
+    "alternativas": {
+      "A": "I e III, apenas",
+      "B": "I e II, apenas",
+      "C": "II e III, apenas",
+      "D": "II, apenas",
+      "E": "I, II e III"
+    },
+    "gabarito": "B",
+    "correcao": "I. VERDADEIRA. A velocidade média é v = Δs / Δt = 80 m / 5 s = 16 m/s.\nII. VERDADEIRA. Para converter km/h em m/s, divide-se por 3,6: 72 ÷ 3,6 = 20 m/s.\nIII. FALSA. Newton (N) é a unidade de força no Sistema Internacional (1 N = 1 kg·m/s²), enquanto metro (m) é unidade de comprimento. São grandezas físicas diferentes e não podem ser convertidas entre si.",
+    "explicacaoConteudo": "Velocidade escalar média é dada por vₘ = Δs / Δt (no SI, em m/s). O fator de conversão entre km/h e m/s é 3,6 (divide-se por 3,6 para passar de km/h para m/s; multiplica-se por 3,6 no sentido inverso). Além disso, só é possível converter unidades de uma mesma grandeza física.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A afirmativa III é fisicamente absurda (força não equivale a comprimento).",
+      "B": "Correta. Apenas I e II estão corretas.",
+      "C": "Incorreta. A afirmativa III é falsa.",
+      "D": "Incorreta. I também é verdadeira (80 ÷ 5 = 16 m/s).",
+      "E": "Incorreta. III é falsa."
+    },
+    "dica": "Memorize as conversões rápidas por 3,6: 36 km/h = 10 m/s; 72 km/h = 20 m/s; 108 km/h = 30 m/s. E desconfie imediatamente quando uma questão igualar unidades de grandezas distintas (Newton vs metro)!",
+    "visual": {
+      "type": "formula",
+      "title": "Cinemática e Conversão de Unidades",
+      "steps": [
+        "I) vₘ = Δs / Δt = 80 m / 5 s = 16 m/s  (Correta)",
+        "II) 72 km/h ÷ 3,6 = 20 m/s  (Correta)",
+        "III) Newton (Força) ≠ Metro (Comprimento)  (Falsa)"
+      ],
+      "highlight": "Corretas: apenas I e II"
+    }
+  },
+  {
+    "id": "2020-Q18",
+    "ano": 2020,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica (Velocidade, Leis de Newton, SI)",
+    "textoApoio": "No dia 21 de maio do ano de 2018, os caminhoneiros iniciaram no Brasil uma greve, chamada Greve do Diesel, que durou até o dia 30 de maio. Entre as principais consequências da greve dos caminhoneiros estavam o desabastecimento de produtos alimentícios nos supermercados e a falta de combustível nos postos, pois os caminhões que geralmente realizam estas atividades estavam parados. Com isso, quando era divulgado que algum posto estava com novos estoques de combustível, o que se observava era a formação de enormes filas de motoristas na esperança de poderem reabastecer seus veículos. No entanto, como os estoques não eram grandes, a maioria deles não conseguia abastecer, e o que se via era um grande número de pessoas fazendo uso das Leis de Newton ao empurrarem seus automóveis, sem combustível, nas ruas ao redor desses postos.",
+    "imagem": null,
+    "enunciado": "Em relação às aplicações das Leis de Newton, quando empurramos um carro sem combustível, considerando uma situação em que a rua seja plana, analise as afirmações abaixo e marque V para alternativas verdadeiras e F para as alternativas falsas.\n(  ) Ao empurrar o carro, a força que fazemos sobre o carro é maior que a força que o carro faz sobre nós.\n(  ) A força resultante que atua sobre o carro é igual ao produto da massa do carro pela aceleração que ele adquire.\n(  ) Quando o carro inicia o movimento, a força resultante sobre ele é zero.\n\nA sequência que contém a ordem CORRETA das respostas é:",
+    "alternativas": {
+      "A": "V, V, F",
+      "B": "V, V, V",
+      "C": "F, F, V",
+      "D": "V, F, F",
+      "E": "F, V, F"
+    },
+    "gabarito": "E",
+    "correcao": "1ª afirmação (F): Pela 3ª Lei de Newton (Ação e Reação), a força que fazemos sobre o carro e a força que o carro faz sobre nós têm EXATAMENTE A MESMA INTENSIDADE (módulo), mesma direção e sentidos opostos. O carro se move não porque nossa força sobre ele é maior que a reação, mas porque a força resultante sobre o carro vence o atrito.\n2ª afirmação (V): É o enunciado direto da 2ª Lei de Newton (Princípio Fundamental da Dinâmica): F_R = m · a.\n3ª afirmação (F): Para o carro sair do repouso e iniciar o movimento, ele precisa sofrer aceleração (a ≠ 0). Pela 2ª Lei, se há aceleração, a força resultante sobre ele NÃO é zero (F_R ≠ 0).",
+    "explicacaoConteudo": "As três Leis de Newton regem o movimento dos corpos: 1ª Lei (Inércia): corpo em repouso tende a permanecer em repouso se F_R = 0; 2ª Lei (Dinâmica): F_R = m · a; 3ª Lei (Ação e Reação): pares de forças entre dois corpos distintos têm sempre módulos iguais, mesma direção e sentidos contrários — nunca se anulam porque atuam em corpos diferentes.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A 1ª afirmação viola a 3ª Lei de Newton (ação e reação têm módulos iguais).",
+      "B": "Incorreta. Apenas a 2ª afirmação é verdadeira.",
+      "C": "Incorreta. Inverte os valores da 2ª e da 3ª afirmações.",
+      "D": "Incorreta. A 1ª é falsa e a 2ª é verdadeira.",
+      "E": "Correta. A sequência correta é F, V, F."
+    },
+    "dica": "Pegadinha clássica da 3ª Lei de Newton: mesmo quando um objeto grande e um pequeno interagem (ou quando você empurra um carro e ele anda), as forças de ação e reação têm SEMPRE o mesmo módulo!",
+    "visual": {
+      "type": "table",
+      "title": "Aplicação das Leis de Newton ao Empurrar o Carro",
+      "headers": ["Afirmação", "Lei Envolvida", "Análise"],
+      "rows": [
+        ["Força no carro > força em nós", "3ª Lei (Ação e Reação)", "Falsa — módulos são sempre iguais"],
+        ["F_R = massa × aceleração", "2ª Lei (Dinâmica)", "Verdadeira — definição de F_R = m·a"],
+        ["Ao iniciar movimento, F_R = 0", "1ª e 2ª Leis", "Falsa — sair do repouso exige aceleração (F_R ≠ 0)"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q19",
+    "ano": 2020,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": "Texto 1:\n“Em 1869, um professor da Universidade de São Petersburgo, o russo Dmitri Mendeleev (1834–1907), concebeu um diagrama em que ordenava cerca de 60 elementos químicos então conhecidos em função de sua respectiva massa. Essa foi a primeira versão do que viria a ser conhecida como a moderna tabela periódica, hoje composta de 118 elementos, dispostos em 18 grupos (colunas) e 7 períodos (linhas).”\nFonte: Revista Pesquisa FAPESP, 2019.\n\nTexto 2:\n“Você já ouviu falar do ununênio? Ununênio, ou mesmo Eka-Frâncio, é como se chama, provisoriamente, aquele que será o elemento de número atômico 119 da tabela periódica. Ele se localizará na família dos metais alcalinos, se assemelhando ao lítio, sódio, potássio, rubídio, césio, e frâncio, sendo responsável por iniciar o oitavo período da tabela de Henry Moseley e representado pelo símbolo Uue.”\nFonte: PET Química UFC, 2019.",
+    "imagem": null,
+    "enunciado": "Os textos 1 e 2 referem-se à disposição dos elementos químicos inseridos nos últimos anos na atual Tabela Periódica e mencionam que estes encontram-se, respectivamente, nos 7º e 8º períodos. Indique a alternativa abaixo que melhor define os períodos na Tabela Periódica:",
+    "alternativas": {
+      "A": "Quantidade de elétrons na última camada.",
+      "B": "Quantidade de prótons na última camada.",
+      "C": "Quantidade de elétrons na camada de valência.",
+      "D": "Quantidade de camadas eletrônicas.",
+      "E": "Quantidade de prótons na camada de valência."
+    },
+    "gabarito": "D",
+    "correcao": "Na Tabela Periódica atual, organizada por número atômico crescente, as linhas horizontais são chamadas de períodos. O número do período em que um elemento está situado indica exatamente quantas camadas (níveis de energia) eletrônicas seu átomo possui no estado fundamental (por exemplo, elementos do 7º período têm 7 camadas: K, L, M, N, O, P, Q; o futuro elemento 119 iniciará o 8º período por possuir 8 camadas).",
+    "explicacaoConteudo": "A Tabela Periódica divide-se em 7 períodos (linhas horizontais) e 18 grupos/famílias (colunas verticais). O período indica o número de camadas eletrônicas do átomo. Já os grupos (especialmente os representativos) relacionam-se com a quantidade de elétrons na camada de valência (última camada). Prótons ficam no núcleo, jamais em camadas eletrônicas.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A quantidade de elétrons na última camada (camada de valência) caracteriza os grupos/famílias representativas, não os períodos.",
+      "B": "Incorreta. Prótons ficam no núcleo atômico, não em camadas eletrônicas.",
+      "C": "Incorreta. 'Última camada' e 'camada de valência' são sinônimos (mesmo erro da letra A).",
+      "D": "Correta. O número do período corresponde ao número de níveis/camadas eletrônicas ocupadas pelo átomo.",
+      "E": "Incorreta. Não existem prótons na camada de valência."
+    },
+    "dica": "Macete para não confundir: LINHAS horizontais (Períodos) = número de CAMADAS; COLUNAS verticais (Grupos/Famílias) = propriedades semelhantes / elétrons de VALÊNCIA.",
+    "visual": {
+      "type": "table",
+      "title": "Organização da Tabela Periódica",
+      "headers": ["Estrutura", "Direção", "O que indica no Átomo"],
+      "rows": [
+        ["Períodos (1 a 7)", "Linhas horizontais", "Quantidade de camadas eletrônicas (K, L, M...)"],
+        ["Grupos / Famílias (1 a 18)", "Colunas verticais", "Semelhança química / elétrons de valência"],
+        ["Número Atômico (Z)", "Ordem crescente", "Quantidade de prótons no núcleo"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q20",
+    "ano": 2020,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica (Velocidade, Leis de Newton, SI)",
+    "textoApoio": "Tabela de viagem com saída às 7h30min para Blumenau – SC:\nViajante | Origem | Distância | Velocidade Média\nPedro | Santa Rosa do Sul – SC | 380 km | 95 km/h\nPaulo | Rio do Sul – SC | 100 km | 50 km/h\nTiago | Concórdia – SC | 390 km | 65 km/h\nJoão | Videira – SC | 280 km | 40 km/h\nMarcos | São Bento do Sul – SC | 120 km | 40 km/h",
+    "imagem": null,
+    "enunciado": "Pedro, Paulo, Tiago, João e Marcos fizeram uma viagem com destino a Blumenau – SC. Todos iniciaram a viagem às 7h30min do mesmo dia. A tabela apresenta a cidade de origem de cada um, a distância entre Blumenau e a cidade de origem e a velocidade média da viagem. Assinale a alternativa que contém APENAS os indivíduos que concluíram a viagem antes do meio-dia.",
+    "alternativas": {
+      "A": "Pedro, Paulo e Marcos.",
+      "B": "Paulo, João e Marcos.",
+      "C": "Paulo, Tiago e João.",
+      "D": "Tiago, João e Marcos.",
+      "E": "Pedro, Paulo e Tiago."
+    },
+    "gabarito": "A",
+    "correcao": "Calculando o tempo de viagem (Δt = Δs / vₘ) e somando ao horário de saída (7h30min):\n• Pedro: 380 ÷ 95 = 4 h ⇒ chega às 7h30 + 4h = 11h30 (antes do meio-dia ✓)\n• Paulo: 100 ÷ 50 = 2 h ⇒ chega às 7h30 + 2h = 9h30 (antes do meio-dia ✓)\n• Tiago: 390 ÷ 65 = 6 h ⇒ chega às 7h30 + 6h = 13h30 (depois do meio-dia ✗)\n• João: 280 ÷ 40 = 7 h ⇒ chega às 7h30 + 7h = 14h30 (depois do meio-dia ✗)\n• Marcos: 120 ÷ 40 = 3 h ⇒ chega às 7h30 + 3h = 10h30 (antes do meio-dia ✓)\n\nLogo, apenas Pedro, Paulo e Marcos chegaram antes das 12h00.",
+    "explicacaoConteudo": "Da fórmula da velocidade média vₘ = Δs / Δt, isolamos o intervalo de tempo: Δt = Δs / vₘ. Como a distância está em km e a velocidade em km/h, o resultado sai diretamente em horas, sem necessidade de conversão para m/s.",
+    "analiseAlternativas": {
+      "A": "Correta. Pedro (11h30), Paulo (9h30) e Marcos (10h30) chegaram antes de 12h00.",
+      "B": "Incorreta. João levou 7h e chegou às 14h30.",
+      "C": "Incorreta. Tiago (13h30) e João (14h30) chegaram à tarde.",
+      "D": "Incorreta. Tiago e João chegaram após o meio-dia.",
+      "E": "Incorreta. Tiago levou 6h e chegou às 13h30."
+    },
+    "dica": "Atalho rápido: entre 7h30 e 12h00 há 4h30 de viagem. Basta checar quem tem Δt < 4,5 horas! Pedro (4h), Paulo (2h) e Marcos (3h) são os únicos.",
+    "visual": {
+      "type": "bar",
+      "title": "Duração da Viagem até Blumenau (Limite: 4,5 h)",
+      "unit": "h",
+      "labels": ["Pedro", "Paulo", "Tiago", "João", "Marcos"],
+      "values": [4, 2, 6, 7, 3],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2020-Q21",
+    "ano": 2020,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica (Velocidade, Leis de Newton, SI)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um piloto de Fórmula 1, durante a largada de uma corrida, ao observar as luzes de sinalização se apagarem, acelera seu carro até atingir a velocidade de 150 km/h. No entanto, ao avistar uma curva, observa que é necessário reduzir sua velocidade para 80 km/h, a fim de contorná-la com segurança. Com relação aos dados apresentados na situação acima, analise as afirmações abaixo:\nI. A energia cinética do carro de Fórmula 1 aumenta desde a largada até ele atingir 150 km/h.\nII. Quando o piloto diminui sua velocidade de 150 km/h para 80 km/h, a fim de contornar a curva com segurança, a energia cinética do carro é mantida constante.\nIII. As velocidades do carro de Fórmula 1 citadas no enunciado da questão são apresentadas no Sistema Internacional de Unidades.\nIV. O que permite ao piloto contornar a curva com seu carro é a existência da força de atrito entre os pneus e o asfalto.\n\nAssinale a alternativa que contém a sequência CORRETA de informações em relação ao enunciado da questão.",
+    "alternativas": {
+      "A": "II, III e IV estão corretas.",
+      "B": "I, III e IV estão corretas.",
+      "C": "II e III estão corretas.",
+      "D": "I e IV estão corretas.",
+      "E": "I e III estão corretas."
+    },
+    "gabarito": "D",
+    "correcao": "I. CORRETA. A energia cinética (Ec = m·v² / 2) depende diretamente da velocidade. Como o carro parte do repouso (0 km/h) e acelera até 150 km/h, sua energia cinética aumenta.\nII. INCORRETA. Ao reduzir a velocidade de 150 km/h para 80 km/h, a energia cinética diminui (não permanece constante).\nIII. INCORRETA. As velocidades estão em km/h, enquanto a unidade padrão de velocidade no Sistema Internacional de Unidades (SI) é o metro por segundo (m/s).\nIV. CORRETA. Sem a força de atrito entre os pneus e o asfalto (que atua como força centrípeta apontando para o centro da curva), o carro seguiria em linha reta pela inércia e sairia da pista.",
+    "explicacaoConteudo": "Energia cinética é a energia associada ao movimento: Ec = (m·v²)/2; logo, cresce ou diminui junto com a velocidade. No Sistema Internacional (SI), comprimento = metro (m), tempo = segundo (s) e velocidade = m/s (não km/h). Em curvas horizontais, o atrito lateral dos pneus fornece a força centrípeta necessária para mudar a direção do vetor velocidade.",
+    "analiseAlternativas": {
+      "A": "Incorreta. II (Ec constante) e III (km/h no SI) são falsas.",
+      "B": "Incorreta. III é falsa porque km/h não pertence ao SI.",
+      "C": "Incorreta. Tanto II quanto III estão erradas.",
+      "D": "Correta. Apenas as afirmações I e IV estão corretas.",
+      "E": "Incorreta. III está incorreta (o SI usa m/s)."
+    },
+    "dica": "Sempre que uma questão de Física mencionar 'Sistema Internacional de Unidades (SI)' e o texto mostrar km/h, minutos, gramas ou cm, acenda o alerta vermelho: no SI são m/s, segundos, kg e metros!",
+    "visual": {
+      "type": "table",
+      "title": "Análise Física da Corrida de F1",
+      "headers": ["Afirmação", "Conceito", "Veredicto"],
+      "rows": [
+        ["I. Ec aumenta até 150 km/h", "Ec = m·v² / 2", "Correta"],
+        ["II. Ec constante ao frear", "Redução de v reduz Ec", "Incorreta"],
+        ["III. km/h é unidade do SI", "SI usa m/s", "Incorreta"],
+        ["IV. Atrito permite a curva", "Atrito = força centrípeta", "Correta"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q22",
+    "ano": 2020,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Seres Vivos (Reinos, Bactérias, Fungos)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Sobre a classificação dos seres vivos, é CORRETO afirmar que:",
+    "alternativas": {
+      "A": "Bactérias e fungos fazem parte de um mesmo reino.",
+      "B": "O ornitorrinco apresenta bico e bota ovos, por isso é considerado ave.",
+      "C": "Morcego, pinguim e avestruzes fazem parte de uma mesma classe dentro do Reino Animalia.",
+      "D": "Cachorros e gatos pertencem ao mesmo filo, porém a espécies diferentes.",
+      "E": "O Reino Plantae (Reino Vegetal) engloba somente árvores de porte terrestre."
+    },
+    "gabarito": "D",
+    "correcao": "Cachorros (Canis lupus familiaris) e gatos (Felis catus) pertencem ambos ao Reino Animalia e ao Filo Chordata (cordados, animais com notocorda/coluna vertebral — e inclusive à mesma Classe Mammalia e Ordem Carnivora), mas pertencem a famílias, gêneros e espécies diferentes.",
+    "explicacaoConteudo": "Na sistemática biológica (Whittaker), os seres vivos organizam-se em 5 reinos (Monera, Protista, Fungi, Plantae, Animalia) e em categorias taxonômicas hierárquicas: Reino > Filo > Classe > Ordem > Família > Gênero > Espécie (ReFiCOFaGE). Quanto mais próxima a categoria compartilhada, maior o parentesco evolutivo.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Bactérias são procariontes do Reino Monera; fungos são eucariontes do Reino Fungi.",
+      "B": "Incorreta. O ornitorrinco é um mamífero (monotremado): possui pelos e glândulas mamárias que produzem leite para os filhotes.",
+      "C": "Incorreta. Morcego é da Classe Mammalia (mamífero voador), enquanto pinguim e avestruz são da Classe Aves.",
+      "D": "Correta. Ambos são do Filo Chordata (vertebrados), mas de espécies distintas.",
+      "E": "Incorreta. O Reino Plantae inclui também musgos (briófitas), samambaias (pteridófitas), gramíneas, ervas e até plantas aquáticas (como vitória-régia)."
+    },
+    "dica": "Cuidado com classificações baseadas só na aparência ou no meio onde vivem: morcego voa mas é mamífero; baleia nada mas é mamífero; ornitorrinco bota ovo mas é mamífero; pinguim não voa mas é ave!",
+    "visual": {
+      "type": "table",
+      "title": "Hierarquia Taxonômica: Cachorro × Gato",
+      "headers": ["Categoria (ReFiCOFaGE)", "Cachorro", "Gato"],
+      "rows": [
+        ["Reino", "Animalia", "Animalia"],
+        ["Filo", "Chordata", "Chordata"],
+        ["Classe", "Mammalia", "Mammalia"],
+        ["Família", "Canidae", "Felidae"],
+        ["Espécie", "Canis lupus familiaris", "Felis catus"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q23",
+    "ano": 2020,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República (Vargas, Ditadura, Neolib.)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em 15 de novembro de 1889, foi instaurada a República no Brasil, sistema que perdura até os dias atuais. Esse sistema é dividido em diferentes períodos históricos, dentre os quais: República Oligárquica, Era Vargas e Ditadura Militar. Relacione as afirmativas com os seus respectivos períodos históricos.\n1. República Oligárquica\n2. Era Vargas\n3. Ditadura Militar\n\n(  ) Período marcado por fraudes eleitorais, voto de cabresto, coronelismo e hegemonia política de São Paulo e Minas Gerais.\n(  ) Época marcada pelos atos institucionais. O AI-5 proibiu as manifestações contra o governo.\n(  ) Nesse período, o voto foi estendido para as mulheres.\n(  ) Ocorreu a revolta denominada Intentona Comunista, liderada pela Aliança Nacional Libertadora (ANL).\n(  ) Criação das leis trabalhistas, da Companhia Vale do Rio Doce e da Companhia Siderúrgica Nacional.\n(  ) Nesse período, foram realizadas construções consideradas faraônicas, como a ponte Rio-Niterói, Usina Hidrelétrica de Itaipu e Rodovia Transamazônica.\n(  ) Período conhecido pela Política do Café com Leite.\n\nAssinale a sequência CORRETA de preenchimento dos parênteses de cima para baixo:",
+    "alternativas": {
+      "A": "1 - 3 - 2 - 1 - 2 - 3 - 1",
+      "B": "1 - 3 - 2 - 2 - 2 - 3 - 1",
+      "C": "2 - 3 - 2 - 3 - 2 - 3 - 3",
+      "D": "3 - 3 - 2 - 1 - 2 - 3 - 1",
+      "E": "1 - 3 - 2 - 2 - 3 - 3 - 2"
+    },
+    "gabarito": "B",
+    "correcao": "Relacionando cada item:\n• (1) Fraudes eleitorais, voto de cabresto, coronelismo, hegemonia de SP e MG → República Oligárquica (1894–1930).\n• (3) Atos Institucionais e AI-5 (1968) → Ditadura Militar (1964–1985).\n• (2) Voto feminino (Código Eleitoral de 1932) → Era Vargas (1930–1945).\n• (2) Intentona Comunista pela ANL (1935) → Era Vargas.\n• (2) Leis trabalhistas (CLT, 1943), CSN (1941) e Vale do Rio Doce (1942) → Era Vargas.\n• (3) Obras faraônicas do 'Milagre Econômico' (Ponte Rio-Niterói, Itaipu, Transamazônica) → Ditadura Militar.\n• (1) Política do Café com Leite (alternância SP/MG) → República Oligárquica.\n\nSequência: 1 - 3 - 2 - 2 - 2 - 3 - 1.",
+    "explicacaoConteudo": "Três grandes períodos republicanos caem com altíssima frequência no IFC: (1) República Oligárquica (1894–1930): coronelismo, voto de cabresto, Política dos Governadores e Café com Leite; (2) Era Vargas (1930–1945): voto feminino, trabalhismo/CLT, industrialização estatal (CSN, Vale) e repressão à ANL (1935) e Estado Novo; (3) Ditadura Militar (1964–1985): Atos Institucionais (AI-5), censura, bipartidarismo e grandes obras de infraestrutura.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Coloca a Intentona Comunista (1935) na República Oligárquica (1), mas ocorreu na Era Vargas (2).",
+      "B": "Correta. Todas as 7 associações estão historicamente exatas: 1 - 3 - 2 - 2 - 2 - 3 - 1.",
+      "C": "Incorreta. Atribui coronelismo e Café com Leite incorretamente a outros períodos.",
+      "D": "Incorreta. Coloca coronelismo na Ditadura Militar (3) e Intentona na República Oligárquica (1).",
+      "E": "Incorreta. Atribui a CLT/CSN à Ditadura Militar (3) e Café com Leite à Era Vargas (2)."
+    },
+    "dica": "Basta comparar as letras A e B: elas só diferem no 4º item! Lembrando que a Intentona Comunista foi em 1935 (plena Era Vargas, com Luís Carlos Prestes), você elimina a A imediatamente.",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos Históricos da República Brasileira",
+      "events": [
+        {"year": "1894–1930", "label": "República Oligárquica: Café com Leite, coronelismo, voto de cabresto"},
+        {"year": "1932–1943", "label": "Era Vargas: Voto feminino (32), ANL (35), CSN (41), Vale (42), CLT (43)"},
+        {"year": "1964–1985", "label": "Ditadura Militar: AI-5 (1968), Ponte Rio-Niterói, Itaipu, Transamazônica"}
+      ]
+    }
+  },
+  {
+    "id": "2020-Q24",
+    "ano": 2020,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República (Vargas, Ditadura, Neolib.)",
+    "textoApoio": "Os 15 primeiros anos do Governo Vargas (1930–1945), assim como os quase quatro seguintes (1951–1954) foram profundamente marcantes para o Brasil. Para entender esses governos, contamos com trabalhos de fôlego de vários pesquisadores que detalharam fatos marcantes como a guerra civil de São Paulo (1932), as revoltas da Aliança Nacional Libertadora (1935), a tentativa dos integralistas de tomar o poder (1938) e a entrada do país na Segunda Guerra Mundial (1942), dentre outros temas, tais como o incremento da indústria nacional, a oficialização do samba, a extensão do direito de voto às mulheres e a invenção do trabalhismo.\n\nFonte: MOURELLE, T. C. Disponível em: https://www.cafehistoria.com.br/as-varias-faces-de-vargas/. Acesso em: 25 jun. 2019.",
+    "imagem": "img/2020/p22_0.jpeg",
+    "enunciado": "A partir do texto e da imagem, julgue as afirmativas a seguir quanto às várias versões da ilustração de Getúlio Vargas, considerando a sequência da esquerda para a direita:\nI. O primeiro Vargas pode ser associado ao momento em que ele tomou o poder pelo movimento de 1930, que depôs o presidente Washington Luís e pôs fim à política do café com leite.\nII. O segundo Vargas pode ser associado ao momento em que ele foi eleito indiretamente pela Constituição de 1934, a qual trouxe direitos trabalhistas, algo inédito na história brasileira.\nIII. O terceiro Vargas pode ser associado ao momento em que ele, inspirado pela Revolução Russa de 1917, decretou um regime autoritário conhecido como Estado Novo.\nIV. O quarto Vargas pode ser associado ao período em que ele se afastou da política nacional em decorrência de sua deposição após a derrota do Brasil na II Guerra Mundial.\nV. O quinto Vargas pode ser associado ao momento em que ele foi eleito democraticamente e terminou seu mandato e sua vida com o suicídio.\n\nAgora, assinale a alternativa que contém as afirmativas CORRETAS:",
+    "alternativas": {
+      "A": "I, III e V, apenas.",
+      "B": "II, IV e V, apenas.",
+      "C": "I e II, apenas.",
+      "D": "I, II e V, apenas.",
+      "E": "III e IV, apenas."
+    },
+    "gabarito": "D",
+    "correcao": "Analisando as 5 figuras da esquerda para a direita:\nI. CORRETA: Revolução de 1930 (Vargas fardado/gaúcho), que depôs Washington Luís e encerrou a República Oligárquica (Café com Leite) — Governo Provisório (1930–1934).\nII. CORRETA: Governo Constitucional (1934–1937), eleito indiretamente pela Assembleia Constituinte conforme a Constituição de 1934, que institucionalizou direitos trabalhistas.\nIII. INCORRETA: O Estado Novo (1937–1945) foi uma ditadura anticomunista inspirada em regimes fascistas europeus (como Itália e Polônia), e NÃO na Revolução Russa socialista de 1917!\nIV. INCORRETA: O Brasil NÃO foi derrotado na II Guerra Mundial — integrou os Aliados e saiu VITORIOSO (inclusive a vitória contra o fascismo evidenciou a contradição de manter uma ditadura no Brasil, levando à deposição de Vargas em 1945 e seu retiro temporário em São Borja/RS).\nV. CORRETA: Governo Democrático (1951–1954), eleito pelo voto direto em 1950, encerrado com seu suicídio de pijama no Palácio do Catete em 24/08/1954 (ilustrado com a arma na mão).",
+    "explicacaoConteudo": "A trajetória política de Getúlio Vargas divide-se em: Governo Provisório (1930–1934), Governo Constitucional (1934–1937), Estado Novo ditatorial de inspiração autoritária/fascista (1937–1945), afastamento/senado (1945–1950) e Segundo Governo eleito democraticamente (1951–1954), marcado pela criação da Petrobras e pelo suicídio em 1954.",
+    "analiseAlternativas": {
+      "A": "Incorreta. III é falsa porque o Estado Novo era anticomunista, não inspirado na Revolução Russa.",
+      "B": "Incorreta. IV é falsa porque o Brasil foi vitorioso, e não derrotado, na II Guerra Mundial.",
+      "C": "Incorreta. V também está correta.",
+      "D": "Correta. Apenas I, II e V são verdadeiras.",
+      "E": "Incorreta. Tanto III quanto IV contêm erros históricos graves."
+    },
+    "dica": "Fique atento a detalhes trocados em História: o Brasil lutou com os EUA/Aliados e VENCEU a 2ª Guerra (logo IV é falsa), e o Estado Novo usou o medo do comunismo (Plano Cohen) para dar o golpe em 1937 (logo III é falsa).",
+    "visual": {
+      "type": "timeline",
+      "title": "As 5 Fases de Getúlio Vargas na Ilustração",
+      "events": [
+        {"year": "1930–1934", "label": "1º Vargas: Revolução de 1930 e Governo Provisório"},
+        {"year": "1934–1937", "label": "2º Vargas: Constituição de 1934 e Governo Constitucional"},
+        {"year": "1937–1945", "label": "3º Vargas: Estado Novo (ditadura anticomunista)"},
+        {"year": "1945–1950", "label": "4º Vargas: Deposição após vitória aliada na 2ª Guerra e retiro"},
+        {"year": "1951–1954", "label": "5º Vargas: Eleito pelo voto direto; suicídio em 1954"}
+      ]
+    }
+  },
+  {
+    "id": "2020-Q25",
+    "ano": 2020,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemp. (Guerras, Totalit., G. Fria)",
+    "textoApoio": "Disputando áreas de influência em várias regiões do mundo, soviéticos e estadunidenses geraram um período de graves tensões políticas, que ficou conhecido como Guerra Fria. Entre os principais alvos dos governos dos Estados Unidos e da União Soviética, nesse período, estavam os países subdesenvolvidos, como eram então chamadas as nações mais pobres da América Latina, da Ásia e da África. O período foi marcado por guerras em algumas regiões do planeta, alianças militares supranacionais, corrida militar nuclear armamentista e corrida espacial.\n\nFonte: COTRIM, G. História global. São Paulo: Saraiva, 2016, p.148.",
+    "imagem": null,
+    "enunciado": "Sobre a Guerra Fria, analise as seguintes afirmativas:\nI. A Guerra da Coreia (1950–1953) determinou a seguinte divisão: Coreia do Norte socialista e Coreia do Sul capitalista.\nII. Os Estados Unidos foram os primeiros a produzir e utilizar armas nucleares. A corrida nuclear foi denominada de “equilíbrio pelo terror”.\nIII. A corrida espacial foi marcada pelo pioneirismo soviético. A União Soviética foi o primeiro país a lançar um satélite artificial denominado Sputnik.\nIV. No período da Guerra Fria surgiu a Internet, que, no início, era restrita aos militares estadunidenses.\nV. Durante a Guerra Fria ocorreu a Guerra do Vietnã. Os Estados Unidos, contando com o apoio do Vietnã do Sul, em 1975, conseguiram unificar o país por meio do socialismo, criando a República Democrática do Vietnã.\n\nAssinale a alternativa CORRETA referente às afirmativas anteriores.",
+    "alternativas": {
+      "A": "Apenas as afirmativas II, III e V estão corretas.",
+      "B": "Todas as afirmativas estão corretas.",
+      "C": "Apenas a afirmativa IV está errada.",
+      "D": "Apenas as afirmativas I, II, III e IV estão corretas.",
+      "E": "Todas as afirmativas estão erradas."
+    },
+    "gabarito": "D",
+    "correcao": "I. CORRETA: O armistício da Guerra da Coreia (1953) manteve a divisão no paralelo 38°N: Norte socialista e Sul capitalista.\nII. CORRETA: Os EUA lançaram as bombas atômicas em Hiroshima e Nagasaki (1945) e a corrida nuclear posterior entre EUA e URSS gerou o 'equilíbrio pelo terror' (destruição mútua assegurada).\nIII. CORRETA: A URSS inaugurou a corrida espacial lançando o satélite Sputnik em 1957 (e levando o primeiro humano ao espaço, Yuri Gagarin, em 1961).\nIV. CORRETA: A Arpanet, precursora da Internet, foi criada no fim da década de 1960 para interligar bases militares e centros de pesquisa dos EUA em caso de ataque nuclear.\nV. INCORRETA: Na Guerra do Vietnã, os EUA foram DERROTADOS! Em 1975, o Vietnã do Norte comunista tomou Saigon e unificou o país sob o socialismo (República Socialista do Vietnã), contra a vontade dos EUA.",
+    "explicacaoConteudo": "A Guerra Fria (1947–1991) foi a disputa geopolítica, ideológica, tecnológica e militar indireta entre EUA (capitalismo) e URSS (socialismo). Suas principais marcas foram a corrida armamentista/nuclear, a corrida espacial, conflitos periféricos ('guerras quentes' como Coreia e Vietnã) e avanços científicos militares que originaram tecnologias atuais como a Internet.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A afirmativa V está errada (os EUA perderam a Guerra do Vietnã, não unificaram o país pelo socialismo).",
+      "B": "Incorreta. A V é falsa.",
+      "C": "Incorreta. A IV é verdadeira (Arpanet surgiu como rede militar estadunidense na Guerra Fria), e quem está errada é a V.",
+      "D": "Correta. I, II, III e IV são verdadeiras; apenas V é falsa.",
+      "E": "Incorreta. Quatro das cinco afirmativas estão corretas."
+    },
+    "dica": "Leia a afirmativa V com muita atenção até o fim: faz algum sentido os Estados Unidos (líder capitalista!) quererem 'unificar o país por meio do socialismo'? Claro que não — essa contradição entrega o erro na hora!",
+    "visual": {
+      "type": "timeline",
+      "title": "Eventos-Chave da Guerra Fria",
+      "events": [
+        {"year": "1945", "label": "EUA usam armas nucleares; início da corrida atômica"},
+        {"year": "1950–1953", "label": "Guerra da Coreia: divisão Norte socialista × Sul capitalista"},
+        {"year": "1957", "label": "URSS lança o Sputnik (pioneirismo espacial soviético)"},
+        {"year": "1969", "label": "ARPANET (origem militar da Internet nos EUA)"},
+        {"year": "1975", "label": "Fim da Guerra do Vietnã: derrota dos EUA e unificação socialista pelo Norte"}
+      ]
+    }
+  },
+  {
+    "id": "2020-Q26",
+    "ano": 2020,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5a",
+    "topico": "História Geral (Antiga à Rev. Francesa)",
+    "textoApoio": "Em 2019, a morte de Leonardo da Vinci completa 500 anos. Leia abaixo o texto sobre este homem que viveu no período histórico conhecido como Renascimento:\n\nNascido em 1452, filho bastardo de uma camponesa e de um tabelião bem de vida, Da Vinci ajudou a formatar o método científico e enveredou pelas mais diversas ciências: da botânica à engenharia militar, da cartografia à ótica, da anatomia à geologia. Deixou mais de 7.000 papéis com desenhos, projetos, esboços, perguntas (“o que é a alma?”) e listas de tarefas (“descrever as causas da risada”), hoje preservados em bibliotecas europeias e na coleção privada de Bill Gates. [...] Ele mudou a forma como as narrativas são estruturadas, como as madonas são pintadas, como a luz e a cor são usadas nas composições, e pintou os quadros mais famosos do mundo: “Mona Lisa” e “A última ceia”. [...] Leitor de Euclides e Arquimedes e estudioso do latim, Da Vinci desenhava plantas e máquinas voadoras e esboçou um projeto para desviar o curso do Rio Arno de Florença a Pisa.\n\nFonte: O Globo, 2019.",
+    "imagem": null,
+    "enunciado": "Assinale as alternativas abaixo e assinale aquela que contém as características do renascimento cultural italiano, presentes no breve texto sobre Da Vinci.",
+    "alternativas": {
+      "A": "Empenho em descobertas científicas, observação da natureza e seus fenômenos, elaboração de pinturas realistas com temas religiosos.",
+      "B": "Exclusivismo italiano, sobretudo em Florença, criação de novas formas de pintar utilizando luz e cor, admiração dos filósofos e estudiosos orientais.",
+      "C": "Busca por aperfeiçoamento em diversas áreas do conhecimento, valorização de pinturas realistas com temas exclusivamente não religiosos.",
+      "D": "Sobreposição dos valores da ciência e da razão aos valores religiosos, desprezo pela cultura clássica greco-romana, valorização de pinturas realistas.",
+      "E": "Valorização dos princípios do humanismo, busca de explicações racionais para o funcionamento do mundo e pinturas com temas exclusivamente religiosos."
+    },
+    "gabarito": "ANULADA",
+    "correcao": "QUESTÃO ANULADA PELA BANCA DO IFC.\nPor que foi anulada?\n1) Erro de formulação no enunciado: \"Assinale as alternativas abaixo e assinale aquela...\".\n2) Falta de alternativa totalmente correta em relação ao texto e à História: a alternativa originalmente pretendida seria (A), mas ela afirma \"elaboração de pinturas realistas com temas religiosos\" — porém o texto cita tanto temas religiosos (\"madonas\", \"A última ceia\") quanto obras seculares/profanas (\"Mona Lisa\"), além de não explicitar o termo \"pinturas realistas\". Já as demais alternativas possuem erros históricos claros: (B) fala em \"exclusivismo italiano\" e \"estudiosos orientais\" (quando o texto cita Euclides, Arquimedes e latim — cultura greco-romana); (C) diz \"exclusivamente não religiosos\" (contradiz \"A última ceia\" e \"madonas\"); (D) diz \"desprezo pela cultura clássica greco-romana\" (oposto do Renascimento!); e (E) diz \"exclusivamente religiosos\" (contradiz \"Mona Lisa\").",
+    "explicacaoConteudo": "O Renascimento Cultural (séculos XIV–XVI, originado na Península Ibérica/Italiana — especialmente Florença — e difundido pela Europa) teve como marcas: (1) Humanismo e Antropocentrismo (valorização do ser humano sem abandonar totalmente a religiosidade); (2) Racionalismo e empirismo/cientificismo (observação da natureza e método científico); (3) Inspiração na Antiguidade Clássica greco-romana (Euclides, Arquimedes, latim); (4) Polimatia ('homem universal', como Da Vinci); (5) Realismo, perspectiva e jogos de luz e sombra nas artes, retratando TANTO temas religiosos quanto profanos.",
+    "analiseAlternativas": {
+      "A": "Mais próxima, mas problemática ao restringir ou enfatizar 'pinturas realistas com temas religiosos' sem respaldo completo no texto (que destaca Mona Lisa e não menciona 'pinturas realistas').",
+      "B": "Incorreta. O Renascimento não foi exclusivo da Itália e inspirou-se na cultura clássica greco-romana, não em estudiosos orientais.",
+      "C": "Incorreta. A arte renascentista NÃO tinha temas 'exclusivamente não religiosos' (havia forte patrocínio da Igreja, ex.: 'A última ceia').",
+      "D": "Incorreta. O Renascimento VALORIZOU profundamente a cultura clássica greco-romana (não a desprezou).",
+      "E": "Incorreta. A arte renascentista NÃO teve temas 'exclusivamente religiosos' (ex.: 'Mona Lisa', mitologia clássica)."
+    },
+    "dica": "Sempre desconfie das palavras absolutas 'exclusivamente', 'apenas' e 'desprezo' em questões de História sobre o Renascimento: os renascentistas valorizaram a razão E a cultura clássica, pintando temas religiosos E profanos!",
+    "visual": {
+      "type": "table",
+      "title": "Características do Renascimento no Texto sobre Da Vinci",
+      "headers": ["Característica Renascentista", "Evidência no Texto"],
+      "rows": [
+        ["Cientificismo / Empirismo", "Ajudou a formatar o método científico; anatomia, ótica, botânica"],
+        ["Cultura Clássica Greco-Romana", "Leitor de Euclides e Arquimedes; estudioso do latim"],
+        ["Inovação Artística", "Uso de luz e cor; novas narrativas visuais"],
+        ["Temas Religiosos e Profanos", "Madonas e 'A última ceia' (religiosos) + 'Mona Lisa' (secular)"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q27",
+    "ano": 2020,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": "Mapa: \"PLACAS TECTÔNICAS NO MUNDO\" (Fonte: Atlas geográfico escolar, IBGE, 2006). Legenda indica: Área de choque de placas (setas convergentes) e Área de separação de placas (setas divergentes).",
+    "imagem": "img/2020/p25_0.jpeg",
+    "enunciado": "Observe o mapa abaixo, leia o enunciado e responda a questão. As placas tectônicas são imensos blocos rochosos de tamanhos e formas diversas e milhares de quilômetros de extensão que deslizam sobre o magma e constituem a litosfera. Ao se movimentar, esses blocos geram dois tipos principais de tectonismo: a colisão de placas tectônicas e o afastamento de placas tectônicas. Se tratando de colisão de placas tectônicas, o tipo de relevo que se constitui é:",
+    "alternativas": {
+      "A": "cadeias montanhosas",
+      "B": "dorsais oceânicas",
+      "C": "depressões",
+      "D": "planaltos",
+      "E": "planícies"
+    },
+    "gabarito": "A",
+    "correcao": "Quando duas placas tectônicas colidem (movimento convergente ou orogênese), a pressão lateral enruga e ergue a crosta terrestre (ou uma placa mergulha sob a outra em subducção), formando grandes cadeias montanhosas chamadas de dobramentos modernos — como a Cordilheira dos Andes (Placa de Nazca × Sul-Americana) e o Himalaia (Placa Indo-Australiana × Euro-Asiática).",
+    "explicacaoConteudo": "Os movimentos das placas tectônicas (impulsionados pelas correntes de convecção do manto) classificam-se principalmente em: (1) Convergentes (colisão): formam cadeias montanhosas (dobramentos modernos), fossas oceânicas, terremotos intensos e vulcanismo; (2) Divergentes (afastamento): permitem a ascensão de magma e formam dorsais mesoceânicas (cadeias submarinas, como no meio do Atlântico); (3) Transformantes: deslizamento lateral (ex.: Falha de San Andreas).",
+    "analiseAlternativas": {
+      "A": "Correta. A colisão (convergência) de placas gera dobramentos modernos, isto é, grandes cadeias montanhosas.",
+      "B": "Incorreta. Dorsais oceânicas formam-se no AFASTAMENTO (movimento divergente) de placas no assoalho oceânico.",
+      "C": "Incorreta. Depressões são áreas rebaixadas, geralmente resultantes de processos erosivos prolongados ou falhamentos (não é o relevo típico de colisão).",
+      "D": "Incorreta. Planaltos são superfícies irregulares em que predomina a erosão sobre a sedimentação.",
+      "E": "Incorreta. Planícies são áreas planas onde predomina a sedimentação recente."
+    },
+    "dica": "Guarde a dupla oposta que sempre cai em provas: COLISÃO (convergente) → Cadeias Montanhosas (Andes, Himalaia); AFASTAMENTO (divergente) → Dorsais Oceânicas (Dorsal Mesoatlântica).",
+    "visual": {
+      "type": "table",
+      "title": "Movimentos das Placas Tectônicas e Relevos Formados",
+      "headers": ["Tipo de Limite", "Movimento", "Relevo / Fenômeno Típico", "Exemplo"],
+      "rows": [
+        ["Convergente", "Colisão (choque)", "Cadeias montanhosas e fossas", "Andes e Himalaia"],
+        ["Divergente", "Afastamento", "Dorsais oceânicas (nova crosta)", "Dorsal Mesoatlântica"],
+        ["Transformante", "Deslizamento lateral", "Falhas sísmicas", "Falha de San Andreas"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q28",
+    "ano": 2020,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": "Diagrama de bacia hidrográfica indicando: Divisores de água, Nascente, Alto curso, Médio curso, Baixo curso, Rio principal, Afluente (margem esquerda e margem direita), Subafluente, Ilha fluvial, Meandro e Foz em delta.\nFonte: LUCCI, E. A.; BRANCO, A. L.; MENDONÇA, C. Território e sociedade no mundo globalizado. São Paulo: Saraiva, 2016.",
+    "imagem": "img/2020/p26_0.jpeg",
+    "enunciado": "A imagem a seguir representa uma bacia hidrográfica. Sobre bacias hidrográficas, analise os itens a seguir, indicando (V) para Verdadeiro ou (F) para Falso.\n(  ) Uma bacia hidrográfica é formada por um rio principal que recebe as águas de seus afluentes e subafluentes, que, por sua vez, são formados pela captação das águas das chuvas e pelas nascentes.\n(  ) A área da bacia hidrográfica é delimitada pelo relevo, e os pontos mais altos são denominados divisores de águas.\n(  ) A foz em delta ocorre quando o rio acumula sedimentos no leito, formando ilhas fluviais no final do seu curso, e as águas correm ramificadas.\n(  ) A dinâmica de escoamento e a infiltração de água não estão associadas ao tipo de ocupação do solo.\n(  ) A maior parte das grandes bacias hidrográficas tem suas águas levadas pelos rios principais para os mares e oceanos.\n\nA sequência CORRETA de preenchimento dos parênteses, de cima para baixo, é:",
+    "alternativas": {
+      "A": "F - V - V - V - F",
+      "B": "V - F - F - V - F",
+      "C": "V - V - V - F - V",
+      "D": "F - F - F - F - F",
+      "E": "V - V - V - V - V"
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada item (a própria figura ajuda a confirmar os três primeiros!):\n1) (V) Uma bacia reúne rio principal, afluentes e subafluentes alimentados por nascentes e chuvas.\n2) (V) Como mostra o topo do desenho, os divisores de águas são os pontos mais elevados do relevo que separam bacias vizinhas.\n3) (V) Como aparece na parte direita do desenho ('Foz em delta'), o acúmulo de sedimentos forma ilhas e canais ramificados.\n4) (F) O tipo de ocupação do solo interfere DIRETAMENTE no escoamento e na infiltração: florestas favorecem a infiltração no lençol freático, enquanto asfalto/urbanização impermeabilizam o solo e aumentam o escoamento superficial (gerando enchentes).\n5) (V) A maioria das grandes bacias é exorreica, desaguando em mares ou oceanos (como Amazonas, Mississipi, Nilo).\n\nSequência: V - V - V - F - V.",
+    "explicacaoConteudo": "Bacia hidrográfica é a área de drenagem delimitada pelos divisores de águas (topos do relevo), onde as águas pluviais e das nascentes convergem para um rio principal até sua foz — que pode ser em estuário (canal único e aberto) ou em delta (vários canais entre bancos de sedimentos). A cobertura vegetal e o uso urbano do solo regulam a infiltração e o risco de cheias.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Erra o 1º, o 4º e o 5º itens.",
+      "B": "Incorreta. Erra os itens 2, 3, 4 e 5.",
+      "C": "Correta. Sequência exata: V - V - V - F - V.",
+      "D": "Incorreta. Apenas o 4º item é falso.",
+      "E": "Incorreta. O 4º item é falso porque a ocupação do solo (ex.: pavimentação ou desmatamento) altera muito a infiltração e o escoamento."
+    },
+    "dica": "Use a própria figura da questão como cola! Os termos 'Divisores de água', 'Subafluente', 'Afluente', 'Rio principal' e 'Foz em delta' estão literalmente escritos na ilustração!",
+    "visual": {
+      "type": "table",
+      "title": "Elementos de uma Bacia Hidrográfica",
+      "headers": ["Elemento", "Definição", "Presente na Imagem?"],
+      "rows": [
+        ["Divisores de água", "Partes mais altas do relevo que separam bacias", "Sim (topo esquerdo)"],
+        ["Nascente / Alto curso", "Onde o rio nasce e tem maior declividade", "Sim"],
+        ["Afluentes e subafluentes", "Rios que deságuam no rio principal ou em outro afluente", "Sim"],
+        ["Foz em delta", "Desembocadura ramificada com ilhas de sedimentos", "Sim (canto inferior direito)"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q29",
+    "ano": 2020,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urban., Campo)",
+    "textoApoio": "Imagem de satélite da região metropolitana da Grande Florianópolis mostrando as áreas urbanas contínuas de Palhoça, São José e Florianópolis (parte continental).\nFonte: Google Maps, 2019.",
+    "imagem": "img/2020/p27_0.jpeg",
+    "enunciado": "Observe a imagem da malha urbana de alguns municípios da Grande Florianópolis. A imagem apresenta uma vista aérea de quatro municípios: Biguaçu, São José, Palhoça e a parte continental de Florianópolis. Quando dois ou mais municípios passam a formar uma única malha urbana, na qual não se percebe facilmente os limites territoriais entre eles, no contexto da Geografia Urbana, acontece um fenômeno chamado de:",
+    "alternativas": {
+      "A": "hierarquia urbana",
+      "B": "integração",
+      "C": "conurbação",
+      "D": "metrópole",
+      "E": "urbanismo"
+    },
+    "gabarito": "C",
+    "correcao": "Conurbação é exatamente o processo de crescimento horizontal das cidades que faz com que as manchas urbanas de dois ou mais municípios vizinhos se encontrem e se fundam em uma malha contínua, tornando imperceptível na paisagem onde termina um município e começa o outro — como ocorre entre Florianópolis (Estreito/Capoeiras), São José, Palhoça e Biguaçu.",
+    "explicacaoConteudo": "Conceitos essenciais de Geografia Urbana: (1) Conurbação: união física das malhas urbanas de municípios vizinhos; (2) Região Metropolitana: conjunto de municípios integrados socioeconômica e administrativamente em torno de uma cidade-polo (metrópole); (3) Hierarquia urbana: rede de influência entre cidades (metrópoles globais/nacionais/regionais, centros locais); (4) Megalópole: conurbação entre duas ou mais metrópoles.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Hierarquia urbana refere-se aos diferentes níveis de importância e influência comercial/serviços entre cidades na rede urbana.",
+      "B": "Incorreta. 'Integração' é um termo genérico, não o conceito geográfico para fusão de manchas urbanas.",
+      "C": "Correta. Conurbação define a junção física das áreas urbanas de municípios limítrofes.",
+      "D": "Incorreta. Metrópole é a cidade-polo central de grande influência (ex.: Florianópolis), não o processo de fusão entre cidades.",
+      "E": "Incorreta. Urbanismo é a técnica/ciência de planejamento e organização das cidades."
+    },
+    "dica": "Palavra-chave infalível: 'única malha urbana, sem perceber os limites entre municípios' = CONURBAÇÃO! Em Santa Catarina, além da Grande Florianópolis, ocorre também entre Joinville/Araquari ou Itajaí/Balneário Camboriú.",
+    "visual": {
+      "type": "table",
+      "title": "Conceitos de Geografia Urbana",
+      "headers": ["Conceito", "Significado"],
+      "rows": [
+        ["Conurbação", "Encontro/fusão física das malhas urbanas de 2 ou mais cidades vizinhas"],
+        ["Metrópole", "Cidade principal que polariza serviços, empregos e fluxos regionais"],
+        ["Região Metropolitana", "Conjunto institucional de municípios integrados em torno de uma metrópole"],
+        ["Hierarquia Urbana", "Escala de subordinação e influência entre as cidades de uma rede"]
+      ]
+    }
+  },
+  {
+    "id": "2020-Q30",
+    "ano": 2020,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urban., Campo)",
+    "textoApoio": "A ilustração mostra o mapa do Brasil inclinado para o litoral leste devido ao acúmulo extremo de guarda-sóis e pessoas nas praias.",
+    "imagem": "img/2020/p28_0.jpeg",
+    "enunciado": "Durante o verão, principalmente nos meses de dezembro e janeiro, milhares de pessoas se deslocam para as diversas praias em todo o litoral brasileiro. Trata-se de férias escolares e quando muitos trabalhadores procuram também desfrutar de suas férias anuais. O elevado número de turistas também acaba atraindo para as cidades litorâneas diversos trabalhadores em busca de trabalho temporário. O nome dado a esse fenômeno é:",
+    "alternativas": {
+      "A": "migração pendular",
+      "B": "êxodo urbano",
+      "C": "êxodo rural",
+      "D": "nomadismo",
+      "E": "migração sazonal"
+    },
+    "gabarito": "E",
+    "correcao": "O deslocamento de pessoas que ocorre em determinadas estações ou épocas específicas do ano (como o verão, férias de dezembro/janeiro ou períodos de colheita agrícola), com retorno previsto ao local de origem após a temporada, denomina-se migração sazonal (ou temporária/transumância).",
+    "explicacaoConteudo": "Principais tipos de movimentos populacionais: (1) Migração sazonal: deslocamento periódico ligado às estações do ano, turismo de temporada ou safras agrícolas; (2) Migração pendular: deslocamento DIÁRIO entre cidade-dormitório e local de trabalho/estudo; (3) Êxodo rural: saída definitiva do campo rumo às cidades; (4) Nomadismo: modo de vida sem residência fixa.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Migração pendular é o vai-e-vem diário (casa–trabalho/escola–casa), típico das regiões metropolitanas.",
+      "B": "Incorreta. Êxodo urbano seria a saída em massa das cidades para o campo (não é deslocamento temporário de verão).",
+      "C": "Incorreta. Êxodo rural é a migração definitiva do campo para as cidades.",
+      "D": "Incorreta. Nomadismo envolve grupos sem moradia fixa permanente.",
+      "E": "Correta. Sazonal vem de 'estação/época do ano' — exatamente o caso das viagens de férias e empregos temporários de verão no litoral."
+    },
+    "dica": "Diferença rápida entre as duas que mais caem: PENDULAR = todo DIA (como um pêndulo que vai e volta no mesmo dia); SAZONAL = por ESTAÇÃO/TEMPORADA (verão, colheita, férias).",
+    "visual": {
+      "type": "table",
+      "title": "Tipos de Migração Interna",
+      "headers": ["Tipo de Migração", "Periodicidade", "Exemplo Típico"],
+      "rows": [
+        ["Migração Sazonal", "Estacional / temporária (meses)", "Turistas e trabalhadores de verão nas praias; safristas"],
+        ["Migração Pendular", "Diária (ida e volta no mesmo dia)", "Morar em Palhoça/São José e trabalhar em Florianópolis"],
+        ["Êxodo Rural", "Definitiva (longo prazo)", "Saída do campo para centros urbanos"],
+        ["Nomadismo", "Contínua (sem moradia fixa)", "Povos caçadores-coletores ou pastores nômades"]
+      ]
+    }
+  }
+]

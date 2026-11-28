@@ -1,0 +1,839 @@
+[
+  {
+    "id": "2013-Q26",
+    "ano": 2013,
+    "numero": 26,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": null,
+    "imagem": "img/2013/p18_0.jpeg",
+    "enunciado": "O gráfico abaixo mostra o faturamento mensal das empresas A e B no primeiro semestre de 2012.\n\nCom base nesse gráfico, podemos afirmar que:",
+    "alternativas": {
+      "A": "no mês de abril, a diferença de faturamentos foi maior que nos demais meses.",
+      "B": "no semestre, o faturamento total de B foi maior que o de A.",
+      "C": "a empresa A foi a que sofreu a maior queda de faturamento entre dois meses consecutivos.",
+      "D": "Houve um mês em que o faturamento da empresa A foi o dobro do faturamento da empresa B.",
+      "E": "a diferença entre os faturamentos totais do semestre excedeu os 60 milhões de reais."
+    },
+    "gabarito": "B",
+    "correcao": "Lendo os valores do gráfico de barras (em milhões de reais) mês a mês:\n• Jan: A = 20, B = 30\n• Fev: A = 40, B = 50\n• Mar: A = 30, B = 30\n• Abr: A = 60, B = 70\n• Mai: A = 50, B = 60\n• Jun: A = 80, B = 90\n\nSomando o semestre:\n• Total A = 20 + 40 + 30 + 60 + 50 + 80 = 280 milhões de reais.\n• Total B = 30 + 50 + 30 + 70 + 60 + 90 = 330 milhões de reais.\n\nLogo, o faturamento total da empresa B (R$ 330 milhões) foi maior que o da empresa A (R$ 280 milhões), confirmando a alternativa B.",
+    "explicacaoConteudo": "Em gráficos de colunas agrupadas, cada categoria no eixo horizontal (aqui, os meses de jan a jun) possui duas barras paralelas identificadas pela legenda (branca = empresa A; preta = empresa B). Para comparar totais semestrais, quedas mensais e diferenças pontuais, basta extrair os pares de valores alinhados às linhas pontilhadas do eixo vertical e realizar adições ou subtrações simples.",
+    "analiseAlternativas": "A) Incorreta — Em abril, a diferença entre B e A foi de 70 − 60 = 10 milhões, exatamente igual à diferença de janeiro (30 − 20 = 10), fevereiro (50 − 40 = 10), maio (60 − 50 = 10) e junho (90 − 80 = 10).\nB) Correta — Em todos os meses B faturou igual ou mais que A (B = 330 milhões no semestre contra A = 280 milhões).\nC) Incorreta — De fevereiro para março, A caiu 10 milhões (40 → 30), enquanto B caiu 20 milhões (50 → 30); portanto, B sofreu a maior queda consecutiva.\nD) Incorreta — Em nenhum mês a barra de A superou a de B (em março empataram em 30 milhões; nos demais meses, A ficou sempre abaixo de B).\nE) Incorreta — A diferença entre os totais do semestre foi de 330 − 280 = 50 milhões de reais, valor inferior a 60 milhões.",
+    "dica": "Em questões de gráfico comparativo, antes mesmo de somar tudo, olhe se uma coluna é sempre maior ou igual à outra em todos os meses: aqui a barra preta (B) nunca fica abaixo da branca (A), o que garante imediatamente que o total de B é maior!",
+    "visual": {
+      "type": "table",
+      "title": "Faturamento Mensal no 1º Semestre de 2012 (R$ milhões)",
+      "headers": ["Mês", "Empresa A", "Empresa B", "Diferença (B − A)"],
+      "rows": [
+        ["Janeiro", "20", "30", "10"],
+        ["Fevereiro", "40", "50", "10"],
+        ["Março", "30", "30", "0"],
+        ["Abril", "60", "70", "10"],
+        ["Maio", "50", "60", "10"],
+        ["Junho", "80", "90", "10"],
+        ["Total Semestre", "280", "330", "50"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q27",
+    "ano": 2013,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "Texto 8\n\n“Artigo 1º – Sua Sagrada Majestade El-Rei de Portugal promete (…) admitir para sempre de aqui em diante, no Reino de Portugal, os panos de lãs e mais fábricas de lanifícios da Inglaterra (…)\nArtigo 2º – É estipulado que Sua Sagrada e Real Majestade Britânica (…) será obrigada para sempre, de aqui em diante, admitir na Grã-Bretanha os vinhos de Portugal (...)” (Tratado de Methuen, 17 de Dezembro de 1703).\n\nTexto 9\n\n“O Tratado de Methuen legalizou uma saída constante de capitais de Portugal para a Inglaterra. O ouro e o diamante brasileiros sustentaram as importações de produtos ingleses e promoveram uma acumulação primitiva de capitais que permitiu à burguesia manufatureira britânica aplicar recursos em inovações técnicas de que resultou a Revolução Industrial.” (ALBUQUERQUE, M.M. Pequena História da Formação Social Brasileira. 2ª ed. Rio de Janeiro, Graal, 1981, p.100).",
+    "imagem": null,
+    "enunciado": "Com base nos textos 8 e 9 e seus conhecimentos sobre o tema, é possível afirmar que:",
+    "alternativas": {
+      "A": "o ouro e o diamante brasileiros permitiram a Portugal comprar “panos de lãs e mais fábricas de lanifícios” da Inglaterra e fazer a Revolução Industrial em Portugal.",
+      "B": "o ouro e o diamante brasileiros serviram para o Brasil comprar os “panos de lãs e mais fábricas de lanifícios” da Inglaterra e os vinhos de Portugal.",
+      "C": "o ouro e o diamante brasileiros serviram para a Inglaterra comprar “panos de lãs e mais fábricas de lanifícios” de Portugal e para financiar o surgimento da Revolução Industrial.",
+      "D": "o ouro e o diamante brasileiros serviram para Portugal comprar os “panos de lãs e mais fábricas de lanifícios” da Inglaterra e que este ouro contribuiu para o surgimento da Revolução Industrial.",
+      "E": "o ouro e o diamante brasileiros permitiram ao Brasil comprar “panos de lãs e mais fábricas de lanifícios” da Inglaterra e fazer a Revolução Industrial no Brasil."
+    },
+    "gabarito": "D",
+    "correcao": "Pelo Tratado de Methuen (Tratado dos Panos e Vinhos, de 1703), Portugal abriu seu mercado aos tecidos (lanifícios) ingleses em troca de tarifas preferenciais para os vinhos portugueses na Grã-Bretanha. Como o valor dos tecidos industrializados superava em muito o dos vinhos, Portugal passou a ter déficits constantes com a Inglaterra e pagava essa diferença com o ouro e os diamantes extraídos da colônia brasileira (Minas Gerais). Assim, a riqueza mineral do Brasil acabou escoando para os cofres britânicos, financiando a acumulação primitiva de capitais que impulsionou a Revolução Industrial na Inglaterra — exatamente o que afirma a alternativa D.",
+    "explicacaoConteudo": "No século XVIII, o ciclo minerador brasileiro integrou-se ao capitalismo europeu de forma assimétrica. Enquanto o Brasil colônia enviava o quinto e outras taxas à metrópole portuguesa, o Tratado de Methuen (1703) desestimulou a manufatura em Portugal e transferiu o excedente aurífero luso-brasileiro para a Inglaterra, fortalecendo a burguesia manufatureira e o sistema financeiro britânicos às vésperas da Primeira Revolução Industrial (meados do século XVIII).",
+    "analiseAlternativas": "A) Incorreta — A Revolução Industrial pioneira ocorreu na Inglaterra, não em Portugal, que justamente se atrasou industrialmente por importar manufaturas inglesas.\nB) Incorreta — Quem importava os panos ingleses sob o Tratado de Methuen era Portugal (o Brasil era colônia submetida ao pacto colonial), e Portugal produzia — não comprava — os vinhos.\nC) Incorreta — Era Portugal quem comprava os lanifícios da Inglaterra, e não o inverso.\nD) Correta — Sintetiza fielmente os Textos 8 e 9: Portugal comprava os tecidos ingleses com o ouro/diamante do Brasil, promovendo a acumulação de capitais que resultou na Revolução Industrial inglesa.\nE) Incorreta — O Brasil colônia não fez Revolução Industrial no século XVIII nem tinha autonomia comercial para negociar diretamente o Tratado de Methuen.",
+    "dica": "Lembre-se do apelido do Tratado de Methuen (1703): “Tratado dos Panos e Vinhos”. A Inglaterra vendia panos caros; Portugal vendia vinhos mais baratos e pagava a diferença com o ouro do Brasil — financiando a Revolução Industrial inglesa.",
+    "visual": {
+      "type": "table",
+      "title": "Fluxo de Riquezas no Tratado de Methuen (1703)",
+      "headers": ["Etapa do Circuito", "Origem → Destino", "Efeito Histórico"],
+      "rows": [
+        ["1. Mineração Colonial", "Brasil → Portugal", "Extração de ouro e diamantes (século XVIII)"],
+        ["2. Troca Desigual", "Inglaterra ↔ Portugal", "Portugal importa tecidos de lã e exporta vinhos (déficit luso)"],
+        ["3. Escoamento de Capitais", "Portugal → Inglaterra", "Ouro brasileiro paga as dívidas comerciais portuguesas"],
+        ["4. Acumulação Primitiva", "Burguesia Britânica", "Financia inovações técnicas e a Revolução Industrial inglesa"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q28",
+    "ano": 2013,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "Participação em porcentagem da Inglaterra e dos Estados Unidos no comércio exterior do Brasil\n\nDatas | Inglaterra (Exportação / Importação) | Estados Unidos (Exportação / Importação)\n1854-1858 | Exp: 32,9% | Imp: 54,8% || Exp: 28,1% | Imp: 7,0%\n1870-1874 | Exp: 39,4% | Imp: 53,4% || Exp: 28,8% | Imp: 5,4%\n1920 | Exp: 8,2% | Imp: 21,4% || Exp: 42,0% | Imp: 40,6%\n1928 | Exp: 3,4% | Imp: 21,0% || Exp: 44,6% | Imp: 26,2%\n\nFonte: SINGER. O Brasil no contexto do capitalismo internacional 1889-1930. In: HOLANDA, S.B.; FAUSTO, B. (Orgs). História Geral da Civilização Brasileira. 2ª ed. São Paulo, Difel, 1977, tomo III, v.1. p. 369. [adaptado].",
+    "imagem": null,
+    "enunciado": "Com base na tabela acima é possível afirmar que:",
+    "alternativas": {
+      "A": "Durante o Período Republicano a Inglaterra passou a ser a maior compradora dos produtos brasileiros.",
+      "B": "No Período Imperial a Inglaterra teve maior participação nas exportações brasileiras, mas os Estados Unidos foram nossos maiores importadores.",
+      "C": "No Período Imperial a Inglaterra teve maior participação nas exportações e importações brasileiras do que os Estados Unidos.",
+      "D": "Durante o Período Imperial os Estados Unidos foram os maiores compradores dos produtos brasileiros.",
+      "E": "O comércio entre Brasil e Estados Unidos começou a declinar a partir do início do século XX."
+    },
+    "gabarito": "C",
+    "correcao": "Os períodos 1854-1858 e 1870-1874 pertencem ao Período Imperial brasileiro (1822–1889, Segundo Reinado), enquanto 1920 e 1928 pertencem à Primeira República (1889–1930). Observando os dados do Império:\n• Em 1854-1858: Inglaterra superou os EUA tanto nas exportações brasileiras (32,9% > 28,1%) quanto nas importações (54,8% > 7,0%).\n• Em 1870-1874: Inglaterra novamente superou os EUA nas exportações (39,4% > 28,8%) e nas importações (53,4% > 5,4%).\n\nLogo, no Período Imperial a Inglaterra teve maior participação tanto nas exportações quanto nas importações do Brasil em comparação aos Estados Unidos (alternativa C).",
+    "explicacaoConteudo": "Ao longo do século XIX (Império), a Grã-Bretanha exerceu hegemonia econômica sobre o Brasil, fornecendo mais da metade das mercadorias importadas pelo país (54,8% e 53,4%) e liderando também o destino das exportações. Já no início do século XX (República Velha, pós-1ª Guerra Mundial), os Estados Unidos assumiram a liderança como principal parceiro comercial brasileiro, absorvendo mais de 40% das nossas exportações (café, principalmente) e superando a participação britânica nas importações.",
+    "analiseAlternativas": "A) Incorreta — Na República (1920 e 1928), a participação inglesa nas exportações brasileiras despencou para 8,2% e 3,4%, enquanto os EUA assumiram a liderança com 42,0% e 44,6%.\nB) Incorreta — No Período Imperial, os EUA representavam apenas 7,0% e 5,4% das importações brasileiras, muito abaixo da Inglaterra (54,8% e 53,4%).\nC) Correta — Tanto em 1854-1858 quanto em 1870-1874 (Império), os percentuais da Inglaterra em Exportação e Importação são superiores aos dos Estados Unidos.\nD) Incorreta — Durante o Império, a Inglaterra (32,9% e 39,4%) comprou mais exportações brasileiras do que os EUA (28,1% e 28,8%).\nE) Incorreta — No início do século XX (1920 e 1928), o comércio com os EUA cresceu fortemente (exportações subiram para 42,0% e 44,6%; importações saltaram de ~5-7% para 40,6% e 26,2%).",
+    "dica": "Para acertar questões com tabela histórica, relacione as datas aos períodos: até 1889 é Império (1854-1858 e 1870-1874); após 1889 é República (1920 e 1928). Depois compare os números coluna por coluna!",
+    "visual": {
+      "type": "table",
+      "title": "Comércio Exterior do Brasil: Império × República",
+      "headers": ["Período", "Anos", "Inglaterra (Exp / Imp)", "EUA (Exp / Imp)"],
+      "rows": [
+        ["Império (2º Reinado)", "1854–1858", "32,9% / 54,8%", "28,1% / 7,0%"],
+        ["Império (2º Reinado)", "1870–1874", "39,4% / 53,4%", "28,8% / 5,4%"],
+        ["República Velha", "1920", "8,2% / 21,4%", "42,0% / 40,6%"],
+        ["República Velha", "1928", "3,4% / 21,0%", "44,6% / 26,2%"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q29",
+    "ano": 2013,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "Texto 10\n\n“Para servir aos coronéis [ou chefes políticos], os sertanejos de qualquer categoria social, trabalhador, parceiro ou pequeno proprietário, e a fim de dar uma aparência legal ao predomínio dos mesmos, tinha de 'votar com ele'. Os analfabetos aprendiam às vezes assinar o nome para poder lançar na urna o voto cujo nome não podiam ler. E, se o pudessem, seria a mesma coisa. Em véspera de eleição, eram conduzidos em lotes, de qualquer modo, aos locais próximos dos postos eleitorais onde eram guardados às vezes com sentinelas, nos chamados quartéis ou currais, nos quais se fazia a concentração de eleitores. O chefe político lhes dava, além da condução, roupa, cachaça e uma papeleta de voto.” (BASBAUM, L. História Sincera da República. De 1889 a 1930. 4ª ed. São Paulo, Alfa-Omega, 1981, pp. 191).",
+    "imagem": null,
+    "enunciado": "O texto 10 se refere ao período da história brasileira conhecido como República Velha (1889-1930). Com base nele e em seus conhecimentos sobre o assunto, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Durante a República Velha os grandes coronéis controlavam os processos eleitorais, fraudando eleições e manipulando votos.",
+      "B": "Durante a República Velha os grandes coronéis alfabetizavam os eleitores em troca de favores políticos.",
+      "C": "Durante a República Velha os eleitores alfabetizados recebiam roupa, cachaça e uma papeleta de voto.",
+      "D": "Durante a República Velha, coronéis e eleitores eram alfabetizados nos chamados quartéis ou currais eleitorais.",
+      "E": "Durante a República Velha os eleitores alfabetizados não se submetiam ao poder político dos grandes coronéis."
+    },
+    "gabarito": "A",
+    "correcao": "O texto descreve o coronelismo e o chamado “voto de cabresto” na Primeira República (República Velha, 1889–1930). Como o voto era aberto (não secreto) e a fiscalização eleitoral era controlada pelas próprias oligarquias locais, os coronéis coagiam e aliciavam trabalhadores e pequenos proprietários — inclusive ensinando analfabetos apenas a desenhar o próprio nome para burlar a lei que proibia o voto de analfabetos, confinando eleitores em “currais eleitorais” e distribuindo roupas, cachaça e a cédula pronta. Isso comprova o controle, a manipulação de votos e as fraudes eleitorais daquele período (alternativa A).",
+    "explicacaoConteudo": "Na República Velha (1889–1930), a Constituição de 1891 estabeleceu o voto aberto e proibiu o voto de analfabetos, mulheres e mendigos. Na prática, o poder local dos grandes fazendeiros (“coronéis”) garantia a vitória dos candidatos situacionistas por meio do voto de cabresto (coação e troca de favores), dos currais eleitorais, da adulteração de atas (“eleições a bico de pena”) e da Comissão Verificadora de Poderes (que degolava adversários). O voto secreto só foi instituído com o Código Eleitoral de 1932.",
+    "analiseAlternativas": "A) Correta — Descreve com precisão o coronelismo, o voto de cabresto, os currais eleitorais e a fraude para burlar a restrição aos analfabetos.\nB) Incorreta — Os analfabetos apenas “aprendiam às vezes assinar o nome” mecanicamente para votar no candidato do coronel, o que não constitui alfabetização real nem programa educativo.\nC) Incorreta — Os brindes e a papeleta eram dados aos eleitores pobres e dependentes conduzidos em lotes aos currais (incluindo analfabetos que mal assinavam o nome), e não especificamente a um grupo de alfabetizados livres.\nD) Incorreta — Os “currais eleitorais” serviam para vigiar e concentrar eleitores na véspera da eleição, não para alfabetizar coronéis e eleitores.\nE) Incorreta — O texto afirma explicitamente que “os sertanejos de qualquer categoria social (...) tinha de 'votar com ele'” e que, mesmo se pudessem ler o nome na cédula, “seria a mesma coisa”.",
+    "dica": "Sempre que aparecerem termos como “curral eleitoral”, “coronel”, “papeleta de voto” e “República Velha (1889–1930)”, associe imediatamente a coronelismo, voto de cabresto e fraude eleitoral.",
+    "visual": {
+      "type": "table",
+      "title": "Engrenagem Política da República Velha (1889–1930)",
+      "headers": ["Mecanismo", "Como Funcionava"],
+      "rows": [
+        ["Coronelismo", "Poder local dos grandes proprietários rurais sobre trabalhadores e dependentes"],
+        ["Voto de Cabresto", "Voto aberto e controlado; eleitor pressionado ou comprado com bens e favores"],
+        ["Curral Eleitoral", "Confinamento de eleitores na véspera da votação, vigiados por capangas/sentinelas"],
+        ["Fraude Eleitoral", "Analfabetos treinados apenas a assinar o nome, atas falsas ('bico de pena') e 'degola'"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q30",
+    "ano": 2013,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "“Mais uma vez, as forças e os interesses contra o povo coordenaram-se e novamente se desencadeiam sobre mim (…)\n\nA campanha subterrânea dos grupos internacionais aliou-se à dos grupos nacionais contra o regime de garantia do trabalho. (…) Contra a revisão do salário mínimo desencadearam-se os ódios. Quis criar a liberdade nacional na potencialização de nossas riquezas através da Petrobras e, mal começa esta a funcionar, a onda de agitação se avoluma.” (VARGAS, Getúlio. Carta-testamento de 24 de agosto de 1954).",
+    "imagem": null,
+    "enunciado": "Leia atentamente o trecho da carta-testamento que Getúlio Vargas deixou antes de se matar, em 1954.\n\nSegundo a carta-testamento de Getúlio Vargas:",
+    "alternativas": {
+      "A": "Através de uma campanha subterrânea Getúlio Vargas conseguiu criar a Petrobras.",
+      "B": "A criação da Petrobras e a revisão do salário mínimo fizeram com que Getúlio Vargas sofresse grande oposição.",
+      "C": "A criação da Petrobras permitiu a Getúlio Vargas revisar o salário mínimo, contrariando o interesse do povo brasileiro.",
+      "D": "A revisão do salário mínimo durante o governo de Getúlio Vargas garantiu a liberdade nacional.",
+      "E": "A oposição dos trabalhadores à criação da Petrobras levou Getúlio Vargas ao suicídio."
+    },
+    "gabarito": "B",
+    "correcao": "Na Carta-Testamento de 24 de agosto de 1954, Getúlio Vargas denuncia a articulação entre grupos internacionais e grupos nacionais contra seu governo nacionalista e trabalhista. Ele cita expressamente dois fatores que desencadearam forte oposição (“desencadearam-se os ódios” / “a onda de agitação se avoluma”): a revisão (aumento de 100%) do salário mínimo e o início do funcionamento da Petrobras. Portanto, a alternativa B traduz exatamente o conteúdo do documento.",
+    "explicacaoConteudo": "No seu segundo governo (1951–1954), agora eleito democraticamente, Getúlio Vargas adotou uma linha nacional-desenvolvimentista (criação da Petrobras em 1953, com monopólio estatal do petróleo, e projeto da Eletrobras) aliada a concessões trabalhistas (como o reajuste de 100% do salário mínimo em 1954, proposto pelo ministro João Goulart). Essas medidas geraram intensa oposição de setores empresariais, da UDN (liderada por Carlos Lacerda), de parte dos militares e de interesses estrangeiros, culminando na crise política de agosto de 1954 e no suicídio de Vargas.",
+    "analiseAlternativas": "A) Incorreta — A “campanha subterrânea” era feita pelos opositores (“grupos internacionais” e “grupos nacionais”) contra o governo Vargas, não por Vargas para criar a Petrobras.\nB) Correta — O texto afirma literalmente que “contra a revisão do salário mínimo desencadearam-se os ódios” e que, ao começar a funcionar a Petrobras, “a onda de agitação se avoluma”.\nC) Incorreta — Vargas apresenta essas medidas como alinhadas ao interesse popular, não contrárias ao povo brasileiro.\nD) Incorreta — O texto diz que Vargas quis criar a liberdade nacional através da Petrobras, não que a revisão do salário mínimo já a tivesse garantido.\nE) Incorreta — A oposição veio de grupos conservadores, empresariais e estrangeiros contra as leis trabalhistas e o monopólio estatal, jamais dos trabalhadores contra a Petrobras.",
+    "dica": "Preste atenção às palavras de oposição no texto: “contra a revisão do salário mínimo desencadearam-se os ódios” e “através da Petrobras... a onda de agitação se avoluma”. Ambas explicam a origem da crise contra Vargas.",
+    "visual": {
+      "type": "timeline",
+      "title": "Segundo Governo Vargas e Crise de 1954",
+      "events": [
+        {"year": "1951", "label": "Posse de Getúlio Vargas como presidente eleito (linha nacionalista)"},
+        {"year": "1953", "label": "Criação da Petrobras (Lei nº 2.004 — monopólio estatal do petróleo)"},
+        {"year": "Mai/1954", "label": "Aumento de 100% no salário mínimo agrava oposição da UDN e do empresariado"},
+        {"year": "Ago/1954", "label": "Atentado da Rua Tonelero, pressão militar pela renúncia e suicídio (24/08/1954)"}
+      ]
+    }
+  },
+  {
+    "id": "2013-Q31",
+    "ano": 2013,
+    "numero": 31,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "Distribuição de Renda no Brasil\n\nPopulação Remunerada | Participação na Renda Produzida (1960) | Participação na Renda Produzida (1976)\n50% mais pobres | 17,71% | 11,80%\n5% mais ricos | 27,69% | 39,00%\n\nFonte: GUIMARÃES, A.P. As Classes Perigosas. Rio de Janeiro, Graal, 1981, p. 150 [Adaptado].",
+    "imagem": null,
+    "enunciado": "Com base na tabela acima, que retrata a situação da distribuição de renda no Brasil entre 1960 e 1976, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Os 50% mais pobres passaram a ter maior participação na renda produzida no Brasil entre 1960 e 1976.",
+      "B": "Houve uma diminuição do número de pessoas pobres no Brasil entre 1960 e 1976.",
+      "C": "Houve um aumento do número de pessoas ricas no Brasil entre 1960 e 1976.",
+      "D": "Os 5% mais ricos passaram a ter menor participação na renda produzida no Brasil entre 1960 e 1976.",
+      "E": "Os 50% mais pobres ficaram ainda mais pobres e os 5% mais ricos ficaram ainda mais ricos entre 1960 e 1976."
+    },
+    "gabarito": "E",
+    "correcao": "Comparando os percentuais de participação na renda produzida:\n• Os 50% mais pobres caíram de 17,71% (em 1960) para 11,80% (em 1976) — perda de quase 6 pontos percentuais na fatia da renda.\n• Os 5% mais ricos saltaram de 27,69% (em 1960) para 39,00% (em 1976) — ganho de mais de 11 pontos percentuais.\n\nIsso evidencia forte concentração de renda durante o período (que inclui o chamado “Milagre Econômico” do regime militar): a metade mais pobre perdeu participação relativa na renda, enquanto o topo da pirâmide concentrou ainda mais riqueza (alternativa E).",
+    "explicacaoConteudo": "Entre 1968 e 1973, o Brasil viveu o chamado “Milagre Econômico” sob a ditadura militar, com altas taxas de crescimento do PIB. Contudo, a política de arrocho salarial (reajustes abaixo da inflação real), a proibição de greves e a repressão sindical fizeram com que o crescimento não fosse distribuído, agravando drasticamente a desigualdade social — fenômeno sintetizado na frase atribuída ao ministro Delfim Netto de que seria preciso “fazer o bolo crescer para depois dividi-lo”.",
+    "analiseAlternativas": "A) Incorreta — A participação dos 50% mais pobres caiu de 17,71% para 11,80%.\nB) Incorreta — A tabela mede a porcentagem da renda apropriada por faixas percentuais da população (50% mais pobres e 5% mais ricos), não o número absoluto de pessoas pobres.\nC) Incorreta — A faixa analisada é fixa em 5% mais ricos da população remunerada; o que aumentou foi sua fatia da renda (de 27,69% para 39,00%), não a proporção do grupo.\nD) Incorreta — A participação dos 5% mais ricos aumentou de 27,69% para 39,00%.\nE) Correta — Retrata diretamente a concentração de renda mostrada pela tabela: queda da fatia dos 50% mais pobres e salto da fatia dos 5% mais ricos.",
+    "dica": "Ao ler tabelas de distribuição de renda, observe dois movimentos opostos: se a fatia dos mais pobres cai e a dos mais ricos sobe, houve aumento da concentração de renda (desigualdade).",
+    "visual": {
+      "type": "table",
+      "title": "Concentração de Renda no Brasil (1960 → 1976)",
+      "headers": ["Grupo da População", "1960", "1976", "Variação"],
+      "rows": [
+        ["50% mais pobres", "17,71%", "11,80%", "−5,91 pontos percentuais (perda)"],
+        ["5% mais ricos", "27,69%", "39,00%", "+11,31 pontos percentuais (concentração)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q32",
+    "ano": 2013,
+    "numero": 32,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "“Com a crise econômica [mundial] dos anos de 1930, o Brasil viu decair muito a exportação de café, ficando, pois, sem receita para importar a quantidade de produtos manufaturados que costumava trazer de fora. Daí resultou que nossa própria capacidade industrial precisou suprir um mercado necessitado. A possibilidade de semelhante expansão ficou ainda maior por causa (…) do desvio de capitais do setor agrário, que vivia um momento de desestímulo (...)” (LOPEZ, L.R. História do Brasil Contemporâneo. 2ª ed. Porto Alegre, Mercado Aberto, 1983, p.77).",
+    "imagem": null,
+    "enunciado": "Com base no texto acima é possível afirmar que:",
+    "alternativas": {
+      "A": "a crise econômica mundial contribuiu para a ampliação dos investimentos no setor agrário brasileiro durante a década de 1930.",
+      "B": "a crise econômica mundial estimulou a expansão da produção cafeeira no Brasil na década de 1930.",
+      "C": "a crise econômica mundial estimulou a expansão industrial brasileira na década de 1930.",
+      "D": "a crise econômica mundial não trouxe mudanças significativas para os rumos da economia brasileira durante a década de 1930.",
+      "E": "a crise econômica mundial fez com que o Brasil aumentasse a quantidade de importações durante a década de 1930."
+    },
+    "gabarito": "C",
+    "correcao": "O texto explica o processo de industrialização por substituição de importações no Brasil pós-Crise de 1929. Com a queda brusca das exportações de café, faltaram divisas (moeda estrangeira) para importar produtos industrializados. Como o mercado interno continuava demandando esses bens e os capitais antes investidos na cafeicultura buscavam novas aplicações diante do desestímulo agrário, a indústria nacional expandiu-se para suprir o mercado interno (alternativa C).",
+    "explicacaoConteudo": "A Grande Depressão iniciada com a Quebra da Bolsa de Nova York (1929) atingiu em cheio o modelo agroexportador brasileiro baseado no café. Durante a Era Vargas (década de 1930), embora o governo tenha comprado e queimado estoques de café para evitar o colapso total dos produtores, a escassez de divisas e o redirecionamento de capitais e políticas estatais impulsionaram o processo de Substituição de Importações, marcando a transição do Brasil agrário para um país em urbanização e industrialização.",
+    "analiseAlternativas": "A) Incorreta — O texto afirma justamente que o setor agrário “vivia um momento de desestímulo”, provocando desvio de capitais para fora dele.\nB) Incorreta — A crise reduziu drasticamente a demanda e os preços do café, fazendo o Brasil “decair muito a exportação de café”.\nC) Correta — A falta de capacidade para importar e o desvio de capitais do setor agrário estimularam a expansão da indústria nacional.\nD) Incorreta — A década de 1930 representou uma inflexão histórica na economia brasileira, dando impulso decisivo à industrialização.\nE) Incorreta — O país ficou “sem receita para importar a quantidade de produtos manufaturados que costumava trazer de fora”, reduzindo as importações.",
+    "dica": "Grave o conceito-chave da década de 1930 no Brasil: Crise de 1929 → queda do café → falta de dólares para importar → Substituição de Importações (crescimento industrial).",
+    "visual": {
+      "type": "formula",
+      "title": "Cadeia da Substituição de Importações (Anos 1930)",
+      "steps": [
+        "1) Crise Mundial de 1929 derruba exportações e preços do café brasileiro",
+        "2) Sem divisas, o Brasil não consegue manter o volume de importações de manufaturados",
+        "3) Capitais migram do setor agrário desestimulado para a produção urbana",
+        "4) Indústria nacional cresce para abastecer o mercado interno necessitado"
+      ],
+      "highlight": "Resultado: Expansão industrial brasileira (Substituição de Importações)"
+    }
+  },
+  {
+    "id": "2013-Q33",
+    "ano": 2013,
+    "numero": 33,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "“Mais tarde ainda, garantiram-nos que, embora ela (a URSS) pudesse ter um grande número de bombas atômicas, certamente não seria capaz de fabricar bombas-H. E quando isso provou estar errado, os peritos sustentaram que, embora os russos possuíssem as ogivas nucleares, não tinham nem teriam meios de enviá-las de modo a poder atingir o continente americano. Supunham-se que os mísseis balísticos intercontinentais estavam além do alcance da tecnologia russa.” (DEUTSCHER, I. Ironias da História. Rio de Janeiro, Civilização Brasileira, 1968, p.178).",
+    "imagem": null,
+    "enunciado": "O texto acima faz referência ao contexto da:",
+    "alternativas": {
+      "A": "Guerra Fria",
+      "B": "Primeira Guerra Mundial",
+      "C": "Segunda Guerra Mundial",
+      "D": "Guerra do Vietnã",
+      "E": "Guerra do Iraque"
+    },
+    "gabarito": "A",
+    "correcao": "O texto menciona a União Soviética (URSS), o desenvolvimento de bombas atômicas, bombas de hidrogênio (bombas-H) e mísseis balísticos intercontinentais (ICBMs) capazes de atingir os Estados Unidos (“continente americano”). Esses elementos retratam diretamente a corrida armamentista e nuclear entre as duas superpotências — EUA e URSS — característica central da Guerra Fria (1947–1991), descrita na alternativa A.",
+    "explicacaoConteudo": "A Guerra Fria foi o conflito geopolítico, ideológico, econômico e tecnológico entre o bloco capitalista liderado pelos Estados Unidos e o bloco socialista liderado pela União Soviética após a Segunda Guerra Mundial (1945). Embora não tenha havido confronto militar direto entre as duas superpotências (devido ao equilíbrio do terror nuclear, a doutrina da Destruição Mútua Assegurada), ambas protagonizaram intensa corrida armamentista (bombas atômicas em 1945/1949, bombas-H em 1952/1953, mísseis intercontinentais em 1957) e corrida espacial.",
+    "analiseAlternativas": "A) Correta — A disputa nuclear (bombas atômicas, bombas-H, ICBMs) entre URSS e EUA define o contexto da Guerra Fria.\nB) Incorreta — Na Primeira Guerra Mundial (1914–1918), não existiam bombas atômicas, bombas-H nem mísseis intercontinentais, e a URSS só foi fundada em 1922.\nC) Incorreta — Na Segunda Guerra Mundial (1939–1945), apenas os EUA desenvolveram e usaram bombas atômicas (1945); a URSS só testou sua primeira bomba atômica em 1949, já na Guerra Fria.\nD) Incorreta — A Guerra do Vietnã (1955–1975) foi um conflito localizado dentro da Guerra Fria, sem foco no confronto nuclear direto via mísseis intercontinentais URSS–EUA.\nE) Incorreta — As guerras do Iraque (1991 e 2003) ocorreram após ou no fim da dissolução da URSS, sem relação com a corrida de bombas-H soviética dos anos 1950–1960.",
+    "dica": "As palavras-chave “URSS”, “bombas atômicas”, “bombas-H”, “mísseis balísticos intercontinentais” e “continente americano” apontam direto para a corrida armamentista da Guerra Fria.",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos da Corrida Armamentista na Guerra Fria",
+      "events": [
+        {"year": "1945", "label": "EUA detonam as primeiras bombas atômicas (Hiroshima e Nagasaki)"},
+        {"year": "1949", "label": "URSS testa sua primeira bomba atômica, quebrando o monopólio dos EUA"},
+        {"year": "1952–1953", "label": "EUA e URSS desenvolvem a bomba de hidrogênio (Bomba-H)"},
+        {"year": "1957", "label": "URSS lança o primeiro míssil balístico intercontinental (ICBM) e o Sputnik"}
+      ]
+    }
+  },
+  {
+    "id": "2013-Q34",
+    "ano": 2013,
+    "numero": 34,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A variação espacial e temporal dos elementos climáticos dá-se através da ação de fatores climáticos que determinam o clima de uma região. Qual alternativa abaixo NÃO CORRESPONDE a estes fatores?",
+    "alternativas": {
+      "A": "Maritimidade e continentalidade",
+      "B": "Atividades humanas",
+      "C": "Cobertura vegetal",
+      "D": "Latitude e altitude",
+      "E": "Temperatura e umidade"
+    },
+    "gabarito": "E",
+    "correcao": "Na Climatologia geográfica, há uma distinção fundamental entre elementos do clima e fatores do clima:\n• Elementos climáticos são as grandezas atmosféricas que caracterizam o estado da atmosfera (o que se mede): temperatura, umidade do ar, pressão atmosférica, precipitação e ventos.\n• Fatores climáticos são as condições geográficas ou antrópicas que influenciam e modificam esses elementos: latitude, altitude, maritimidade/continentalidade, massas de ar, correntes marítimas, relevo, cobertura vegetal e atividades humanas.\n\nComo temperatura e umidade são ELEMENTOS climáticos (e não fatores), a alternativa E é a única que não corresponde aos fatores climáticos.",
+    "explicacaoConteudo": "Para não confundir na prova: os elementos climáticos respondem à pergunta “como está a atmosfera?” (quente/fria = temperatura; seca/úmida = umidade; chuvosa = precipitação; alta/baixa pressão). Já os fatores climáticos respondem à pergunta “por que o clima é assim?” (está perto do Equador = latitude; está no alto da serra = altitude; está perto do mar = maritimidade; há floresta ou cidade = cobertura vegetal / ação humana).",
+    "analiseAlternativas": "A) Incorreta (é fator climático) — A proximidade ou distância do oceano regula a amplitude térmica e a umidade da região.\nB) Incorreta (é fator climático) — As atividades humanas (urbanização, ilhas de calor, desmatamento, emissões de gases) alteram o microclima e o clima global.\nC) Incorreta (é fator climático) — A vegetação retém umidade (evapotranspiração), sombreia o solo e ameniza variações térmicas.\nD) Incorreta (é fator climático) — Latitude determina a incidência solar (zonas térmicas) e altitude reduz a temperatura (~0,6 °C a cada 100 m) e a pressão.\nE) Correta (NÃO é fator) — Temperatura e umidade são elementos climáticos, e não fatores.",
+    "dica": "Macete clássico de Geografia: TUP (Temperatura, Umidade, Pressão — além de precipitação e ventos) são ELEMENTOS do clima. Todo o resto que os altera (latitude, altitude, maritimidade, vegetação, relevo, massas de ar) são FATORES!",
+    "visual": {
+      "type": "table",
+      "title": "Elementos Climáticos × Fatores Climáticos",
+      "headers": ["Categoria", "O que são?", "Exemplos"],
+      "rows": [
+        ["Elementos Climáticos", "Grandezas atmosféricas medidas no tempo e no clima", "Temperatura, umidade, pressão atmosférica, precipitação, ventos"],
+        ["Fatores Climáticos", "Condições geográficas que modificam os elementos", "Latitude, altitude, maritimidade, continentalidade, relevo, vegetação, massas de ar, correntes marítimas, atividades humanas"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q35",
+    "ano": 2013,
+    "numero": 35,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Sobre os movimentos da Terra e as estações do ano, leia as afirmativas a seguir:\n\nI - A esfericidade de nosso planeta é responsável pela existência das diferentes zonas climáticas (polares, temperadas e tropicais), porque os raios solares atingem a Terra com diferentes intensidades.\nII - Próximo ao Equador, os raios solares incidem perpendicularmente sobre a superfície terrestre, porém, quanto mais nos afastamos dessa linha, mais inclinada é essa incidência.\nIII - Rotação é o movimento que a Terra executa ao redor do Sol, responsável pela existência de dias e noites. Isso ocorre devido ao fato do eixo terrestre ser inclinado em relação ao plano de sua órbita.\nIV - Denomina-se estações do ano cada uma das quatro subdivisões do ano baseadas em padrões climáticos. As estações ocorrem devido ao movimento de translação que a Terra executa ao redor do seu eixo, esse movimento tem duração de um ano.\n\nAssinale a alternativa que apresenta somente a(s) proposição(ões) CORRETA(s):",
+    "alternativas": {
+      "A": "A afirmativa III está correta.",
+      "B": "As afirmativas I e IV estão corretas.",
+      "C": "As afirmativas I e II estão corretas.",
+      "D": "As afirmativas I, II e III estão corretas.",
+      "E": "As afirmativas I, II, III e IV estão corretas."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada proposição:\n• I (Correta): Pela forma geoide/esférica da Terra, a energia solar distribui-se de maneira desigual, originando as zonas climáticas tropicais (baixas latitudes), temperadas (médias) e polares (altas).\n• II (Correta): Na faixa equatorial, os raios solares incidem quase perpendicularmente (menor área de dispersão e maior aquecimento); em direção aos polos, incidem cada vez mais inclinados.\n• III (Incorreta): A rotação é o movimento da Terra em torno do SEU PRÓPRIO EIXO (dura ~24h e gera dias e noites), e não “ao redor do Sol”. Além disso, a existência dos dias e noites deve-se à rotação, e não à inclinação do eixo.\n• IV (Incorreta): A translação é o movimento da Terra AO REDOR DO SOL (~365 dias e 6 horas), e não “ao redor do seu eixo”. Ademais, as estações resultam da combinação entre translação e inclinação do eixo terrestre (23°27').\n\nPortanto, apenas I e II estão corretas (alternativa C).",
+    "explicacaoConteudo": "A banca trocou propositalmente os referenciais de rotação e translação nas afirmativas III e IV — uma pegadinha clássica!\n• Rotação: giro da Terra em torno do próprio eixo (~24 horas), responsável pela sucessão dos dias e das noites e pelos fusos horários.\n• Translação: órbita da Terra ao redor do Sol (~365 dias e 6 horas, originando os anos bissextos). Somada à inclinação do eixo terrestre (~23°27'), a translação varia a incidência solar nos hemisférios Norte e Sul ao longo do ano, produzindo as quatro estações (solstícios e equinócios).",
+    "analiseAlternativas": "A) Incorreta — A afirmativa III está errada ao definir rotação como movimento “ao redor do Sol”.\nB) Incorreta — A afirmativa IV está errada ao afirmar que a translação ocorre “ao redor do seu eixo”.\nC) Correta — Apenas as proposições I e II são verdadeiras.\nD) Incorreta — Inclui a afirmativa III (falsa).\nE) Incorreta — Inclui as afirmativas III e IV (falsas).",
+    "dica": "Leia com muita atenção expressões como “ao redor do Sol” e “ao redor do seu eixo”: Rotação = próprio eixo (24h → dia/noite); Translação = ao redor do Sol (365 dias + inclinação do eixo → estações).",
+    "visual": {
+      "type": "table",
+      "title": "Movimentos Principais da Terra",
+      "headers": ["Movimento", "Eixo / Trajetória", "Duração", "Principal Consequência"],
+      "rows": [
+        ["Rotação", "Em torno do próprio eixo", "~24 horas (1 dia)", "Sucessão dos dias e noites; fusos horários"],
+        ["Translação", "Em torno do Sol (órbita elíptica)", "~365 dias e 6h (1 ano)", "Estações do ano (combinada à inclinação de 23°27')"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q36",
+    "ano": 2013,
+    "numero": 36,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil: Biomas, Urbanização, Campo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O Brasil, em razão de sua grande extensão territorial e da predominância de climas úmidos, possui uma extensa e densa rede hidrográfica. Os rios possuem diversos usos, como o abastecimento, a irrigação, o lazer, a pesca, a geração de energia e o transporte.\n\nRelacione as características hidrográficas com a bacia correspondente:\n\n1. Bacia do Rio Amazonas (ou Amazônica)\n2. Bacia do Rio Parnaíba\n3. Bacia do Rio São Francisco\n4. Bacia do Rio Tocantins-Araguaia\n\n(   ) Drena 3,9% do território nacional e é a segunda bacia mais importante da região Nordeste. Como parte dessa bacia está localizada em região de clima semiárido, possui afluentes temporários e, a jusante de Teresina (PI), alguns são perenes.\n(   ) É uma das menores bacias hidrográficas, drena 7,5% do território. O rio principal nasce na Serra da Canastra, em Minas Gerais, atravessa o sertão semiárido e desemboca no Oceano Atlântico entre Sergipe e Alagoas. É aproveitado para irrigação, navegação e geração de energia hidrelétrica.\n(   ) É a maior bacia hidrográfica do planeta. Drena 56% do território brasileiro e tem suas vertentes delimitadas pelos divisores de água da Cordilheira dos Andes, pelo Planalto das Guianas e pelo Planalto Central. Possui o rio mais extenso e de maior volume de água do planeta.\n(   ) Drena 11% do território nacional. Cobre totalmente ou parcialmente as terras dos Estados de Goiás, Mato Grosso, Tocantins, Maranhão, Pará e Distrito Federal. Seu rio principal é utilizado para escoar parte da produção de grãos das regiões próximas e nele foi construída a usina hidrelétrica de Tucuruí.\n\nA sequência CORRETA de preenchimento dos parênteses, de cima para baixo é:",
+    "alternativas": {
+      "A": "2, 3, 4, 1",
+      "B": "4, 3, 1, 2",
+      "C": "3, 1, 4, 2",
+      "D": "2, 3, 1, 4",
+      "E": "4, 2, 1, 3"
+    },
+    "gabarito": "D",
+    "correcao": "Associando cada descrição à sua bacia hidrográfica:\n• 1º parêntese → (2) Bacia do Rio Parnaíba: drena cerca de 3,9% do país, banha principalmente o Piauí (Teresina) e parte do Maranhão e Ceará, sendo a 2ª mais importante do Nordeste (atrás apenas do São Francisco).\n• 2º parêntese → (3) Bacia do Rio São Francisco: nasce na Serra da Canastra (MG), corta o semiárido nordestino (Rio da Integração Nacional) e deságua entre SE e AL, abrigando usinas como Paulo Afonso, Sobradinho e Xingó.\n• 3º parêntese → (1) Bacia Amazônica: maior bacia hidrográfica do planeta, drenando ~56% do território brasileiro e limitada pelos Andes, Planalto das Guianas e Planalto Central.\n• 4º parêntese → (4) Bacia do Tocantins-Araguaia: maior bacia totalmente brasileira (~11% do território), abrange GO, MT, TO, MA, PA e DF e abriga a Usina Hidrelétrica de Tucuruí (PA).\n\nSequência correta: 2, 3, 1, 4 (alternativa D).",
+    "explicacaoConteudo": "O território brasileiro possui algumas das maiores bacias hidrográficas do mundo, em geral exorreicas (deságuam no oceano) e com predomínio de rios perenes devido aos climas úmidos. As exceções de rios ou afluentes intermitentes (temporários) concentram-se no semiárido nordestino (como trechos das bacias do Parnaíba e afluentes do São Francisco, embora o próprio Rio São Francisco seja perene).",
+    "analiseAlternativas": "A) Incorreta — Inverte a posição das bacias Amazônica (1) e Tocantins-Araguaia (4) nos dois últimos itens.\nB) Incorreta — Atribui a usina de Tucuruí ao Parnaíba e Teresina (PI) ao Tocantins-Araguaia.\nC) Incorreta — Mistura todas as correspondências (começa com São Francisco em Teresina).\nD) Correta — Ordem exata: 2 (Parnaíba), 3 (São Francisco), 1 (Amazônica), 4 (Tocantins-Araguaia).\nE) Incorreta — Coloca Tocantins-Araguaia no primeiro item e Parnaíba no segundo.",
+    "dica": "Use marcos geográficos infalíveis para associação rápida: Teresina (PI) → Parnaíba; Serra da Canastra (MG) → São Francisco; Cordilheira dos Andes → Amazônica; Usina de Tucuruí → Tocantins-Araguaia.",
+    "visual": {
+      "type": "table",
+      "title": "Principais Bacias Hidrográficas Citadas",
+      "headers": ["Bacia", "% do Território", "Destaques Geográficos"],
+      "rows": [
+        ["1. Amazônica", "56%", "Maior do planeta; nascentes nos Andes; maior volume de água"],
+        ["4. Tocantins-Araguaia", "11%", "Maior totalmente brasileira; escoa grãos; UHE Tucuruí (PA)"],
+        ["3. São Francisco", "7,5%", "Nasce na Serra da Canastra (MG); foz entre SE e AL; perene no sertão"],
+        ["2. Parnaíba", "3,9%", "2ª mais importante do Nordeste; corta Teresina (PI)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q37",
+    "ano": 2013,
+    "numero": 37,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em relação às coordenadas geográficas, assinale V para Verdadeiro e F para Falso:\n\n(   ) Latitudes são as linhas que cortam a Terra no sentido vertical, também chamadas de Meridianos. A distância das latitudes varia de 0° a 180°, nos sentidos Leste e Oeste.\n(   ) O globo terrestre pode ser dividido por uma rede de linhas imaginárias que permitem localizar qualquer ponto de sua superfície. Essas linhas determinam dois tipos de coordenadas: a latitude e a longitude.\n(   ) As coordenadas geográficas funcionam como “endereços” de qualquer localidade do planeta. O Equador corresponde ao círculo máximo da esfera, traçado num plano perpendicular ao eixo terrestre.\n(   ) Entende-se longitude pelas linhas que tracejam a Terra no sentido horizontal, também denominadas de paralelos. A distância das longitudes varia de 0° a 90°, nos sentidos Norte e Sul.\n\nA sequência CORRETA de preenchimento dos parênteses, de cima para baixo é:",
+    "alternativas": {
+      "A": "F, V, V, F",
+      "B": "V, V, F, V",
+      "C": "V, V, V, F",
+      "D": "F, V, F, F",
+      "E": "F, F, V, V"
+    },
+    "gabarito": "A",
+    "correcao": "Analisando cada afirmação:\n• 1ª (F): Descreve linhas verticais (meridianos) de 0° a 180° Leste/Oeste — isso define LONGITUDE, e não latitude!\n• 2ª (V): A rede de paralelos e meridianos permite localizar qualquer ponto na superfície terrestre por meio de suas coordenadas (latitude e longitude).\n• 3ª (V): Coordenadas funcionam como endereços globais, e a Linha do Equador (0° de latitude) é o círculo máximo perpendicular ao eixo de rotação da Terra, dividindo-a em Hemisférios Norte e Sul.\n• 4ª (F): Descreve linhas horizontais (paralelos) de 0° a 90° Norte/Sul — isso define LATITUDE, e não longitude!\n\nSequência correta: F, V, V, F (alternativa A).",
+    "explicacaoConteudo": "Coordenadas geográficas são o sistema de referência formado pelo cruzamento de:\n• Paralelos (linhas horizontais, referência na Linha do Equador = 0°): medem a LATITUDE, que varia de 0° a 90° para Norte (N) ou Sul (S).\n• Meridianos (semicírculos verticais, referência no Meridiano de Greenwich = 0°): medem a LONGITUDE, que varia de 0° a 180° para Leste (L/E) ou Oeste (O/W).",
+    "analiseAlternativas": "A) Correta — A 1ª e a 4ª afirmações invertem os conceitos de latitude e longitude (portanto são falsas), enquanto a 2ª e a 3ª estão corretas (F, V, V, F).\nB) Incorreta — Considera verdadeiras a 1ª e a 4ª (que estão invertidas) e falsa a 3ª.\nC) Incorreta — Considera verdadeira a 1ª afirmação.\nD) Incorreta — Considera falsa a 3ª afirmação sobre o Equador.\nE) Incorreta — Considera falsa a 2ª e verdadeira a 4ª.",
+    "dica": "Associação rápida para nunca mais inverter: pARAlElos = lAtitudE (horizontais, 0° a 90° N/S); mEridianos = lOngitudE (verticais, 0° a 180° L/O, metade de 360° da circunferência).",
+    "visual": {
+      "type": "table",
+      "title": "Latitude × Longitude",
+      "headers": ["Coordenada", "Linhas de Referência", "Marco 0°", "Variação", "Sentidos"],
+      "rows": [
+        ["Latitude", "Paralelos (horizontais)", "Linha do Equador", "0° a 90°", "Norte (N) e Sul (S)"],
+        ["Longitude", "Meridianos (verticais)", "Meridiano de Greenwich", "0° a 180°", "Leste (L) e Oeste (O)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q38",
+    "ano": 2013,
+    "numero": 38,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O mapa é uma das mais antigas formas gráficas de comunicação, precedendo a própria escrita. Nele os elementos que compõem o espaço geográfico são representados por pontos, linhas, texturas, cores e textos, ou seja, são usados símbolos próprios da cartografia. Para que um mapa possa ser compreendido, o mesmo precisa possuir elementos cartográficos, sendo que um deles é responsável pela decodificação, isto é, por mostrar o significado dos símbolos representados no mapa. Este elemento cartográfico é chamado de:",
+    "alternativas": {
+      "A": "Escala",
+      "B": "Coordenadas geográficas",
+      "C": "Legenda",
+      "D": "Indicação do Norte",
+      "E": "Projeção"
+    },
+    "gabarito": "C",
+    "correcao": "A legenda é o elemento do mapa que traduz e decodifica as convenções cartográficas — cores, hachuras, pontos, linhas e ícones — explicando o significado de cada símbolo presente na representação (por exemplo: linha azul = rio, triângulo = pico, cor verde = floresta). Portanto, a alternativa correta é a C.",
+    "explicacaoConteudo": "Para ler corretamente qualquer mapa temático ou topográfico, observam-se cinco elementos fundamentais: Título (informa o tema/local), Legenda (decodifica símbolos e cores), Escala (mostra a proporção de redução entre o real e o mapa), Orientação/Rosa dos Ventos (indica os pontos cardeais, geralmente o Norte) e Fonte/Projeção cartográfica.",
+    "analiseAlternativas": "A) Incorreta — A escala indica a razão matemática entre as dimensões no mapa e as dimensões reais na superfície terrestre (ex.: 1 : 100.000).\nB) Incorreta — Coordenadas geográficas fornecem latitude e longitude para localização exata.\nC) Correta — A legenda decodifica e explica o significado dos símbolos e cores utilizados no mapa.\nD) Incorreta — A indicação do Norte (rosa dos ventos) serve para orientação espacial.\nE) Incorreta — A projeção cartográfica é o método geométrico usado para representar a superfície curva da Terra no plano.",
+    "dica": "Sempre que o enunciado falar em “decodificação” ou “significado dos símbolos, cores e texturas” em um mapa, a resposta é LEGENDA.",
+    "visual": {
+      "type": "table",
+      "title": "Os Elementos Essenciais de um Mapa",
+      "headers": ["Elemento", "Função na Leitura Cartográfica"],
+      "rows": [
+        ["Título", "Indica o assunto, o local e o período retratados"],
+        ["Legenda", "Decodifica cores, linhas, pontos e símbolos do mapa"],
+        ["Escala", "Relação numérica ou gráfica entre distância no mapa e distância real"],
+        ["Orientação (Norte)", "Mostra a direção dos pontos cardeais (Rosa dos Ventos)"],
+        ["Projeção e Fonte", "Técnica de planificação do globo e origem dos dados"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q39",
+    "ano": 2013,
+    "numero": 39,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Correlacione o bloco econômico com o enunciado correspondente:\n\n1. ASEAN\n2. NAFTA\n3. SADC\n4. União Europeia\n\n(   ) Foi criada para desenvolver o Sudeste Asiático e aumentar a estabilidade política e econômica da região. Foi estabelecida em 1967 em Bancoc (Tailândia) pelos cinco membros fundadores: Indonésia, Malásia, Filipinas, Cingapura e Tailândia.\n(   ) Foi criada pelo Tratado de Roma, o nome atual foi adotado na década de 1990, seus primeiros integrantes foram França, Alemanha Ocidental, Itália, Bélgica, Países Baixos e Luxemburgo. O objetivo inicial era recuperar a economia dos países membros após a Segunda Guerra.\n(   ) Esse acordo foi assinado em 1992 pelos Estados Unidos, Canadá e México. A partir desse acordo foi implantado o livre comércio entre as nações integrantes, gerando um grande crescimento do comércio intrabloco, que desviou fluxos de mercadorias de outras regiões.\n(   ) Esse bloco foi criado para assegurar a cooperação na região austral do continente africano e em 2010 era composto por 14 países que tem por objetivo constituir uma zona de livre comércio. O país membro mais importante é África do Sul.\n\nA alternativa CORRETA de preenchimento dos parênteses de cima para baixo é:",
+    "alternativas": {
+      "A": "1, 2, 3, 4",
+      "B": "1, 4, 2, 3",
+      "C": "4, 3, 2, 1",
+      "D": "2, 4, 1, 3",
+      "E": "3, 4, 2, 1"
+    },
+    "gabarito": "B",
+    "correcao": "Relacionando cada bloco às suas características:\n• 1º parêntese → (1) ASEAN (Associação das Nações do Sudeste Asiático): fundada em 1967 em Bancoc por Indonésia, Malásia, Filipinas, Cingapura e Tailândia.\n• 2º parêntese → (4) União Europeia: originada da CECA/CEE (Tratado de Roma, 1957) pelos seis fundadores da Europa Ocidental e batizada de União Europeia pelo Tratado de Maastricht (anos 1990).\n• 3º parêntese → (2) NAFTA (Acordo de Livre Comércio da América do Norte): assinado em 1992 (vigência em 1994) entre EUA, Canadá e México (posteriormente atualizado como USMCA).\n• 4º parêntese → (3) SADC (Comunidade para o Desenvolvimento da África Austral): bloco do sul da África liderado economicamente pela África do Sul.\n\nSequência correta: 1, 4, 2, 3 (alternativa B).",
+    "explicacaoConteudo": "Na globalização contemporânea, os blocos econômicos regionais reduzem barreiras alfandegárias para fortalecer trocas comerciais e competitividade. Eles apresentam diferentes níveis de integração: Zona de Livre Comércio (ex.: NAFTA), União Aduaneira (ex.: Mercosul), Mercado Comum e União Econômica e Monetária (ex.: União Europeia, o estágio mais avançado, com livre circulação de bens, capitais, serviços e pessoas, além do Euro).",
+    "analiseAlternativas": "A) Incorreta — Troca União Europeia, NAFTA e SADC nas três últimas posições.\nB) Correta — Sequência exata: 1 (ASEAN), 4 (União Europeia), 2 (NAFTA), 3 (SADC).\nC) Incorreta — Inicia com União Europeia e coloca ASEAN no final.\nD) Incorreta — Coloca NAFTA no Sudeste Asiático.\nE) Incorreta — Coloca SADC no Sudeste Asiático e ASEAN na África Austral.",
+    "dica": "Decore as siglas pelas iniciais em inglês: ASEAN = SouthEast Asian Nations (Sudeste Asiático); NAFTA = North American Free Trade (América do Norte); SADC = Southern African (África Austral).",
+    "visual": {
+      "type": "table",
+      "title": "Principais Blocos Econômicos",
+      "headers": ["Bloco", "Região", "Países-Chave / Origem"],
+      "rows": [
+        ["1. ASEAN", "Sudeste Asiático", "Tailândia, Indonésia, Malásia, Filipinas, Cingapura (1967)"],
+        ["4. União Europeia", "Europa", "Tratado de Roma (1957) / Maastricht (1992); França, Alemanha, Itália, Benelux"],
+        ["2. NAFTA", "América do Norte", "EUA, Canadá e México (assinado em 1992)"],
+        ["3. SADC", "África Austral", "África do Sul e países vizinhos do sul africano"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q40",
+    "ano": 2013,
+    "numero": 40,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A perda anual de milhares de toneladas de solos agricultáveis, sobretudo em consequência da erosão, é um dos mais graves problemas ambientais e o que abrange as maiores extensões terrestres. A respeito da erosão, assinale a alternativa INCORRETA:",
+    "alternativas": {
+      "A": "Em uma floresta a velocidade do escoamento é baixa, pois a água encontra muitos obstáculos (como raízes, troncos e folhas) e fica maior tempo em contato com o solo, o que favorece a infiltração.",
+      "B": "No caso da erosão hídrica, quanto maior a velocidade de escoamento e o volume de água, maior a capacidade de transportar material em suspensão; quanto menor a velocidade, mais intensa a sedimentação.",
+      "C": "A velocidade e o volume do escoamento dependem da declividade do relevo, da quantidade e intensidade de chuva, da densidade da cobertura vegetal e do tipo de solo que pode facilitar ou dificultar a infiltração.",
+      "D": "A principal causa da erosão, notadamente em países de clima tropical, é agricultura feita em terraços, a qual consiste em cortes nas superfícies íngremes para formar degraus, o que favorece o escoamento da água.",
+      "E": "Toda a atividade agrícola provoca a degradação dos solos, mas a intensidade varia, dependendo do tipo de cultura e das técnicas utilizadas (espaçamento entre as fileiras, cobertura do solo, prática das queimadas...)."
+    },
+    "gabarito": "D",
+    "correcao": "A questão pede a alternativa INCORRETA sobre a erosão dos solos. A alternativa D afirma que a agricultura em terraços (terraceamento) seria “a principal causa da erosão” e “favorece o escoamento da água”. Isso é exatamente o oposto da realidade: o terraceamento (construção de degraus ou terraços em áreas inclinadas, acompanhando as curvas de nível) é uma técnica CONSERVACIONISTA usada justamente para FREAR o escoamento superficial da água das chuvas, aumentar a infiltração e COMBATER a erosão.",
+    "explicacaoConteudo": "A erosão hídrica ocorre quando o solo exposto sofre o impacto direto das gotas de chuva e o arraste de sedimentos pelo escoamento superficial (enxurrada). Para reduzir a perda de solo fértil em áreas inclinadas e tropicais, empregam-se técnicas conservacionistas como: terraceamento, plantio em curvas de nível, plantio direto (manutenção da palhada sobre o solo), reflorestamento de topos de morro e matas ciliares.",
+    "analiseAlternativas": "A) Incorreta (afirmação verdadeira) — A vegetação florestal intercepta a chuva na copa, reduz a energia do impacto no solo e retarda o escoamento, favorecendo a infiltração.\nB) Incorreta (afirmação verdadeira) — Águas rápidas e volumosas carregam partículas maiores (erosão/transporte); quando perdem velocidade, depositam os sedimentos (assoreamento/sedimentação).\nC) Incorreta (afirmação verdadeira) — Relevo íngreme, chuva intensa, solo descoberto e baixa permeabilidade aumentam o escoamento superficial.\nD) Correta (afirmação INCORRETA) — O terraceamento não causa erosão nem acelera o escoamento; ao contrário, ele retém a água em patamares horizontais para conter a erosão.\nE) Incorreta (afirmação verdadeira) — O grau de degradação agrícola depende das práticas de manejo adotadas (queimadas e solo nu degradam muito; cobertura vegetal e espaçamento adequado reduzem o impacto).",
+    "dica": "Fique atento a pedidos de “INCORRETA” e a termos invertidos: terraceamento e curvas de nível são técnicas de PROTEÇÃO contra a erosão, nunca a “principal causa” dela!",
+    "visual": {
+      "type": "table",
+      "title": "Manejo do Solo: Causas da Erosão × Conservação",
+      "headers": ["Aceleram a Erosão", "Contêm a Erosão (Conservação)"],
+      "rows": [
+        ["Desmatamento e solo exposto", "Manutenção da cobertura vegetal / plantio direto"],
+        ["Plantio no sentido do declive ('morro abaixo')", "Plantio em curvas de nível e terraceamento (degraus)"],
+        ["Queimadas frequentes e compactação pelo gado", "Matas ciliares e rotação de culturas"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q41",
+    "ano": 2013,
+    "numero": 41,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A fotossíntese é um processo importante na Natureza, pois permite a sobrevivência e o desenvolvimento das plantas, dos animais herbívoros e, consequentemente, dos animais carnívoros. Dentre as afirmações abaixo, assinale a alternativa correta sobre a fotossíntese:",
+    "alternativas": {
+      "A": "A fotossíntese é um processo prejudicial, pois faz com que as plantas liberem grandes quantidades de gás carbônico no ar.",
+      "B": "A fotossíntese não é importante para os animais, já que esses podem alimentar-se de outras fontes.",
+      "C": "A fotossíntese é o processo onde luz, água e gás carbônico são convertidos em alimento para as plantas e para os animais.",
+      "D": "A fotossíntese é importante para os animais porque captura o excesso de radiação solar da atmosfera.",
+      "E": "A fotossíntese é prejudicial para seres humanos, por isso, não é recomendado manter vasos de plantas dentro dos quartos."
+    },
+    "gabarito": "C",
+    "correcao": "Na fotossíntese, os organismos autótrofos clorofilados (plantas, algas e cianobactérias) utilizam energia luminosa para converter gás carbônico (CO₂) e água (H₂O) em matéria orgânica (glicose, C₆H₁₂O₆), liberando oxigênio (O₂). Essa matéria orgânica constitui o alimento da própria planta e a base energética das cadeias alimentares — sustentando herbívoros e, indiretamente, carnívoros e onívoros (alternativa C).",
+    "explicacaoConteudo": "A equação global da fotossíntese (realizada nos cloroplastos das células vegetais) é:\n6 CO₂ + 6 H₂O + luz solar → C₆H₁₂O₆ (glicose) + 6 O₂.\nPor produzir sua própria matéria orgânica a partir de substâncias inorgânicas, os vegetais ocupam o primeiro nível trófico (produtores) dos ecossistemas. Sem fotossíntese, não haveria base alimentar para os consumidores nem reposição contínua de oxigênio atmosférico.",
+    "analiseAlternativas": "A) Incorreta — Na fotossíntese, as plantas ABSORVEM gás carbônico (CO₂) e LIBERAM oxigênio (O₂), e não o contrário.\nB) Incorreta — Todos os animais (herbívoros, carnívoros, onívoros) dependem direta ou indiretamente da matéria orgânica gerada pelos produtores fotossintetizantes.\nC) Correta — Descreve corretamente os reagentes (luz, água e CO₂) e o papel da glicose/biomassa produzida como alimento na base das cadeias alimentares.\nD) Incorreta — A importância biológica para os animais está na produção de alimento (energia química) e oxigênio, não em “capturar excesso de radiação solar da atmosfera”.\nE) Incorreta — A fotossíntese é benéfica (consome CO₂ e libera O₂ durante o dia). O mito sobre plantas em quartos refere-se à respiração celular noturna, mas a quantidade de CO₂ emitida por um vaso é mínima e inofensiva.",
+    "dica": "Lembre sempre dos insumos e produtos da fotossíntese: ENTRA água + CO₂ + luz; SAI glicose (alimento/energia) + O₂!",
+    "visual": {
+      "type": "diagram",
+      "kind": "fotossintese",
+      "title": "Fotossíntese × Respiração Celular",
+      "params": {}
+    }
+  },
+  {
+    "id": "2013-Q42",
+    "ano": 2013,
+    "numero": 42,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": "“O corpo humano é constituído por diversas partes que são inter-relacionadas, ou seja, umas dependem das outras. Cada sistema, cada órgão é responsável por uma ou mais atividades. Milhares de reações químicas acontecem a todo instante dentro do nosso corpo, seja para captar energia para a manutenção da vida, movimentar os músculos, recuperar-se de ferimentos e doenças ou se manter na temperatura adequada à vida.\nHá milhões de anos, o corpo humano vem se transformando e evoluindo para se adaptar ao ambiente e desenvolver o seu ser. Nosso corpo é uma mistura de elementos químicos feita na medida certa. As partes do corpo humano funcionam de maneira integrada e em harmonia com as outras. É fundamental entendermos o funcionamento do corpo humano a fim de adquirirmos uma mentalidade saudável em relação a nossa vida.”\nEm <http://www.webciencia.com/11_00menu.htm>. Acesso em: 25 setembro 2012.",
+    "imagem": null,
+    "enunciado": "A partir das informações do texto abaixo e de seus conhecimentos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O cérebro é o órgão mais importante do corpo humano porque controla os movimentos, o sono, a fome e a sede, entre outras funções fisiológicas.",
+      "B": "Todos os sistemas e órgãos são igualmente importantes para o bom funcionamento do corpo humano.",
+      "C": "O coração é o órgão mais importante do corpo humano porque controla a circulação sanguínea.",
+      "D": "O fígado é o órgão mais importante do corpo humano porque é responsável pela destruição de substâncias tóxicas.",
+      "E": "O pulmão é o órgão mais importante do corpo humano porque é responsável pela absorção de oxigênio."
+    },
+    "gabarito": "B",
+    "correcao": "O texto destaca que as partes do corpo humano “são inter-relacionadas, ou seja, umas dependem das outras” e “funcionam de maneira integrada e em harmonia”. Não existe um único órgão “mais importante” isoladamente: o cérebro depende do oxigênio captado pelos pulmões e bombeado pelo coração, que por sua vez dependem dos nutrientes absorvidos pelo sistema digestório e do controle nervoso e hormonal. Assim, a alternativa B expressa exatamente essa visão sistêmica e integrada do organismo.",
+    "explicacaoConteudo": "Em Biologia, o corpo humano é estudado como um sistema integrado de níveis de organização (células → tecidos → órgãos → sistemas → organismo). A homeostase (equilíbrio interno do corpo) depende da cooperação contínua entre os sistemas nervoso, endócrino, cardiovascular, respiratório, digestório, excretor, imunológico e locomotor. A falência de qualquer sistema vital compromete todos os demais.",
+    "analiseAlternativas": "A) Incorreta — Embora o cérebro coordene o sistema nervoso, ele não funciona sem oxigênio (pulmões), circulação (coração) e nutrientes (digestório).\nB) Correta — Reflete a interdependência fisiológica explicada no texto: todos os órgãos e sistemas são essenciais para a manutenção da vida em harmonia.\nC) Incorreta — Apesar de vital para bombear o sangue, o coração não é “o mais importante” acima dos demais sistemas.\nD) Incorreta — O fígado exerce funções metabólicas e de desintoxicação cruciais, mas dentro de uma rede integrada com os demais órgãos.\nE) Incorreta — Os pulmões realizam a hematose (troca gasosa), mas dependem do diafragma, do sistema nervoso e do sangue para cumprir seu papel.",
+    "dica": "Quando quatro alternativas repetem exatamente o mesmo padrão exagerado (“X é o órgão mais importante porque...”) e apenas uma defende a integração entre todos, a alternativa equilibrada costuma ser a correta!",
+    "visual": {
+      "type": "table",
+      "title": "Integração dos Sistemas do Corpo Humano",
+      "headers": ["Sistema", "Função Principal", "Dependência Integrada"],
+      "rows": [
+        ["Respiratório", "Captação de O₂ e eliminação de CO₂", "Entrega gases ao sangue (cardiovascular)"],
+        ["Digestório", "Quebra e absorção de nutrientes", "Fornece glicose e aminoácidos ao sangue"],
+        ["Cardiovascular", "Transporte de O₂, nutrientes e hormônios", "Alimenta todas as células (inclusive cérebro e pulmões)"],
+        ["Nervoso e Endócrino", "Coordenação elétrica e hormonal", "Regulam batimentos, respiração, fome e temperatura"],
+        ["Excretor (Urinário)", "Filtragem do sangue e eliminação de excretas", "Mantém o equilíbrio hídrico e químico (homeostase)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q43",
+    "ano": 2013,
+    "numero": 43,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Seres Vivos e Reinos",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Os insetos formam um dos grupos mais diversos de seres vivos, com cerca de 900 mil espécies catalogadas no mundo todo. Dentre as afirmações abaixo sobre os insetos, assinale a alternativa INCORRETA:",
+    "alternativas": {
+      "A": "Os insetos são importantes para a manutenção do equilíbrio ecológico.",
+      "B": "Os insetos polinizadores são importantes para a produção de alimentos.",
+      "C": "Os insetos apresentam corpo segmentado e patas articuladas.",
+      "D": "Os insetos ocupam diversos ambientes como florestas, desertos e cidades.",
+      "E": "Os insetos formam um grupo pouco diversificado de vertebrados."
+    },
+    "gabarito": "E",
+    "correcao": "A questão pede a alternativa INCORRETA. A alternativa E contém dois erros grosseiros:\n1) Os insetos NÃO são vertebrados — eles pertencem ao filo dos Artrópodes (invertebrados, sem coluna vertebral, dotados de exoesqueleto de quitina).\n2) Os insetos NÃO são “pouco diversificados” — como o próprio enunciado informa (“um dos grupos mais diversos de seres vivos, com cerca de 900 mil espécies catalogadas”), eles formam a classe animal mais diversificada da Terra!",
+    "explicacaoConteudo": "Os insetos (Classe Insecta, Filo Arthropoda) são animais invertebrados caracterizados por:\n• Exoesqueleto quitinoso e patas articuladas (3 pares = 6 patas, por isso são hexápodes).\n• Corpo dividido em três tagmas: cabeça, tórax e abdômen, além de 1 par de antenas e, geralmente, asas.\n• Enorme importância ecológica e agrícola: polinização (abelhas, borboletas, besouros), decomposição da matéria orgânica, controle biológico de pragas e base de teias alimentares.",
+    "analiseAlternativas": "A) Incorreta (afirmação verdadeira) — Insetos participam da polinização, ciclagem de nutrientes e cadeias alimentares, sendo essenciais ao equilíbrio ecológico.\nB) Incorreta (afirmação verdadeira) — Abelhas e outros insetos polinizadores são indispensáveis para a frutificação de grande parte das culturas agrícolas.\nC) Incorreta (afirmação verdadeira) — Corpo segmentado (cabeça, tórax e abdômen) e apêndices articulados são marcas dos artrópodes.\nD) Incorreta (afirmação verdadeira) — Insetos colonizaram praticamente todos os ambientes terrestres e de água doce.\nE) Correta (afirmação INCORRETA) — Insetos são INVERTEBRADOS (artrópodes) e constituem o grupo MAIS diversificado de animais conhecidos.",
+    "dica": "Sempre confronte a alternativa com o próprio enunciado! Aqui o enunciado já entrega metade da resposta ao dizer que os insetos são “um dos grupos mais diversos” — e a letra E afirma o contrário (“pouco diversificado de vertebrados”).",
+    "visual": {
+      "type": "table",
+      "title": "Características dos Insetos (Filo Arthropoda)",
+      "headers": ["Critério", "Insetos"],
+      "rows": [
+        ["Coluna vertebral", "Ausente — são animais INVERTEBRADOS"],
+        ["Esqueleto", "Exoesqueleto externo de quitina"],
+        ["Divisão corporal", "Cabeça, tórax e abdômen (corpo segmentado)"],
+        ["Patas e antenas", "3 pares de patas articuladas (6 patas) e 1 par de antenas"],
+        ["Diversidade e papel", "Grupo animal mais diverso (~900 mil+ espécies); polinização e equilíbrio ecológico"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q44",
+    "ano": 2013,
+    "numero": 44,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "No mundo atual, são diversas as formas de fazer a propaganda de um determinado produto a ser comercializado. Para um único produto, alguns parâmetros específicos podem atrair um consumidor na hora da compra. Tais parâmetros podem ser a cor, o cheiro, o formato, entre outros. Certo comerciante, em uma feira de negócios, deseja vender um produto cujo nome FELICIDADE é estampado na embalagem. É possível observar que as letras FELICI e as letras DADE apresentam-se amarelas e vermelhas, respectivamente, quando iluminadas com luz policromática branca. A fim de informar os benefícios do produto FELICIDADE, o comerciante convida todos os consumidores interessados para entrarem em uma sala totalmente escura e escutarem um empolgante discurso sobre o produto. Durante o discurso na sala escura, o comerciante ilumina a sala com luz monocromática verde. A respeito dessa situação, pode-se afirmar que:",
+    "alternativas": {
+      "A": "As letras FELICI e as letras DADE apresentar-se-ão para os consumidores nas cores amarela e vermelha, respectivamente.",
+      "B": "A palavra FELICIDADE apresentar-se-á para os consumidores na cor laranja.",
+      "C": "A palavra FELICIDADE apresentar-se-á para os consumidores como uma mistura das cores amarela e vermelha.",
+      "D": "A palavra FELICIDADE apresentar-se-á escura (preta) para os consumidores.",
+      "E": "As letras FELICI e as letras DADE apresentar-se-ão para os consumidores nas cores laranja e dourada, respectivamente."
+    },
+    "gabarito": "D",
+    "correcao": "A cor percebida de um objeto opaco depende da luz incidente e da luz que sua superfície consegue refletir:\n• Sob luz branca (que contém todas as cores do espectro visível), as letras FELICI aparecem amarelas porque refletem a luz amarela e absorvem as demais; já as letras DADE aparecem vermelhas porque refletem apenas o vermelho e absorvem as demais.\n• Na sala escura iluminada exclusivamente com luz monocromática VERDE, só existe a componente verde incidindo sobre a embalagem. Como nem o pigmento amarelo puro (no modelo clássico de cores puras adotado na questão) nem o vermelho refletem luz verde, toda a luz verde incidente é absorvida pelas letras.\n• Sem luz refletida chegando aos olhos dos consumidores, toda a palavra FELICIDADE aparece escura/preta (alternativa D).",
+    "explicacaoConteudo": "Em Óptica Geométrica, a cor de um corpo iluminado resulta da reflexão seletiva: um corpo branco reflete todas as cores do espectro; um corpo preto absorve todas. No modelo escolar tradicional de pigmentos monocromáticos, cada cor pura reflete exclusivamente sua própria frequência luminosa. Portanto, quando iluminado por uma luz monocromática diferente da sua cor, o objeto absorve essa luz e apresenta-se preto aos olhos do observador.",
+    "analiseAlternativas": "A) Incorreta — Para parecerem amarela e vermelha, as letras precisam ser atingidas por luz que contenha as frequências amarela e vermelha (como a luz branca), ausentes na luz monocromática verde.\nB) Incorreta — Não há reflexão de luz laranja quando a única fonte luminosa é verde.\nC) Incorreta — Não há luz amarela nem vermelha sendo refletida na sala escura sob luz verde.\nD) Correta — Tanto as letras amarelas (FELICI) quanto as vermelhas (DADE) absorvem a luz monocromática verde incidente, aparecendo pretas.\nE) Incorreta — Laranja e dourada não podem surgir da iluminação exclusiva com luz monocromática verde.",
+    "dica": "Regra prática de Óptica para provas: superfície de cor pura X iluminada por luz monocromática de cor diferente Y → absorve a luz e fica PRETA! Só mantém sua cor se for iluminada por luz branca ou pela própria cor X.",
+    "visual": {
+      "type": "table",
+      "title": "Reflexão Seletiva de Cores (Modelo Monocromático)",
+      "headers": ["Trecho da Palavra", "Cor sob Luz Branca", "Sob Luz Monocromática Verde", "Cor Percebida"],
+      "rows": [
+        ["FELICI", "Amarela (reflete amarelo)", "Absorve a luz verde", "Preta (escura)"],
+        ["DADE", "Vermelha (reflete vermelho)", "Absorve a luz verde", "Preta (escura)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q45",
+    "ano": 2013,
+    "numero": 45,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": "img/2013/p29_0.png",
+    "enunciado": "A figura abaixo representa um objeto que é lançado verticalmente, com velocidade v₀, em direção a uma mola presa ao teto. Assumindo que o objeto, ao alcançar a mola, tenha energia suficiente para realizar uma compressão na mola e que não existam forças dissipativas atuando no sistema, é CORRETO afirmar que:",
+    "alternativas": {
+      "A": "Quando o objeto encosta na mola, a energia cinética do objeto é a mesma que ele tinha no momento em que foi lançado.",
+      "B": "A energia potencial elástica do sistema objeto-mola é mínima quando a mola está na sua posição de compressão máxima.",
+      "C": "Durante a trajetória do objeto, o valor da energia potencial do sistema mais a energia cinética do objeto dá sempre o mesmo.",
+      "D": "A energia potencial gravitacional do sistema é mantida constante ao longo de todo o movimento do objeto.",
+      "E": "Uma vez que a mola exercerá uma força no objeto que o fará movimentar-se para baixo, o módulo da velocidade com que o objeto abandonará a mola será maior do que a velocidade com que ele chegou à mola."
+    },
+    "gabarito": "C",
+    "correcao": "Como o enunciado informa que NÃO existem forças dissipativas (como atrito ou resistência do ar), o sistema é conservativo. Pelo Princípio da Conservação da Energia Mecânica, a energia mecânica total — dada pela soma da energia cinética (Ec) com a energia potencial total do sistema (gravitacional Epg + elástica Epe) — permanece constante durante toda a trajetória: Em = Ec + Ep = constante. Portanto, a alternativa C está correta.",
+    "explicacaoConteudo": "Em um sistema mecânico conservativo (sem atrito nem dissipação térmica):\n• Na subida livre, o objeto perde velocidade (Ec diminui) e ganha altura (Epg aumenta) na mesma proporção.\n• Ao comprimir a mola, parte da energia transforma-se em energia potencial elástica (Epe = k·x² / 2), atingindo o máximo de Epe quando a compressão x é máxima (e a velocidade chega a zero).\n• Na soma total, Em = Ec + Epg + Epe mantém sempre o mesmo valor do início ao fim do movimento.",
+    "analiseAlternativas": "A) Incorreta — Ao subir do lançamento até alcançar a mola, o objeto ganha altura (aumenta Epg) às custas da energia cinética (Ec diminui), portanto sua velocidade e Ec são menores ao encostar na mola.\nB) Incorreta — Como Epe = ½·k·x², quanto maior a deformação x da mola, MAIOR é a energia potencial elástica; logo, na compressão máxima ela é máxima, não mínima.\nC) Correta — Enuncia exatamente a Conservação da Energia Mecânica (Ep + Ec = constante) na ausência de forças dissipativas.\nD) Incorreta — A energia potencial gravitacional (Epg = m·g·h) varia continuamente conforme a altura h do objeto muda.\nE) Incorreta — Sem forças dissipativas, ao retornar ao ponto em que tocou a mola, o objeto recupera exatamente o mesmo módulo de velocidade com que chegou a ela (não maior).",
+    "dica": "Sempre que um problema de Física disser “não existem forças dissipativas” (ou “despreze o atrito”), a palavra mágica é CONSERVAÇÃO DA ENERGIA MECÂNICA: Ec + Ep = constante em qualquer ponto!",
+    "visual": {
+      "type": "formula",
+      "title": "Conservação da Energia Mecânica",
+      "steps": [
+        "1) Sistema sem forças dissipativas → Energia Mecânica (Em) é constante",
+        "2) Em = Energia Cinética (Ec) + Energia Potencial (Ep = Epg + Epe)",
+        "3) Na subida: Ec diminui ↔ Epg aumenta",
+        "4) Na compressão da mola: Ec zera no ponto mais alto ↔ Epe é máxima"
+      ],
+      "highlight": "Ec + Ep = constante durante toda a trajetória"
+    }
+  },
+  {
+    "id": "2013-Q46",
+    "ano": 2013,
+    "numero": 46,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Numa sala de aula, um estudante de música toca a nota “DÓ” em um piano e em um violino, simultaneamente. Um colega do estudante (situado em outra sala) escuta os sons produzidos pelos instrumentos e rapidamente conclui que a nota “DÓ” advém de um piano e de um violino. A característica sonora que permite ao colega identificar o instrumento utilizado para emitir a nota sonora é:",
+    "alternativas": {
+      "A": "A frequência do som.",
+      "B": "O timbre.",
+      "C": "A altura do som.",
+      "D": "A velocidade do som.",
+      "E": "A comprimento de onda do som."
+    },
+    "gabarito": "B",
+    "correcao": "Quando dois instrumentos diferentes (piano e violino) tocam a mesma nota musical (“DÓ”), eles emitem ondas com a mesma frequência fundamental — e, portanto, a mesma altura e o mesmo comprimento de onda no ar. O que permite ao ouvido humano distinguir que um som vem do piano e o outro do violino é o TIMBRE, qualidade fisiológica associada ao formato da onda sonora (conjunto de harmônicos produzidos por cada instrumento). Alternativa B.",
+    "explicacaoConteudo": "As ondas sonoras possuem três qualidades fisiológicas fundamentais:\n1. Altura: relaciona-se à frequência (f). Sons altos são agudos (alta frequência); sons baixos são graves (baixa frequência). Notas iguais têm a mesma altura.\n2. Intensidade (volume): relaciona-se à amplitude da onda (som forte ou fraco).\n3. Timbre: relaciona-se à forma da onda sonora (harmônicos sobrepostos à frequência fundamental), permitindo diferenciar instrumentos musicais ou vozes humanas mesmo na mesma nota e volume.",
+    "analiseAlternativas": "A) Incorreta — Como ambos os instrumentos tocam a mesma nota “DÓ”, a frequência fundamental é a mesma.\nB) Correta — O timbre é a qualidade do som que identifica a fonte sonora (piano, violino, flauta, voz) por meio do formato da onda.\nC) Incorreta — Altura refere-se à frequência (grave ou agudo), que é igual para a mesma nota “DÓ”.\nD) Incorreta — A velocidade do som depende apenas do meio de propagação (o ar da sala, ~340 m/s), sendo igual para ambos os instrumentos.\nE) Incorreta — Como velocidade (v = λ·f) e frequência (f) são iguais no mesmo meio, o comprimento de onda (λ) fundamental também é o mesmo.",
+    "dica": "Não confunda em Acústica: Altura = grave/agudo (frequência); Intensidade = forte/fraco (amplitude/volume); Timbre = “identidade” do instrumento ou da voz (forma da onda).",
+    "visual": {
+      "type": "table",
+      "title": "As 3 Qualidades Fisiológicas do Som",
+      "headers": ["Qualidade Sonora", "Grandeza Física Ligada", "O que Diferencia"],
+      "rows": [
+        ["Altura", "Frequência (Hz)", "Som agudo (alto) × som grave (baixo)"],
+        ["Intensidade", "Amplitude da onda", "Som forte (alto volume) × som fraco (baixo volume)"],
+        ["Timbre", "Forma da onda / Harmônicos", "Distingue a fonte (piano × violino na mesma nota)"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q47",
+    "ano": 2013,
+    "numero": 47,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "No dia-a-dia, é possível observar nas rodovias placas de trânsito que impõem limites de velocidade para o tráfego de veículos automotores. Um dos motivos de se limitar a velocidade dos veículos nas estradas brasileiras é o de preservar a vida dos condutores em caso de eventuais acidentes, os quais podem submeter o condutor a forças extremamente grandes durante o processo de frenagem dos veículos. Em situações extremas, as forças que atuam sobre o condutor durante o processo de frenagem podem, até mesmo, causar sequelas. Considerando-se um caminhão de 1500 kg e uma moto de 400 kg, é CORRETO afirmar que:",
+    "alternativas": {
+      "A": "Se os dois veículos se movimentam em linha reta e com velocidades constantes, pode-se concluir que a força resultante que atua sobre cada veículo é igual à zero.",
+      "B": "Se os dois veículos se movimentam em linha reta e com velocidades constantes iguais a 60 km/h, é possível concluir que a força resultante sobre o caminhão é maior do que a força resultante sobre a moto.",
+      "C": "Se a moto se movimenta em linha reta e com velocidade constante de 200 km/h e o caminhão movimenta-se em linha reta e com velocidade constante igual a 10 km/h, é possível concluir que a força resultante sobre a moto é maior do que a força resultante sobre o caminhão.",
+      "D": "Se os dois veículos se movimentam em linha reta e com velocidades constantes iguais a 60 km/h, deve-se necessariamente realizar uma força maior sobre o caminhão para levá-lo ao estado de repouso.",
+      "E": "Se os dois veículos se movimentam em linha reta e com velocidades constantes iguais a 60 km/h, deve-se necessariamente realizar uma força maior sobre a moto para levá-la ao estado de repouso."
+    },
+    "gabarito": "A",
+    "correcao": "Pela Primeira Lei de Newton (Princípio da Inércia) e pela Segunda Lei de Newton (F_R = m · a), qualquer corpo que se move em linha reta e com velocidade constante realiza Movimento Retilíneo Uniforme (MRU). Nesse caso, não há variação do vetor velocidade, logo a aceleração é nula (a = 0) e, consequentemente, a força resultante sobre cada veículo é igual a zero — independentemente de sua massa ou do valor de sua velocidade constante. Alternativa A.",
+    "explicacaoConteudo": "• 1ª Lei de Newton (Inércia): na ausência de força resultante (F_R = 0), um corpo em repouso permanece em repouso e um corpo em movimento segue em movimento retilíneo uniforme (linha reta e velocidade constante).\n• 2ª Lei de Newton (Princípio Fundamental da Dinâmica): F_R = m · a = m · Δv / Δt. Para parar um veículo (reduzir sua velocidade a zero), a força necessária depende não só da massa e da velocidade inicial, mas também do intervalo de tempo (Δt) da frenagem — razão pela qual D e E erram ao dizer “necessariamente”.",
+    "analiseAlternativas": "A) Correta — Movimento em linha reta com velocidade constante implica aceleração nula e força resultante zero em ambos os veículos (equilíbrio dinâmico).\nB) Incorreta — A 60 km/h constantes em linha reta, a força resultante é nula tanto no caminhão quanto na moto (0 = 0).\nC) Incorreta — Se ambos têm velocidade constante em linha reta (seja 200 km/h ou 10 km/h), a aceleração e a força resultante em ambos valem zero.\nD) Incorreta — O caminhão tem maior massa e quantidade de movimento (inércia), mas a palavra “necessariamente” torna a frase falsa: é possível pará-lo aplicando uma força menor durante um tempo (ou distância) muito maior, já que F = m·Δv / Δt.\nE) Incorreta — Pelos mesmos motivos de D, a força de frenagem depende do tempo/distância de parada; além disso, para um mesmo Δt, a moto exigiria força menor, não maior.",
+    "dica": "Leu “em linha reta e com velocidade constante”? Marque imediatamente: aceleração = 0 e Força Resultante = 0! Não importa se é caminhão, moto, 10 km/h ou 200 km/h.",
+    "visual": {
+      "type": "formula",
+      "title": "1ª e 2ª Leis de Newton no MRU e na Frenagem",
+      "steps": [
+        "1) Linha reta + velocidade constante (MRU) → Δv = 0 → aceleração a = 0",
+        "2) Pela 2ª Lei de Newton: F_R = m · a = m · 0 = 0 N (para caminhão e moto)",
+        "3) Na frenagem: F_média = (m · Δv) / Δt — depende também do tempo Δt de parada!"
+      ],
+      "highlight": "MRU (v constante em linha reta) ⇒ F_R = 0"
+    }
+  },
+  {
+    "id": "2013-Q48",
+    "ano": 2013,
+    "numero": 48,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "As misturas podem ser classificadas como homogêneas ou heterogêneas, de acordo com o número de fases. Qual é a classificação e quantas fases podem ser observadas em uma mistura constituída de água líquida, sal de cozinha dissolvido e um pedaço de ferro?",
+    "alternativas": {
+      "A": "Homogênea, cinco fases",
+      "B": "Heterogênea, três fases",
+      "C": "Homogênea, quatro fases",
+      "D": "Homogênea, uma fase",
+      "E": "Heterogênea, duas fases"
+    },
+    "gabarito": "E",
+    "correcao": "Analisando os componentes da mistura:\n1) Água líquida + sal de cozinha totalmente dissolvido: formam uma solução aquosa uniforme (aspecto contínuo, sem separação visível), correspondendo a 1 fase líquida.\n2) Pedaço de ferro: o ferro metálico não se dissolve na água, permanecendo sólido no fundo do recipiente e formando uma 2ª fase distinta.\n\nComo o sistema apresenta 2 fases visivelmente separadas (1 líquida + 1 sólida), trata-se de uma mistura HETEROGÊNEA com DUAS FASES (alternativa E, conforme o gabarito oficial em PDF da prova de 2013).",
+    "explicacaoConteudo": "Em Química, fase é cada porção visualmente uniforme de um sistema material:\n• Mistura homogênea (monofásica): apresenta apenas 1 fase (ex.: água + sal completamente dissolvido; ar atmosférico filtrado).\n• Mistura heterogênea (polifásica): apresenta 2 ou mais fases distintas (ex.: água + óleo = 2 fases; água salgada + pedaço de ferro = 2 fases; água + gelo + areia = 3 fases).\nAtenção: não confunda número de componentes (substâncias) com número de fases! Aqui há 3 substâncias (água, NaCl e Fe), mas apenas 2 fases.",
+    "analiseAlternativas": "A) Incorreta — Mistura homogênea só pode ter uma fase, nunca cinco.\nB) Incorreta — Há três componentes (água, sal e ferro), mas como o sal está dissolvido na água, água + sal formam uma única fase; somando o ferro, são 2 fases, não 3.\nC) Incorreta — Mistura homogênea tem apenas 1 fase, jamais quatro.\nD) Incorreta — Seria homogênea de 1 fase apenas se houvesse só água e sal dissolvido; o pedaço de ferro sólido cria uma segunda fase, tornando o sistema heterogêneo.\nE) Correta — 1 fase líquida (solução de água + sal dissolvido) + 1 fase sólida (pedaço de ferro) = mistura heterogênea com duas fases.",
+    "dica": "Pegadinha clássica de Química: “sal dissolvido” NÃO forma fase separada! Conte 1 fase para água + sal dissolvido e +1 fase para o ferro sólido = 2 fases (heterogênea).",
+    "visual": {
+      "type": "table",
+      "title": "Componentes × Fases da Mistura",
+      "headers": ["Componente(s)", "Estado / Solubilidade", "Nº de Fases"],
+      "rows": [
+        ["Água líquida + Sal de cozinha dissolvido", "Solução aquosa uniforme", "1 fase (líquida)"],
+        ["Pedaço de ferro", "Sólido insolúvel no fundo", "1 fase (sólida)"],
+        ["Sistema completo", "Mistura HETEROGÊNEA", "2 fases no total"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q49",
+    "ano": 2013,
+    "numero": 49,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Relacione a coluna (I) com a coluna (II) e assinale a alternativa que apresenta a sequência correta sobre a classificação das substâncias:\n\nColuna I\n1. Substância simples\n2. Substância composta\n\nColuna II\n(   ) H₂\n(   ) O₃\n(   ) NaCl\n(   ) CO₂\n(   ) N₂",
+    "alternativas": {
+      "A": "1,2,1,2,1",
+      "B": "1,1,2,2,1",
+      "C": "2,2,1,1,2",
+      "D": "1,1,2,2,2",
+      "E": "2,1,1,1,2"
+    },
+    "gabarito": "B",
+    "correcao": "Para classificar cada substância pura, basta observar quantos elementos químicos diferentes compõem sua fórmula (lembrando que cada elemento inicia com letra maiúscula):\n• H₂ → apenas átomos de Hidrogênio (H) → 1. Substância simples.\n• O₃ (ozônio) → apenas átomos de Oxigênio (O) → 1. Substância simples.\n• NaCl (cloreto de sódio) → Sódio (Na) + Cloro (Cl) → 2. Substância composta.\n• CO₂ (gás carbônico) → Carbono (C) + Oxigênio (O) → 2. Substância composta.\n• N₂ (gás nitrogênio) → apenas átomos de Nitrogênio (N) → 1. Substância simples.\n\nSequência correta: 1, 1, 2, 2, 1 (alternativa B).",
+    "explicacaoConteudo": "• Substância simples: formada por átomos de um único elemento químico (ex.: H₂, O₂, O₃, N₂, Fe). Mesmo que a molécula tenha 2 ou 3 átomos (como O₃), se todos forem do mesmo elemento, continua sendo simples!\n• Substância composta (composto químico): formada por átomos de dois ou mais elementos químicos distintos (ex.: H₂O, NaCl, CO₂, CH₄).",
+    "analiseAlternativas": "A) Incorreta — Classifica O₃ como composta e NaCl como simples.\nB) Correta — H₂ (1), O₃ (1), NaCl (2), CO₂ (2) e N₂ (1) → 1,1,2,2,1.\nC) Incorreta — Inverte todas as classificações.\nD) Incorreta — Classifica N₂ erroneamente como substância composta.\nE) Incorreta — Classifica H₂ e N₂ como compostas e NaCl/CO₂ como simples.",
+    "dica": "Truque infalível para contar elementos na fórmula química: conte quantas LETRAS MAIÚSCULAS diferentes aparecem! H₂ (1 maiúscula = simples), O₃ (1 = simples), NaCl (N e C = 2 maiúsculas = composta).",
+    "visual": {
+      "type": "table",
+      "title": "Substância Simples × Substância Composta",
+      "headers": ["Fórmula", "Elementos Presentes", "Classificação"],
+      "rows": [
+        ["H₂", "Apenas Hidrogênio (H)", "1 — Substância simples"],
+        ["O₃", "Apenas Oxigênio (O)", "1 — Substância simples"],
+        ["NaCl", "Sódio (Na) e Cloro (Cl)", "2 — Substância composta"],
+        ["CO₂", "Carbono (C) e Oxigênio (O)", "2 — Substância composta"],
+        ["N₂", "Apenas Nitrogênio (N)", "1 — Substância simples"]
+      ]
+    }
+  },
+  {
+    "id": "2013-Q50",
+    "ano": 2013,
+    "numero": 50,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A água é um composto molecular classificado como substância composta, que apresenta duas ligações covalentes simples. Qual das fórmulas estruturais apresentadas representa uma molécula de água?",
+    "alternativas": {
+      "A": "F — F",
+      "B": "H — S — H (geometria angular)",
+      "C": "H — O — O — H",
+      "D": "O = O",
+      "E": "H — O — H (geometria angular)"
+    },
+    "gabarito": "E",
+    "correcao": "A molécula de água tem fórmula molecular H₂O: é constituída por um átomo central de oxigênio (O, que possui 6 elétrons na camada de valência e precisa compartilhar 2 elétrons para atingir o octeto) ligado a dois átomos de hidrogênio (H, cada um compartilhando 1 elétron). Cada traço representa uma ligação covalente simples (um par de elétrons compartilhado), resultando na fórmula estrutural angular H — O — H (alternativa E).",
+    "explicacaoConteudo": "Nas fórmulas estruturais:\n• Cada traço simples (—) indica uma ligação covalente simples (compartilhamento de 1 par de elétrons).\n• O traço duplo (=) indica ligação covalente dupla (2 pares compartilhados).\n• Como o oxigênio da água possui dois pares de elétrons não ligantes livres, eles exercem repulsão sobre as duas ligações O–H, conferindo à molécula de H₂O uma geometria angular (~104,5°).",
+    "analiseAlternativas": "A) Incorreta — F — F representa o gás flúor (F₂), uma substância simples.\nB) Incorreta — H — S — H representa o sulfeto de hidrogênio (gás sulfídrico, H₂S), no qual o átomo central é o enxofre (S), não o oxigênio.\nC) Incorreta — H — O — O — H representa o peróxido de hidrogênio (H₂O₂, água oxigenada), que possui dois átomos de oxigênio e três ligações simples.\nD) Incorreta — O = O representa o gás oxigênio (O₂), uma substância simples com ligação covalente dupla.\nE) Correta — H — O — H representa a molécula de água (H₂O), com 1 oxigênio ligado por duas ligações covalentes simples a 2 hidrogênios.",
+    "dica": "Para acertar na hora: água é H₂O (2 H + 1 O). Procure a estrutura com um único O no centro ligado por traços simples a dois H (H — O — H), tomando cuidado para não confundir com H₂S (enxofre) ou H₂O₂ (água oxigenada)!",
+    "visual": {
+      "type": "table",
+      "title": "Identificação das Fórmulas Estruturais",
+      "headers": ["Alternativa", "Estrutura", "Substância / Fórmula", "Tipo"],
+      "rows": [
+        ["A", "F — F", "Gás flúor (F₂)", "Simples (1 ligação simples)"],
+        ["B", "H — S — H", "Sulfeto de hidrogênio (H₂S)", "Composta (enxofre central)"],
+        ["C", "H — O — O — H", "Peróxido de hidrogênio (H₂O₂)", "Composta (água oxigenada)"],
+        ["D", "O = O", "Gás oxigênio (O₂)", "Simples (1 ligação dupla)"],
+        ["E", "H — O — H", "Água (H₂O)", "Composta (2 ligações covalentes simples)"]
+      ]
+    }
+  }
+]

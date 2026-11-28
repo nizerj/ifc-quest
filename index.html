@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b5e20" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="IFC Quest" />
+  <meta name="description" content="Game interativo e simulador oficial com todas as 368 questões do IFC (2012–2025), correção detalhada, gráficos e Edital 2027." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <title>IFC Quest • Simulador e Game Oficial do Exame de Classificação (2012–2025)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="btn-home-logo" title="Voltar ao início">
+        <span class="brand-logo" aria-hidden="true">
+          <span class="b-sq b-red"></span><span class="b-sq"></span><span class="b-sq"></span>
+          <span class="b-sq"></span><span class="b-sq"></span><span class="b-sq b-empty"></span>
+          <span class="b-sq"></span><span class="b-sq"></span><span class="b-sq"></span>
+        </span>
+        <span class="brand-text">
+          <strong>IFC Quest</strong>
+          <small>Exame de Classificação • Edital 2027</small>
+        </span>
+      </button>
+
+      <div class="topbar-stats" id="topbar-stats">
+        <div class="pill-stat" title="Sequência atual de acertos">
+          <span class="pill-icon">🔥</span>
+          <span id="hud-streak">0</span>
+        </div>
+        <div class="pill-stat" title="Pontos de Experiência acumulados">
+          <span class="pill-icon">⚡</span>
+          <span id="hud-xp">0 XP</span>
+        </div>
+        <div class="pill-stat pill-level" id="hud-level">Calouro</div>
+        <button class="btn btn-primary btn-sm hidden" id="btn-install-pwa" title="Instalar aplicativo no celular">📲 Instalar</button>
+        <button class="icon-btn" id="btn-theme" title="Alternar tema claro/escuro" aria-label="Alternar tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APPLICATION CONTAINER -->
+  <main class="app-shell">
+
+    <!-- ==================== VIEW 1: HOME HUB ==================== -->
+    <section id="view-home" class="view active">
+      <div class="hero-card">
+        <div class="hero-accent"></div>
+        <div class="hero-content">
+          <div class="hero-eyebrow">Instituto Federal Catarinense • Ensino Médio Técnico Integrado</div>
+          <h1>Domine Todas as Provas Oficiais do IFC</h1>
+          <p class="hero-sub">
+            Treine com o acervo completo das provas de <strong>2012 a 2025</strong> — todas com gabarito oficial conferido, resolução passo a passo, revisão do conteúdo do <strong>Edital 2027</strong>, gráficos, tabelas e diagramas interativos.
+          </p>
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <span class="metric-val" id="stat-total-q">368</span>
+              <span class="metric-lbl">Questões Oficiais</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val" id="stat-answered">0</span>
+              <span class="metric-lbl">Respondidas</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val" id="stat-accuracy">0%</span>
+              <span class="metric-lbl">Taxa de Acerto</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val" id="stat-sims">0</span>
+              <span class="metric-lbl">Simulados Feitos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 GAME MODES -->
+      <h2 class="section-heading">Escolha seu Modo de Jogo</h2>
+      <div class="modes-grid">
+        <!-- MODO ALEATÓRIO -->
+        <article class="mode-card mode-random">
+          <div class="mode-badge">Treino Livre</div>
+          <div class="mode-icon">🎲</div>
+          <h3>Modo Aleatório</h3>
+          <p>Questões embaralhadas de todas as 11 provas do IFC com correção comentada, gráficos e explicação completa imediatamente após cada resposta.</p>
+          <div class="mode-options">
+            <label class="select-row">
+              <span>Filtro de provas:</span>
+              <select id="random-year-filter">
+                <option value="ALL">Todas as provas (2012–2025)</option>
+                <option value="RECENT">Mais recentes (2023–2025)</option>
+                <option value="2025">Prova 2025 (Edital 65/2025)</option>
+                <option value="2024">Prova 2024</option>
+                <option value="2023">Prova 2023</option>
+                <option value="2020">Prova 2020</option>
+                <option value="2019">Prova 2019</option>
+                <option value="2018">Prova 2018</option>
+                <option value="2017">Prova 2017</option>
+                <option value="2016">Prova 2016</option>
+                <option value="2015">Prova 2015</option>
+                <option value="2013">Prova 2013</option>
+                <option value="2012">Prova 2012</option>
+              </select>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" id="random-skip-correct" />
+              <span>Priorizar questões não acertadas ainda</span>
+            </label>
+          </div>
+          <button class="btn btn-primary btn-full" id="btn-start-random">Iniciar Modo Aleatório →</button>
+        </article>
+
+        <!-- MODO POR CONTEÚDO -->
+        <article class="mode-card mode-topic">
+          <div class="mode-badge">Edital 2027 • Anexo III</div>
+          <div class="mode-icon">📚</div>
+          <h3>Modo por Conteúdo</h3>
+          <p>Foque exatamente nas disciplinas e tópicos que mais caem no IFC. Acompanhe sua porcentagem de domínio por assunto e reforce pontos fracos.</p>
+          <div class="mode-mini-pills" id="home-area-counts">
+            <span class="mini-pill p-ling">Linguagens</span>
+            <span class="mini-pill p-mat">Matemática</span>
+            <span class="mini-pill p-hum">Humanas</span>
+            <span class="mini-pill p-nat">Natureza</span>
+          </div>
+          <button class="btn btn-blue btn-full" id="btn-open-topics">Explorar Conteúdos e Provas →</button>
+        </article>
+
+        <!-- MODO SIMULADO OFICIAL -->
+        <article class="mode-card mode-simulado">
+          <div class="mode-badge badge-red">Exame Oficial • 28 Questões</div>
+          <div class="mode-icon">⏱️</div>
+          <h3>Modo Simulado IFC</h3>
+          <p>Simulação real da prova atual: <strong>7 Linguagens + 7 Matemática + 7 Humanas + 7 Natureza</strong>, com cronômetro regressivo e correção somente no final.</p>
+          <div class="mode-options">
+            <label class="select-row">
+              <span>Tempo de prova:</span>
+              <select id="sim-duration">
+                <option value="180" selected>3h 00min (Padrão IFC)</option>
+                <option value="120">2h 00min (Ritmo acelerado)</option>
+                <option value="90">1h 30min (Desafio rápido)</option>
+                <option value="240">4h 00min (Tempo estendido)</option>
+              </select>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" id="sim-prefer-recent" />
+              <span>Priorizar provas recentes (2018–2025)</span>
+            </label>
+          </div>
+          <button class="btn btn-danger btn-full" id="btn-start-simulado">Começar Simulado (28 Q) →</button>
+        </article>
+      </div>
+
+      <!-- PERFORMANCE DASHBOARD -->
+      <div class="dashboard-grid">
+        <div class="panel-card">
+          <div class="panel-head">
+            <h3>📊 Desempenho por Disciplina</h3>
+            <button class="btn-link" id="btn-reset-progress">Zerar histórico</button>
+          </div>
+          <div id="home-area-chart" class="area-bars"></div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <h3>🏆 Histórico de Simulados</h3>
+            <span class="small-muted" id="sim-history-count">0 concluídos</span>
+          </div>
+          <div id="home-sim-history" class="sim-history-list">
+            <p class="empty-msg">Você ainda não concluiu nenhum simulado. Experimente o Modo Simulado para testar seu ritmo de prova!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: TOPIC / EXAM SELECTOR ==================== -->
+    <section id="view-topics" class="view">
+      <div class="sub-header">
+        <button class="btn btn-ghost" id="btn-topics-back">← Voltar ao Início</button>
+        <div>
+          <h2>Modo por Conteúdo e por Prova</h2>
+          <p class="small-muted">Selecione uma disciplina, um tópico específico do Edital 2027 ou uma edição completa do exame.</p>
+        </div>
+      </div>
+
+      <div class="tabs-bar" id="topic-area-tabs">
+        <button class="tab-btn active" data-area="Linguagens">📘 Linguagens</button>
+        <button class="tab-btn" data-area="Matemática">📗 Matemática</button>
+        <button class="tab-btn" data-area="Ciências Humanas">📕 Ciências Humanas</button>
+        <button class="tab-btn" data-area="Ciências da Natureza">🧪 Ciências da Natureza</button>
+        <button class="tab-btn" data-area="PROVAS">📄 Por Ano da Prova</button>
+      </div>
+
+      <div id="topic-list-container" class="topics-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 3: PRACTICE ARENA (RANDOM & TOPIC) ==================== -->
+    <section id="view-practice" class="view">
+      <div class="arena-bar">
+        <button class="btn btn-ghost btn-sm" id="btn-practice-exit">← Sair do Treino</button>
+        <div class="arena-meta">
+          <span class="arena-mode-label" id="practice-mode-title">Modo Aleatório</span>
+          <span class="arena-counter" id="practice-counter">Questão 1 de 368</span>
+        </div>
+        <div class="arena-score">
+          <span class="score-good">✓ <strong id="practice-hits">0</strong></span>
+          <span class="score-bad">✗ <strong id="practice-misses">0</strong></span>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="practice-progress-bar" style="width:0%"></div>
+      </div>
+
+      <div id="practice-question-slot"></div>
+
+      <!-- RICH CORRECTION PANEL (SHOWN AFTER ANSWERING) -->
+      <div id="practice-correction-slot" class="correction-wrapper hidden"></div>
+    </section>
+
+    <!-- ==================== VIEW 4: SIMULADO ARENA (28 Q + TIMER) ==================== -->
+    <section id="view-simulado" class="view">
+      <div class="sim-topbar">
+        <div class="sim-top-left">
+          <button class="btn btn-ghost btn-sm" id="btn-sim-abort">✕ Sair</button>
+          <span class="sim-title">Simulado Oficial IFC • 28 Questões</span>
+        </div>
+        <div class="sim-timer-wrap" id="sim-timer-box">
+          <span>⏱️</span>
+          <strong id="sim-timer-display">03:00:00</strong>
+        </div>
+        <div class="sim-top-right">
+          <span class="sim-answered-count" id="sim-answered-label">0 / 28 respondidas</span>
+          <button class="btn btn-danger btn-sm" id="btn-sim-finish">Finalizar Simulado</button>
+        </div>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-main">
+          <div id="sim-question-slot"></div>
+          <div class="sim-nav-footer">
+            <button class="btn btn-ghost" id="btn-sim-prev">← <span class="hide-xs">Anterior</span></button>
+            <button class="btn btn-amber" id="btn-sim-flag">🚩 <span class="hide-xs">Marcar para Revisão</span></button>
+            <button class="btn btn-ghost mobile-only" id="btn-sim-open-card">📋 1–28</button>
+            <button class="btn btn-primary" id="btn-sim-next"><span class="hide-xs">Próxima</span> →</button>
+          </div>
+        </div>
+
+        <div class="sim-drawer-backdrop hidden" id="sim-drawer-backdrop"></div>
+        <aside class="sim-sidebar" id="sim-sidebar">
+          <div class="sim-side-card">
+            <div class="sim-side-head">
+              <h4>Cartão-Resposta (1–28)</h4>
+              <button class="btn btn-ghost btn-sm mobile-only" id="btn-sim-close-card" aria-label="Fechar cartão">✕</button>
+            </div>
+            <p class="small-muted">Sem correção imediata — o resultado e as explicações aparecem ao finalizar.</p>
+            <div id="sim-nav-grid" class="sim-nav-sections"></div>
+            <div class="sim-legend">
+              <span><i class="dot dot-empty"></i> Aberta</span>
+              <span><i class="dot dot-done"></i> Marcada</span>
+              <span><i class="dot dot-flag"></i> Revisão</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: SIMULADO RESULTS & FULL REVIEW ==================== -->
+    <section id="view-sim-results" class="view">
+      <div class="sub-header">
+        <button class="btn btn-ghost" id="btn-results-home">← Voltar ao Início</button>
+        <div>
+          <h2>Resultado do Simulado Oficial IFC</h2>
+          <p class="small-muted" id="res-timestamp">Concluído agora</p>
+        </div>
+        <button class="btn btn-primary" id="btn-results-new-sim">Novo Simulado →</button>
+      </div>
+
+      <div class="results-hero" id="res-hero"></div>
+
+      <div class="dashboard-grid">
+        <div class="panel-card">
+          <h3>📊 Aproveitamento por Disciplina</h3>
+          <div id="res-area-bars" class="area-bars"></div>
+        </div>
+        <div class="panel-card">
+          <h3>🎯 Tópicos Prioritários para Revisar</h3>
+          <div id="res-weak-topics" class="weak-topics-list"></div>
+        </div>
+      </div>
+
+      <div class="panel-card" style="margin-top:16px;">
+        <div class="panel-head wrap-head">
+          <h3>📝 Revisão Completa com Correção, Gráficos e Explicações</h3>
+          <div class="filter-pills" id="res-filter-pills">
+            <button class="fpill active" data-filter="ALL">Todas (28)</button>
+            <button class="fpill" data-filter="WRONG">Apenas Erros</button>
+            <button class="fpill" data-filter="RIGHT">Apenas Acertos</button>
+            <button class="fpill" data-filter="BLANK">Em Branco</button>
+          </div>
+        </div>
+        <div id="res-question-pills" class="res-q-strip"></div>
+        <div id="res-review-detail" style="margin-top:14px;"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- IMAGE ZOOM LIGHTBOX MODAL -->
+  <div id="img-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="img-modal-close"></div>
+    <div class="modal-content img-modal-box">
+      <button class="modal-x" id="img-modal-x" aria-label="Fechar">✕</button>
+      <img id="img-modal-src" src="" alt="Imagem ampliada da questão" />
+    </div>
+  </div>
+
+  <!-- CONFIRM MODAL (SIMULADO FINISH / RESET) -->
+  <div id="confirm-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="confirm-modal-bg"></div>
+    <div class="modal-content confirm-box">
+      <h3 id="confirm-title">Confirmar ação</h3>
+      <p id="confirm-msg"></p>
+      <div class="confirm-actions">
+        <button class="btn btn-ghost" id="confirm-cancel">Cancelar</button>
+        <button class="btn btn-danger" id="confirm-ok">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE BOTTOM NAVIGATION DOCK (HOME / TOPICS) -->
+  <nav class="mobile-dock" id="mobile-dock" aria-label="Navegação mobile">
+    <button class="dock-btn active" data-dock="home">
+      <span class="dock-ico">🏠</span><span>Início</span>
+    </button>
+    <button class="dock-btn" data-dock="random">
+      <span class="dock-ico">🎲</span><span>Aleatório</span>
+    </button>
+    <button class="dock-btn" data-dock="topics">
+      <span class="dock-ico">📚</span><span>Conteúdos</span>
+    </button>
+    <button class="dock-btn" data-dock="simulado">
+      <span class="dock-ico">⏱️</span><span>Simulado</span>
+    </button>
+  </nav>
+
+  <!-- DATA BUNDLE + VISUAL ENGINE + APP LOGIC -->
+  <script src="data/questions_bundle.js"></script>
+  <script src="visuals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

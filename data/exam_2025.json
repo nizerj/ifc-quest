@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "2025-Q01",
+    "ano": 2025,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "TEXTO I — TDAH: O QUE O TIKTOK NÃO CONTA\n\n[...] Nos EUA, vídeos com a hashtag “#adhd” (sigla em inglês do transtorno) somaram 35 bilhões de visualizações nos últimos três anos no TikTok. A plataforma virou palco para milhares de pessoas com Transtorno de Déficit de Atenção com Hiperatividade, TDAH, que compartilham ali suas experiências de vida e as técnicas que desenvolveram para vencer as dificuldades impostas pelo transtorno na escola, no trabalho e dentro e casa. [...]\nMas a ascensão do TDAH no TikTok e em outras redes tem um lado indigesto: não faltam vídeos que prometem um diagnóstico em poucos minutos, supostas curas ou que apresentam testes sem validade científica. Em 2022, uma pesquisa canadense analisou os 100 vídeos mais populares sobre o transtorno na plataforma e concluiu que metade continha informações falsas. [...]\n\n[Expressões destacadas no texto original: \"Nos EUA\" e \"Em 2022\"]\nFonte adaptada: BATTAGLIA, Rafael. Superinteressante, 16 ago. 2024.",
+    "imagem": null,
+    "enunciado": "As expressões destacadas no Texto I são locuções adverbiais e têm função de acrescentar informações de circunstância. As informações que essas expressões oferecem são, respectivamente, de:",
+    "alternativas": {
+      "A": "modo e frequência.",
+      "B": "lugar e intensidade.",
+      "C": "lugar e tempo.",
+      "D": "tempo e lugar.",
+      "E": "dúvida e tempo."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando as duas expressões destacadas na ordem em que aparecem no Texto I:\n1) \"Nos EUA\" (em + os EUA): indica o espaço geográfico onde os vídeos somaram 35 bilhões de visualizações — portanto, exprime circunstância de LUGAR.\n2) \"Em 2022\": indica o ano em que a pesquisa canadense foi realizada — portanto, exprime circunstância de TEMPO.\nComo o comando pede a relação respectiva, a resposta correta é \"lugar e tempo\" (alternativa C).",
+    "explicacaoConteudo": "Locuções adverbiais são conjuntos de duas ou mais palavras (geralmente preposição + substantivo/advérbio) que exercem a função de advérbio, modificando verbos, adjetivos ou toda a oração ao indicar uma circunstância: lugar (em casa, nos EUA, à direita), tempo (em 2022, à noite, de manhã), modo (às pressas, em silêncio), intensidade (em excesso), dúvida (quem sabe), afirmação (com certeza), negação (de forma alguma), entre outras.",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"Nos EUA\" indica espaço geográfico (lugar), não modo; e \"Em 2022\" indica um marco cronológico específico (tempo), não frequência.",
+      "B": "Incorreta. A primeira expressão de fato indica lugar, mas \"Em 2022\" indica tempo, não intensidade.",
+      "C": "Correta. \"Nos EUA\" indica lugar (onde ocorreu) e \"Em 2022\" indica tempo (quando ocorreu).",
+      "D": "Incorreta. Inverteu a ordem pedida pelo advérbio \"respectivamente\" no enunciado.",
+      "E": "Incorreta. \"Nos EUA\" é uma localização geográfica concreta, não expressão de dúvida."
+    },
+    "dica": "Sempre faça as perguntas-chave ao verbo: \"Onde?\" responde Lugar (Nos EUA); \"Quando?\" responde Tempo (Em 2022). E atenção redobrada à palavra \"respectivamente\"!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação das locuções adverbiais no Texto I",
+      "headers": ["Expressão destacada", "Pergunta ao verbo", "Circunstância", "Outros exemplos"],
+      "rows": [
+        ["Nos EUA", "Onde?", "Lugar", "na escola, no trabalho, em casa"],
+        ["Em 2022", "Quando?", "Tempo", "nos últimos três anos, em poucos minutos"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q02",
+    "ano": 2025,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "TEXTO II — Eu sei, mas não devia (Marina Colasanti)\n\nA gente se acostuma a morar em apartamentos de fundos e a não ter outra vista que não as janelas ao redor. E, porque não tem vista, logo se acostuma a não olhar para fora. E, porque não olha para fora, logo se acostuma a não abrir de todo as cortinas. E, porque não abre as cortinas, logo se acostuma a acender mais cedo a luz. E, à medida que se acostuma, esquece o sol, esquece o ar, esquece a amplidão.\nA gente se acostuma a acordar de manhã sobressaltado porque está na hora. A tomar o café correndo porque está atrasado. A ler o jornal no ônibus porque não pode perder o tempo da viagem. A comer sanduíche porque não dá para almoçar. A sair do trabalho porque já é noite. A cochilar no ônibus porque está cansado. A deitar cedo e dormir pesado sem ter vivido o dia.\nA gente se acostuma a abrir o jornal e a ler sobre a guerra. E, aceitando a guerra, aceita os mortos e que haja números para os mortos. E, aceitando os números, aceita não acreditar nas negociações de paz. E, não acreditando nas negociações de paz, aceita ler todo dia da guerra, dos números, da longa duração. [...]\nA gente se acostuma para não se ralar na aspereza, para preservar a pele. Se acostuma para evitar feridas, sangramentos, para esquivar-se de faca e baioneta, para poupar o peito. A gente se acostuma para poupar a vida. Que aos poucos se gasta, e que, gasta de tanto acostumar, se perde de si mesma.\n\nFonte: COLASANTI, Marina. Eu sei, mas não devia. Rio de Janeiro: Rocco, 1996.",
+    "imagem": null,
+    "enunciado": "Sobre o Texto II, é correto afirmar que:",
+    "alternativas": {
+      "A": "o texto é uma CRÔNICA, que aborda as angústias da vida moderna.",
+      "B": "o texto é um CONTO, que tem como enredo uma mulher que vive presa em um apartamento.",
+      "C": "o texto é um POEMA, que repete a expressão “A gente se acostuma” para produzir rimas e sonoridade.",
+      "D": "o texto é uma NOVELA, na qual os personagens lutam para não se acostumar com o sofrimento diário.",
+      "E": "o texto é um ARTIGO DE OPINIÃO, no qual a autora defende seu ponto de vista, a partir de argumentos que exemplificam a vida moderna."
+    },
+    "gabarito": "A",
+    "correcao": "\"Eu sei, mas não devia\", de Marina Colasanti, é uma famosa crônica lírico-reflexiva da literatura brasileira. O texto parte de situações corriqueiras do cotidiano urbano — morar em apartamento de fundos, tomar café correndo, enfrentar o ônibus, ler notícias de guerra no jornal — para refletir criticamente sobre a anestesia emocional e as angústias da vida moderna, em que as pessoas vão se resignando e perdendo a própria vida aos poucos. Portanto, a alternativa correta é (A).",
+    "explicacaoConteudo": "A crônica é um gênero textual híbrido (entre o jornalismo e a literatura) que parte de fatos cotidianos e cenas comuns do dia a dia para construir uma reflexão pessoal, poética, crítica ou bem-humorada. Diferencia-se do conto (narrativa ficcional fechada com enredo e conflito definidos), da novela (narrativa longa com múltiplos núcleos), do poema (estrutura em versos e estrofes) e do artigo de opinião (texto dissertativo-argumentativo formal focado em tese e persuasão sobre tema polêmico).",
+    "analiseAlternativas": {
+      "A": "Correta. O texto é uma crônica clássica de Marina Colasanti que reflete sobre o automatismo, a pressa e a indiferença na vida urbana moderna.",
+      "B": "Incorreta. Não há enredo ficcional centrado em uma personagem presa em apartamento; o sujeito \"a gente\" representa qualquer pessoa imersa no cotidiano moderno.",
+      "C": "Incorreta. O texto é escrito em prosa (parágrafos), não em versos. A repetição (anáfora) de \"A gente se acostuma\" cria ritmo e reforço semântico, mas não rimas de poema.",
+      "D": "Incorreta. Novela é uma narrativa longa em prosa com vários personagens e núcleos dramáticos, o que não ocorre aqui.",
+      "E": "Incorreta. Embora faça crítica social, o texto usa linguagem literária, poética e subjetiva própria da crônica, e não a estrutura dissertativa típica do artigo de opinião."
+    },
+    "dica": "Quando um texto em prosa observa cenas comuns do dia a dia (ônibus, apartamento, café apressado, jornal) com tom reflexivo ou poético, pense imediatamente em CRÔNICA — um dos gêneros favoritos do IFC!",
+    "visual": {
+      "type": "table",
+      "title": "Comparação entre gêneros textuais cobrados no IFC",
+      "headers": ["Gênero", "Forma predominante", "Foco principal"],
+      "rows": [
+        ["Crônica", "Prosa curta", "Cotidiano urbano + reflexão lírica ou crítica"],
+        ["Conto", "Prosa curta", "Enredo ficcional com conflito único e clímax"],
+        ["Poema", "Versos e estrofes", "Ritmo, imagens poéticas e sonoridade"],
+        ["Artigo de opinião", "Prosa argumentativa", "Defesa explícita de tese com argumentos formais"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q03",
+    "ano": 2025,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L4",
+    "topico": "Variação e Preconceito Linguístico",
+    "textoApoio": "TEXTO III — Engano\n\nPor que será que ele não liga? Disse que precisava falar comigo um lance, que ia combinar de a gente se ver, de comer uma pizza, pegar um cineminha ou algo do tipo. Vai ver está preso no trânsito caótico de sexta-feira, dentro de um túnel onde o telefone não pega. Tenho sorte de ter encontrado um cara sensível, ainda mais nos dias de hoje, quando se pode confiar em tão poucas pessoas. Inesquecível aquele dia em que nos encontramos por acaso num shopping e de cara rolou um clima ao entrarmos quase juntos na escada rolante e gargalhamos enquanto nos atrapalhávamos na subida do primeiro degrau. Naquela mesma tarde tomamos um café e nos conhecemos melhor trocando contatos e até inventamos um programinha para dali a uns dias. [...]\n\n[Expressões destacadas no texto original: \"um lance\", \"pegar um cineminha\", \"um cara\", \"de cara\", \"rolou um clima\", \"um programinha\"]\nFonte adaptada: LEE, Rita. Dropz. São Paulo: Globo Livros, 2017, p. 117.",
+    "imagem": null,
+    "enunciado": "Sobre as expressões destacadas no Texto III, é correto afirmar que:",
+    "alternativas": {
+      "A": "pertencem ao nível coloquial da linguagem, empregado em situações de informalidade.",
+      "B": "pertencem ao nível formal da linguagem, empregado em situações solenes.",
+      "C": "são expressões adaptadas de outros idiomas, o que as caracteriza como estrangeirismos.",
+      "D": "são expressões normalmente associadas a falantes oriundos da zona rural.",
+      "E": "pertencem à norma culta da língua portuguesa, empregada pela maioria dos falantes, nas situações cotidianas."
+    },
+    "gabarito": "A",
+    "correcao": "As expressões destacadas no Texto III — \"um lance\", \"pegar um cineminha\", \"um cara\", \"de cara\", \"rolou um clima\" e \"um programinha\" — são gírias e construções típicas da fala cotidiana descontraída. Esse registro é denominado linguagem coloquial (ou informal), perfeitamente adequado a contextos íntimos, diálogos espontâneos e textos narrativos que simulam o pensamento ou a conversa diária, como a crônica/conto de Rita Lee.",
+    "explicacaoConteudo": "Na variação linguística situacional (ou diafásica), o falante adapta seu registro ao contexto comunicativo:\n• Registro formal / norma culta: usado em textos acadêmicos, documentos oficiais, solenidades.\n• Registro coloquial / informal: usado em conversas cotidianas, mensagens entre amigos, literatura com tom espontâneo; aceita gírias, diminutivos afetivos (cineminha, programinha) e expressões idiomáticas (rolou um clima, de cara).",
+    "analiseAlternativas": {
+      "A": "Correta. Todas as expressões destacadas são marcas claras de coloquialidade e informalidade urbana cotidiana.",
+      "B": "Incorreta. Situações solenes exigem linguagem formal; \"um cara\" ou \"rolou um clima\" não caberiam em um discurso oficial.",
+      "C": "Incorreta. Estrangeirismo no texto seria \"shopping\", que NÃO está destacado; todas as expressões destacadas são do português brasileiro informal.",
+      "D": "Incorreta. Não são regionalismos rurais (variação diatópica caipira), mas expressões urbanas comuns em todo o país.",
+      "E": "Incorreta. A norma culta (padrão) evita gírias como \"um lance\" e \"de cara\", embora elas sejam plenamente adequadas na fala cotidiana informal."
+    },
+    "dica": "Diferencie os tipos de variação linguística: rural/regional = diatópica (geográfica); gírias/informalidade do dia a dia = registro coloquial (situacional).",
+    "visual": {
+      "type": "table",
+      "title": "Registro coloquial × Registro formal",
+      "headers": ["Expressão coloquial (Texto III)", "Equivalente em registro formal"],
+      "rows": [
+        ["falar comigo um lance", "conversar comigo sobre um assunto"],
+        ["pegar um cineminha", "ir ao cinema"],
+        ["um cara sensível", "um rapaz / um homem sensível"],
+        ["de cara rolou um clima", "imediatamente surgiu uma afinidade"],
+        ["um programinha", "um passeio / um encontro"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q04",
+    "ano": 2025,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "TEXTO IV\n\nAté a metade do século XVIII, o português era língua pouco conhecida da maioria da população do Brasil, basicamente (1) _______ por indígenas, negros ou mestiços. Falava-se a língua geral, de base tupi. Essa língua era também o principal instrumento dos jesuítas para catequizar indígenas nas aldeias, missões e escolas. Assim, os portugueses que se transferiam para a América (2) _______, no mínimo, tornar-se bilíngues para se comunicar com a população local. Essa situação começou a mudar quando, no ano de 1757, o Marquês de Pombal, ministro do Rei de Portugal, tomou uma série de medidas radicais para restringir a influência da Igreja e controlar a atuação dos missionários da Companhia de Jesus. Expulsou os jesuítas da Colônia, confiscou todos os seus bens e (3) _______ a utilização das línguas gerais, impondo o uso e o ensino obrigatório do português no Brasil.\n\nFonte: MUSEU DA LÍNGUA PORTUGUESA. Os povos indígenas e o português do Brasil. 31 ago. 2022.",
+    "imagem": null,
+    "enunciado": "Assinale a alternativa que contém as palavras que preenchem adequadamente as lacunas numeradas no Texto IV.",
+    "alternativas": {
+      "A": "(1) formada; (2) precisavam; (3) proibiram.",
+      "B": "(1) formado; (2) precisava; (3) proibiu.",
+      "C": "(1) formado; (2) precisava; (3) proibiram.",
+      "D": "(1) formados; (2) precisavam; (3) proibiu.",
+      "E": "(1) formada; (2) precisavam; (3) proibiu."
+    },
+    "gabarito": "E",
+    "correcao": "Analisando cada lacuna pelas regras de concordância nominal e verbal:\n• Lacuna (1): refere-se a \"a maioria da população do Brasil\" (núcleo feminino singular \"maioria\" / \"população\"). Logo, o adjetivo/particípio deve concordar no feminino singular: \"formada\".\n• Lacuna (2): o sujeito da oração é \"os portugueses que se transferiam para a América\" (3ª pessoa do plural). Logo, o verbo fica no plural: \"precisavam\".\n• Lacuna (3): o sujeito é \"o Marquês de Pombal\" (3ª pessoa do singular), que realizou três ações coordenadas no pretérito perfeito: \"Expulsou [...], confiscou [...] e proibiu\". Logo, singular: \"proibiu\".\nSequência correta: (1) formada; (2) precisavam; (3) proibiu — alternativa E.",
+    "explicacaoConteudo": "Na concordância nominal, adjetivos e particípios concordam em gênero e número com o substantivo núcleo a que se referem (\"a maioria [...] formada\"). Na concordância verbal, o verbo concorda em número e pessoa com o núcleo do sujeito (\"os portugueses precisavam\"; \"o Marquês de Pombal expulsou, confiscou e proibiu\"), mesmo quando o sujeito vem distante do verbo por causa de orações intercaladas ou períodos coordenados.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Traz \"proibiram\" no plural na lacuna (3), mas o sujeito é singular (o Marquês de Pombal).",
+      "B": "Incorreta. Usa masculino \"formado\" na lacuna (1) e singular \"precisava\" na lacuna (2), desrespeitando \"maioria/população\" e \"os portugueses\".",
+      "C": "Incorreta. Erra todas as três lacunas (masculino em 1, singular em 2, plural em 3).",
+      "D": "Incorreta. Usa masculino plural \"formados\" na lacuna (1), concordando erroneamente com \"indígenas, negros ou mestiços\" (agente da passiva) em vez de \"maioria/população\".",
+      "E": "Correta. \"formada\" concorda com \"maioria/população\"; \"precisavam\" concorda com \"os portugueses\"; \"proibiu\" concorda com \"o Marquês de Pombal\"."
+    },
+    "dica": "Em períodos longos, isole sempre o núcleo do sujeito antes de conjugar o verbo: quem praticou a ação de proibir? \"O Marquês de Pombal\" (singular) -> \"proibiu\"!",
+    "visual": {
+      "type": "table",
+      "title": "Concordância das três lacunas do Texto IV",
+      "headers": ["Lacuna", "Termo referente / Sujeito", "Gênero / Número", "Forma correta"],
+      "rows": [
+        ["(1)", "a maioria da população", "Feminino singular", "formada"],
+        ["(2)", "os portugueses", "3ª pessoa do plural", "precisavam"],
+        ["(3)", "o Marquês de Pombal", "3ª pessoa do singular", "proibiu"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q05",
+    "ano": 2025,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "TEXTO V\n\nO Sistema Nacional de Transplantes, que integra o SUS, é o maior programa público do gênero do mundo. Em 2023, foram feitos 29,2 mil transplantes no Brasil, sendo que quase 9 em 10 foram bancados pela rede pública. As filas são organizadas por estado e os receptores são cadastrados em ordem cronológica, mas prioridades podem ser estabelecidas em função da gravidade do caso ou da proximidade geográfica entre doador e receptor. As filas são fiscalizadas pelo Sistema Nacional de Transplantes e valem inclusive para os pacientes que fizerem a cirurgia na rede particular.\n\nFonte: ESTEVES, Bernardo. O complexo: parte final_a tecnologia e o dilema. Piauí.",
+    "imagem": null,
+    "enunciado": "De acordo com o Texto V, é correto afirmar que:",
+    "alternativas": {
+      "A": "o SUS é o maior sistema de saúde privado do mundo.",
+      "B": "em 2023, foram feitos 29,2 mil transplantes pelo SUS.",
+      "C": "as pessoas que precisam de doação de órgãos entram em uma fila onde as mais idosas têm prioridade.",
+      "D": "a fila para receber doação de órgãos é a mesma, não importando se o transplante será realizado pelo SUS ou na rede particular.",
+      "E": "Em nenhum caso será permitida a doação de órgãos entre pacientes que estejam em diferentes estados do Brasil."
+    },
+    "gabarito": "D",
+    "correcao": "A última frase do Texto V afirma explicitamente: \"As filas são fiscalizadas pelo Sistema Nacional de Transplantes e valem inclusive para os pacientes que fizerem a cirurgia na rede particular.\" Isso significa que há uma fila única para receber órgãos, independentemente de a cirurgia ser feita pelo SUS ou em hospital privado. Logo, a alternativa (D) está correta.",
+    "explicacaoConteudo": "Em questões de interpretação de texto informativo/jornalístico, o candidato deve verificar rigorosamente cada afirmação contra os dados literais do texto, desconfiando de generalizações absolutas (\"em nenhum caso\"), trocas de conceitos (\"público\" por \"privado\") ou extrapolações numéricas (confundir o total do país com a parcela apenas da rede pública).",
+    "analiseAlternativas": {
+      "A": "Incorreta. O texto diz que é o maior programa PÚBLICO do mundo, não privado.",
+      "B": "Incorreta. Os 29,2 mil transplantes foram o total no Brasil; desses, \"quase 9 em 10\" (cerca de 90%) foram bancados pela rede pública (SUS).",
+      "C": "Incorreta. O texto menciona prioridade por \"gravidade do caso ou proximidade geográfica\", não por idade (pessoas mais idosas).",
+      "D": "Correta. Reproduz fielmente a informação de que as filas valem inclusive para pacientes da rede particular.",
+      "E": "Incorreta. O texto diz que as filas são organizadas por estado e que a proximidade geográfica pode dar prioridade, mas nunca proíbe (\"em nenhum caso\") a doação interestadual."
+    },
+    "dica": "Cuidado com armadilhas numéricas e palavras radicais (\"em nenhum caso\", \"sempre\"). Releia a frase do texto que contém os números: \"29,2 mil no Brasil\" ≠ \"29,2 mil pelo SUS\".",
+    "visual": {
+      "type": "bar",
+      "title": "Transplantes no Brasil em 2023 (Total: 29,2 mil)",
+      "unit": "%",
+      "labels": ["Rede Pública (SUS) ~9 em 10", "Rede Particular / Outros ~1 em 10"],
+      "values": [90, 10],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2025-Q06",
+    "ano": 2025,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "TEXTO VI — Voo (Cecília Meireles)\n\nAlheias e nossas as palavras voam.\nBando de borboletas multicores, as palavras voam.\nBando azul de andorinhas, bando de gaivotas brancas, as palavras voam.\nViam as palavras como águias imensas.\nComo escuros morcegos, como negros abutres, as palavras voam.\nOh! Alto e baixo em círculos e retas acima de nós, em redor de nós as palavras voam.\nE às vezes pousam.\n\nFonte: QUEIRÓS, Bartolomeu Campos de (org.). As palavras voam: coletânea de poemas de Cecília Meireles. São Paulo: Global, 2013.",
+    "imagem": null,
+    "enunciado": "No Texto VI, há forte presença de figuras de linguagem, recursos que alteram o sentido literal das palavras. A partir da análise do texto, assinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "O título do poema “Voo” não apresenta possibilidade de sentido figurado, uma vez que se refere a borboletas, andorinhas e gaivotas, palavras presentes nos versos do Texto VI.",
+      "B": "No trecho “Bando de borboletas multicores”, ocorre uma personificação.",
+      "C": "No verso “Viam as palavras como águias imensas”, não ocorre comparação.",
+      "D": "No verso “Como escuros morcegos, como negros abutres, as palavras voam”, os termos empregados devem ser entendidos em seu sentido literal e não como figuras de linguagem.",
+      "E": "Em “Alto e baixo”, há uma oposição de termos, o que exemplifica uma antítese."
+    },
+    "gabarito": "E",
+    "correcao": "No penúltimo verso do poema, a expressão \"Alto e baixo\" aproxima duas palavras de sentidos opostos (antônimos: alto × baixo) dentro do mesmo enunciado, recurso estilístico chamado ANTÍTESE. Além disso, todo o poema trabalha com o sentido figurado do \"voo\" das palavras (metáfora e comparações explícitas com \"como\"). Portanto, apenas a alternativa (E) está correta.",
+    "explicacaoConteudo": "Principais figuras de linguagem presentes no poema:\n• Antítese: aproximação de termos de sentidos opostos (\"alto e baixo\", \"círculos e retas\", \"alheias e nossas\").\n• Metáfora: comparação implícita, sem conectivo (\"Bando de borboletas multicores, as palavras voam\").\n• Comparação (símile): comparação explícita usando conectivos como \"como\", \"tal qual\" (\"Viam as palavras como águias imensas\").\n• Personificação (prosopopeia): atribuir características humanas a seres inanimados ou irracionais.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O título \"Voo\" é claramente metafórico, pois refere-se ao movimento livre das palavras (que \"voam\" e \"às vezes pousam\").",
+      "B": "Incorreta. Trata-se de uma metáfora para as palavras (leves, coloridas), e não de personificação (atribuição de qualidades humanas).",
+      "C": "Incorreta. Há comparação explícita marcada pela conjunção comparativa \"como\" (palavras comparadas a águias).",
+      "D": "Incorreta. Palavras não são literalmente morcegos ou abutres; o verso usa comparação figurada para sugerir palavras sombrias ou pesadas.",
+      "E": "Correta. \"Alto\" e \"baixo\" formam um par de antônimos próximos no verso, caracterizando perfeitamente uma antítese."
+    },
+    "dica": "Na dúvida sobre figuras de linguagem: viu \"como\" ligando dois elementos? É Comparação. Viu palavras contrárias lado a lado (alto/baixo, dia/noite)? É Antítese!",
+    "visual": {
+      "type": "table",
+      "title": "Figuras de linguagem no poema \"Voo\"",
+      "headers": ["Trecho do poema", "Figura presente", "Por quê?"],
+      "rows": [
+        ["Alto e baixo", "Antítese", "Aproxima termos opostos (antônimos)"],
+        ["como águias imensas", "Comparação", "Usa o conectivo comparativo \"como\""],
+        ["Bando de borboletas... as palavras voam", "Metáfora", "Associa palavras a aves/insetos sem \"como\""]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q07",
+    "ano": 2025,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Coesão, Intertextualidade e Argumentação",
+    "textoApoio": "TEXTO VII\n\nEra uma vez um menino maluquinho. Ele tinha o olho maior que a barriga, tinha fogo no rabo, tinha vento nos pés, umas pernas enormes (que davam para abraçar o mundo) e macaquinhos no sótão (embora nem soubesse o que significava macaquinho no sótão). Ele era um menino impossível! Ele era muito sabido, ele sabia de tudo, a única coisa que ele não sabia era como ficar quieto.\n\nFonte: PINTO, Ziraldo. O menino maluquinho. São Paulo: Melhoramentos, 1980.",
+    "imagem": "img/2025/p08_0.png",
+    "enunciado": "Com base na Imagem I e no Texto VII, analise as proposições a seguir.\n\nI. As palavras “levado”, na Imagem I, e “sabido”, no Texto VII, exercem função de substantivo, uma vez que servem como sinônimos de “travesso” e de “inteligente”, respectivamente.\nII. Para compreender plenamente a Imagem I, é preciso conhecer o personagem descrito no Texto VII.\nIII. No trecho “tinha vento nos pés”, existe a figura de linguagem metáfora.\nIV. A palavra “maluquinho” está empregada como adjetivo e, por estar no diminutivo, tem acentuado valor pejorativo tanto na Imagem I quanto no Texto VII.\n\nAssinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "Apenas os itens I e II estão corretos.",
+      "B": "Apenas os itens I e III estão corretos.",
+      "C": "Apenas os itens II e III estão corretos.",
+      "D": "Apenas os itens II, III e IV estão corretos.",
+      "E": "Todos os itens estão corretos."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada proposição:\n• Item I (INCORRETO): Em \"O mais levado da Hortifruti\" e \"Ele era muito sabido\", tanto \"levado\" quanto \"sabido\" (assim como seus sinônimos \"travesso\" e \"inteligente\") são ADJETIVOS (caracterizam o pepino e o menino), e não substantivos.\n• Item II (CORRETO): A peça publicitária da Hortifruti faz intertextualidade direta com \"O Menino Maluquinho\" de Ziraldo (panela na cabeça, título \"Pepino Maluquinho\", \"o mais levado\"). Sem conhecer o personagem, o leitor não capta a referência humorística completa.\n• Item III (CORRETO): \"Tinha vento nos pés\" é uma metáfora para indicar que o menino era extremamente rápido, agitado e incansável.\n• Item IV (INCORRETO): O diminutivo \"maluquinho\" tem valor AFETIVO / carinhoso / bem-humorado, e não pejorativo (ofensivo).\nLogo, apenas os itens II e III estão corretos (alternativa C).",
+    "explicacaoConteudo": "A questão articula três conceitos importantes:\n1) Intertextualidade verbo-visual: diálogo entre textos e imagens (a propaganda recria a imagem icônica do Menino Maluquinho com um pepino usando uma panela como chapéu).\n2) Morfologia (substantivo × adjetivo): palavras modificadas por advérbios de intensidade (\"mais levado\", \"muito sabido\") são adjetivos.\n3) Valor estilístico do diminutivo: o sufixo -inho/-inha pode expressar tamanho pequeno, carinho/afetividade (\"maluquinho\", \"amiguinho\") ou desprezo/pejoratividade (\"livrinho\", \"gentinha\"), dependendo do contexto.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O item I está errado porque \"levado\" e \"sabido\" são adjetivos, não substantivos.",
+      "B": "Incorreta. O item I está errado; além disso, deixa de fora o item II, que é verdadeiro.",
+      "C": "Correta. Somente a intertextualidade (II) e a metáfora em \"tinha vento nos pés\" (III) são verdadeiras.",
+      "D": "Incorreta. O item IV está errado, pois \"maluquinho\" expressa carinho e irreverência, sem valor pejorativo.",
+      "E": "Incorreta. Os itens I e IV são falsos."
+    },
+    "dica": "Quando um termo vem intensificado por \"mais\" ou \"muito\" (\"mais levado\", \"muito sabido\"), desconfie na hora se o item disser que é substantivo: advérbio de intensidade modifica adjetivo!",
+    "visual": {
+      "type": "table",
+      "title": "Julgamento dos itens da Questão 07",
+      "headers": ["Item", "Afirmação resumida", "Status", "Justificativa"],
+      "rows": [
+        ["I", "\"levado\" e \"sabido\" são substantivos", "Falso", "São adjetivos (caracterizam pepino e menino)"],
+        ["II", "Imagem I depende do personagem do Texto VII", "Verdadeiro", "Intertextualidade com O Menino Maluquinho"],
+        ["III", "\"tinha vento nos pés\" é metáfora", "Verdadeiro", "Sentido figurado para agilidade/inquietude"],
+        ["IV", "\"maluquinho\" tem valor pejorativo", "Falso", "Diminutivo com valor afetivo e bem-humorado"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q08",
+    "ano": 2025,
+    "numero": 8,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": null,
+    "imagem": "img/2025/p09_0.png",
+    "enunciado": "O gráfico de colunas apresentado na Imagem II mostra a distribuição de tempo nas atividades diárias de um adolescente. Quantas horas o adolescente dedica ao estudo em um dia?",
+    "alternativas": {
+      "A": "2 horas",
+      "B": "4 horas",
+      "C": "5 horas",
+      "D": "6 horas",
+      "E": "8 horas"
+    },
+    "gabarito": "D",
+    "correcao": "Observando a coluna \"Estudo\" na Imagem II, sua altura atinge exatamente a linha de 25% do tempo diário.\nComo 1 dia possui 24 horas, calculamos 25% de 24 horas:\n25% × 24 = (25 / 100) × 24 = (1 / 4) × 24 = 6 horas.\nPortanto, o adolescente dedica 6 horas ao estudo em um dia (alternativa D).",
+    "explicacaoConteudo": "Para extrair quantidades absolutas a partir de gráficos percentuais, identificamos a porcentagem correspondente à categoria no eixo vertical (eixo Y) e multiplicamos essa fração pelo valor total representado pelo 100% (neste caso, 1 dia = 24 horas). Lembrar que 25% equivale a 1/4 (um quarto) agiliza muito a conta mental!",
+    "analiseAlternativas": {
+      "A": "Incorreta. 2 horas representaria cerca de 8,3% do dia (menor que \"Outros\", que marca 10%).",
+      "B": "Incorreta. 4 horas equivaleria a cerca de 16,7% do dia.",
+      "C": "Incorreta. 5 horas equivaleria a cerca de 20,8% do dia (próximo à barra \"Lazer\", que marca 20%).",
+      "D": "Correta. 25% de 24 horas = 24 ÷ 4 = 6 horas.",
+      "E": "Incorreta. 8 horas representaria 33,3% do dia (equivalente à barra \"Sono\", ~33%)."
+    },
+    "dica": "Memorize as frações equivalentes das porcentagens mais comuns: 25% = 1/4, 20% = 1/5, 50% = 1/2, 10% = 1/10. Assim, 25% de 24h sai de cabeça: 24 ÷ 4 = 6h!",
+    "visual": {
+      "type": "bar",
+      "title": "Distribuição do tempo diário (% de 24 horas)",
+      "unit": "%",
+      "labels": ["Sono", "Estudo", "Lazer", "Alimentação", "Outros"],
+      "values": [33, 25, 20, 12, 10],
+      "highlight": 1
+    }
+  },
+  {
+    "id": "2025-Q09",
+    "ano": 2025,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equações e Sistemas do 1º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Na cidade onde Manoela mora, os dias de feira são sempre nas terças e quartas-feiras, quando a maioria dos supermercados fazem promoções de frutas e verduras. Ela sempre se organiza e vai toda semana fazer a feira nesses dias. Numa terça-feira, ela comprou 3 kg de tomates e 2 pés de alface, pagando R$ 27,00. Como ela recebeu visitas, retornou ao mesmo supermercado no dia seguinte para reabastecer e aproveitar os preços dos dias de feira. Comprou 2 kg de tomates e 3 pés de alface, pagando R$ 25,50. Quanto custaria, nesses dias de feira, a compra de 1 kg de tomates e 1 pé de alface, nesse supermercado?",
+    "alternativas": {
+      "A": "R$ 11,25",
+      "B": "R$ 11,00",
+      "C": "R$ 10,75",
+      "D": "R$ 10,50",
+      "E": "R$ 10,25"
+    },
+    "gabarito": "D",
+    "correcao": "Seja T o preço de 1 kg de tomate e A o preço de 1 pé de alface.\nDo enunciado, montamos o sistema do 1º grau:\n(I) 3T + 2A = 27,00\n(II) 2T + 3A = 25,50\n\nForma rápida (somando as duas equações):\n5T + 5A = 27,00 + 25,50\n5(T + A) = 52,50\nT + A = 52,50 ÷ 5 = 10,50.\n\nConferindo os preços individuais: subtraindo (II) de (I), temos T - A = 1,50. Como T + A = 10,50, resulta 2T = 12,00 → T = R$ 6,00 e A = R$ 4,50.\nLogo, 1 kg de tomate + 1 pé de alface custam R$ 10,50 (alternativa D).",
+    "explicacaoConteudo": "Sistemas lineares de duas equações com duas incógnitas aparecem com muita frequência em problemas de compras no IFC. Além dos métodos tradicionais da adição e da substituição, vale sempre observar se a soma ou subtração direta das equações fornece diretamente a combinação pedida na pergunta (como T + A aqui).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Resulta de erro na soma total ou na divisão por 5.",
+      "B": "Incorreta. Se T + A = 11,00, então 5(T + A) daria R$ 55,00, e não R$ 52,50.",
+      "C": "Incorreta. 5 × 10,75 = 53,75 ≠ 52,50.",
+      "D": "Correta. 5 × 10,50 = 52,50 (com T = R$ 6,00 e A = R$ 4,50).",
+      "E": "Incorreta. 5 × 10,25 = 51,25 ≠ 52,50."
+    },
+    "dica": "Antes de sair isolando variáveis em sistemas simétricos (3x + 2y e 2x + 3y), experimente SOMAR as duas equações! Muitas vezes você encontra (x + y) em uma única linha!",
+    "visual": {
+      "type": "formula",
+      "title": "Resolução rápida do sistema por soma direta",
+      "steps": [
+        "1) Terça: 3T + 2A = 27,00",
+        "2) Quarta: 2T + 3A = 25,50",
+        "3) Somando (1) + (2): 5T + 5A = 52,50",
+        "4) Dividindo por 5: T + A = 52,50 ÷ 5"
+      ],
+      "highlight": "1 kg de tomate + 1 pé de alface = R$ 10,50"
+    }
+  },
+  {
+    "id": "2025-Q10",
+    "ano": 2025,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M3a",
+    "topico": "Unidades de Medida (L, m³, tempo)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Considerando que um dia equivale a 24 horas, 1 hora a 60 minutos e 1 minuto a 60 segundos. Então 2,9 dias equivalem a:",
+    "alternativas": {
+      "A": "2 dias, 22 horas e 35 minutos.",
+      "B": "2 dias, 21 horas e 25 minutos.",
+      "C": "2 dias, 10 horas e 15 minutos.",
+      "D": "2 dias, 20 horas e 30 minutos.",
+      "E": "2 dias, 21 horas e 36 minutos."
+    },
+    "gabarito": "E",
+    "correcao": "Separamos a parte inteira da parte decimal de 2,9 dias:\n• Parte inteira: 2 dias completos.\n• Parte decimal: 0,9 dia.\n\nConvertendo 0,9 dia em horas (1 dia = 24 h):\n0,9 × 24 h = 21,6 horas.\n\nSeparando novamente a parte inteira e a decimal de 21,6 horas:\n• 21 horas completas.\n• 0,6 hora.\n\nConvertendo 0,6 hora em minutos (1 hora = 60 min):\n0,6 × 60 min = 36 minutos.\n\nResultado: 2 dias, 21 horas e 36 minutos (alternativa E).",
+    "explicacaoConteudo": "As unidades de tempo NÃO seguem o sistema decimal (base 10), e sim o sistema sexagesimal (base 60 para minutos e segundos) e de base 24 (para horas no dia). Por isso, 0,9 dia NÃO é 9 horas, nem 21,6 horas significa 21h60min ou 21h06min: é obrigatório multiplicar cada parte decimal pela relação da unidade seguinte (× 24 para dias→horas; × 60 para horas→minutos).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Erra tanto as horas (22 em vez de 21) quanto os minutos.",
+      "B": "Incorreta. Acerta as 21 horas, mas erra ao não calcular corretamente 0,6 × 60 = 36 min.",
+      "C": "Incorreta. Valores incompatíveis com 0,9 × 24 = 21,6 h.",
+      "D": "Incorreta. 20 horas e 30 minutos corresponde a 20,5 h (≈ 0,854 dia), não 0,9 dia.",
+      "E": "Correta. 2 dias + (0,9 × 24) h = 2 dias + 21,6 h = 2 dias, 21 h e (0,6 × 60) min = 2 dias, 21 h e 36 min."
+    },
+    "dica": "Nunca confunda decimal de hora com minutos! 0,5 hora = 30 min (metade de 60); 0,1 hora = 6 min (1/10 de 60). Logo, 0,6 hora = 6 × 6 = 36 min!",
+    "visual": {
+      "type": "formula",
+      "title": "Conversão passo a passo de 2,9 dias",
+      "steps": [
+        "1) 2,9 dias = 2 dias + 0,9 dia",
+        "2) 0,9 × 24 h = 21,6 horas = 21 h + 0,6 h",
+        "3) 0,6 × 60 min = 36 minutos"
+      ],
+      "highlight": "2 dias, 21 horas e 36 minutos"
+    }
+  },
+  {
+    "id": "2025-Q11",
+    "ano": 2025,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A Serra do Rio do Rastro é um dos destinos turísticos mais visitados de Santa Catarina. Nos últimos anos, a região tem investido no turismo sustentável, incentivando o controle do número de visitantes e o consumo consciente de recursos naturais. Uma pousada da região oferece kits de lanche artesanal, preparados por produtores locais, com alimentos orgânicos. Cada kit contém:\n• 4/3 de um pão caseiro;\n• 2/3 de um queijo serrano;\n• 5/6 de um bolo de milho;\n• 1 jarra de suco natural.\n\nDurante um fim de semana, 18 kits foram vendidos a visitantes. Para planejar a produção da próxima semana, os responsáveis calcularam a quantidade consumida de cada item. Quantas unidades de cada alimento foram consumidas nesse fim de semana?",
+    "alternativas": {
+      "A": "24 pães, 12 queijos e 15 bolos",
+      "B": "20 pães, 13 queijos e 16 bolos",
+      "C": "24 pães, 12 queijos e 14 bolos",
+      "D": "24 pães, 14 queijos e 15 bolos",
+      "E": "20 pães, 12 queijos e 15 bolos"
+    },
+    "gabarito": "A",
+    "correcao": "Para saber o total consumido nos 18 kits, multiplicamos a fração de cada alimento por 18:\n• Pães caseiros: 18 × (4/3) = (18 ÷ 3) × 4 = 6 × 4 = 24 pães.\n• Queijos serranos: 18 × (2/3) = (18 ÷ 3) × 2 = 6 × 2 = 12 queijos.\n• Bolos de milho: 18 × (5/6) = (18 ÷ 6) × 5 = 3 × 5 = 15 bolos.\nLogo, foram consumidos 24 pães, 12 queijos e 15 bolos (alternativa A).",
+    "explicacaoConteudo": "Para multiplicar um número inteiro por uma fração (n × a/b), é mais fácil e rápido dividir primeiro o inteiro pelo denominador (n ÷ b), quando a divisão for exata, e depois multiplicar o resultado pelo numerador (× a). Note também que 4/3 é uma fração imprópria (maior que 1 inteiro), por isso 18 kits consomem mais do que 18 pães.",
+    "analiseAlternativas": {
+      "A": "Correta. 18×(4/3) = 24 pães; 18×(2/3) = 12 queijos; 18×(5/6) = 15 bolos.",
+      "B": "Incorreta. Erra todas as três quantidades.",
+      "C": "Incorreta. Acerta pães e queijos, mas erra bolos (14 em vez de 15).",
+      "D": "Incorreta. Acerta pães e bolos, mas erra queijos (14 em vez de 12).",
+      "E": "Incorreta. Acerta queijos e bolos, mas erra pães (20 em vez de 24)."
+    },
+    "dica": "Sempre simplifique antes de multiplicar! Em 18 × (4/3), divida 18 por 3 primeiro (= 6) e só depois multiplique por 4 (= 24). Menos conta e menos chance de erro!",
+    "visual": {
+      "type": "table",
+      "title": "Consumo total nos 18 kits de lanche",
+      "headers": ["Alimento", "Por kit", "Cálculo (× 18 kits)", "Total consumido"],
+      "rows": [
+        ["Pão caseiro", "4/3", "(18 ÷ 3) × 4 = 6 × 4", "24 pães"],
+        ["Queijo serrano", "2/3", "(18 ÷ 3) × 2 = 6 × 2", "12 queijos"],
+        ["Bolo de milho", "5/6", "(18 ÷ 6) × 5 = 3 × 5", "15 bolos"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q12",
+    "ano": 2025,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma loja de eletrodomésticos está realizando uma promoção que oferece um desconto para pagamento à vista. Ana deseja comprar uma televisão, cujo preço de etiqueta é R$ 2.400,00. Porém, ela tem a opção de pagar à vista, com o desconto de 15% sobre o preço da etiqueta, ou parcelar em 8 vezes de R$ 300,00. Considerando somente essas opções de pagamento, do ponto de vista financeiro, podemos afirmar que:",
+    "alternativas": {
+      "A": "não é possível determinar a melhor opção de pagamento.",
+      "B": "comprar à vista é a opção mais vantajosa, pois o valor final será de R$ 2.400,00.",
+      "C": "ambas as opções resultam no mesmo valor final, independentemente da escolha de Ana.",
+      "D": "Ana deve optar por parcelar, pois o valor final será o mesmo da etiqueta.",
+      "E": "comprar à vista é a opção mais vantajosa, pois o valor final será de R$ 2.040,00."
+    },
+    "gabarito": "E",
+    "correcao": "Calculamos o valor final das duas opções:\n1) Pagamento à vista (15% de desconto sobre R$ 2.400,00):\n• 10% de 2.400 = R$ 240,00\n• 5% de 2.400 = R$ 120,00\n• Desconto de 15% = 240 + 120 = R$ 360,00\n• Preço à vista = 2.400,00 − 360,00 = R$ 2.040,00 (ou 0,85 × 2.400 = 2.040).\n\n2) Pagamento parcelado (8 × R$ 300,00):\n• Preço parcelado = 8 × 300 = R$ 2.400,00 (sem desconto).\n\nComparando: R$ 2.040,00 < R$ 2.400,00, logo pagar à vista gera economia de R$ 360,00 e é a opção mais vantajosa (alternativa E).",
+    "explicacaoConteudo": "Para calcular um desconto de p% sobre um valor V, podemos calcular p% de V e subtrair (V − p/100 · V), ou multiplicar diretamente pelo fator de redução (1 − p/100). Para 15% de desconto, o fator é 1 − 0,15 = 0,85. Em matemática financeira básica, quando a questão pede a opção mais vantajosa considerando apenas os valores finais, vence a que tem menor desembolso total.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Todos os dados foram fornecidos, permitindo comparar exatamente os valores finais.",
+      "B": "Incorreta. R$ 2.400,00 é o preço parcelado (sem desconto), não o preço à vista.",
+      "C": "Incorreta. À vista custa R$ 2.040,00 e parcelado custa R$ 2.400,00 — diferença de R$ 360,00.",
+      "D": "Incorreta. Pagar o mesmo da etiqueta (R$ 2.400,00) é mais caro do que pagar com desconto à vista (R$ 2.040,00).",
+      "E": "Correta. 2.400 − 15% = 2.400 − 360 = R$ 2.040,00, sendo mais vantajoso que pagar R$ 2.400,00 em 8 parcelas."
+    },
+    "dica": "Quebre porcentagens em blocos fáceis: 15% = 10% + 5%. Em R$ 2.400, 10% é 240 e metade disso (5%) é 120. Somou 360, subtraiu de 2.400 = 2.040 em segundos!",
+    "visual": {
+      "type": "bar",
+      "title": "Comparação das opções de pagamento da TV",
+      "unit": "R$",
+      "labels": ["À vista (15% de desconto)", "Parcelado (8× R$ 300)"],
+      "values": [2040, 2400],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2025-Q13",
+    "ano": 2025,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana (Áreas, Pitágoras, Ângulos)",
+    "textoApoio": "TEXTO VIII — Contêineres – uma nova alternativa para a construção civil\n\nNo Brasil, existem cerca de cinco mil contêineres abandonados nos portos. Nesse contexto, para mitigar os problemas oriundos do descarte indevido dos contêineres, surgem novas formas de reuso desse material incluindo o uso arquitetônico. [...] O Contêiner Dry é o tipo mais utilizado em todo mundo, pode ser deixado a céu aberto sem que sua estrutura seja comprometida e atende as exigências habitacionais. Dentre suas desvantagens, estão a boa condutividade térmica e o péssimo isolamento acústico. Para evitar esses impasses na construção civil, é necessário o seu revestimento.\n\nFonte adaptada: ALVES, José V. P.; FERREIRA, Rosemary S.; CAVALCANTE, Roberta P. Revista Principia, 2019.",
+    "imagem": "img/2025/p11_0.jpeg",
+    "enunciado": "No dia 12 de dezembro de 2024, foi realizada a cerimônia oficial de entrega das novas salas do Centro de Referência em Pesca e Navegação do IFSC Câmpus Itajaí. A construção foi feita a partir de contêineres que foram reformados e adaptados. A Imagem III apresenta as dimensões internas de um Contêiner Dry 40 pés, cujo formato é um paralelepípedo retângulo, após a aplicação do revestimento citado no Texto VIII. Na construção de uma sala de aula, serão utilizados dois contêineres Dry 40 pés, unidos lado a lado em seu comprimento, sem sobreposição. Suponha que, para acomodar confortavelmente um estudante, levando em conta a área para circulação entre as carteiras, sejam necessários 1,2 m² e que o espaço destinado ao professor totalize uma superfície retangular com 1,5 m de comprimento e largura igual à largura total da sala. Com base na descrição, qual a quantidade máxima de alunos que poderiam ser confortavelmente acomodados na sala de aula formada por esses contêineres?",
+    "alternativas": {
+      "A": "36 alunos",
+      "B": "39 alunos",
+      "C": "42 alunos",
+      "D": "45 alunos",
+      "E": "48 alunos"
+    },
+    "gabarito": "C",
+    "correcao": "Pela Imagem III, cada contêiner possui piso interno de 12 m de comprimento por 2,4 m de largura (a altura de 2,39 m não entra no cálculo da área do piso).\nUnindo 2 contêineres lado a lado pelo comprimento:\n• Comprimento da sala = 12 m\n• Largura total da sala = 2 × 2,4 m = 4,8 m\n• Área total da sala = 12 × 4,8 = 57,6 m²\n\nSubtraindo a área reservada ao professor (1,5 m × 4,8 m):\n• Área do professor = 1,5 × 4,8 = 7,2 m²\n• Área disponível para os alunos = 57,6 − 7,2 = 50,4 m² (ou diretamente: (12 − 1,5) × 4,8 = 10,5 × 4,8 = 50,4 m²).\n\nDividindo pela área por estudante (1,2 m²):\n• Quantidade máxima de alunos = 50,4 ÷ 1,2 = 504 ÷ 12 = 42 alunos (alternativa C).",
+    "explicacaoConteudo": "Problemas de geometria aplicada exigem identificar qual grandeza está sendo pedida: aqui trata-se de ÁREA do piso (retângulo: A = comprimento × largura), e não de volume. Além disso, é fundamental interpretar corretamente a montagem geométrica: unir dois retângulos \"lado a lado em seu comprimento\" mantém o comprimento (12 m) e dobra a largura (2 × 2,4 = 4,8 m).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 36 alunos × 1,2 m² = 43,2 m², subestimando a área livre.",
+      "B": "Incorreta. 39 alunos × 1,2 m² = 46,8 m², ainda abaixo dos 50,4 m² disponíveis.",
+      "C": "Correta. Área útil dos alunos = (12 − 1,5) × 4,8 = 50,4 m²; 50,4 ÷ 1,2 = 42 alunos exatos.",
+      "D": "Incorreta. 45 alunos × 1,2 m² = 54,0 m², ultrapassando a área útil (50,4 m²).",
+      "E": "Incorreta. 48 alunos resulta de dividir a área TOTAL (57,6 ÷ 1,2 = 48) esquecendo de descontar o espaço de 1,5 m do professor!"
+    },
+    "dica": "Olhe o distrator clássico na letra (E): 57,6 ÷ 1,2 = 48 é a conta de quem esqueceu de descontar a área do professor! Leia sempre todas as restrições do enunciado.",
+    "visual": {
+      "type": "diagram",
+      "kind": "retangulo",
+      "title": "Planta baixa da sala (2 contêineres de 12 m × 2,4 m)",
+      "params": {
+        "comprimento": "12 m (1,5 m prof. + 10,5 m alunos)",
+        "largura": "4,8 m (2 × 2,4 m)",
+        "areaTotal": "57,6 m²",
+        "areaUtil": "50,4 m² → 42 alunos"
+      }
+    }
+  },
+  {
+    "id": "2025-Q14",
+    "ano": 2025,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M3a",
+    "topico": "Unidades de Medida (L, m³, tempo)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A estiagem é um problema recorrente em Santa Catarina, afetando tanto o abastecimento de água quanto a produção agrícola. No verão de 2024, diversas cidades do Oeste e do Sul do estado entraram em situação de emergência hídrica. De acordo com a CASAN (Companhia Catarinense de Águas e Saneamento), o consumo médio de água por habitante está acima do ideal e a empresa tem promovido campanhas de conscientização para o uso racional da água, incentivando mudanças simples na rotina doméstica. Um dos principais focos das campanhas é o tempo de banho. Um chuveiro elétrico convencional consome, em média, 9 litros de água por minuto. Uma pessoa que toma dois banhos de 15 minutos por dia acaba contribuindo significativamente para o desperdício de água, especialmente em tempos de escassez. Considere que uma pessoa mantenha essa rotina ao longo de 30 dias e que o valor cobrado pela CASAN por metro cúbico (m³) de água consumido é de R$ 6,50. Lembrando que 1 m³ corresponde a 1.000 L, o custo relacionado ao consumo de água nesses banhos será de:",
+    "alternativas": {
+      "A": "R$ 48,75.",
+      "B": "R$ 52,65.",
+      "C": "R$ 58,50.",
+      "D": "R$ 65,00.",
+      "E": "R$ 78,00."
+    },
+    "gabarito": "B",
+    "correcao": "Calculamos o consumo em etapas:\n1) Tempo total de banho por dia: 2 banhos × 15 min = 30 minutos/dia.\n2) Consumo de água por dia: 30 min × 9 L/min = 270 litros/dia.\n3) Consumo em 30 dias: 270 L/dia × 30 dias = 8.100 litros.\n4) Conversão de litros para m³ (1 m³ = 1.000 L): 8.100 ÷ 1.000 = 8,1 m³.\n5) Custo mensal: 8,1 m³ × R$ 6,50/m³ = R$ 52,65.\nPortanto, a resposta correta é R$ 52,65 (alternativa B).",
+    "explicacaoConteudo": "Questões contextualizadas envolvendo contas de água ou capacidade de reservatórios cobram a relação fundamental de volume e capacidade: 1 m³ = 1.000 litros (e 1 dm³ = 1 litro). Para converter de litros para metros cúbicos, dividimos por 1.000 (deslocando a vírgula 3 casas para a esquerda).",
+    "analiseAlternativas": {
+      "A": "Incorreta. R$ 48,75 corresponderia a 7,5 m³ (7.500 L).",
+      "B": "Correta. 2 × 15 × 9 × 30 = 8.100 L = 8,1 m³; 8,1 × 6,50 = R$ 52,65.",
+      "C": "Incorreta. R$ 58,50 corresponderia a 9,0 m³ (9.000 L), erro de multiplicação.",
+      "D": "Incorreta. R$ 65,00 corresponderia a 10,0 m³ (10.000 L).",
+      "E": "Incorreta. R$ 78,00 corresponderia a 12,0 m³ (12.000 L)."
+    },
+    "dica": "Organize problemas com várias taxas multiplicando em cadeia: (2 banhos/dia) × (15 min/banho) × (9 L/min) × (30 dias) = 8.100 L = 8,1 m³. Depois basta fazer 8 × 6,50 = 52,00 mais 0,1 × 6,50 = 0,65 → R$ 52,65!",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo do consumo de água e custo mensal",
+      "steps": [
+        "1) Tempo diário: 2 × 15 min = 30 min/dia",
+        "2) Volume diário: 30 min × 9 L/min = 270 L/dia",
+        "3) Volume em 30 dias: 270 × 30 = 8.100 L",
+        "4) Em m³: 8.100 ÷ 1.000 = 8,1 m³",
+        "5) Custo: 8,1 × R$ 6,50 = R$ 52,65"
+      ],
+      "highlight": "Custo mensal = R$ 52,65"
+    }
+  },
+  {
+    "id": "2025-Q15",
+    "ano": 2025,
+    "numero": 15,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemp. (Guerras, Totalit., G. Fria)",
+    "textoApoio": "TEXTO IX\n\nAs lições do golpe fracassado de 1923 fizeram com que os nazistas mudassem sua estratégia para a conquista do poder. [...]. As divisões políticas dos liberais democratas e da própria esquerda ajudaram a ascensão dos nazistas, que, no começo de 1933, obtiveram a maioria dos votos para formar o novo governo alemão. Paradoxalmente, como previa o próprio plano de Hitler, a democracia foi derrotada “por dentro”, com a maioria dos cidadãos alemães elegendo um partido que defendia abertamente um Estado totalitário, racista e ditatorial.\n\nFonte: NAPOLITANO, Marcos. História contemporânea 2: do entreguerras à nova ordem mundial. São Paulo: Contexto, 2020.",
+    "imagem": null,
+    "enunciado": "O Texto IX aborda o regime nazista na Alemanha. Em relação às características do regime nazista, assinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "A ditadura nazista eliminou os partidos políticos existentes, criou uma polícia secreta do Estado e prendeu opositores em campos de concentração.",
+      "B": "O nazismo conquistou o apoio de toda a sociedade alemã por meio da propaganda racista e de purificação racial, não havendo oposições ao regime autoritário estabelecido.",
+      "C": "O regime nazista não buscou envolver toda a sociedade alemã em seus programas, mas apenas os adultos, que, por sua vez, eram induzidos a se filiar ao partido nazista.",
+      "D": "O nazismo era um regime político de esquerda, porque no seu partido aparecia o nome “socialista”.",
+      "E": "A ditadura nazista descartava o armamentismo e o militarismo, uma vez que seu principal objetivo era consolidar a ditadura na Alemanha."
+    },
+    "gabarito": "A",
+    "correcao": "Ao assumir o poder em 1933, Hitler e o Partido Nazista implantaram um Estado totalitário de extrema-direita: extinguiram o pluripartidarismo (proibindo todos os outros partidos), estruturaram forças de repressão como a Gestapo (polícia secreta do Estado) e a SS, e criaram os primeiros campos de concentração já em 1933 (como Dachau) para prender comunistas, social-democratas, sindicalistas e demais opositores — antes mesmo da fase de extermínio em massa do Holocausto. Portanto, a alternativa (A) é a correta.",
+    "explicacaoConteudo": "O nazismo (Alemanha, 1933–1945) foi um regime totalitário de extrema-direita marcado por: unipartidarismo, culto ao líder (Führer), censura e propaganda estatal (Goebbels), doutrinação da juventude (Juventude Hitlerista), racismo antissemita e teoria da \"raça ariana\", anticomunismo radical, militarismo, rearmamento e expansionismo territorial (\"espaço vital\").",
+    "analiseAlternativas": {
+      "A": "Correta. Descreve com precisão o desmonte das liberdades democráticas pelo regime: partido único, polícia secreta (Gestapo) e prisão de opositores em campos de concentração.",
+      "B": "Incorreta. Houve resistência interna ao nazismo (como o grupo estudantil Rosa Branca, operários, clérigos e militares), duramente reprimida pelo terror estatal.",
+      "C": "Incorreta. O totalitarismo nazista buscou controlar toda a sociedade, inclusive crianças e jovens por meio da escola e da Juventude Hitlerista.",
+      "D": "Incorreta. Apesar do nome oficial \"Partido Nacional-Socialista dos Trabalhadores Alemães\", o nazismo era um regime de extrema-direita, ferrenhamente anticomunista e antissocialista.",
+      "E": "Incorreta. O militarismo e o rearmamento foram pilares centrais do nazismo, levando diretamente à Segunda Guerra Mundial."
+    },
+    "dica": "Pegadinha clássica de História: o termo \"Nacional-Socialista\" no nome do partido de Hitler era estratégia de propaganda para atrair trabalhadores, mas ideologicamente o nazismo era de EXTREMA-DIREITA, anticomunista, militarista e totalitário.",
+    "visual": {
+      "type": "timeline",
+      "title": "Ascensão e consolidação do nazismo na Alemanha",
+      "events": [
+        {"year": "1923", "label": "Putsch de Munique (golpe fracassado)"},
+        {"year": "1933", "label": "Hitler torna-se chanceler; fim dos partidos e 1ºs campos de concentração"},
+        {"year": "1935", "label": "Leis de Nuremberg (antissemitismo oficial) e rearmamento"},
+        {"year": "1939", "label": "Invasão da Polônia e início da 2ª Guerra Mundial"}
+      ]
+    }
+  },
+  {
+    "id": "2025-Q16",
+    "ano": 2025,
+    "numero": 16,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "TEXTO X — Artigo: Desigualdade de gênero e a saúde mental das mulheres\n\nAprovada por maioria esmagadora na Câmara dos Deputados e agora em tramitação no Senado, nova lei promete tornar mais rígida a punição para discriminação de gênero no mercado de trabalho. Simone Tebet, ministra do Planejamento e Orçamento, comemora a medida como um avanço civilizatório. A lei prevê o aumento da fiscalização das empresas e pesadas multas para quem praticar salários diferentes entre homens e mulheres com currículos semelhantes atuando na mesma função.\n\nFonte: Correio Braziliense, mar. 2024.",
+    "imagem": "img/2025/p13_0.jpeg",
+    "enunciado": "Segundo o Texto X, a reportagem sugere que as relações entre homens e mulheres no mundo do trabalho, antes da promulgação da lei, eram caracterizadas pela(o):",
+    "alternativas": {
+      "A": "igualdade.",
+      "B": "competição justa.",
+      "C": "avanço civilizatório.",
+      "D": "inclusão.",
+      "E": "desigualdade."
+    },
+    "gabarito": "E",
+    "correcao": "Tanto o título do artigo (\"Desigualdade de gênero e a saúde mental das mulheres\") quanto a imagem (uma mulher subindo com esforço ao patamar dominado por homens de terno) e o corpo da notícia (punição à discriminação de gênero e a salários diferentes entre homens e mulheres na mesma função) deixam claro que, antes da lei, o mercado de trabalho era marcado pela DESIGUALDADE salarial e de oportunidades entre gêneros (alternativa E).",
+    "explicacaoConteudo": "No estudo do mundo do trabalho contemporâneo, a desigualdade de gênero manifesta-se na disparidade salarial para idênticas funções e qualificações, na menor presença feminina em cargos de chefia (\"teto de vidro\") e na dupla jornada de trabalho. Leis de igualdade salarial buscam corrigir essa assimetria histórica por meio de fiscalização e sanções.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A lei justamente busca combater a falta de igualdade salarial existente.",
+      "B": "Incorreta. Pagar menos a mulheres com currículos semelhantes na mesma função configura discriminação, não competição justa.",
+      "C": "Incorreta. \"Avanço civilizatório\" refere-se à aprovação da nova lei, não à situação anterior.",
+      "D": "Incorreta. A charge e o texto mostram barreiras e exclusão/discriminação, não inclusão plena.",
+      "E": "Correta. O texto e a ilustração apontam explicitamente a desigualdade de gênero nas relações de trabalho."
+    },
+    "dica": "Observe sempre a pergunta temporal do enunciado: \"ANTES da promulgação da lei\". Não confunda o objetivo da lei (avanço/igualdade) com o problema que existia antes dela (desigualdade).",
+    "visual": {
+      "type": "table",
+      "title": "Leitura conjunta do Texto X e da ilustração",
+      "headers": ["Elemento", "Situação anterior à lei", "Objetivo da nova lei"],
+      "rows": [
+        ["Salários na mesma função", "Diferentes entre homens e mulheres", "Equiparação salarial obrigatória"],
+        ["Fiscalização e punição", "Insuficientes contra discriminação", "Aumento da fiscalização e multas pesadas"],
+        ["Caracterização geral", "Desigualdade de gênero", "Avanço civilizatório e justiça laboral"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q17",
+    "ano": 2025,
+    "numero": 17,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "TEXTO XI\n\nEm seu livro Enciclopédia Brasileira da Diáspora Africana, Nei Lopes define a expressão “Resistência Escrava” da seguinte forma:\nDurante todo o tempo em que perdurou a escravidão negra nas Américas, a ordem escravista encontrou oposição por parte dos cativos, e as formas mais frequentes de demonstrá-la se constituíram em fugas, revoltas, aquilombamentos, sabotagens, suicídios, abortamentos, o amansa-senhor e o assassinato puro e simples. Mas, assim como o controle dos senhores não se exerce apenas pela força, a resistência escrava se deu também pelo emprego de estratégias pacíficas, expressas em pequenos atos de desobediência, manipulação pessoal e afirmação cultural, bem como atitudes dissimuladas. Mesmo alguns levantes coletivos foram planejados menos com o fim de destruir o escravismo do que para criar ambiente propício à negociação e ao atendimento de reivindicações específicas, como melhor tratamento, alimentação, entre outras.\n\nFonte: LOPES, Nei. Enciclopédia Brasileira da Diáspora Africana. São Paulo: Selo Negro, 2004.",
+    "imagem": null,
+    "enunciado": "O Texto XI apresenta a definição de Nei Lopes sobre a “Resistência Escrava”. Com base nesse texto e na história da escravidão no Brasil, é correto afirmar que a resistência escrava:",
+    "alternativas": {
+      "A": "aconteceu apenas no período que antecedeu a Lei Áurea de 1888.",
+      "B": "utilizou somente estratégias de ação baseadas no uso da violência.",
+      "C": "foi permanente e realizou-se através de práticas diversas de oposição ao sistema escravista.",
+      "D": "foi pouco efetiva e não trouxe nenhum resultado prático para a população escravizada.",
+      "E": "acabou reforçando a ordem escravista e não contribuiu para o processo de abolição da escravidão."
+    },
+    "gabarito": "C",
+    "correcao": "O Texto XI inicia afirmando que a oposição dos cativos existiu \"durante todo o tempo em que perdurou a escravidão\" (ou seja, foi PERMANENTE) e lista práticas variadas — tanto confrontos abertos (fugas, revoltas, quilombos, sabotagens) quanto estratégias cotidianas, pacíficas e culturais (pequenos atos de desobediência, negociação, afirmação cultural). Isso corresponde exatamente à alternativa (C).",
+    "explicacaoConteudo": "A historiografia contemporânea supera a visão de que as pessoas escravizadas foram passivas ou que a abolição foi um \"presente\" da princesa Isabel. Ao longo dos mais de três séculos de escravidão no Brasil, os africanos e afro-brasileiros resistiram de forma contínua e plural: formando quilombos (como Palmares), organizando revoltas (como a Revolta dos Malês em 1835), preservando religiões e culturas (candomblé, capoeira), negociando brechas, comprando alforrias e protagonizando fugas coletivas no século XIX que tornaram o sistema insustentável.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O texto diz explicitamente que ocorreu \"durante todo o tempo em que perdurou a escravidão\", desde o século XVI.",
+      "B": "Incorreta. Além de revoltas e confrontos, houve estratégias pacíficas, culturais e de negociação.",
+      "C": "Correta. Resume os dois eixos do texto: duração permanente e diversidade de formas de resistência.",
+      "D": "Incorreta. O próprio texto cita o atendimento de reivindicações (melhor tratamento, alimentação), além de alforrias, comunidades quilombolas e desgaste do sistema até 1888.",
+      "E": "Incorreta. A resistência enfraqueceu e desestabilizou o escravismo, sendo motor fundamental para a abolição."
+    },
+    "dica": "Na História do Brasil no IFC, desconfie de alternativas que tratem os escravizados como passivos ou limitem a resistência a \"apenas um período\" ou \"somente violência\".",
+    "visual": {
+      "type": "table",
+      "title": "Formas de resistência escrava (Nei Lopes)",
+      "headers": ["Eixo de resistência", "Exemplos citados no Texto XI"],
+      "rows": [
+        ["Confronto direto e ruptura", "Fugas, revoltas, aquilombamentos, sabotagens"],
+        ["Resistência cotidiana e pacífica", "Pequenos atos de desobediência, dissimulação, negociação"],
+        ["Afirmação cultural e identitária", "Preservação de línguas, religiões, festas e laços comunitários"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q18",
+    "ano": 2025,
+    "numero": 18,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": "img/2025/p15_0.jpeg",
+    "enunciado": "O autor argentino Quino, “pai” de Mafalda, é um excelente crítico dos problemas da sociedade contemporânea. Qual a crítica apresentada pela Imagem IV?",
+    "alternativas": {
+      "A": "Que o maior problema da sociedade contemporânea é a pobreza, porque os governos não sabem escondê-la bem à vista dos moradores mais ricos.",
+      "B": "Que as pessoas ficam com o coração apertado sempre que está frio.",
+      "C": "Que a pobreza não é um problema que deve ser enfrentado e solucionado, já que basta esconder as pessoas pobres.",
+      "D": "Que certas pessoas não têm a sensibilidade de pensar na justiça social, apenas não querem ser incomodadas pela vista de pessoas pobres.",
+      "E": "Que a melhor política pública de combate à pobreza é fazer as pessoas pobres desapareceram da vista dos moradores da cidade."
+    },
+    "gabarito": "D",
+    "correcao": "Na tirinha da Imagem IV, Mafalda e Susanita veem um homem pobre passando frio na rua. Ambas dizem ficar \"com o coração apertado\", mas, enquanto Mafalda defende justiça social (\"Deviam dar casa, trabalho, proteção e bem-estar aos pobres!\"), Susanita revela sua hipocrisia no último quadrinho: \"Pra que tudo isso? Era só escondê-los!\".\nQuino critica exatamente essa postura elitista e insensível: pessoas que não se importam com a dignidade ou a justiça social, apenas não querem ter o desconforto visual de enxergar a miséria (alternativa D).",
+    "explicacaoConteudo": "Em charges e tirinhas críticas (como as de Mafalda, de Quino), é essencial diferenciar a fala de um personagem do ponto de vista do autor. Susanita representa a classe média/alta conservadora e individualista; ao mostrar sua fala absurda (\"era só escondê-los!\"), o autor provoca choque e ironia para denunciar a higienização social e a falta de empatia diante da desigualdade urbana.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Toma ao pé da letra a fala absurda de Susanita, como se o problema fosse \"não saber esconder\" os pobres.",
+      "B": "Incorreta. A expressão \"coração apertado\" refere-se a ver alguém em situação de miséria, não ao frio em si.",
+      "C": "Incorreta. Reproduz a fala preconceituosa de Susanita em vez da crítica do autor.",
+      "D": "Correta. Expõe a crítica de Quino à falta de senso de justiça social e ao desejo de invisibilizar a pobreza.",
+      "E": "Incorreta. Esconder pessoas pobres (higienização social) não combate a pobreza; é justamente o alvo da ironia da tirinha."
+    },
+    "dica": "Em questões com tirinhas da Mafalda, nunca confunda a fala irônica da personagem Susanita com a tese do autor! O autor usa a fala egoísta dela para criticar a insensibilidade social.",
+    "visual": {
+      "type": "table",
+      "title": "Contraste de visões na tirinha da Mafalda",
+      "headers": ["Personagem", "Reação diante da pobreza", "Significado na crítica de Quino"],
+      "rows": [
+        ["Mafalda", "Propõe casa, trabalho, proteção e bem-estar", "Defesa dos direitos humanos e justiça social"],
+        ["Susanita", "Propõe apenas \"escondê-los\"", "Hipocrisia, aporofobia e invisibilização social"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q19",
+    "ano": 2025,
+    "numero": 19,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "TEXTO XII\n\nEm seu livro Necropolítica, Achille Mbembe faz o seguinte comentário sobre a condição da pessoa escravizada na América Colonial:\nComo instrumento de trabalho, o escravo tem um preço. Como propriedade, tem um valor. Seu trabalho responde a uma necessidade e é utilizado. O escravo, por conseguinte, é mantido vivo, mas em “estado de injúria”, em um mundo espectral de horrores, crueldade e profanidade intensos. O curso violento da vida de escravo se manifesta pela disposição de seu capataz em se comportar de forma cruel e descontrolada ou no espetáculo de sofrimentos imposto ao corpo do escravo. Violência, aqui, torna-se um componente de etiqueta, como dar chicotadas para tirar a vida do escravo: um capricho ou um ato de pura destruição visando incutir o terror. A vida do escravo, em muitos aspectos, é uma morte em vida.\n\nFonte: MBEMBE, Achille. Necropolítica. São Paulo: n-1 Edições, 2018.",
+    "imagem": null,
+    "enunciado": "Com base no comentário de Mbembe, presente no Texto XII, sobre a história da escravidão no Brasil, é correto afirmar que:",
+    "alternativas": {
+      "A": "a escravidão africana no Brasil foi mais branda que em outros lugares do mundo, como, por exemplo, nos Estados Unidos.",
+      "B": "o principal instrumento do sistema escravista era a violência física e psicológica, que buscava permanentemente desumanizar a pessoa escravizada por meio do terror.",
+      "C": "a violência era utilizada apenas contra indivíduos escravizados que não obedeciam aos seus senhores.",
+      "D": "apesar da violência ser utilizada para manter o sistema escravista, a formação histórica da sociedade brasileira pode ser caracterizada como uma democracia racial.",
+      "E": "a violência do sistema escravista se manifestava somente nos momentos de fúria dos capatazes, que agiam contra a vontade dos proprietários de pessoas escravizadas."
+    },
+    "gabarito": "B",
+    "correcao": "Achille Mbembe descreve a escravidão colonial como um regime em que o escravizado é reduzido a propriedade e instrumento de trabalho, submetido a um \"estado de injúria\", ao \"espetáculo de sofrimentos imposto ao corpo\" e a atos de destruição \"visando incutir o terror\" — uma verdadeira \"morte em vida\". Isso confirma que a violência física e psicológica, orientada para desumanizar pelo terror, era estrutural no escravismo (alternativa B).",
+    "explicacaoConteudo": "O conceito de necropolítica (Achille Mbembe) analisa o poder de decidir quem deve viver e quem pode morrer ou ser submetido a condições de existência semelhantes à morte (\"morte em vida\"). Na história da escravidão brasileira, teses antigas sobre uma suposta \"escravidão branda\" ou \"democracia racial\" foram amplamente refutadas pela historiografia: a violência (castigos no tronco, açoites, mutilações, terror psicológico e separação familiar) era o mecanismo central de dominação econômica e social.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A ideia de \"escravidão branda\" no Brasil é um mito historiográfico superado; a mortalidade e a brutalidade aqui foram altíssimas.",
+      "B": "Correta. Sintetiza com precisão o argumento de Mbembe e a realidade histórica da escravidão brasileira.",
+      "C": "Incorreta. O texto mostra que a violência ia além da punição por desobediência: tornava-se \"componente de etiqueta\" e \"capricho\" para incutir terror contínuo.",
+      "D": "Incorreta. \"Democracia racial\" é um mito que oculta o racismo estrutural herdado do período escravista.",
+      "E": "Incorreta. Os capatazes atuavam a serviço dos proprietários e do próprio sistema escravista, com respaldo social e jurídico da época."
+    },
+    "dica": "Mitos históricos como \"escravidão branda\" e \"democracia racial\" são sempre falsos nas provas do IFC quando apresentados como fatos históricos!",
+    "visual": {
+      "type": "table",
+      "title": "Elementos da condição escravizada segundo Achille Mbembe",
+      "headers": ["Dimensão", "Expressão no Texto XII", "Significado histórico"],
+      "rows": [
+        ["Coisificação", "\"instrumento de trabalho\", \"propriedade\"", "Desumanização do ser humano tratado como mercadoria"],
+        ["Violência estrutural", "\"espetáculo de sofrimentos\", \"incutir o terror\"", "Castigos físicos e psicológicos como método de controle"],
+        ["\"Morte em vida\"", "\"estado de injúria\", \"mundo espectral\"", "Negação de cidadania, autonomia e dignidade"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q20",
+    "ano": 2025,
+    "numero": 20,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urban., Campo)",
+    "textoApoio": "TEXTO XIII — Aumento da dengue está associado às mudanças climáticas e ao desmatamento (15/03/2024)\n\nAs constantes ondas de calor causadas pelas mudanças climáticas associadas à urbanização incompleta e à grande circulação de pessoas em determinadas áreas estão influenciando na expansão da dengue para o interior do país. Isso é o que revela o estudo Mudanças climáticas, anomalias térmicas e a recente progressão da dengue no Brasil, publicado no portal Scientific Reports da Nature. O texto é de autoria do pesquisador Christovam Barcellos, do Observatório de Clima e Saúde, do Instituto de Comunicação e Informação Científica e Tecnológica em Saúde (Icict/Fiocruz).\nNo artigo, Barcellos ressalta que a dengue vem se espalhando para as regiões Sul e Centro-Oeste, onde a doença não era tão comum. Isso está ocorrendo por conta do aumento na ocorrência de eventos climáticos extremos, como secas e inundações. Além disso, outro fator decisivo seria a degradação ambiental, especialmente no Cerrado, que vem sofrendo com o desmatamento, queimadas e conversão de florestas em pasto. [...]\n\nDisponível em: portal.fiocruz.br. Acesso: 15 mar. 2024.",
+    "imagem": null,
+    "enunciado": "Com base no Texto XIII, do pesquisador da Fiocruz, analise as afirmações abaixo sobre o aumento dos casos de dengue no Brasil atual.\n\nI. A expansão da dengue é um fenômeno restrito à região Nordeste do Brasil.\nII. As mudanças climáticas, a urbanização caótica e a degradação ambiental são fatores decisivos para explicar o aumento dos casos de dengue.\nIII. As pesquisas científicas não conseguem apontar que as mudanças climáticas estão influenciando o aumento dos casos de dengue.\n\nAssinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "Todos os itens estão corretos.",
+      "B": "Nenhum dos itens está correto.",
+      "C": "Apenas o item II está correto.",
+      "D": "Apenas os itens I e II estão corretos.",
+      "E": "Apenas os itens II e III estão corretos."
+    },
+    "gabarito": "C",
+    "correcao": "Conferindo cada afirmação com o Texto XIII:\n• Item I (INCORRETO): O texto afirma justamente o oposto — que a dengue se expande \"para o interior do país\" e \"vem se espalhando para as regiões Sul e Centro-Oeste\".\n• Item II (CORRETO): O pesquisador da Fiocruz aponta exatamente esses três fatores: ondas de calor/eventos extremos (mudanças climáticas), urbanização incompleta/caótica e degradação ambiental (desmatamento e queimadas no Cerrado).\n• Item III (INCORRETO): O estudo publicado na Nature (Scientific Reports) comprova justamente que as mudanças climáticas estão influenciando a expansão da dengue.\nPortanto, apenas o item II está correto (alternativa C).",
+    "explicacaoConteudo": "A Geografia da Saúde relaciona fatores socioambientais e climáticos à proliferação de doenças endêmicas e epidêmicas. No caso da dengue (transmitida pelo mosquito Aedes aegypti), temperaturas mais elevadas aceleram o ciclo de reprodução do vetor, enchentes e saneamento precário (urbanização incompleta) multiplicam criadouros de água parada, e o desmatamento desequilibra ecossistemas locais.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Os itens I e III contradizem frontalmente o texto.",
+      "B": "Incorreta. O item II sintetiza com exatidão as conclusões do pesquisador.",
+      "C": "Correta. Somente o item II condiz com o texto da Fiocruz.",
+      "D": "Incorreta. O item I é falso porque a reportagem cita Sul, Centro-Oeste e interior do país.",
+      "E": "Incorreta. O item III é falso porque o texto apresenta um estudo científico na Nature comprovando essa relação."
+    },
+    "dica": "Em questões de itens I, II e III baseadas em um texto de apoio, faça a checagem cruzada frase por frase: palavras como \"restrito\" (item I) e \"não conseguem\" (item III) são fortes sinais de contradição com o texto.",
+    "visual": {
+      "type": "table",
+      "title": "Fatores da expansão da dengue no Brasil (Fiocruz)",
+      "headers": ["Fator citado no Texto XIII", "Efeito na transmissão"],
+      "rows": [
+        ["Mudanças climáticas (ondas de calor, secas e cheias)", "Permitem a sobrevivência do mosquito no Sul e Centro-Oeste"],
+        ["Urbanização incompleta / caótica", "Falta de saneamento e acúmulo de água parada"],
+        ["Degradação ambiental (desmatamento no Cerrado)", "Desequilíbrio ecológico e avanço para o interior"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q21",
+    "ano": 2025,
+    "numero": 21,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urban., Campo)",
+    "textoApoio": "TEXTO XIV\n\nSurpreendente, superlativa, megadiversa. Esses são alguns dos adjetivos associados à biodiversidade brasileira, que concentra mais de 13% da biota do planeta. Dos seis biomas do Brasil (Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal), dois são considerados hotspots - áreas com grande riqueza e endemismos, consideradas prioritárias para a conservação em nível mundial - o Cerrado e a Mata Atlântica.\n\nFonte: MARIUZZO, Patrícia. Ciência e Cultura, v. 75, n. 4, 2023.",
+    "imagem": null,
+    "enunciado": "O Texto XIV trata acerca dos biomas brasileiros. Esses biomas se diferenciam por meio da diversidade ecológica que apresentam, mas também por abrigar uma pluralidade econômica e social. Em termos ambientais, nem todos os biomas recebem o mesmo nível de proteção e cuidado. Qual das alternativas abaixo apresentam uma afirmação CORRETA sobre os biomas do Brasil?",
+    "alternativas": {
+      "A": "O Cerrado, considerado o berço das águas do Brasil, sofre com o desmatamento acelerado devido à expansão agrícola.",
+      "B": "A Mata Atlântica é o bioma mais extenso do Brasil, percorrendo diversas latitudes, e ainda mantém mais de 70% da sua cobertura original.",
+      "C": "A Caatinga é um bioma florestal úmido brasileiro, predominante na região Sudeste, caracterizado por sua grande diversidade de coníferas.",
+      "D": "A Amazônia, de todos os biomas, é o único que não sofre pressão referente as atividades humanas devido à sua imensidão e dificuldade de acesso.",
+      "E": "O Pampa, presente apenas no estado do Paraná, é o bioma mais preservado do país, por conta de sua vegetação rasteira que dificulta a expansão agropecuária."
+    },
+    "gabarito": "A",
+    "correcao": "O Cerrado ocupa o Planalto Central brasileiro e abriga nascentes das principais bacias hidrográficas do país (Amazônica, Tocantins-Araguaia, São Francisco e Paraná/Prata) — motivo pelo qual é chamado de \"berço das águas\" ou \"caixa d'água do Brasil\". Por seu relevo plano e solos corrigíveis, tornou-se a principal fronteira do agronegócio (soja, milho, pecuária), sofrendo intenso desmatamento e sendo classificado como hotspot mundial. Logo, a alternativa (A) é a correta.",
+    "explicacaoConteudo": "Resumo dos 6 biomas terrestres brasileiros:\n• Amazônia: maior bioma (~49% do território), floresta equatorial úmida; sofre com desmatamento, garimpo e queimadas.\n• Cerrado: 2º maior bioma, savana tropical no Brasil Central, \"berço das águas\", hotspot ameaçado pelo agronegócio.\n• Mata Atlântica: floresta tropical costeira, hotspot mais devastado (resta cerca de 12% a 24% dependendo do critério, jamais >70%).\n• Caatinga: único bioma exclusivamente brasileiro, semiárido do Nordeste, vegetação xerófita.\n• Pampa: campos sulinos restritos ao Rio Grande do Sul (RS), fortemente convertidos em lavouras e pastagens.\n• Pantanal: maior planície alagável do mundo (MT e MS).",
+    "analiseAlternativas": {
+      "A": "Correta. O Cerrado abastece grandes bacias hidrográficas brasileiras e sofre forte pressão do desmatamento ligado à fronteira agrícola.",
+      "B": "Incorreta. O bioma mais extenso é a Amazônia, e a Mata Atlântica é justamente um dos mais devastados (muito longe de ter 70% preservados).",
+      "C": "Incorreta. A Caatinga é semiárida e predominante no Nordeste (coníferas/araucárias são da Mata Atlântica no Sul).",
+      "D": "Incorreta. A Amazônia sofre intensa pressão humana (Arco do Desmatamento, madeireiras, garimpo, agropecuária).",
+      "E": "Incorreta. O Pampa no Brasil ocorre apenas no Rio Grande do Sul (não no Paraná), e sua vegetação campestre facilita — não dificulta — a pecuária e a agricultura."
+    },
+    "dica": "Dois apelidos geográficos essenciais para a prova do IFC: Cerrado = \"berço das águas\" (e savana mais biodiversa do mundo); Pampa = exclusivo do Rio Grande do Sul (em território brasileiro).",
+    "visual": {
+      "type": "table",
+      "title": "Panorama dos principais biomas citados na questão",
+      "headers": ["Bioma", "Localização principal", "Clima / Vegetação", "Pressão ambiental"],
+      "rows": [
+        ["Cerrado (Hotspot)", "Centro-Oeste / Matopiba", "Savana tropical; berço das águas", "Expansão agrícola acelerada"],
+        ["Mata Atlântica (Hotspot)", "Faixa litorânea e Sul", "Floresta tropical e araucárias", "Mais devastado (>75% desmatado)"],
+        ["Caatinga", "Nordeste", "Semiárido; vegetação xerófita", "Desertificação e queimadas"],
+        ["Amazônia", "Norte", "Floresta equatorial úmida (maior)", "Desmatamento, garimpo, grilagem"],
+        ["Pampa", "Rio Grande do Sul", "Campos sulinos (gramíneas)", "Pecuária extensiva e soja"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q22",
+    "ano": 2025,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1b",
+    "topico": "Termodinâmica e Fontes de Energia",
+    "textoApoio": "TEXTO XV\n\nFogões solares usam refletores parabólicos para concentrar a luz solar em um único ponto, onde está localizada a panela de cozimento. Eles podem atingir altas temperaturas rapidamente devido à concentração intensa de calor, tornando-os adequados para cozinhar pratos que requerem altas temperaturas.\n\nDisponível em: portalsolar.com.br/fogao-solar. Acesso: 2 abr. 2025.",
+    "imagem": "img/2025/p19_0.jpeg",
+    "enunciado": "A mãe de Maria e João prepara a comida e a aquece usando um fogão solar, que aproveita a energia do sol para gerar calor conforme explicado no Texto XV. Depois, ela coloca o lanche na caixa térmica para manter a comida quente durante a diversão no parque. Quando a mãe de Maria e João coloca o lanche quente na caixa térmica:",
+    "alternativas": {
+      "A": "o calor se transforma em energia solar e retorna para o sol.",
+      "B": "a caixa térmica ajuda a conservar a temperatura, mantendo a energia térmica dentro dela.",
+      "C": "a caixa térmica permite que o calor se espalhe rapidamente, esfriando o lanche.",
+      "D": "o calor faz com que a caixa térmica se torne uma máquina térmica, gerando energia elétrica.",
+      "E": "a caixa térmica gera calor, aquecendo o lanche."
+    },
+    "gabarito": "B",
+    "correcao": "Uma caixa térmica (como caixas de isopor ou revestidas com poliuretano) funciona como ISOLANTE TÉRMICO: ela não gera calor nem frio, apenas reduz drasticamente as trocas de calor (por condução, convecção e irradiação) entre o interior e o ambiente externo. Assim, ao guardar o lanche quente dentro dela, a energia térmica permanece retida por muito mais tempo, conservando a temperatura da comida (alternativa B).",
+    "explicacaoConteudo": "Calor é energia térmica em trânsito, que flui espontaneamente do corpo de maior temperatura para o de menor temperatura até atingir o equilíbrio térmico. Isolantes térmicos (isopor, lã, ar aprisionado, garrafa térmica) dificultam essa transferência de calor — servindo tanto para manter alimentos quentes quanto para manter bebidas geladas (evitando a entrada de calor de fora).",
+    "analiseAlternativas": {
+      "A": "Incorreta. O calor da comida não se converte de volta em luz solar rumo ao Sol.",
+      "B": "Correta. O isolamento térmico da caixa dificulta a perda de energia térmica para o ambiente, conservando o lanche quente.",
+      "C": "Incorreta. Essa seria a função de um bom condutor térmico (como metal exposto), não de uma caixa térmica isolante.",
+      "D": "Incorreta. Uma caixa térmica é um recipiente passivo de isolamento, não uma máquina térmica nem um gerador elétrico.",
+      "E": "Incorreta. A caixa térmica não possui fonte de energia nem gera calor; ela apenas retém o calor que já está no lanche."
+    },
+    "dica": "Lembre-se do princípio físico de qualquer isolante térmico (caixa térmica, casaco de lã, garrafa térmica): ele NÃO gera calor nem frio — ele apenas ATRASA a troca de calor com o ambiente!",
+    "visual": {
+      "type": "diagram",
+      "kind": "calor",
+      "title": "Isolamento térmico: conservação de energia na caixa térmica",
+      "params": {
+        "fonte": "Lanche quente (energia térmica alta)",
+        "barreira": "Parede isolante (isopor/espuma) bloqueia condução e convecção",
+        "resultado": "Menor perda de calor para o ambiente externo"
+      }
+    }
+  },
+  {
+    "id": "2025-Q23",
+    "ano": 2025,
+    "numero": 23,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
+    "textoApoio": null,
+    "imagem": "img/2025/p20_0.png",
+    "enunciado": "A Imagem V apresenta um esquema simplificado da fotossíntese, um importante processo do metabolismo de diferentes organismos que influenciam a vida no planeta Terra. Sobre a fotossíntese é correto afirmar que:",
+    "alternativas": {
+      "A": "as principais espécies que realizam fotossíntese pertencem ao grupo dos animais chamados de herbívoros.",
+      "B": "uma vez que o processo libera CO2 para a atmosfera, a fotossíntese contribui para a intensificação do aquecimento global.",
+      "C": "a fotossíntese possibilita a conversão de gás carbônico e água em glicose, o que é importante para cadeias alimentares.",
+      "D": "para as plantas, o gás oxigênio produzido durante o processo de fotossíntese pode ser considerado apenas um resíduo, que não tem mais utilização nenhuma em seu metabolismo.",
+      "E": "a água aparece apenas como um produto da reação metabólica chamada fotossíntese, não aparecendo entre os seus reagentes."
+    },
+    "gabarito": "C",
+    "correcao": "Observando a Imagem V (e a equação geral da fotossíntese: 6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂): o processo utiliza energia luminosa para converter gás carbônico (CO₂) e água (H₂O) em glicose (matéria orgânica energética) e gás oxigênio (O₂). Como essa glicose sustenta os produtores (base das teias alimentares), a alternativa correta é (C).",
+    "explicacaoConteudo": "A fotossíntese ocorre nos cloroplastos de plantas, algas e no citoplasma de cianobactérias. É um processo anabólico que transforma energia luminosa em energia química armazenada nas ligações da glicose. Esse açúcar serve como fonte de energia e carbono tanto para a própria planta (que também respira!) quanto para todos os consumidores das cadeias alimentares.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Animais herbívoros são heterótrofos (comem plantas); quem faz fotossíntese são seres autótrofos (plantas, algas e cianobactérias).",
+      "B": "Incorreta. A fotossíntese ABSORVE CO₂ e libera O₂, ajudando a reduzir o efeito estufa, e não a intensificá-lo.",
+      "C": "Correta. Converte CO₂ e H₂O em glicose, formando a base orgânica das cadeias alimentares.",
+      "D": "Incorreta. As plantas também realizam respiração celular 24 horas por dia, utilizando o próprio oxigênio (O₂) e a glicose para produzir ATP.",
+      "E": "Incorreta. Na própria Imagem V vê-se \"Água\" entrando como reagente à esquerda (além de poder aparecer em menor quantidade como produto na equação não simplificada)."
+    },
+    "dica": "Nunca caia no mito de que \"planta só faz fotossíntese e não respira\": plantas fazem fotossíntese (de dia) E respiração celular (dia e noite), usando o O₂ no seu metabolismo!",
+    "visual": {
+      "type": "diagram",
+      "kind": "fotossintese",
+      "title": "Equação geral da fotossíntese",
+      "params": {
+        "reagentes": "6 CO₂ + 6 H₂O + Luz (clorofila)",
+        "produtos": "C₆H₁₂O₆ (Glicose) + 6 O₂"
+      }
+    }
+  },
+  {
+    "id": "2025-Q24",
+    "ano": 2025,
+    "numero": 24,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Seres Vivos (Reinos, Bactérias, Fungos)",
+    "textoApoio": "TEXTO XVI\n\nA história da descoberta da penicilina, o primeiro antibiótico para tratar infecções causadas por bactérias, é bastante conhecida. Seu descobridor, o cientista Alexander Fleming (1881-1955), em um momento de preguiça ou relaxamento, saiu de férias e largou algumas placas de Petri inoculadas com culturas de bactérias na bancada do laboratório. Quando retornou ao trabalho após algumas semanas, encontrou as culturas de bactérias cheias de mofo, um tipo de fungo, assim como acontece nas nossas casas quando largamos pão ou alguma fruta por muito tempo fora da geladeira.\nA maioria das pessoas joga o alimento fora quando isso acontece, mas Fleming foi sagaz e olhou com calma essas culturas mofadas. Ele percebeu que, nas placas onde o mofo cresceu, as bactérias foram inibidas, isto é, não mais se multiplicavam. Fleming concluiu que alguma substância produzida pelo fungo agia contra as bactérias: era a penicilina. Essa descoberta aconteceu em 1928, 14 anos antes de a penicilina ser usada com sucesso para tratar infecção humana.\n\nFonte: Ciência Hoje, 2025.",
+    "imagem": null,
+    "enunciado": "Pode-se afirmar que a penicilina mencionada no Texto XVI:",
+    "alternativas": {
+      "A": "é produzida por um ser procarionte.",
+      "B": "é produzida por um ser que faz fotossíntese.",
+      "C": "é produzida por um ser que faz parte do reino animal.",
+      "D": "inibe o crescimento de bactérias, que são seres eucariontes.",
+      "E": "inibe o crescimento de bactérias, que são seres unicelulares."
+    },
+    "gabarito": "E",
+    "correcao": "A penicilina é produzida pelo fungo Penicillium (mofo), que pertence ao Reino Fungi: é um ser EUCARIONTE e HETERÓTROFO (não faz fotossíntese). Já o alvo da penicilina são as bactérias (Reino Monera), que são seres UNICELULARES e PROCARIONTES (sem núcleo organizado por carioteca). Portanto, a única afirmação biologicamente correta é a alternativa (E).",
+    "explicacaoConteudo": "Classificação comparada dos seres citados no texto:\n• Fungos (Reino Fungi, ex.: mofos, leveduras, cogumelos): eucariontes, heterótrofos (por absorção), uni ou pluricelulares.\n• Bactérias (Reino Monera): procariontes (DNA disperso no citoplasma, sem carioteca nem organelas membranosas), sempre unicelulares.\n• Antibióticos (como a penicilina): substâncias que combatem bactérias — NÃO têm efeito contra vírus!",
+    "analiseAlternativas": {
+      "A": "Incorreta. Quem produz a penicilina é um fungo (eucarionte), não um procarionte.",
+      "B": "Incorreta. Fungos não possuem clorofila e são heterótrofos (não realizam fotossíntese).",
+      "C": "Incorreta. Fungos pertencem ao Reino Fungi, não ao Reino Animalia.",
+      "D": "Incorreta. Bactérias são seres procariontes (sem núcleo individualizado), não eucariontes.",
+      "E": "Correta. A penicilina inibe o crescimento bacteriano, e toda bactéria é unicelular."
+    },
+    "dica": "Fixe esta dupla de ouro para provas de Biologia: Bactérias = unicelulares + procariontes (Monera). Fungos = eucariontes + heterótrofos (Fungi, NUNCA fazem fotossíntese!).",
+    "visual": {
+      "type": "table",
+      "title": "Fungo (produtor) × Bactéria (alvo da penicilina)",
+      "headers": ["Característica", "Fungo (Penicillium)", "Bactéria"],
+      "rows": [
+        ["Reino", "Fungi", "Monera"],
+        ["Organização celular", "Eucarionte (tem núcleo)", "Procarionte (sem carioteca)"],
+        ["Nº de células", "Uni ou pluricelular", "Sempre unicelular"],
+        ["Nutrição", "Heterótrofo (absorção)", "Autótrofo ou heterótrofo"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q25",
+    "ano": 2025,
+    "numero": 25,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Os vírus são parasitas intracelulares obrigatórios, acelulares e estudados em nível molecular. Em geral, apresentam uma cápsula proteica envolvendo seu material genético. Podem ser considerados seres vivos por apresentarem capacidade de replicação e sofrer mutações. Os vírus causam diversos tipos de doenças. Qual das alternativas abaixo apresenta, exclusivamente, doenças causadas por vírus?",
+    "alternativas": {
+      "A": "Doença de Chagas; Difteria; Coqueluche; Rubéola.",
+      "B": "Esquistossomose; Herpes; Ascaridíase; Hepatite.",
+      "C": "Sarampo; Dengue; Febre amarela; Covid-19.",
+      "D": "Meningite; Sarna; Caxumba; Raiva.",
+      "E": "Balantidiose; Tétano; Pneumonia; Micose."
+    },
+    "gabarito": "C",
+    "correcao": "Verificando os agentes causadores de cada lista:\n• (A) Doença de Chagas = protozoário; Difteria e Coqueluche = bactérias; apenas Rubéola é viral.\n• (B) Esquistossomose e Ascaridíase = vermes (platelminto e nematódeo); Herpes e Hepatite = vírus.\n• (C) Sarampo (vírus), Dengue (vírus), Febre amarela (vírus) e Covid-19 (vírus SARS-CoV-2) — TODAS são viroses!\n• (D) Sarna = ácaro (artrópode); Meningite pode ser bacteriana ou viral.\n• (E) Balantidiose = protozoário; Tétano = bactéria; Pneumonia = geralmente bactéria/fungo/vírus; Micose = fungo.\nLogo, a alternativa correta é (C).",
+    "explicacaoConteudo": "Principais viroses humanas cobradas no IFC: gripe/influenza, Covid-19, dengue, zika, chikungunya, febre amarela, sarampo, rubéola, caxumba, poliomielite, hepatites virais, herpes, raiva e AIDS (HIV). Já doenças bacterianas incluem tétano, cólera, tuberculose, difteria, coqueluche, sífilis e hanseníase; protozooses incluem Doença de Chagas, malária e amebíase; verminoses incluem ascaridíase, teníase e esquistossomose.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Traz Doença de Chagas (protozoário Trypanosoma cruzi) e duas bacterioses (Difteria e Coqueluche).",
+      "B": "Incorreta. Esquistossomose e Ascaridíase são causadas por vermes (helmintos).",
+      "C": "Correta. Sarampo, Dengue, Febre amarela e Covid-19 são 100% causadas por vírus.",
+      "D": "Incorreta. Sarna (escabiose) é causada por um ácaro parasita.",
+      "E": "Incorreta. Tétano é bacteriano, Micose é fúngica e Balantidiose é causada por protozoário."
+    },
+    "dica": "Para eliminar listas rapidamente: viu tétano, difteria ou coqueluche? É bactéria. Viu Chagas? É protozoário. Viu esquistossomose ou ascaridíase? É verme. Viu micose? É fungo!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos agentes etiológicos citados",
+      "headers": ["Grupo causador", "Doenças da questão"],
+      "rows": [
+        ["Vírus (Alternativa C)", "Sarampo, Dengue, Febre amarela, Covid-19 (e Rubéola, Herpes, Hepatite, Caxumba, Raiva)"],
+        ["Bactérias", "Difteria, Coqueluche, Tétano"],
+        ["Protozoários", "Doença de Chagas, Balantidiose"],
+        ["Vermes / Ácaros / Fungos", "Esquistossomose e Ascaridíase (vermes); Sarna (ácaro); Micose (fungo)"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q26",
+    "ano": 2025,
+    "numero": 26,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
+    "textoApoio": "TEXTO XVII — Desafios biológicos para a supervelocidade do Flash\n\nNas histórias em quadrinhos, seriados e filmes, a fonte de poder do Flash vem da chamada ‘força de aceleração’, uma espécie de energia cósmica que alimenta os poderes de diversos super-heróis da DC Comics (principalmente os velocistas).\nAo contrário do Flash, não temos no mundo real uma fonte que nos forneça energia rápida e em quantidade suficiente para corrermos em velocidades inimagináveis e não cansarmos.\nNossa fonte de energia é o ATP (sigla para adenosina trifosfato), uma molécula que armazena e fornece energia química para ser usada nas mais diversas reações que ocorrem em nosso organismo. É considerada uma ‘moeda’ energética, porque é essa molécula que nosso corpo precisa gastar para realizar qualquer ação [...]. Para que tivéssemos energia suficiente para usar a supervelocidade (sem recorrermos à energia ficcional da força de aceleração), precisaríamos de uma quantidade inimaginável de ATP. E considerando que a formação dessas moléculas depende da nossa alimentação, precisaríamos de uma dieta de milhões de calorias diárias.\n\nFonte: Ciência Hoje, 13 fev. 2025.",
+    "imagem": null,
+    "enunciado": "O processo responsável pela produção do ATP (energia), mencionado no Texto XVII, é conhecido como respiração celular e pode ser resumido pelo esquema abaixo.\n\nglicose + oxigênio ──▶ gás carbônico + água + energia\n\nA este respeito, assinale a afirmativa CORRETA.",
+    "alternativas": {
+      "A": "Para produzir ATP suficiente para usar a supervelocidade, bastaria ingerir bastante vitaminas, já que elas são usadas na respiração celular.",
+      "B": "Uma supervelocidade exigiria a ingestão de uma quantidade enorme de glicose pela alimentação, já que ela é utilizada na respiração celular.",
+      "C": "Para produzir tanto ATP, nossas células precisariam ter muito DNA, já que ele é a organela responsável pela respiração celular.",
+      "D": "A produção de tanto ATP faria com que nossa respiração ficasse ofegante para obter bastante gás carbônico, já que ele é consumido na respiração celular.",
+      "E": "Com uma alimentação adequada, poderíamos produzir muitas dessas moedas energéticas, mesmo que prendendo a respiração."
+    },
+    "gabarito": "B",
+    "correcao": "Pelo esquema fornecido na questão — glicose + oxigênio → gás carbônico + água + energia (ATP) — vemos que os dois reagentes indispensáveis para produzir ATP na respiração celular aeróbica são a GLICOSE (obtida pela alimentação) e o OXIGÊNIO (obtido pela respiração pulmonar). Portanto, produzir quantidades gigantescas de ATP exigiria ingerir quantidades enormes de glicose/carboidratos na dieta (alternativa B).",
+    "explicacaoConteudo": "A respiração celular aeróbica ocorre principalmente nas MITOCÔNDRIAS (e inicia-se no citoplasma) e tem como equação resumida: C₆H₁₂O₆ (glicose) + 6 O₂ → 6 CO₂ + 6 H₂O + ATP. Atenção às funções dos nutrientes e organelas:\n• Carboidratos (glicose): principal combustível energético celular.\n• Vitaminas: atuam como reguladores/coenzimas, NÃO fornecem calorias nem são o substrato queimado no esquema.\n• Mitocôndria: organela responsável pela respiração celular (o DNA é o material genético, não uma organela!).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Vitaminas não fornecem energia nem são o combustível da equação (glicose + oxigênio).",
+      "B": "Correta. A glicose é o reagente energético direto da respiração celular, justificando as \"milhões de calorias diárias\" citadas no texto.",
+      "C": "Incorreta. O DNA é a molécula da hereditariedade (no núcleo), não uma organela; a organela da respiração celular é a MITOCÔNDRIA.",
+      "D": "Incorreta. Ficamos ofegantes para obter OXIGÊNIO (reagente) e eliminar gás carbônico (produto), não para obter gás carbônico.",
+      "E": "Incorreta. Prendendo a respiração falta oxigênio (O₂), comprometendo drasticamente a produção aeróbica de ATP."
+    },
+    "dica": "Leia sempre o esquema fornecido na própria questão: o que fica ANTES da seta (glicose + oxigênio) é CONSUMIDO; o que fica DEPOIS da seta (gás carbônico + água + ATP) é PRODUZIDO!",
+    "visual": {
+      "type": "formula",
+      "title": "Respiração celular aeróbica (na mitocôndria)",
+      "steps": [
+        "Reagentes (consumidos): Glicose (C₆H₁₂O₆) + Oxigênio (6 O₂)",
+        "Produtos (liberados): Gás carbônico (6 CO₂) + Água (6 H₂O)",
+        "Saldo energético: Energia química armazenada em ATP"
+      ],
+      "highlight": "Mais ATP exige mais Glicose + mais Oxigênio"
+    }
+  },
+  {
+    "id": "2025-Q27",
+    "ano": 2025,
+    "numero": 27,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1b",
+    "topico": "Termodinâmica e Fontes de Energia",
+    "textoApoio": null,
+    "imagem": "img/2025/p23_0.jpeg",
+    "enunciado": "O personagem da tirinha na Imagem VI cita algumas fontes de energia, como gasolina, álcool e hidrogênio, que podem gerar a energia mecânica responsável por mover seu carro. A respeito das fontes, tipos e transformações de energia, assinale a afirmativa CORRETA.",
+    "alternativas": {
+      "A": "O carvão mineral e o petróleo são fontes de energia renováveis, pois podem ser produzidos rapidamente.",
+      "B": "A única forma de energia existente é a elétrica; todas as outras são variações dela.",
+      "C": "Usinas eólicas funcionam mesmo sem vento, pois geram energia espontaneamente.",
+      "D": "A queima da gasolina no motor de um carro transforma energia química em energia mecânica, fazendo o veículo se movimentar.",
+      "E": "Uma usina hidrelétrica gera energia diretamente da água parada, sem precisar do movimento da correnteza ou das turbinas."
+    },
+    "gabarito": "D",
+    "correcao": "De acordo com o princípio da conservação da energia, a energia não é criada nem destruída, apenas transformada. Combustíveis como a gasolina armazenam energia QUÍMICA nas ligações de suas moléculas; durante a combustão no motor do automóvel, essa energia química converte-se em energia térmica e, por meio do movimento dos pistões e das rodas, em energia MECÂNICA (cinética), movimentando o carro (alternativa D).",
+    "explicacaoConteudo": "Classificação e transformações de energia:\n• Fontes não renováveis (fósseis): petróleo/gasolina, carvão mineral e gás natural (levam milhões de anos para se formar).\n• Fontes renováveis: solar, eólica (energia cinética dos ventos), hidrelétrica (energia potencial gravitacional da água em altura → cinética nas turbinas → elétrica no gerador), biomassa (álcool/etanol).\n• Motor a combustão: Energia Química → Energia Térmica + Energia Mecânica.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Carvão mineral e petróleo são combustíveis fósseis NÃO renováveis, formados ao longo de milhões de anos.",
+      "B": "Incorreta. Existem diversas formas de energia (mecânica, química, térmica, luminosa, nuclear, elétrica etc.).",
+      "C": "Incorreta. Usinas eólicas dependem diretamente da energia cinética do vento para girar as pás; energia não surge espontaneamente do nada.",
+      "D": "Correta. Descreve corretamente a transformação de energia química (combustível) em energia mecânica (movimento do carro).",
+      "E": "Incorreta. Hidrelétricas precisam da queda e do escoamento da água para girar as turbinas e acionar os geradores elétricos."
+    },
+    "dica": "Pela Lei da Conservação da Energia, nenhuma usina gera energia \"do nada\" ou \"da água parada\". Procure sempre a cadeia de transformação física realista (combustível = química → movimento = mecânica).",
+    "visual": {
+      "type": "table",
+      "title": "Transformações de energia em diferentes sistemas",
+      "headers": ["Sistema / Fonte", "Energia inicial", "Energia útil final"],
+      "rows": [
+        ["Motor a gasolina / álcool", "Energia química", "Energia mecânica (movimento)"],
+        ["Usina hidrelétrica", "Energia potencial gravitacional da água", "Energia cinética → Energia elétrica"],
+        ["Usina eólica", "Energia cinética dos ventos", "Energia elétrica"],
+        ["Carrinho de rolimã (tirinha)", "Energia potencial gravitacional (no morro)", "Energia cinética (descida)"]
+      ]
+    }
+  },
+  {
+    "id": "2025-Q28",
+    "ano": 2025,
+    "numero": 28,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": "TEXTO XVIII — Por que colocar vinagre na água para cozinhar um ovo impede que a casca quebre?\n\nAo acrescentar uma colher (de sopa) de vinagre na água em que se vai ferver um ovo acontece uma reação entre o sal presente na casca do ovo (o carbonato de cálcio, CaCO3) e o ácido acético (C2H4O2) do vinagre, tornando a casca menos rígida. “Ela é parcialmente diluída e fica mais fina, o que aumenta sua elasticidade e impede que o ovo se quebre”, diz o químico Edgard Salvador, professor do Curso Anglo.\nQuando você fizer essa experiência em casa, vai ver também pequenas bolhinhas de gás formando-se na superfície do ovo: é o gás carbônico, CO2, o outro produto da reação. Ao cozinhar o ovo sem vinagre, as chances de a casca se romper são maiores. “Durante a fervura, o aquecimento da superfície não é uniforme. Uma parte se dilata mais que a outra, por isso a casca acaba se quebrando”, afirma o farmacêutico João Usberco, também do Anglo.\nO vinagre ainda tem outra utilidade: basta adicionar alguns mililitros antes de colocar a água para ferver e a camada preta que mancha as panelas de alumínio não se forma. Isso acontece porque a água fica ácida com o vinagre impedindo que os sais se acumulem nas laterais da panela.\n\nFonte adaptada: Superinteressante. Acesso: 30 mar. 2025.",
+    "imagem": null,
+    "enunciado": "No Texto XVIII, podemos observar uma série de transformações, que podem ser físicas ou químicas. As transformações (ou reações) químicas são aquelas que podem ser representadas por uma equação química. Qual das transformações abaixo pode ser representada por uma equação química?",
+    "alternativas": {
+      "A": "A diluição do vinagre na água para o cozimento do ovo.",
+      "B": "A formação de bolhas de gás carbônico na superfície da casca do ovo.",
+      "C": "A fervura da água para o cozimento do ovo.",
+      "D": "A quebra da casca do ovo.",
+      "E": "A dilatação da casca do ovo durante o aquecimento."
+    },
+    "gabarito": "B",
+    "correcao": "Uma transformação (reação) QUÍMICA altera a identidade das substâncias, formando novas substâncias a partir dos reagentes. No Texto XVIII, o ácido acético (C₂H₄O₂) reage com o carbonato de cálcio (CaCO₃) da casca do ovo, formando novas substâncias — entre elas o gás carbônico (CO₂), evidenciado pelas bolhinhas na casca:\nCaCO₃(s) + 2 C₂H₄O₂(aq) → Ca(C₂H₃O₂)₂(aq) + H₂O(l) + CO₂(g).\nTodas as demais opções descrevem apenas processos FÍSICOS (dissolução/diluição, mudança de estado físico, fragmentação mecânica e dilatação térmica), sem formação de novas substâncias. Portanto, a alternativa correta é (B).",
+    "explicacaoConteudo": "Diferença fundamental entre fenômenos físicos e químicos:\n• Fenômeno físico: não altera a composição química da matéria (ex.: misturar/diluir líquidos, ferver ou congelar água, quebrar um sólido, dilatar pelo calor).\n• Fenômeno químico (reação química): forma novas substâncias com propriedades diferentes das iniciais. Evidências comuns em laboratório e no cotidiano: liberação de gás (efervescência/bolhas sem fervura), mudança de cor, formação de precipitado, liberação de luz/calor por combustão.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Diluir vinagre em água é apenas misturar substâncias (fenômeno físico); água continua água e ácido acético continua ácido acético.",
+      "B": "Correta. As bolhas de CO₂ surgem como produto novo da reação química entre CaCO₃ e C₂H₄O₂.",
+      "C": "Incorreta. A fervura (ebulição) da água é mudança de estado líquido para gasoso: H₂O(l) → H₂O(g) continua sendo água (fenômeno físico).",
+      "D": "Incorreta. Quebrar a casca altera apenas o formato/tamanho dos fragmentos sólidos (fenômeno físico).",
+      "E": "Incorreta. Dilatação térmica apenas aumenta a agitação e o espaçamento entre as partículas pelo aquecimento (fenômeno físico)."
+    },
+    "dica": "Apareceu efervescência (formação de gás novo, como CO₂ ao reagir ácido + carbonato) sem ser simples fervura? É sinal clássico de REAÇÃO QUÍMICA!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos fenômenos citados na Questão 28",
+      "headers": ["Transformação", "Tipo", "Justificativa"],
+      "rows": [
+        ["Formação de bolhas de CO₂ na casca", "Química", "Reação CaCO₃ + ácido acético gera nova substância (CO₂)"],
+        ["Diluição do vinagre na água", "Física", "Mistura homogênea sem alteração molecular"],
+        ["Fervura da água", "Física", "Mudança de estado físico (H₂O líquida → vapor)"],
+        ["Quebra da casca do ovo", "Física", "Ruptura mecânica sem formar novas substâncias"],
+        ["Dilatação da casca ao aquecer", "Física", "Expansão térmica sem mudança de composição"]
+      ]
+    }
+  }
+]

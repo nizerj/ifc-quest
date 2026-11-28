@@ -1,0 +1,1191 @@
+[
+  {
+    "id": "2018-Q01",
+    "ano": 2018,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "TEXTO 1 – LADAINHA\n\nPor que o raciocínio,\nos músculos, os ossos?\nA automação, ócio dourado.\nO cérebro eletrônico, o músculo mecânico\nmais fáceis que um sorriso.\n\nPor que o coração?\nO de metal não tornará o homem\nmais cordial,\ndando-lhe um ritmo extracorporal?\nPor que levantar o braço\npara colher o fruto?\nA máquina o fará por nós.\nPor que labutar no campo, na cidade?\nA máquina o fará por nós.\nPor que pensar, imaginar?\nA máquina o fará por nós.\nPor que fazer um poema?\nA máquina o fará por nós.\nPor que subir a escada de Jacó?\nA máquina o fará por nós.\n\nÓ máquina, orai por nós.\n\n(RICARDO, Cassiano. In: RESENDE, Vânia Maria. Literatura infantil & juvenil: vivências de leitura e expressão criadora. 2. ed. São Paulo: Saraiva, 1997. p. 211.)\n\nTEXTO 2 – la.da.i.nha substantivo feminino\n– prece litúrgica estruturada na forma de curtas invocações a Deus, a Jesus Cristo, à Virgem, aos santos, recitadas pelo celebrante, que se alternam com as respostas da congregação (fiéis e/ou religiosos).\n– p.ana. falação fastidiosa que está sempre repisando as mesmas ideias; enumeração longa e cansativa; esp. repetição monótona e tediosa de queixas e recriminações; lenga-lenga.\n\n(Disponível em: <https://www.google.com.br/search?safe=off&q=ladainha+significado>. Acesso em: 13 ago. 2017.)",
+    "imagem": null,
+    "enunciado": "Considerando os dois textos, assinale a alternativa correta em relação ao poema “Ladainha” e ao verbete de dicionário.",
+    "alternativas": {
+      "A": "o título dado ao texto 1 não é adequado, pois o conteúdo do poema não é religioso.",
+      "B": "nos textos 1 e 2, é empregada a linguagem conotativa, ou seja, enfatiza-se o sentido figurado das palavras.",
+      "C": "os dois textos têm função comunicativa semelhante, já que ambos objetivam informar o leitor a respeito de algo.",
+      "D": "considerando-se a definição do verbete “Ladainha”, a escolha do título do poema apresenta-se coerente em relação ao seu conteúdo.",
+      "E": "tanto o poema quanto o verbete de dicionário estruturam-se em versos."
+    },
+    "gabarito": "D",
+    "correcao": "O verbete (Texto 2) define 'ladainha' tanto como uma prece litúrgica com invocações alternadas com respostas repetidas da congregação quanto, por analogia, como uma enumeração longa e repetitiva. O poema de Cassiano Ricardo (Texto 1) reproduz exatamente essa estrutura: perguntas seguidas pela resposta refrão 'A máquina o fará por nós' e encerradas pela súplica paródica 'Ó máquina, orai por nós'. Portanto, o título é plenamente coerente com o conteúdo e a forma do poema (alternativa D).",
+    "explicacaoConteudo": "Gêneros textuais distintos podem dialogar entre si por meio da forma e do sentido. Enquanto o verbete de dicionário tem função metalinguística e referencial (linguagem denotativa e objetiva), o poema explora a função poética e a linguagem conotativa, valendo-se aqui da estrutura rítmica e repetitiva típica de uma ladainha religiosa para criticar a dependência excessiva da automação.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Além de o verbete registrar um sentido não religioso (enumeração repetitiva), o poema parodia explicitamente a prece religiosa ('Ó máquina, orai por nós', 'escada de Jacó').",
+      "B": "Incorreta. O poema (Texto 1) usa linguagem conotativa, mas o verbete de dicionário (Texto 2) utiliza linguagem denotativa (sentido literal e objetivo).",
+      "C": "Incorreta. O verbete visa informar/definir um vocábulo; o poema tem finalidade estética e reflexiva/crítica, não meramente informativa.",
+      "D": "Correta. A repetição em forma de perguntas e refrão ('A máquina o fará por nós') e o verso final ('Ó máquina, orai por nós') confirmam os dois sentidos apresentados no verbete.",
+      "E": "Incorreta. Apenas o poema estrutura-se em versos e estrofes; o verbete organiza-se em prosa, em tópicos de acepções."
+    },
+    "dica": "Quando uma questão comparar um poema com um verbete de dicionário, observe se o texto literário reproduz na prática (na forma ou no tema) a definição descrita no verbete.",
+    "visual": {
+      "type": "table",
+      "title": "Comparação entre os Gêneros: Poema vs. Verbete",
+      "headers": ["Característica", "Texto 1 (Poema)", "Texto 2 (Verbete)"],
+      "rows": [
+        ["Estrutura", "Versos e estrofes com refrão", "Prosa em tópicos definidores"],
+        ["Linguagem", "Predominantemente conotativa (figurada)", "Predominantemente denotativa (literal)"],
+        ["Função principal", "Poética e crítico-reflexiva", "Metalinguística e informativa"],
+        ["Relação com 'ladainha'", "Aplica a estrutura de perguntas e súplica repetida", "Define os sentidos litúrgico e figurado"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q02",
+    "ano": 2018,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça\n\nA equipe do Projeto de Monitoramento de Praias da Bacia de Santos (PMP-BS) encontrou três tartarugas verdes (Chelonia mydas) presas em uma rede de pesca na praia da Pinheira, em Palhoça. A rede, localizada durante o monitoramento diário, estava abandonada em uma duna de areia e os animais em estado de decomposição avançado. Todas as tartarugas eram jovens.\n\nSegundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares, por isso, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.\n\nA orientação em caso de presenciar algum animal encalhado na praia – vivo ou morto – é entrar em contato com o PMP-BS pelo telefone 0800 642 3341, fornecendo o local e outras informações que possam ser úteis aos profissionais.\n\n(Disponível em: <http://dc.clicrbs.com.br/sc/estilo-de-vida/noticia/2017/07/tres-tartarugas-sao-encontradas-mortas-em-rede-de-pesca-na-praia-da-pinheira-em-palhoca-9853708.html>. Acesso em: 10 jul. 2017.)",
+    "imagem": null,
+    "enunciado": "Em relação ao texto “Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça”, é correto afirmar que:",
+    "alternativas": {
+      "A": "as palavras empregadas são ambíguas, gerando mais de uma interpretação do fato.",
+      "B": "a intenção do emissor é informar objetivamente um fato.",
+      "C": "a linguagem tem um tom subjetivo e pessoal.",
+      "D": "a informação é apresentada de modo impreciso.",
+      "E": "o foco do texto é convencer o leitor."
+    },
+    "gabarito": "B",
+    "correcao": "O texto é uma notícia jornalística que relata um acontecimento real (o encontro de três tartarugas verdes mortas na praia da Pinheira, em Palhoça) com clareza, dados específicos (espécie, local, instituição responsável e telefone de contato) e em 3ª pessoa, caracterizando a intenção de informar objetivamente um fato (alternativa B).",
+    "explicacaoConteudo": "O gênero notícia pertence à esfera jornalística e tem como finalidade principal informar o leitor sobre fatos recentes e de interesse público. Para isso, emprega linguagem clara, direta, impessoal (3ª pessoa), denotativa e objetiva, respondendo às perguntas básicas do lide (o quê, quem, onde, como).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A notícia busca clareza e sentido denotativo, evitando ambiguidades.",
+      "B": "Correta. Como texto jornalístico informativo, seu objetivo central é narrar e informar o fato de maneira objetiva.",
+      "C": "Incorreta. Não há opiniões pessoais nem marcas de subjetividade do autor; o texto apresenta relatos objetivos e cita fontes institucionais.",
+      "D": "Incorreta. O texto traz informações precisas: quantidade e espécie dos animais, local exato, estado em que estavam e telefone do PMP-BS.",
+      "E": "Incorreta. Embora mencione a necessidade de sensibilização citada pelo Projeto Baleia Franca, o gênero é uma notícia informativa, não um texto argumentativo ou publicitário focado em persuasão."
+    },
+    "dica": "Em textos jornalísticos noticiosos, desconfie de alternativas que falem em 'subjetividade', 'ambiguidade' ou 'imprecisão': a marca da notícia é a objetividade informativa.",
+    "visual": {
+      "type": "table",
+      "title": "Estrutura Informativa da Notícia (Lide)",
+      "headers": ["Elemento", "Informação no texto"],
+      "rows": [
+        ["O quê?", "Encontro de três tartarugas verdes mortas presas em rede de pesca"],
+        ["Quem?", "Equipe do Projeto de Monitoramento de Praias (PMP-BS)"],
+        ["Onde?", "Praia da Pinheira, em Palhoça (SC)"],
+        ["Orientação ao público", "Contatar o PMP-BS pelo 0800 642 3341 ao ver animais encalhados"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q03",
+    "ano": 2018,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça\n\nA equipe do Projeto de Monitoramento de Praias da Bacia de Santos (PMP-BS) encontrou três tartarugas verdes (Chelonia mydas) presas em uma rede de pesca na praia da Pinheira, em Palhoça. A rede, localizada durante o monitoramento diário, estava abandonada em uma duna de areia e os animais em estado de decomposição avançado. Todas as tartarugas eram jovens.\n\nSegundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares, por isso, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.\n\nA orientação em caso de presenciar algum animal encalhado na praia – vivo ou morto – é entrar em contato com o PMP-BS pelo telefone 0800 642 3341, fornecendo o local e outras informações que possam ser úteis aos profissionais.\n\n(Disponível em: <http://dc.clicrbs.com.br/sc/estilo-de-vida/noticia/2017/07/tres-tartarugas-sao-encontradas-mortas-em-rede-de-pesca-na-praia-da-pinheira-em-palhoca-9853708.html>. Acesso em: 10 jul. 2017.)",
+    "imagem": null,
+    "enunciado": "Considerando o texto que você leu – “Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça” –, no trecho “Segundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares”, a palavra “incidental” pode ser substituída, sem prejuízo para o sentido do texto, por:",
+    "alternativas": {
+      "A": "acidental",
+      "B": "previsível",
+      "C": "proposital",
+      "D": "predatória",
+      "E": "repetitiva"
+    },
+    "gabarito": "A",
+    "correcao": "No contexto ambiental e pesqueiro, 'pesca incidental' refere-se à captura não intencional (por acaso) de espécies que não eram o alvo da pescaria — como tartarugas presas em redes de pesca ou redes abandonadas. Assim, 'incidental' equivale semanticamente a 'acidental' (alternativa A).",
+    "explicacaoConteudo": "Sinonímia contextual é a relação de equivalência de sentido entre palavras dentro de um determinado contexto. O adjetivo 'incidental' deriva de 'incidente' (algo que sobrevém de forma casual, acessória, não planejada), sendo sinônimo de 'acidental', 'casual' ou 'fortuito' — o oposto de 'proposital' ou 'intencional'.",
+    "analiseAlternativas": {
+      "A": "Correta. 'Acidental' mantém exatamente a ideia de captura ocasional, sem intenção direta contra as tartarugas.",
+      "B": "Incorreta. 'Previsível' indica algo que se pode prever, não algo casual ou não intencional.",
+      "C": "Incorreta. 'Proposital' é antônimo de incidental, pois significa algo feito de propósito.",
+      "D": "Incorreta. 'Predatória' refere-se a excesso ou destruição exploratória, alterando o sentido específico do termo técnico 'pesca incidental'.",
+      "E": "Incorreta. 'Repetitiva' refere-se à frequência de ocorrência, não à causalidade não intencional."
+    },
+    "dica": "Não confunda 'incidental' com 'proposital' ou 'intencional'. Lembre-se de 'incidente' = algo que acontece por acaso, acidentalmente.",
+    "visual": {
+      "type": "table",
+      "title": "Análise Semântica de 'Incidental'",
+      "headers": ["Termo", "Sentido", "Compatível com o texto?"],
+      "rows": [
+        ["Incidental (original)", "Casual, não intencional, fortuito", "Referência"],
+        ["Acidental (A)", "Que ocorre por acaso, sem intenção", "Sim (sinônimo)"],
+        ["Previsível (B)", "Que pode ser antecipado", "Não"],
+        ["Proposital (C)", "Feito com intenção (antônimo)", "Não"],
+        ["Predatória (D)", "Que explora de forma destrutiva", "Não"],
+        ["Repetitiva (E)", "Que se repete com frequência", "Não"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q04",
+    "ano": 2018,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça\n\nA equipe do Projeto de Monitoramento de Praias da Bacia de Santos (PMP-BS) encontrou três tartarugas verdes (Chelonia mydas) presas em uma rede de pesca na praia da Pinheira, em Palhoça. A rede, localizada durante o monitoramento diário, estava abandonada em uma duna de areia e os animais em estado de decomposição avançado. Todas as tartarugas eram jovens.\n\nSegundo o Projeto Baleia Franca, que divulgou a ocorrência, a pesca incidental é uma grande ameaça para a conservação da vida nos mares, por isso, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.\n\nA orientação em caso de presenciar algum animal encalhado na praia – vivo ou morto – é entrar em contato com o PMP-BS pelo telefone 0800 642 3341, fornecendo o local e outras informações que possam ser úteis aos profissionais.\n\n(Disponível em: <http://dc.clicrbs.com.br/sc/estilo-de-vida/noticia/2017/07/tres-tartarugas-sao-encontradas-mortas-em-rede-de-pesca-na-praia-da-pinheira-em-palhoca-9853708.html>. Acesso em: 10 jul. 2017.)",
+    "imagem": null,
+    "enunciado": "Considerando o texto que você leu – “Três tartarugas são encontradas mortas em rede de pesca na praia da Pinheira, em Palhoça” –, no trecho “a pesca incidental é uma grande ameaça para a conservação da vida nos mares, **por isso**, é necessária a sensibilização e colaboração da comunidade para preservar o ambiente marinho.”, a conjunção em destaque pode ser substituída, sem que haja alteração de sentido, por:",
+    "alternativas": {
+      "A": "já que",
+      "B": "contanto",
+      "C": "porque",
+      "D": "portanto",
+      "E": "mas"
+    },
+    "gabarito": "D",
+    "correcao": "No período, a primeira oração apresenta um fato/causa ('a pesca incidental é uma grande ameaça...') e a segunda apresenta a conclusão decorrente desse fato ('é necessária a sensibilização...'). A locução 'por isso' estabelece relação de conclusão, podendo ser substituída sem alteração de sentido por 'portanto' (alternativa D).",
+    "explicacaoConteudo": "Conjunções conclusivas (como 'portanto', 'logo', 'por isso', 'assim', 'então') introduzem uma conclusão ou consequência lógica a partir do que foi afirmado anteriormente. É fundamental não confundi-las com conjunções causais/explicativas ('porque', 'já que', 'pois' antes do verbo), que introduzem o motivo/causa.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Já que' tem valor causal, invertendo a relação lógica do trecho.",
+      "B": "Incorreta. 'Contanto (que)' expressa condição, o que torna a frase incoerente.",
+      "C": "Incorreta. 'Porque' introduz causa ou explicação, e não conclusão.",
+      "D": "Correta. 'Portanto' é conjunção coordenativa conclusiva, sinônima de 'por isso' nesse contexto.",
+      "E": "Incorreta. 'Mas' expressa oposição/adversidade, mudando completamente o sentido."
+    },
+    "dica": "Teste a substituição mentalmente: 'A pesca é uma ameaça, PORTANTO é necessária a sensibilização.' Se o segundo bloco é uma consequência/decisão tomada por causa do primeiro, o conectivo é conclusivo!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos Conectivos das Alternativas",
+      "headers": ["Conectivo", "Valor semântico", "Substitui 'por isso'?"],
+      "rows": [
+        ["já que", "Causal", "Não"],
+        ["contanto", "Condicional", "Não"],
+        ["porque", "Causal / Explicativo", "Não"],
+        ["portanto", "Conclusivo", "Sim (Gabarito)"],
+        ["mas", "Adversativo (oposição)", "Não"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q05",
+    "ano": 2018,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "RETRATO\n\nEu não tinha este rosto de hoje,\nAssim calmo, assim triste, assim magro,\nNem estes olhos tão vazios,\nNem o lábio amargo.\n\nEu não tinha estas mãos sem força,\nTão paradas e frias e mortas;\nEu não tinha este coração\nQue nem se mostra.\n\nEu não dei por esta mudança,\nTão simples, tão certa, tão fácil:\n- Em que espelho ficou perdida\na minha face?\n\n(MEIRELES, Cecília. Obra poética. Volume 4, Biblioteca luso-brasileira: Série brasileira. Rio de Janeiro: Companhia J. Aguilar, 1958. p. 10)",
+    "imagem": null,
+    "enunciado": "Com base no texto, analise as afirmações abaixo e marque (V) para as verdadeiras e (F) para as falsas.\n\n(   ) Quanto à sílaba tônica, podemos dizer que as palavras “coração”, “vazios”, “ficou” e “frias” são oxítonas.\n(   ) As palavras “rosto”, “coração”, “mudança” e “espelho” são substantivos concretos.\n(   ) Em “minha face”, a palavra em destaque ('minha') é classificada como pronome demonstrativo.\n(   ) São exemplos de palavras com dígrafos: “espelho”, “tinha”, “magro” e “frias”.\n(   ) No poema “Retrato”, os termos “calmo”, “amargo”, “simples” e “frias” são adjetivos.\n\nAgora, assinale a alternativa que apresenta a sequência correta de V e F:",
+    "alternativas": {
+      "A": "V, F, V, F, V",
+      "B": "V, V, F, F, V",
+      "C": "F, F, F, F, V",
+      "D": "V, F, V, V, V",
+      "E": "V, F, F, F, V"
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada afirmação:\n1) F: 'coração' (co-ra-ÇÃO) e 'ficou' (fi-COU) são oxítonas, mas 'vazios' (va-ZI-os) e 'frias' (FRI-as) têm a penúltima sílaba tônica, logo são paroxítonas.\n2) F: 'rosto', 'coração' e 'espelho' são substantivos concretos, mas 'mudança' (derivado de mudar; designa ação/processo) é substantivo abstrato.\n3) F: 'minha' indica posse (1ª pessoa do singular), sendo pronome possessivo, não demonstrativo.\n4) F: 'espelho' (lh) e 'tinha' (nh) têm dígrafos, mas 'magro' (gr) e 'frias' (fr) possuem encontros consonantais (ambos os fonemas são pronunciados), não dígrafos.\n5) V: 'calmo' (rosto), 'amargo' (lábio), 'simples' (mudança) e 'frias' (mãos) caracterizam substantivos, exercendo a função de adjetivos.\nPortanto, a sequência correta é F, F, F, F, V (alternativa C).",
+    "explicacaoConteudo": "Esta questão reúne quatro tópicos essenciais de gramática:\n• Acentuação/Tonicidade: oxítonas (última sílaba tônica) vs. paroxítonas (penúltima).\n• Substantivos: concretos (seres/objetos de existência independente) vs. abstratos (ações, estados, sentimentos, qualidades).\n• Pronomes: possessivos (meu, minha, teu, sua) vs. demonstrativos (este, esse, aquele).\n• Fonologia: dígrafo (duas letras representando um único som, como lh, nh, ch, rr, ss, qu/gu antes de e/i) vs. encontro consonantal (duas consoantes pronunciadas separadamente, como gr, fr).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Erra ao considerar verdadeiras a 1ª e a 3ª afirmações.",
+      "B": "Incorreta. Erra ao considerar verdadeiras a 1ª e a 2ª afirmações.",
+      "C": "Correta. Sequência exata: F, F, F, F, V.",
+      "D": "Incorreta. Apenas a 5ª afirmação é verdadeira; as quatro primeiras contêm erros conceituais.",
+      "E": "Incorreta. Erra ao marcar a 1ª afirmação como verdadeira ('vazios' e 'frias' são paroxítonas)."
+    },
+    "dica": "Em questões de V ou F com listas de 4 palavras, basta encontrar UMA palavra que quebre a regra (como 'vazios', 'mudança' ou 'magro') para já marcar a assertiva como Falsa!",
+    "visual": {
+      "type": "table",
+      "title": "Verificação das 5 Afirmações Gramaticais",
+      "headers": ["Afirmação", "Ponto-chave / Contraexemplo", "Veredicto"],
+      "rows": [
+        ["1. Todas são oxítonas", "va-ZI-os e FRI-as são paroxítonas", "F"],
+        ["2. Todas são subst. concretos", "'mudança' é substantivo abstrato", "F"],
+        ["3. 'minha' é pron. demonstrativo", "'minha' é pronome possessivo", "F"],
+        ["4. Todas têm dígrafos", "'magro' (gr) e 'frias' (fr) têm encontros consonantais", "F"],
+        ["5. Todas são adjetivos", "calmo, amargo, simples, frias qualificam substantivos", "V"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q06",
+    "ano": 2018,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Título I\nDas Disposições Preliminares\n\nArt. 1º Esta Lei dispõe sobre a proteção integral à criança e ao adolescente.\nArt. 2º Considera-se criança, para os efeitos desta Lei, a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade.\nParágrafo único. Nos casos expressos em lei, aplica-se excepcionalmente este Estatuto às pessoas entre dezoito e vinte e um anos de idade.\n\n(BRASIL. Estatuto da Criança e do Adolescente/ ECA Lei Federal n° 8069, de 13 de julho de 1990.)",
+    "imagem": null,
+    "enunciado": "Segundo o trecho acima, o objetivo principal do Estatuto da Criança e do Adolescente é:",
+    "alternativas": {
+      "A": "Estabelecer normas que protejam a criança e o adolescente.",
+      "B": "Fazer uma comparação entre a criança e o adolescente.",
+      "C": "Apresentar dados sobre crianças e adolescentes.",
+      "D": "Argumentar sobre o conceito de criança e de adolescente.",
+      "E": "Detalhar sobre casos que fogem à lei."
+    },
+    "gabarito": "A",
+    "correcao": "Logo no Art. 1º, o texto da Lei nº 8.069/1990 declara expressamente sua finalidade: 'Esta Lei dispõe sobre a proteção integral à criança e ao adolescente.' Como se trata de um texto normativo (lei/estatuto), seu objetivo principal é estabelecer normas de proteção para esses grupos (alternativa A).",
+    "explicacaoConteudo": "Textos legais (leis, estatutos, constituições, regimentos) pertencem à esfera jurídica e têm caráter prescritivo/normativo: estabelecem direitos, deveres, definições e regras obrigatórias. Geralmente, o Art. 1º apresenta o objeto e a finalidade central da norma.",
+    "analiseAlternativas": {
+      "A": "Correta. Traduz diretamente o Art. 1º ('dispõe sobre a proteção integral') e a natureza normativa do Estatuto.",
+      "B": "Incorreta. O Art. 2º apenas delimita faixas etárias para aplicação legal, sem objetivo comparativo como finalidade da lei.",
+      "C": "Incorreta. O trecho não apresenta estatísticas nem dados empíricos.",
+      "D": "Incorreta. Leis não 'argumentam' opinativamente; elas definem e prescrevem normas.",
+      "E": "Incorreta. O parágrafo único trata de aplicação excepcional prevista na própria lei ('nos casos expressos em lei'), não de casos ilegais."
+    },
+    "dica": "Em questões sobre textos jurídicos (leis, estatutos), leia com atenção redobrada o Art. 1º: ele quase sempre resume o objetivo principal da norma.",
+    "visual": {
+      "type": "table",
+      "title": "Estrutura do Trecho do ECA (Lei nº 8.069/1990)",
+      "headers": ["Dispositivo", "Conteúdo principal"],
+      "rows": [
+        ["Art. 1º", "Objetivo da lei: proteção integral à criança e ao adolescente"],
+        ["Art. 2º", "Criança: até 12 anos incompletos | Adolescente: de 12 a 18 anos"],
+        ["Parágrafo único", "Exceção legal: aplicação entre 18 e 21 anos em casos previstos em lei"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q07",
+    "ano": 2018,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L4",
+    "topico": "Variação e Preconceito Linguístico",
+    "textoApoio": "Prefa vai ampliar escolas e construir nova creche\n\nA Prefa de Caçador vai ampliar as escolas Padre José Chamot e Vereda dos Trevos e, assim, aumentar o número de vagas para a educação infantil e ensino fundamental. A decisão foi tomada pelo prefeito que deu um bizu nas duas escolas, acompanhado do secretário de Administração, da secretária de Educação e do coordenador Geral de Educação. A ampliação deve rolar ainda neste ano.\n\n(Disponível em: <http://www.cacadorurgente.com.br/noticia/1746> [Adaptado]. Acesso em: 28 jul. 2017.)",
+    "imagem": null,
+    "enunciado": "No texto da notícia, podem ser observados exemplos de variações de uso da linguagem, como “prefa”, “deu um bizu” e “deve rolar”. Tais registros são denominados como:",
+    "alternativas": {
+      "A": "norma culta",
+      "B": "variações de faixa etária",
+      "C": "variedade padrão",
+      "D": "variação histórica ortográfica",
+      "E": "variedades populares"
+    },
+    "gabarito": "E",
+    "correcao": "As expressões 'prefa' (abreviação coloquial de prefeitura), 'deu um bizu' (gíria para 'deu uma olhada / verificou / deu uma dica') e 'deve rolar' (expressão informal para 'deve acontecer') fogem do registro formal jornalístico e pertencem às variedades populares / coloquiais da língua (alternativa E).",
+    "explicacaoConteudo": "A variação linguística compreende as diferentes formas de uso da língua conforme fatores sociais, regionais, históricos e situacionais (registro formal vs. informal). As variedades populares (ou coloquiais/informais) incluem gírias, abreviações afetivas e expressões cotidianas utilizadas em contextos espontâneos ou de maior proximidade com o interlocutor.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A norma culta/padrão evitaria gírias e abreviações como 'prefa' e 'deu um bizu' em uma notícia.",
+      "B": "Incorreta. Embora algumas gírias sejam comuns entre jovens, expressões como 'prefa' e 'rolar' são amplamente usadas na fala informal popular em geral, não configurando uma categoria restrita apenas à faixa etária.",
+      "C": "Incorreta. Variedade padrão é sinônimo de norma de prestígio/formal, oposta a essas marcas coloquiais.",
+      "D": "Incorreta. Não se trata de mudança histórica da ortografia (como 'pharmácia' para 'farmácia'), mas de escolha vocabular informal contemporânea.",
+      "E": "Correta. Refletem usos populares/informais da língua em contraste com o padrão formal esperado no gênero notícia."
+    },
+    "dica": "Sempre traduza mentalmente as expressões destacadas para o registro formal ('prefeitura', 'vistoriou', 'ocorrerá') para confirmar se representam norma culta ou variedade popular/coloquial.",
+    "visual": {
+      "type": "table",
+      "title": "Mapeamento dos Registros Linguísticos na Notícia",
+      "headers": ["Expressão no texto", "Equivalente na norma padrão", "Classificação"],
+      "rows": [
+        ["Prefa", "Prefeitura", "Abreviação coloquial / popular"],
+        ["deu um bizu", "visitou / vistoriou / conferiu", "Gíria / variedade popular"],
+        ["deve rolar", "deve ocorrer / acontecer", "Expressão informal / popular"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q08",
+    "ano": 2018,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Descrição da charge (Bruno — chargesbruno.blogspot.com): Em um restaurante, uma mulher e um homem estão sentados frente a frente à mesa, mas nenhum dos dois olha para o outro. A mulher olha para o celular nas mãos e diz: 'DIZEM QUE AS REDES SOCIAIS AFASTAM AS PESSOAS!'. O homem olha para seu tablet e responde: 'EU NÃO ACHO!'. Ao lado da mesa, o garçom também está distraído olhando para o próprio celular, com um balão exibindo o ícone de 'curtir' (polegar para cima).",
+    "imagem": "img/2018/p07_0.jpeg",
+    "enunciado": "Analise a charge:\n\n(Disponível em: <chargesbruno.blogspot.com>. Acesso em: 20 jun. 2017.)\n\nCom base nos elementos verbais e não-verbais, assinale a alternativa que apresenta a interpretação adequada ao texto:",
+    "alternativas": {
+      "A": "As redes sociais podem ser úteis para caridade, pesquisa, atendimento ao cliente, geração de conteúdos e comunicação rápida.",
+      "B": "Todas as pessoas são influenciadas de forma positiva pelas redes sociais.",
+      "C": "As redes sociais contribuem para a construção de laços afetivos.",
+      "D": "O uso de redes sociais se caracteriza prioritariamente como meio para construir novas amizades independentemente da classe social dos grupos.",
+      "E": "As redes sociais, como o Facebook, têm influenciado comportamentos nos espaços de convivência social."
+    },
+    "gabarito": "E",
+    "correcao": "A charge constrói uma ironia a partir do contraste entre o texto verbal e a imagem: enquanto o casal afirma não achar que as redes sociais afastam as pessoas, ambos estão em um restaurante sem se olharem, absortos em celular e tablet — e até o garçom ignora o atendimento, preso ao celular com o símbolo de 'curtir'. Isso evidencia que as redes sociais têm influenciado comportamentos nos espaços de convivência social (alternativa E).",
+    "explicacaoConteudo": "Na leitura de textos multissemióticos (charges e tirinhas), o sentido completo resulta da articulação entre elementos verbais (falas) e não-verbais (expressões faciais, postura, objetos e ícones como o botão 'curtir' do Facebook). A crítica humorística geralmente nasce da contradição entre o que os personagens dizem e o que fazem.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A charge critica o isolamento presencial e até a falta de atenção do garçom no atendimento, não destacando utilidades positivas.",
+      "B": "Incorreta. A palavra 'todas' generaliza de forma falsa, e a charge aponta um efeito negativo (distanciamento presencial).",
+      "C": "Incorreta. O cenário mostra exatamente o esfriamento do convívio presencial à mesa.",
+      "D": "Incorreta. Não há nenhuma referência a novas amizades ou classes sociais na cena.",
+      "E": "Correta. O ícone de curtir (típico do Facebook) e a imersão de clientes e garçom nas telas mostram a mudança de comportamento em espaços sociais."
+    },
+    "dica": "Em charges, compare sempre a fala com a ação do personagem: quando um diz 'não afasta' enquanto olha apenas para a tela ignorando quem está à sua frente, há ironia!",
+    "visual": {
+      "type": "table",
+      "title": "Leitura Verbo-Visual da Charge",
+      "headers": ["Elemento", "O que aparece na imagem", "Efeito de sentido"],
+      "rows": [
+        ["Verbal (fala do casal)", "Negam que as redes afastam as pessoas", "Contraste irônico com a cena"],
+        ["Não-verbal (postura)", "Casal à mesa sem contato visual, focados nas telas", "Isolamento no convívio presencial"],
+        ["Não-verbal (garçom + ícone)", "Garçom no celular com balão de 'curtir'", "Referência ao Facebook e impacto no trabalho/convívio"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q09",
+    "ano": 2018,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": "Leitura do gráfico de colunas 'Relação das notas dos alunos em matemática' (Nota × Número de Alunos):\n• Nota 0: 0 alunos\n• Nota 1: 2 alunos\n• Nota 2: 1 aluno\n• Nota 3: 0 alunos\n• Nota 4: 4 alunos\n• Nota 5: 5 alunos\n• Nota 6: 3 alunos\n• Nota 7: 7 alunos\n• Nota 8: 4 alunos\n• Nota 9: 3 alunos\n• Nota 10: 1 aluno",
+    "imagem": "img/2018/p08_0.png",
+    "enunciado": "O professor de matemática construiu um gráfico de colunas com a distribuição das notas obtidas pelos alunos de sua turma na primeira prova do ano letivo.\n\nCom base no gráfico, qual o valor que mais se aproxima da média aritmética das notas da turma nessa primeira prova de matemática?",
+    "alternativas": {
+      "A": "7,00",
+      "B": "6,03",
+      "C": "5,00",
+      "D": "5,80",
+      "E": "4,00"
+    },
+    "gabarito": "B",
+    "correcao": "Primeiro somamos o total de alunos da turma (soma das frequências):\nN = 2 + 1 + 4 + 5 + 3 + 7 + 4 + 3 + 1 = 30 alunos.\n\nEm seguida, calculamos a soma ponderada de todas as notas:\nS = (1×2) + (2×1) + (4×4) + (5×5) + (6×3) + (7×7) + (8×4) + (9×3) + (10×1)\nS = 2 + 2 + 16 + 25 + 18 + 49 + 32 + 27 + 10 = 181.\n\nDividindo a soma pelo total de alunos:\nMédia = 181 / 30 = 6,0333... ≈ 6,03 (alternativa B).",
+    "explicacaoConteudo": "Quando os dados estão organizados em um gráfico de frequências (quantos alunos tiraram cada nota), calculamos a média aritmética ponderada: multiplicamos cada nota pela sua respectiva frequência (número de alunos), somamos todos esses produtos e dividimos pela soma total das frequências (número total de alunos).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 7,00 é a moda (nota com maior número de alunos: 7), não a média aritmética.",
+      "B": "Correta. 181 ÷ 30 = 6,033..., valor que mais se aproxima de 6,03.",
+      "C": "Incorreta. Corresponderia a uma soma de notas igual a 150, abaixo dos 181 pontos obtidos.",
+      "D": "Incorreta. Corresponderia a uma soma de 174 pontos (erro de leitura em alguma barra).",
+      "E": "Incorreta. Muito abaixo da concentração das notas (que têm maioria entre 5 e 9)."
+    },
+    "dica": "Cuidado para não confundir média com moda! A barra mais alta mostra a moda (nota 7), mas a média exige multiplicar cada nota pela altura da barra e dividir pelo total de alunos.",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo da Média Aritmética Ponderada",
+      "steps": [
+        "1) Total de alunos: 2 + 1 + 4 + 5 + 3 + 7 + 4 + 3 + 1 = 30",
+        "2) Soma das notas: 1·2 + 2·1 + 4·4 + 5·5 + 6·3 + 7·7 + 8·4 + 9·3 + 10·1",
+        "3) Soma = 2 + 2 + 16 + 25 + 18 + 49 + 32 + 27 + 10 = 181",
+        "4) Média = 181 ÷ 30 = 6,0333..."
+      ],
+      "highlight": "Média ≈ 6,03"
+    }
+  },
+  {
+    "id": "2018-Q10",
+    "ano": 2018,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equações e Sistemas do 1º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Maria está curiosa para saber a idade da professora Joana. Como a professora Joana não gosta de revelar a própria idade, propôs um desafio à Maria:\n— Maria, se você triplicar minha idade e adicionar a idade da diretora Olívia, vai encontrar o número 159. No entanto, se ao quádruplo de minha idade subtrair o dobro da idade da diretora Olívia, encontrará o número 102.\n\nDe acordo com as informações, qual a idade da professora Joana e da diretora Olívia, respectivamente?",
+    "alternativas": {
+      "A": "33 anos e 42 anos",
+      "B": "40 anos e 39 anos",
+      "C": "44 anos e 37 anos",
+      "D": "42 anos e 33 anos",
+      "E": "37 anos e 44 anos"
+    },
+    "gabarito": "D",
+    "correcao": "Sejam J a idade de Joana e O a idade de Olívia.\nMontamos o sistema com as duas frases:\n(I) 3J + O = 159\n(II) 4J - 2O = 102\n\nSimplificando a equação (II) por 2:\n2J - O = 51\n\nSomando (I) com a equação simplificada:\n(3J + O) + (2J - O) = 159 + 51\n5J = 210 → J = 42 anos.\n\nSubstituindo J = 42 em (I):\n3(42) + O = 159 → 126 + O = 159 → O = 33 anos.\n\nLogo, Joana tem 42 anos e Olívia tem 33 anos, respectivamente (alternativa D).",
+    "explicacaoConteudo": "Um sistema de equações do 1º grau com duas incógnitas modela problemas com duas condições simultâneas. Podemos resolvê-lo pelo método da adição (eliminando uma variável ao somar as equações após ajustar coeficientes) ou pelo método da substituição (isolando uma variável em uma equação e substituindo na outra).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Inverte a ordem pedida ('respectivamente'): 3(33) + 42 = 141 ≠ 159.",
+      "B": "Incorreta. 3(40) + 39 = 159, porém 4(40) - 2(39) = 160 - 78 = 82 ≠ 102.",
+      "C": "Incorreta. 3(44) + 37 = 169 ≠ 159.",
+      "D": "Correta. 3(42) + 33 = 159 e 4(42) - 2(33) = 168 - 66 = 102.",
+      "E": "Incorreta. 3(37) + 44 = 155 ≠ 159."
+    },
+    "dica": "Sempre confira a palavra 'respectivamente' no enunciado: 33 e 42 aparece na letra A exatamente como pegadinha para quem troca Joana por Olívia!",
+    "visual": {
+      "type": "formula",
+      "title": "Resolução do Sistema do 1º Grau",
+      "steps": [
+        "1) 3J + O = 159  e  4J - 2O = 102",
+        "2) Dividindo a 2ª por 2:  2J - O = 51",
+        "3) Somando as duas: (3J + 2J) + (O - O) = 159 + 51 → 5J = 210",
+        "4) J = 210 / 5 = 42  →  O = 159 - 3(42) = 33"
+      ],
+      "highlight": "Joana: 42 anos | Olívia: 33 anos"
+    }
+  },
+  {
+    "id": "2018-Q11",
+    "ano": 2018,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M2c",
+    "topico": "Equações do 2º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma das formas de encontrar as raízes de uma equação de segundo grau do tipo ax² + bx + c = 0 é utilizar as relações de soma e produto dessas raízes. A soma (S) é dada por S = -b/a, e o produto (P) é dado por P = c/a. Qual das alternativas abaixo representa a equação do segundo grau que possui soma S = 33 e produto P = -148?",
+    "alternativas": {
+      "A": "x² + 33x + 148 = 0",
+      "B": "x² – 33x – 148 = 0",
+      "C": "x² – 33x + 148 = 0",
+      "D": "x² + 33x – 148 = 0",
+      "E": "x + 33x – 148 = 0"
+    },
+    "gabarito": "B",
+    "correcao": "Considerando a = 1 (coeficiente de x² nas alternativas):\n• S = -b/a = 33 → -b/1 = 33 → b = -33.\n• P = c/a = -148 → c/1 = -148 → c = -148.\n\nSubstituindo a = 1, b = -33 e c = -148 na forma geral ax² + bx + c = 0, obtemos:\nx² - 33x - 148 = 0 (alternativa B).",
+    "explicacaoConteudo": "Pelas Relações de Girard para uma equação do 2º grau ax² + bx + c = 0 (com a ≠ 0), toda equação pode ser escrita na forma reduzida x² - Sx + P = 0, onde S = x₁ + x₂ = -b/a é a soma das raízes e P = x₁ · x₂ = c/a é o produto das raízes. Note que o coeficiente de x tem o sinal trocado em relação à soma S.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Resulta em S = -33 e P = +148.",
+      "B": "Correta. x² - Sx + P = 0 → x² - 33x + (-148) = 0 → x² - 33x - 148 = 0.",
+      "C": "Incorreta. Traz P = +148 em vez de -148.",
+      "D": "Incorreta. Traz S = -33 em vez de +33.",
+      "E": "Incorreta. Nem é equação do 2º grau (falta o termo x²; há apenas x + 33x)."
+    },
+    "dica": "Guarde a fórmula direta x² - Sx + P = 0! O sinal da Soma (S) sempre entra invertido na equação, enquanto o sinal do Produto (P) é mantido.",
+    "visual": {
+      "type": "formula",
+      "title": "Montando a Equação por Soma e Produto",
+      "steps": [
+        "1) Forma padrão: x² - S·x + P = 0",
+        "2) Dados: S = 33  e  P = -148",
+        "3) Substituindo: x² - (33)x + (-148) = 0"
+      ],
+      "highlight": "x² - 33x - 148 = 0"
+    }
+  },
+  {
+    "id": "2018-Q12",
+    "ano": 2018,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "No edital de um determinado concurso público, do total de vagas oferecidas, eram reservadas vagas para candidatos com deficiência e para candidatos negros, respectivamente com os percentuais de 5% e 20%.\nAo aplicar o percentual para candidatos negros, obteve-se um número inteiro igual a 4. Sendo assim, ao aplicar o percentual para candidatos com deficiência, obteve-se um número inteiro igual a:",
+    "alternativas": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "gabarito": "A",
+    "correcao": "Sabemos que 20% do total de vagas correspondem a 4 vagas. Como 5% é a quarta parte de 20% (20% ÷ 4 = 5%), o número de vagas para pessoas com deficiência também será a quarta parte de 4:\n4 ÷ 4 = 1 vaga.\n\nTambém podemos achar o total de vagas T: 0,20 · T = 4 → T = 4 / 0,20 = 20 vagas. Aplicando 5%: 0,05 × 20 = 1 vaga (alternativa A).",
+    "explicacaoConteudo": "Porcentagens aplicadas sobre o mesmo total são grandezas diretamente proporcionais. Isso permite usar regra de três simples ou comparação direta entre os percentuais (dividindo 20% por 4 chega-se a 5%, logo o valor correspondente também se divide por 4).",
+    "analiseAlternativas": {
+      "A": "Correta. 5% de 20 vagas totais = 1 vaga.",
+      "B": "Incorreta. 2 vagas corresponderiam a 10% do total de 20 vagas.",
+      "C": "Incorreta. 3 vagas corresponderiam a 15% do total de 20 vagas.",
+      "D": "Incorreta. 4 vagas é o valor referente aos 20% (candidatos negros).",
+      "E": "Incorreta. 5 vagas corresponderiam a 25% do total (ou à soma 20% + 5%)."
+    },
+    "dica": "Antes de achar o total de 100%, veja se um percentual é múltiplo do outro: 20% é 4 vezes 5%, então 4 vagas ÷ 4 = 1 vaga direto!",
+    "visual": {
+      "type": "bar",
+      "title": "Distribuição das 20 Vagas do Concurso",
+      "unit": " vagas",
+      "labels": ["PcD (5%)", "Negros (20%)", "Ampla Conc. (75%)"],
+      "values": [1, 4, 15],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2018-Q13",
+    "ano": 2018,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um aluno deixou cair, de uma certa altura, um objeto que levou 2²² segundos para atingir o solo. Logo após, ele deixou cair um outro objeto que levou a metade do tempo gasto pelo primeiro objeto para tocar o solo.\nO tempo, em segundos, gasto pelo segundo objeto para tocar o solo foi de:",
+    "alternativas": {
+      "A": "2²¹",
+      "B": "2¹¹",
+      "C": "1¹¹",
+      "D": "22",
+      "E": "42"
+    },
+    "gabarito": "A",
+    "correcao": "Calcular a metade de um número significa dividi-lo por 2 (que é igual a 2¹). Aplicando a propriedade da divisão de potências de mesma base (conserva-se a base e subtraem-se os expoentes):\n2²² ÷ 2¹ = 2^(22 - 1) = 2²¹ segundos (alternativa A).",
+    "explicacaoConteudo": "Na potenciação, ao dividir duas potências de mesma base (a^m ÷ a^n, com a ≠ 0), conservamos a base e subtraímos os expoentes: a^(m - n). É um erro clássico dividir o expoente por 2 ao buscar a metade de uma potência de base 2.",
+    "analiseAlternativas": {
+      "A": "Correta. 2²² / 2¹ = 2^(22-1) = 2²¹.",
+      "B": "Incorreta. Distrator clássico de quem divide o expoente por 2 (22 ÷ 2 = 11), o que corresponderia à raiz quadrada de 2²², e não à metade.",
+      "C": "Incorreta. Divide indevidamente a base (2 ÷ 2 = 1) e o expoente (22 ÷ 2 = 11); além disso, 1¹¹ = 1.",
+      "D": "Incorreta. Confunde a potência 2²² com o número 44 (2 × 22 = 44; metade = 22).",
+      "E": "Incorreta. Sem relação correta com a propriedade das potências."
+    },
+    "dica": "Metade de 2ⁿ é sempre 2ⁿ⁻¹ (subtrai 1 do expoente), nunca 2^(n/2)! Lembre de um exemplo pequeno: metade de 2³ (8) é 2² (4), e não 2^(1,5).",
+    "visual": {
+      "type": "formula",
+      "title": "Divisão de Potências de Mesma Base",
+      "steps": [
+        "1) Metade de 2²² = 2²² ÷ 2¹",
+        "2) Regra: aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+        "3) 2²² ÷ 2¹ = 2²²⁻¹ = 2²¹"
+      ],
+      "highlight": "2²¹ segundos"
+    }
+  },
+  {
+    "id": "2018-Q14",
+    "ano": 2018,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Para conseguir a tonalidade de cor da tinta que um cliente deseja, uma loja deverá misturar 4 partes de tinta azul com 7 partes de tinta amarela. Se o cliente solicitou 330 litros dessa mistura, quantos litros de tinta azul e de tinta amarela, respectivamente, essa loja deverá usar?",
+    "alternativas": {
+      "A": "160 litros e 170 litros",
+      "B": "130 litros e 200 litros",
+      "C": "140 litros e 190 litros",
+      "D": "150 litros e 180 litros",
+      "E": "120 litros e 210 litros"
+    },
+    "gabarito": "E",
+    "correcao": "A mistura é composta por 4 partes de tinta azul + 7 partes de tinta amarela = 11 partes iguais ao todo.\nComo o volume total é de 330 litros, cada parte equivale a:\n330 ÷ 11 = 30 litros.\n\nCalculando cada cor:\n• Tinta azul: 4 × 30 = 120 litros.\n• Tinta amarela: 7 × 30 = 210 litros.\n\nPortanto, devem ser usados 120 litros e 210 litros, respectivamente (alternativa E).",
+    "explicacaoConteudo": "Problemas de divisão proporcional direta consistem em somar as partes da razão dada (4 + 7 = 11), dividir o total pela soma das partes para encontrar o valor unitário de uma parte (constante de proporcionalidade k = 330/11 = 30) e multiplicar k por cada quantidade de partes.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 160 + 170 = 330, mas a razão 160/170 = 16/17 ≠ 4/7.",
+      "B": "Incorreta. 130 + 200 = 330, mas 130/200 = 13/20 ≠ 4/7.",
+      "C": "Incorreta. 140 + 190 = 330, mas 140/190 = 14/19 ≠ 4/7.",
+      "D": "Incorreta. 150 + 180 = 330, mas 150/180 = 5/6 ≠ 4/7.",
+      "E": "Correta. 120 + 210 = 330 litros e 120/210 = 4/7."
+    },
+    "dica": "Some sempre as partes primeiro (4 + 7 = 11). Dividir o total pelo número de partes resolve a maioria das questões de razão e proporção em segundos!",
+    "visual": {
+      "type": "formula",
+      "title": "Divisão Diretamente Proporcional (4 : 7)",
+      "steps": [
+        "1) Total de partes = 4 (azul) + 7 (amarela) = 11 partes",
+        "2) Valor de 1 parte = 330 ÷ 11 = 30 litros",
+        "3) Tinta azul = 4 × 30 = 120 L",
+        "4) Tinta amarela = 7 × 30 = 210 L"
+      ],
+      "highlight": "120 L (azul) e 210 L (amarela)"
+    }
+  },
+  {
+    "id": "2018-Q15",
+    "ano": 2018,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Apresentam-se as seguintes expressões:\n\n(1) 1/2 + ?/? = 3/4\n(2) 3/2 > ?/? > 1\n(3) 2/5 : ?/? = 2\n(4) 4/7 × ?/? = 1/3\n\nIdentifique as frações que validam os resultados das expressões apresentadas:",
+    "alternativas": {
+      "A": "Em (1) a fração é: 2/4 | Em (2) a fração é: 7/5 | Em (3) a fração é: 4/5 | Em (4) a fração é: 7/12",
+      "B": "Em (1) a fração é: 1/2 | Em (2) a fração é: 7/5 | Em (3) a fração é: 5/1 | Em (4) a fração é: 7/12",
+      "C": "Em (1) a fração é: 1/4 | Em (2) a fração é: 5/7 | Em (3) a fração é: 1/5 | Em (4) a fração é: 12/7",
+      "D": "Em (1) a fração é: 1/4 | Em (2) a fração é: 7/5 | Em (3) a fração é: 1/5 | Em (4) a fração é: 7/12",
+      "E": "Em (1) a fração é: 1/4 | Em (2) a fração é: 7/2 | Em (3) a fração é: 1/5 | Em (4) a fração é: 7/4"
+    },
+    "gabarito": "D",
+    "correcao": "Resolvendo cada expressão isoladamente:\n(1) 1/2 + x = 3/4 → x = 3/4 - 2/4 = 1/4.\n(2) 3/2 > x > 1 → 1,5 > x > 1. Entre as opções, 7/5 = 1,4 satisfaz a desigualdade (pois 1,5 > 1,4 > 1).\n(3) (2/5) : x = 2 → x = (2/5) : 2 = 2/5 × 1/2 = 2/10 = 1/5.\n(4) (4/7) × x = 1/3 → x = (1/3) : (4/7) = 1/3 × 7/4 = 7/12.\n\nA sequência correta é 1/4, 7/5, 1/5 e 7/12 (alternativa D).",
+    "explicacaoConteudo": "Operações com frações:\n• Adição/subtração: igualar denominadores (MMC).\n• Comparação: converter para decimal ou igualar denominadores.\n• Divisão: multiplicar a primeira fração pelo inverso da segunda.\n• Multiplicação: multiplicar numerador por numerador e denominador por denominador, simplificando quando possível.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Em (1) traz 2/4 (= 1/2), e 1/2 + 2/4 = 1 ≠ 3/4; em (3), (2/5) : (4/5) = 2/4 = 1/2 ≠ 2.",
+      "B": "Incorreta. Em (1) 1/2 + 1/2 = 1 ≠ 3/4; em (3) (2/5) : (5/1) = 2/25 ≠ 2.",
+      "C": "Incorreta. Em (2) 5/7 < 1 (não é maior que 1); em (4) (4/7) × (12/7) = 48/49 ≠ 1/3.",
+      "D": "Correta. Todas as quatro frações validam as expressões: 1/2 + 1/4 = 3/4; 1,5 > 1,4 > 1; (2/5):(1/5) = 2; (4/7)×(7/12) = 1/3.",
+      "E": "Incorreta. Em (2) 7/2 = 3,5 > 3/2; em (4) (4/7) × (7/4) = 1 ≠ 1/3."
+    },
+    "dica": "Na expressão (3), lembre-se de que dividir frações de mesmo denominador cancela o denominador: (2/5) ÷ (1/5) = 2 ÷ 1 = 2!",
+    "visual": {
+      "type": "table",
+      "title": "Verificação das Quatro Expressões com Frações",
+      "headers": ["Expressão", "Operação inversa / Verificação", "Fração correta"],
+      "rows": [
+        ["(1) 1/2 + ? = 3/4", "3/4 - 2/4 = 1/4", "1/4"],
+        ["(2) 3/2 > ? > 1", "1,5 > 1,4 > 1 (pois 7/5 = 1,4)", "7/5"],
+        ["(3) 2/5 : ? = 2", "(2/5) ÷ 2 = 2/10 = 1/5", "1/5"],
+        ["(4) 4/7 × ? = 1/3", "(1/3) × (7/4) = 7/12", "7/12"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q16",
+    "ano": 2018,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A nova mania entre os adolescentes é o hand spinner. O hand spinner é um brinquedo que, quando impulsionado, gira nos dedos do seu usuário.\nO professor de Português perguntou ao 9º ano quantos estudantes tinham hand spinner. Um dos estudantes falou: “professor, elevando ao quadrado o número que representa 25% dos 32 alunos da nossa sala, e subtraindo do resultado quatro vezes a raiz quadrada de 100, o senhor descobrirá quantos alunos da nossa turma têm hand spinner”. Tendo em vista a resposta do estudante, quantos alunos da turma possuem o brinquedo?",
+    "alternativas": {
+      "A": "32",
+      "B": "10",
+      "C": "24",
+      "D": "18",
+      "E": "25"
+    },
+    "gabarito": "C",
+    "correcao": "Traduzindo passo a passo a fala do estudante:\n1) 25% de 32 alunos = (25/100) × 32 = (1/4) × 32 = 8 alunos.\n2) Elevando ao quadrado: 8² = 64.\n3) Quatro vezes a raiz quadrada de 100: 4 × √100 = 4 × 10 = 40.\n4) Subtraindo 40 de 64: 64 - 40 = 24 alunos (alternativa C).",
+    "explicacaoConteudo": "Expressões numéricas descritas em linguagem verbal exigem tradução cuidadosa para símbolos matemáticos e respeito à ordem das operações: primeiro calculamos porcentagens, potências e raízes, depois multiplicações e, por último, a subtração.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 32 é o total de alunos da turma.",
+      "B": "Incorreta. 10 é apenas o valor de √100.",
+      "C": "Correta. (0,25 × 32)² - 4·√100 = 8² - 4·10 = 64 - 40 = 24.",
+      "D": "Incorreta. Pode resultar de erro no cálculo de 8² ou da porcentagem.",
+      "E": "Incorreta. 25 é apenas o número do percentual (25%)."
+    },
+    "dica": "Lembre-se do atalho mental: 25% de qualquer número equivale exatamente a dividi-lo por 4 (32 ÷ 4 = 8).",
+    "visual": {
+      "type": "formula",
+      "title": "Tradução e Resolução da Expressão",
+      "steps": [
+        "1) 25% de 32 = 32 ÷ 4 = 8",
+        "2) Quadrado de 8 = 8² = 64",
+        "3) Quatro vezes √100 = 4 × 10 = 40",
+        "4) Subtração final = 64 - 40 = 24"
+      ],
+      "highlight": "24 alunos possuem hand spinner"
+    }
+  },
+  {
+    "id": "2018-Q17",
+    "ano": 2018,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em um estudo publicado pelo The New York Times, foram comparados os diferentes desempenhos de medalhistas olímpicos em algumas modalidades, ao longo dos tempos. Uma das que mais chama a atenção é a comparação entre o desempenho de Thomas Burke, nos jogos olímpicos de 1900, na prova de corrida dos 100 metros rasos com o desempenho do jamaicano Usain Bolt nos jogos olímpicos do Rio de Janeiro de 2014, na mesma modalidade. Thomas ficaria quase 20 metros atrás do jamaicano, que bateu novamente seu recorde mundial alcançando a marca de 9,63s para a prova.\n(Disponível em: <https://goo.gl/nkx26r>. Acesso em: 10 jul. 2017.)\n\nAssinale a alternativa que apresenta o valor aproximado da velocidade média desenvolvida na prova em que Usain Bolt foi medalhista olímpico nos jogos do Rio de Janeiro.",
+    "alternativas": {
+      "A": "14,8 m/s",
+      "B": "11,2 m/s",
+      "C": "12,4 m/s",
+      "D": "10,4 m/s",
+      "E": "13,6 m/s"
+    },
+    "gabarito": "D",
+    "correcao": "A velocidade escalar média (v_m) é a razão entre a distância percorrida (Δs = 100 m) e o intervalo de tempo gasto (Δt = 9,63 s):\nv_m = 100 / 9,63 ≈ 10,384 m/s.\n\nArredondando para uma casa decimal, obtemos aproximadamente 10,4 m/s (alternativa D).",
+    "explicacaoConteudo": "Na cinemática, a velocidade média é definida por v_m = Δs / Δt. No Sistema Internacional de Unidades (SI), a distância é medida em metros (m) e o tempo em segundos (s), resultando em m/s. Note uma curiosidade histórica do enunciado original: os Jogos do Rio ocorreram em 2016 (e a marca de 9,63s de Bolt foi em Londres 2012), mas os dados numéricos da questão (100 m e 9,63 s) determinam univocamente o cálculo.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 14,8 m/s exigiria percorrer 100 m em cerca de 6,75 s.",
+      "B": "Incorreta. 11,2 m/s exigiria percorrer 100 m em cerca de 8,93 s.",
+      "C": "Incorreta. 12,4 m/s exigiria percorrer 100 m em cerca de 8,06 s.",
+      "D": "Correta. 100 ÷ 9,63 ≈ 10,38 m/s ≈ 10,4 m/s.",
+      "E": "Incorreta. 13,6 m/s exigiria percorrer 100 m em cerca de 7,35 s."
+    },
+    "dica": "Como 100 ÷ 10 = 10 m/s e 9,63 é um pouco menor que 10, a velocidade tem que ser apenas um pouquinho maior que 10 m/s: 10,4 m/s salta aos olhos!",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo da Velocidade Média (SI)",
+      "steps": [
+        "1) Fórmula: v_m = Δs / Δt",
+        "2) Dados: Δs = 100 m  e  Δt = 9,63 s",
+        "3) v_m = 100 ÷ 9,63 = 10,384... m/s"
+      ],
+      "highlight": "v_m ≈ 10,4 m/s"
+    }
+  },
+  {
+    "id": "2018-Q18",
+    "ano": 2018,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Seres Vivos e Reinos",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "De acordo com as suas semelhanças, todos os seres vivos estão agrupados em diferentes categorias, que vão de domínio até espécie. Carl Linnaeus classificou os seres vivos em 5 reinos, são eles: Monera, Protista, Fungi, Plantae e Animalia.\n\nAnalise as alternativas abaixo e marque aquela em que o reino e o ser vivo estão relacionados corretamente:",
+    "alternativas": {
+      "A": "Reino Protista: vegetais",
+      "B": "Reino Fungi: protozoários",
+      "C": "Reino Plantae: algas",
+      "D": "Reino Animallia: leveduras",
+      "E": "Reino Monera: bactérias"
+    },
+    "gabarito": "E",
+    "correcao": "Na classificação tradicional dos cinco reinos (proposta por Whittaker em 1969, embora o enunciado faça alusão histórica a Lineu como pai da taxonomia), o Reino Monera reúne todos os organismos procariontes (sem núcleo organizado por carioteca), ou seja, bactérias e cianobactérias (alternativa E).",
+    "explicacaoConteudo": "Os 5 reinos clássicos dos seres vivos são:\n• Monera: procariontes unicelulares (bactérias e arqueas/cianobactérias).\n• Protista (Protoctista): eucariontes simples, como protozoários e algas.\n• Fungi: eucariontes heterótrofos por absorção (cogumelos, bolores, leveduras).\n• Plantae: eucariontes multicelulares autótrofos fotossintetizantes com tecidos verdadeiros (briófitas, pteridófitas, gimnospermas, angiospermas).\n• Animalia: eucariontes multicelulares heterótrofos por ingestão (animais).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Vegetais (plantas) pertencem ao Reino Plantae; o Reino Protista abriga protozoários e algas.",
+      "B": "Incorreta. Protozoários são do Reino Protista; o Reino Fungi abriga fungos (cogumelos, bolores, leveduras).",
+      "C": "Incorreta. Na divisão em 5 reinos, as algas pertencem ao Reino Protista (não possuem tecidos verdadeiros como as plantas).",
+      "D": "Incorreta. Leveduras são fungos unicelulares (Reino Fungi), usadas na fermentação de pães e bebidas.",
+      "E": "Correta. Bactérias são organismos procariontes pertencentes ao Reino Monera."
+    },
+    "dica": "Duas pegadinhas muito cobradas no IFC: algas (nos 5 reinos) ficam no Reino Protista, e leveduras são fungos (Reino Fungi)!",
+    "visual": {
+      "type": "table",
+      "title": "Os 5 Reinos dos Seres Vivos",
+      "headers": ["Reino", "Tipo de célula", "Exemplos principais"],
+      "rows": [
+        ["Monera", "Procarionte (unicelular)", "Bactérias e cianobactérias"],
+        ["Protista", "Eucarionte", "Protozoários e algas"],
+        ["Fungi", "Eucarionte", "Cogumelos, bolores e leveduras"],
+        ["Plantae", "Eucarionte multicelular", "Musgos, samambaias, pinheiros, plantas com flores"],
+        ["Animalia", "Eucarionte multicelular", "Invertebrados e vertebrados"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q19",
+    "ano": 2018,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo",
+    "textoApoio": null,
+    "imagem": "img/2018/p13_0.png",
+    "enunciado": "Observe a ilustração da célula vegetal abaixo:\n\n(Disponível em: <http://biologianet.uol.com.br/biologia-celular/celula-vegetal.htm>. Acesso em: 18 jul. 2017.)\n\nOs seres vivos diferem da matéria bruta porque são constituídos de células. A célula é a menor unidade dos seres vivos, com formas e funções definidas. Entretanto, existem diferenças entre as células vegetais e animais.\n\nConsiderando este enunciado, assinale a alternativa que apresenta as estruturas presentes somente na célula vegetal e ausentes na célula animal, respectivamente:",
+    "alternativas": {
+      "A": "Mitocôndria e núcleo",
+      "B": "Membrana plasmática e cloroplasto",
+      "C": "Parede celular e cloroplasto",
+      "D": "Mitocôndria e vacúolo",
+      "E": "Parede celular e mitocôndria"
+    },
+    "gabarito": "C",
+    "correcao": "Células animais e vegetais são eucariontes e compartilham núcleo, membrana plasmática e mitocôndrias. Porém, a célula vegetal possui estruturas exclusivas em relação à célula animal: a parede celular (de celulose, que confere rigidez e proteção) e os cloroplastos (responsáveis pela fotossíntese), além de grande vacúolo central (alternativa C).",
+    "explicacaoConteudo": "Comparando células eucariontes animal e vegetal:\n• Comuns a ambas: membrana plasmática, citoplasma, núcleo, ribossomos, retículo endoplasmático, complexo golgiense e mitocôndrias (sim, plantas também têm mitocôndrias para respiração celular!).\n• Exclusivas da célula vegetal (vs. animal): parede celular celulósica, plastos (como os cloroplastos) e grande vacúolo central de suco celular.\n• Exclusivas da célula animal (em relação às plantas superiores): centríolos e lisossomos típicos.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Tanto células animais quanto vegetais possuem mitocôndrias e núcleo.",
+      "B": "Incorreta. A membrana plasmática está presente em todas as células (animais, vegetais e até bactérias).",
+      "C": "Correta. Parede celular e cloroplasto estão presentes na célula vegetal e ausentes na célula animal.",
+      "D": "Incorreta. A mitocôndria está presente em ambas as células.",
+      "E": "Incorreta. A mitocôndria está presente tanto na célula vegetal quanto na célula animal."
+    },
+    "dica": "Muita gente erra achando que planta não tem mitocôndria: planta faz fotossíntese no cloroplasto para produzir glicose E faz respiração celular na mitocôndria para gerar ATP!",
+    "visual": {
+      "type": "diagram",
+      "kind": "celula",
+      "title": "Comparação: Célula Vegetal vs. Célula Animal",
+      "params": {
+        "exclusivasVegetal": ["Parede celular (celulose)", "Cloroplastos (fotossíntese)", "Vacúolo central grande"],
+        "comuns": ["Núcleo", "Membrana plasmática", "Mitocôndrias", "Ribossomos"],
+        "exclusivasAnimal": ["Centríolos (na maioria)", "Lisossomos típicos"]
+      }
+    }
+  },
+  {
+    "id": "2018-Q20",
+    "ano": 2018,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O que “pesa” mais: 1kg de algodão ou 1kg de chumbo? A brincadeira clássica gera alguma estranheza, pois, se tanto algodão quanto o chumbo apresentam 1kg, ambos deveriam apresentar a mesma massa. Porém, o volume ocupado por um 1kg de algodão é maior do que o volume ocupado pela mesma massa de chumbo. A propriedade que mede a razão entre a massa e o volume de um determinado material é definida como densidade.\n\nDessa forma, se uma amostra de chumbo apresenta massa de 226g e ocupa um volume de 20cm³, a sua densidade é de:",
+    "alternativas": {
+      "A": "11,3g/cm³",
+      "B": "45,20g/cm³",
+      "C": "10g/cm³",
+      "D": "5g/cm³",
+      "E": "20g/cm³"
+    },
+    "gabarito": "A",
+    "correcao": "Aplicando a definição dada no próprio enunciado (razão entre massa e volume):\nd = m / V\nd = 226 g / 20 cm³\nDividindo 226 por 2, temos 113; dividindo por 10, obtemos 11,3 g/cm³ (alternativa A).",
+    "explicacaoConteudo": "Densidade (d ou ρ) é uma propriedade específica da matéria dada pela fórmula d = m / V. No sistema CGS (muito usado em laboratório de Química), expressa-se em g/cm³ (ou g/mL). Como 11,3 g/cm³ é a densidade real aproximada do chumbo metálico, qualquer pedaço puro de chumbo apresenta essa mesma razão entre massa e volume.",
+    "analiseAlternativas": {
+      "A": "Correta. 226 ÷ 20 = 11,3 g/cm³.",
+      "B": "Incorreta. Resulta de 226 × 20 ÷ 100 = 45,20 (operação incorreta).",
+      "C": "Incorreta. Aproximação errada ou divisão imprecisa.",
+      "D": "Incorreta. Sem correspondência com 226 ÷ 20.",
+      "E": "Incorreta. 20 é apenas o valor do volume em cm³."
+    },
+    "dica": "Para dividir rápido por 20: primeiro divida por 2 (226 ÷ 2 = 113) e depois desloque a vírgula uma casa para a esquerda (÷ 10 = 11,3).",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo da Densidade do Chumbo",
+      "steps": [
+        "1) Fórmula: d = m / V",
+        "2) Dados: m = 226 g  e  V = 20 cm³",
+        "3) d = 226 ÷ 20 = (226 ÷ 2) ÷ 10 = 113 ÷ 10"
+      ],
+      "highlight": "d = 11,3 g/cm³"
+    }
+  },
+  {
+    "id": "2018-Q21",
+    "ano": 2018,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": "| Substância | Ponto de fusão (ºC) | Ponto de ebulição (ºC) |\n|---|---|---|\n| Gosma cósmica | -16 | 110 |\n| Pedra filosofal | 50 | 80 |\n| Chulé de ogro | -12 | 0 |\n| Ectoplasma | -100 | 16 |\n| Baba de dragão | 25 | 55 |",
+    "imagem": null,
+    "enunciado": "No Laboratório de Poções da Escola de Magia e Bruxaria Hogwarts (ROWLING, J.K.. Harry Potter. Coleção. São Paulo: Saraiva, 2017), são encontradas diferentes substâncias, cujos pontos de fusão e de ebulição estão apresentados na tabela.\n\nDe acordo com a tabela, considerando mudanças de estado físico da matéria nela apresentada, marque a alternativa correta:",
+    "alternativas": {
+      "A": "O ponto de ebulição representa a temperatura em que a substância passa do estado sólido para o estado líquido.",
+      "B": "A 15 ºC, a gosma cósmica encontra-se no estado líquido.",
+      "C": "A 5 ºC, a pedra filosofal estará no estado líquido.",
+      "D": "A 10 ºC, o chulé de ogro será líquido.",
+      "E": "A 90 ºC, a gosma cósmica será gasosa."
+    },
+    "gabarito": "B",
+    "correcao": "Uma substância está no estado:\n• SÓLIDO quando a temperatura T < Ponto de Fusão (PF);\n• LÍQUIDO quando PF < T < Ponto de Ebulição (PE);\n• GASOSO quando T > PE.\n\nPara a gosma cósmica, PF = -16 ºC e PE = 110 ºC. Como -16 ºC < 15 ºC < 110 ºC, a 15 ºC ela já fundiu e ainda não entrou em ebulição, encontrando-se no estado líquido (alternativa B).",
+    "explicacaoConteudo": "As mudanças de estado físico têm nomes e temperaturas específicas (a uma dada pressão): a passagem do sólido para o líquido ocorre no Ponto de Fusão (PF), e a passagem do líquido para o gasoso ocorre no Ponto de Ebulição (PE). Entre o PF e o PE, a matéria encontra-se na fase líquida.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A passagem do sólido para o líquido é o ponto de fusão; o ponto de ebulição marca a passagem do líquido para o gasoso.",
+      "B": "Correta. Como -16 < 15 < 110, a gosma cósmica está líquida a 15 ºC.",
+      "C": "Incorreta. A pedra filosofal tem PF = 50 ºC; como 5 ºC < 50 ºC, ela estará no estado sólido.",
+      "D": "Incorreta. O chulé de ogro tem PE = 0 ºC; como 10 ºC > 0 ºC, ele já ferveu e estará no estado gasoso.",
+      "E": "Incorreta. A gosma cósmica tem PE = 110 ºC; a 90 ºC (< 110 ºC), ela ainda estará no estado líquido."
+    },
+    "dica": "Desenhe uma reta numérica mental: esquerda do PF = Sólido | entre PF e PE = Líquido | direita do PE = Gasoso. Cuidado com números negativos (-16 é menor que 15)!",
+    "visual": {
+      "type": "table",
+      "title": "Estado Físico nas Temperaturas Testadas",
+      "headers": ["Substância", "PF / PE (ºC)", "Temperatura testada", "Estado real"],
+      "rows": [
+        ["Gosma cósmica", "-16 / 110", "15 ºC (-16 < 15 < 110)", "Líquido (Correta - B)"],
+        ["Pedra filosofal", "50 / 80", "5 ºC (5 < 50)", "Sólido"],
+        ["Chulé de ogro", "-12 / 0", "10 ºC (10 > 0)", "Gasoso"],
+        ["Gosma cósmica", "-16 / 110", "90 ºC (-16 < 90 < 110)", "Líquido"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q22",
+    "ano": 2018,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": "| Município | Altitude (m) |\n|---|---|\n| Brusque | 21 |\n| Camboriú | 08 |\n| Luzerna | 511 |\n| Rio do Sul | 340 |\n| São Bento do Sul | 838 |",
+    "imagem": null,
+    "enunciado": "A temperatura de ebulição da água, no nível do mar, é de 100 ºC. Essa temperatura decresce com o aumento da altitude. A tabela a seguir apresenta a altitude de alguns municípios catarinenses em relação ao nível do mar.\n\nDe acordo com a tabela, assinale a alternativa que representa o município com a menor temperatura de ebulição da água.",
+    "alternativas": {
+      "A": "Camboriú",
+      "B": "Brusque",
+      "C": "Luzerna",
+      "D": "São Bento do Sul",
+      "E": "Rio do Sul"
+    },
+    "gabarito": "D",
+    "correcao": "O enunciado informa que a temperatura de ebulição decresce com o aumento da altitude (pois a pressão atmosférica fica menor). Portanto, o município com a MENOR temperatura de ebulição da água será aquele situado na MAIOR altitude: São Bento do Sul, com 838 m (alternativa D).",
+    "explicacaoConteudo": "Um líquido entra em ebulição quando sua pressão de vapor se iguala à pressão atmosférica local. Quanto maior a altitude de um lugar, menor é a coluna de ar acima dele e, consequentemente, menor é a pressão atmosférica. Com menor pressão externa, as moléculas de água precisam de menos energia térmica para escapar para a fase gasosa, fazendo a água ferver abaixo de 100 ºC.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Camboriú está quase ao nível do mar (8 m), sendo o município com a MAIOR temperatura de ebulição da tabela.",
+      "B": "Incorreta. Brusque tem apenas 21 m de altitude (ebulição muito próxima de 100 ºC).",
+      "C": "Incorreta. Luzerna tem 511 m, menor que São Bento do Sul (838 m).",
+      "D": "Correta. São Bento do Sul apresenta a maior altitude (838 m) e, portanto, a menor pressão atmosférica e menor temperatura de ebulição.",
+      "E": "Incorreta. Rio do Sul tem 340 m, altitude intermediária."
+    },
+    "dica": "Relação inversa fundamental em Física e Química: ↑ Altitude → ↓ Pressão Atmosférica → ↓ Temperatura de Ebulição.",
+    "visual": {
+      "type": "bar",
+      "title": "Altitude dos Municípios Catarinenses (m)",
+      "unit": " m",
+      "labels": ["Camboriú", "Brusque", "Rio do Sul", "Luzerna", "São Bento do Sul"],
+      "values": [8, 21, 340, 511, 838],
+      "highlight": 4
+    }
+  },
+  {
+    "id": "2018-Q23",
+    "ano": 2018,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H2",
+    "topico": "História e Geografia de Santa Catarina",
+    "textoApoio": "A chuva retornou a Santa Catarina na manhã do dia 04 de junho de 2017. Várias regiões do estado tiveram altos volumes acumulados em menos de 24 horas. Por conta disso, a Defesa Civil faz cálculos e organiza suas estruturas para atender os pontos onde podem ocorrer alagamentos e deslizamentos, considerados os mais preocupantes. Com o solo encharcado por conta da alta quantidade de chuva de maio, a orientação para a população em área de risco é monitorar possíveis movimentação de terra e as condições das residências.\n(Disponível em: <http://dc.clicrbs.com.br/sc> Adaptado. Acesso em: 16 jun 2017.)\n\nGráfico: Índice de precipitação no estado de Santa Catarina no dia 04/06/2017 (em milímetros):\n• Campo Belo do Sul: 144 mm\n• Bocaina do Sul: 119 mm\n• Lages: 115 mm\n• Abdon Batista: 110 mm\n• Otacílio Costa: 99 mm\n• Alfredo Wagner: 98 mm\n• Rio Rufino: 91 mm\n• Palmeira: 88 mm\n• Zortéa: 87 mm\n• Bom Retiro: 87 mm\n• Urupema: 84 mm",
+    "imagem": "img/2018/p15_0.png",
+    "enunciado": "Considerando o contexto apresentando no texto e no gráfico, avalie as afirmações a seguir.\n\nI. No processo de formação da chuva, a água está em constante movimento. Inicialmente, a água evapora e vai para a atmosfera. Lá se condensa, forma nuvens e volta para a superfície na forma de chuva.\nII. O volume de chuva, registrado em Santa Catarina, ocorreu de forma esporádica, pois, nesse estado, ocorrem longos períodos de estiagem todos os anos, resultado do clima tropical de altitude.\nIII. Os deslizamentos de terra, em decorrência das chuvas intensas, são uma categoria dos chamados movimentos de massa, ou seja, um processo de vertente que envolve o desprendimento e transporte de solo e/ou material rochoso encosta abaixo.\nIV. O volume de chuva registrado nos municípios de Campo Belo do Sul, Bocaina do Sul, Lages e Abdon Batista foi maior que a média de chuva dos demais municípios apresentados no gráfico.\nV. Os municípios, indicados no gráfico, que apresentaram os maiores volumes de chuva em Santa Catarina estão localizados na faixa litorânea.\n\nÉ correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, III e V, apenas.",
+      "B": "I, II e V, apenas.",
+      "C": "I, III e IV, apenas.",
+      "D": "II e III, apenas.",
+      "E": "II e IV, apenas."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada proposição:\n• I (Correta): Descreve corretamente o ciclo hidrológico (evaporação → condensação → precipitação).\n• II (Incorreta): Santa Catarina possui clima Subtropical Úmido (com chuvas bem distribuídas durante todo o ano), e não clima tropical de altitude com longas estiagens anuais.\n• III (Correta): Deslizamentos são movimentos de massa em encostas/vertentes, agravados quando o solo está encharcado.\n• IV (Correta): Campo Belo do Sul (144 mm), Bocaina do Sul (119 mm), Lages (115 mm) e Abdon Batista (110 mm) superaram 100 mm, enquanto todos os outros sete municípios do gráfico ficaram abaixo de 100 mm (média de 90,6 mm).\n• V (Incorreta): Todos os municípios listados no gráfico (como Lages, Campo Belo do Sul, Urupema, Bom Retiro) situam-se na região Serrana/Planalto Serrano (interior), e não no litoral.\nLogo, estão corretas I, III e IV (alternativa C).",
+    "explicacaoConteudo": "Santa Catarina localiza-se na Região Sul do Brasil, sob domínio do clima Subtropical Úmido (Cfa no litoral e vales; Cfb nas áreas mais elevadas do Planalto Serrano, com verões amenos e invernos frios). A região Serrana (Lages, Urupema, Campo Belo do Sul, Bocaina do Sul, Bom Retiro) fica no interior do estado, em altitudes elevadas, sujeita a chuvas frontais e orográficas que podem saturar o solo e provocar movimentos de massa.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Inclui V (Lages e Campo Belo do Sul ficam na Serra Catarinense, não no litoral).",
+      "B": "Incorreta. Inclui II (clima de SC é subtropical, sem estiagens longas anuais) e V.",
+      "C": "Correta. I (ciclo da água), III (movimentos de massa) e IV (leitura quantitativa do gráfico) são verdadeiras.",
+      "D": "Incorreta. Inclui II e omite IV.",
+      "E": "Incorreta. Inclui II e omite I e III."
+    },
+    "dica": "Em questões de Geografia de Santa Catarina, lembre dos principais municípios serranos (Lages, Urupema, São Joaquim, Bom Retiro, Campo Belo do Sul): eles não ficam no litoral!",
+    "visual": {
+      "type": "table",
+      "title": "Análise das Afirmativas (Texto + Gráfico de Precipitação em SC)",
+      "headers": ["Item", "Conceito analisado", "Status"],
+      "rows": [
+        ["I", "Ciclo hidrológico (evaporação, condensação, chuva)", "Correta"],
+        ["II", "Clima de SC: é subtropical úmido, não tropical de altitude seco", "Incorreta"],
+        ["III", "Deslizamentos = movimentos de massa em encostas", "Correta"],
+        ["IV", "Top 4 (110 a 144 mm) > média dos demais (90,6 mm)", "Correta"],
+        ["V", "Municípios citados pertencem à Serra, não ao litoral", "Incorreta"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q24",
+    "ano": 2018,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": "img/2018/p16_0.jpeg",
+    "enunciado": "O gráfico abaixo é denominado de pirâmide etária. Este tipo de gráfico é utilizado para demonstrar:\n\nFonte: http://alunosonline.uol.com.br/geografia/piramides-etarias.html",
+    "alternativas": {
+      "A": "A renda per capita da população.",
+      "B": "Distribuição da população por faixas de idade e sexo.",
+      "C": "O número de filhos por mulher em idade fértil.",
+      "D": "A densidade demográfica.",
+      "E": "As taxas de mortalidade."
+    },
+    "gabarito": "B",
+    "correcao": "Observando os eixos do gráfico: o eixo vertical indica a 'IDADE (EM ANOS)' (faixas etárias, da base com jovens ao topo com idosos) e o eixo horizontal mostra a 'POPULAÇÃO (EM MILHÕES)' dividida em duas colunas: 'HOMENS' à esquerda e 'MULHERES' à direita. Logo, a pirâmide etária demonstra a distribuição da população por faixas de idade e sexo (alternativa B).",
+    "explicacaoConteudo": "A pirâmide etária é um histograma duplo muito utilizado na Demografia. A base representa a população jovem (0 a 19 anos), o corpo representa a população adulta/economicamente ativa (20 a 59 anos) e o ápice representa os idosos (60 anos ou mais). Base larga e topo estreito indicam alta natalidade e baixa expectativa de vida; base estreita e topo largo indicam envelhecimento populacional.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Renda per capita é a divisão do PIB ou renda nacional pelo número de habitantes (indicador econômico).",
+      "B": "Correta. Os eixos expressam exatamente idade (eixo vertical) e sexo — homens/mulheres (eixo horizontal).",
+      "C": "Incorreta. O número médio de filhos por mulher é a taxa de fecundidade.",
+      "D": "Incorreta. Densidade demográfica é a razão entre população absoluta e área (hab/km²).",
+      "E": "Incorreta. Taxa de mortalidade indica óbitos por mil habitantes em um ano."
+    },
+    "dica": "Antes de responder qualquer questão com gráfico, leia primeiro os títulos dos dois eixos: eles já entregam literalmente a resposta ('Idade' e 'Homens / Mulheres')!",
+    "visual": {
+      "type": "table",
+      "title": "Principais Conceitos Demográficos",
+      "headers": ["Indicador / Gráfico", "O que mede ou representa"],
+      "rows": [
+        ["Pirâmide etária (Gabarito - B)", "Distribuição da população por faixas de idade e sexo"],
+        ["Renda per capita", "Renda média por habitante (PIB / população)"],
+        ["Taxa de fecundidade", "Número médio de filhos por mulher em idade fértil"],
+        ["Densidade demográfica", "Habitantes por quilômetro quadrado (hab/km²)"],
+        ["Taxa de mortalidade", "Óbitos por mil habitantes em determinado período"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q25",
+    "ano": 2018,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "Texto 1 – Estados Unidos e China ratificam acordo do clima assinado em Paris\nOs Estados Unidos ratificaram e aprovaram neste sábado (03/09/2016) o acordo do clima assinado em Paris. O documento certifica que os Estados Unidos e a China tomaram as medidas necessárias para aderir ao acordo que estabelece metas de redução de emissão de carbono. Obama disse que a conferência da ONU em que o acordo foi aprovado, a COP21, “foi o momento em que decidimos salvar o planeta”. “Acredito que no final ficará demonstrado que esse foi o ponto de inflexão para o nosso planeta”, disse. Destinado a substituir o Protocolo de Kyoto em 2020, o Acordo de Paris tem como objetivo manter o aumento da temperatura média mundial \"muito abaixo de 2°C\", mas \"reunindo esforços para limitar o aumento de temperatura a 1,5°C\", em relação aos níveis pré-industriais. O acordo foi aprovado por aclamação por representantes de 195 países na COP 21, em dezembro de 2015.\n(Disponível em: <http://g1.globo.com/natureza/noticia/2016/09/estados-unidos-ratificam-acordo-do-clima-assinado-em-paris.html> [Adaptado]. Acesso em: 01 jun. 2017.)\n\nTexto 2 – Trump anuncia saída dos EUA do Acordo de Paris sobre mudanças climáticas\nO presidente dos Estados Unidos, Donald Trump, anunciou nesta quinta-feira (01/06/2017) a saída de seu país do Acordo de Paris sobre mudanças climáticas. Ele disse que o atual documento traz desvantagens para os EUA para beneficiar outros países, e prometeu interromper a implementação de tudo que for legalmente possível imediatamente. A saída dos EUA, segundo maior produtor mundial de gás de efeito estufa, pode minar o acordo internacional, o primeiro da história em que os 195 países da ONU se comprometem a reduzir suas emissões. A decisão de Trump pode ter sérias consequências para o cumprimento das obrigações previstas pelo tratado por parte de outros países e, mais em geral, sobre a condição climática do planeta, considerando que o aquecimento global é um fenômeno que já está ocorrendo e que todos os anos perdidos na luta contra esse fenômeno aumentam o risco de provocar efeitos irreversíveis sobre o clima. Segundo levantamentos realizados por várias universidades e centros de pesquisa de diferentes países do mundo, a saída dos EUA do Acordo de Paris acrescentaria 3 bilhões de toneladas de dióxido de carbono (CO2) emitido por ano na atmosfera, aumentando a temperatura da Terra entre 0,1º e 0,3º C até o final do século.\n(Disponível em: <http://g1.globo.com/natureza/noticia/trump-anuncia-saida-dos-eua-do-acordo-de-paris-sobre-mudancas-climaticas.ghtml> [Adaptado]. Acesso em: 01 jun. 2017.)",
+    "imagem": null,
+    "enunciado": "Agora, analise as alternativas e assinale aquela que apresenta a CONTRADIÇÃO, do segundo para o primeiro texto, e a CONSEQUÊNCIA desta contradição:",
+    "alternativas": {
+      "A": "O fortalecimento da China e dos Estados Unidos no combate ao aquecimento global – o que demonstra os esforços do governo de Donald Trump para limitar o aumento de temperatura a 1,5°C nos próximos anos.",
+      "B": "O fim do acordo de Paris devido ao abandono dos representantes de 195 países do mundo – o que fará com que a temperatura global da Terra suba entre 0,1º e 0,3º.",
+      "C": "A saída dos EUA do acordo de Paris – o que dificulta o cumprimento das metas estabelecidas pelas nações globais no Acordo de Paris, especialmente a manutenção do aumento da temperatura média mundial muito abaixo de 2°C.",
+      "D": "A busca do presidente Donald Trump por caminhos mais sustentáveis para a humanidade – o que fará com que a temperatura global fique estagnada.",
+      "E": "A continuidade do acordo de Paris – o que causará o aumento de temperatura a 1,5°C em relação aos níveis pré-industriais."
+    },
+    "gabarito": "C",
+    "correcao": "O Texto 1 registra a ratificação do Acordo de Paris pelos EUA (em 2016, governo Obama) com a meta de limitar o aquecimento global muito abaixo de 2°C. Já o Texto 2 mostra a contradição política ocorrida em 2017: Donald Trump anuncia a saída dos EUA do tratado. Como os EUA são o segundo maior emissor de gases de efeito estufa do mundo, essa saída tem como consequência dificultar o cumprimento das metas globais do Acordo de Paris (alternativa C).",
+    "explicacaoConteudo": "O Acordo de Paris (COP21, 2015) é o principal tratado climático global voltado a conter o aquecimento global abaixo de 2°C (idealmente 1,5°C) em relação aos níveis pré-industriais. Na geopolítica ambiental, há constante tensão entre os compromissos multilaterais de descarbonização e os interesses econômicos nacionais de grandes potências industriais e poluidoras (como EUA e China).",
+    "analiseAlternativas": {
+      "A": "Incorreta. O governo Trump não fortaleceu os esforços do acordo; ao contrário, anunciou a retirada dos EUA.",
+      "B": "Incorreta. Não houve abandono dos 195 países — apenas a saída anunciada pelos EUA (e o acordo não acabou naquele momento).",
+      "C": "Correta. Contradição = saída dos EUA após terem ratificado o acordo; consequência = enfraquecimento e dificuldade para cumprir a meta de conter o aquecimento abaixo de 2°C.",
+      "D": "Incorreta. O Texto 2 relata aumento de emissões (+3 bilhões de t de CO₂/ano) e aquecimento adicional, não estagnação sustentável.",
+      "E": "Incorreta. O foco da contradição é a saída norte-americana, e a meta de 1,5°C é um limite de segurança, não algo causado pela continuidade do acordo."
+    },
+    "dica": "Sempre divida esse tipo de questão em duas partes: 1) O que mudou de um texto para o outro? (Ratificou -> Saiu) e 2) Qual o efeito disso? (Atrapalha as metas climáticas).",
+    "visual": {
+      "type": "timeline",
+      "title": "Linha do Tempo: Acordo de Paris (Textos 1 e 2)",
+      "events": [
+        {"year": "Dez/2015", "label": "COP21 aprova Acordo de Paris (195 países; meta < 2°C)"},
+        {"year": "Set/2016", "label": "EUA (Obama) e China ratificam o Acordo de Paris"},
+        {"year": "Jun/2017", "label": "Donald Trump anuncia retirada dos EUA, ameaçando metas globais"}
+      ]
+    }
+  },
+  {
+    "id": "2018-Q26",
+    "ano": 2018,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil: Biomas, Urbanização, Campo",
+    "textoApoio": "Exuberante cobertura vegetal heterogênea e higrófita. É de formação arbórea e latifoliada. Abriga a maior bacia hidrográfica do planeta e contém, em seu território, uma complexa cadeia alimentar. Atualmente, a expansão da fronteira agrícola da soja demarca, neste domínio, uma região denominada de “arco do fogo” ou “arco do desmatamento”.",
+    "imagem": null,
+    "enunciado": "O bioma objeto do texto acima é o do(a):",
+    "alternativas": {
+      "A": "Pantanal.",
+      "B": "Caatinga.",
+      "C": "Mata Atlântica.",
+      "D": "Cerrado.",
+      "E": "Amazônia."
+    },
+    "gabarito": "E",
+    "correcao": "Todas as características descritas apontam inequivocamente para o Bioma Amazônia (alternativa E): vegetação heterogênea, higrófita (adaptada à alta umidade), latifoliada (folhas largas) e arbórea (floresta densa), localizada na maior bacia hidrográfica do planeta (Bacia Amazônica) e pressionada ao sul/leste pelo 'Arco do Desmatamento' (ou Arco do Fogo), ligado à pecuária e à expansão da soja.",
+    "explicacaoConteudo": "Principais termos botânicos e geográficos associados à Amazônia:\n• Higrófita: adaptada a ambientes muito úmidos.\n• Latifoliada: folhas largas para facilitar a transpiração no clima equatorial quente e úmido.\n• Heterogênea / perenifólia: altíssima biodiversidade e folhas permanentes o ano todo.\n• Arco do Desmatamento: faixa que vai do Maranhão ao Acre (passando por Pará, Tocantins e Mato Grosso) onde avançam pastagens, extração ilegal de madeira e monocultura da soja.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O Pantanal é uma planície alagável com vegetação complexa (mosaico de savana, campos e matas), na bacia do rio Paraguai, não a maior bacia do planeta.",
+      "B": "Incorreta. A Caatinga tem vegetação xerófita (adaptada ao semiárido), com plantas caducifólias e espinhosas.",
+      "C": "Incorreta. A Mata Atlântica também é floresta tropical úmida latifoliada, mas não abriga a maior bacia hidrográfica do planeta nem o 'arco do desmatamento' da soja.",
+      "D": "Incorreta. O Cerrado possui vegetação predominantemente savânica (árvores baixas de troncos retorcidos e gramíneas), embora também sofra expansão da soja.",
+      "E": "Correta. Floresta Equatorial higrófita e latifoliada, Bacia Amazônica e Arco do Desmatamento."
+    },
+    "dica": "Palavras-chave matadoras da Amazônia: 'maior bacia hidrográfica do planeta', 'latifoliada e higrófita' e 'arco do desmatamento'.",
+    "visual": {
+      "type": "table",
+      "title": "Comparação Rápida dos Biomas Brasileiros",
+      "headers": ["Bioma", "Vegetação típica", "Clima / Característica-chave"],
+      "rows": [
+        ["Amazônia (E)", "Arbórea, densa, latifoliada e higrófita", "Equatorial úmido; maior bacia hidrográfica; Arco do Desmatamento"],
+        ["Cerrado", "Savânica (troncos retorcidos e casca grossa)", "Tropical típico (verão chuvoso, inverno seco)"],
+        ["Caatinga", "Xerófita (cactos, arbustos com espinhos)", "Semiárido nordestino"],
+        ["Mata Atlântica", "Florestal úmida e latifoliada", "Faixa litorânea; alta devastação histórica"],
+        ["Pantanal", "Formações abertas e áreas alagáveis", "Planície inundável (Bacia do Paraguai)"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q27",
+    "ano": 2018,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "Com a crise dos anos de 1930, o Brasil viu decair muito a exportação de café, ficando, pois, sem receita para importar a quantidade de produtos manufaturados que costumava trazer de fora. Daí resultou que nossa própria capacidade industrial precisou suprir um mercado necessitado. A possibilidade de semelhante expansão ficou ainda maior por causa […] do desvio de capitais do setor agrário que vivia um momento de desestímulo; e da aquisição dos estoques de café por parte do governo para queimá-los, garantindo desta maneira o nível do mercado interno na medida em que evitou o desemprego.\n(LOPEZ, Luiz Roberto. História do Brasil contemporâneo. 2. ed. Porto Alegre: Mercado Aberto, 1983. p. 77-78.)",
+    "imagem": null,
+    "enunciado": "Com base no texto, é correto afirmar que uma das consequências da Crise de 1929 para a economia brasileira foi:",
+    "alternativas": {
+      "A": "o aumento na importação de produtos industriais devido à valorização do café no mercado internacional.",
+      "B": "o aumento na quantidade de produtos importados devido à desvalorização do preço do café brasileiro.",
+      "C": "a diminuição do desemprego em virtude da desvalorização do preço do café brasileiro no mercado.",
+      "D": "a queda nas exportações de café e o estímulo ao desenvolvimento industrial brasileiro.",
+      "E": "a desvalorização do café em razão da aquisição de seus estoques pelo governo brasileiro."
+    },
+    "gabarito": "D",
+    "correcao": "O texto explica a cadeia de causa e efeito provocada pela Crise de 1929 (Grande Depressão) no Brasil: a exportação de café caiu drasticamente, reduzindo as divisas para importar produtos manufaturados; somado ao deslocamento de capitais do campo para a cidade e à proteção da renda interna (compra e queima dos estoques de café pelo governo Vargas), isso impulsionou a indústria nacional a produzir o que antes era importado (alternativa D).",
+    "explicacaoConteudo": "Com a quebra da Bolsa de Nova York em 1929, os EUA e a Europa reduziram drasticamente a compra do café brasileiro. Sem dólares para importar manufaturados, o Brasil iniciou na Era Vargas (década de 1930) um intenso processo de Industrialização por Substituição de Importações (ISI), além da política de compra e queima do excedente cafeeiro para conter a queda ainda maior dos preços e sustentar a demanda interna.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O café desvalorizou e as exportações caíram, reduzindo (não aumentando) as importações.",
+      "B": "Incorreta. Sem receita externa, o Brasil ficou sem recursos para importar manufaturados.",
+      "C": "Incorreta. O que evitou o desemprego e manteve o mercado interno foi a ação interventora do governo comprando os estoques, não a desvalorização em si.",
+      "D": "Correta. Sintetiza exatamente o texto: queda das exportações de café e expansão industrial para suprir o mercado interno.",
+      "E": "Incorreta. Inverte a relação: a aquisição e queima dos estoques pelo governo buscava justamente sustentar os preços e evitar maior desvalorização e colapso da renda."
+    },
+    "dica": "Crise de 1929 no Brasil = queda do café + crise para importar = impulso à indústria nacional (Substituição de Importações na Era Vargas).",
+    "visual": {
+      "type": "timeline",
+      "title": "Da Crise de 1929 à Industrialização Brasileira",
+      "events": [
+        {"year": "1929", "label": "Quebra da Bolsa de NY derruba demanda e preço do café"},
+        {"year": "1930", "label": "Queda das exportações reduz capacidade de importar manufaturados"},
+        {"year": "1931+", "label": "Governo Vargas compra/queima estoques de café e preserva mercado interno"},
+        {"year": "Anos 1930", "label": "Capitais agrários migram para a indústria (Substituição de Importações)"}
+      ]
+    }
+  },
+  {
+    "id": "2018-Q28",
+    "ano": 2018,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "Para o historiador egípcio Eric Hobsbawn (1917-2012), o mais importante evento social de abrangência global do século XX foi “[...] tão fundamental para a história deste século quanto a Revolução Francesa de 1789 para o século XIX. Na verdade, não é por acaso que a história do Breve Século XX, segundo a definição deste livro, praticamente coincide com o tempo de vida do Estado nascido da Revolução de Outubro” (1995, p. 62).\n(HOBSBAWN, E. A era dos extremos: o breve século XX: Companhia das Letras, 1995, 598p.)",
+    "imagem": null,
+    "enunciado": "Com base no trecho lido, assinale a alternativa que apresenta corretamente o evento geopolítico do século XX ao que o historiador se refere:",
+    "alternativas": {
+      "A": "Revolução Russa.",
+      "B": "Revolução Chinesa.",
+      "C": "Revolução Cubana.",
+      "D": "II Guerra Mundial.",
+      "E": "I Guerra Mundial."
+    },
+    "gabarito": "A",
+    "correcao": "A citação fala do 'Estado nascido da Revolução de Outubro' — referência direta à Revolução Bolchevique de Outubro de 1917 (pelo calendário juliano então vigente na Rússia), etapa decisiva da Revolução Russa, que deu origem ao Estado Soviético (URSS), cuja existência (1917/1922 a 1991) delimita o 'Breve Século XX' (1914–1991) na obra de Eric Hobsbawm (alternativa A).",
+    "explicacaoConteudo": "Em 'A Era dos Extremos', Eric Hobsbawm divide o 'Breve Século XX' de 1914 (início da Primeira Guerra Mundial) a 1991 (queda da União Soviética). A Revolução Russa de 1917 teve duas fases principais: a Revolução de Fevereiro (derrubada do czar Nicolau II) e a Revolução de Outubro (tomada do poder pelos bolcheviques liderados por Lênin), criando o primeiro Estado socialista do mundo.",
+    "analiseAlternativas": {
+      "A": "Correta. A 'Revolução de Outubro' (1917) é o marco da Revolução Russa que originou a União Soviética.",
+      "B": "Incorreta. A Revolução Chinesa ocorreu em 1949 (liderada por Mao Tsé-Tung).",
+      "C": "Incorreta. A Revolução Cubana triunfou em 1959 (liderada por Fidel Castro).",
+      "D": "Incorreta. A II Guerra Mundial ocorreu entre 1939 e 1945.",
+      "E": "Incorreta. Embora a I Guerra Mundial (1914–1918) abra o Breve Século XX de Hobsbawm, ela não é 'a Revolução de Outubro' nem deu origem direta a um Estado nascido dessa revolução."
+    },
+    "dica": "Sempre que aparecer a expressão 'Revolução de Outubro' (ou 'bolcheviques'), associe imediatamente à Revolução Russa de 1917!",
+    "visual": {
+      "type": "timeline",
+      "title": "O 'Breve Século XX' segundo Eric Hobsbawm",
+      "events": [
+        {"year": "1914", "label": "Início da I Guerra Mundial (abertura do Breve Século XX)"},
+        {"year": "Out/1917", "label": "Revolução Russa (Revolução de Outubro / Bolchevique)"},
+        {"year": "1922", "label": "Criação oficial da União Soviética (URSS)"},
+        {"year": "1991", "label": "Dissolução da URSS (encerramento do Breve Século XX)"}
+      ]
+    }
+  },
+  {
+    "id": "2018-Q29",
+    "ano": 2018,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "Texto 1 – Apresentação da Constituição da República Federativa do Brasil (1988):\n“Nós, representantes do povo brasileiro, reunidos em Assembleia Nacional Constituinte para instituir um Estado democrático, destinado a assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, fundada na harmonia social e comprometida, na ordem interna e internacional, com a solução pacífica das controvérsias, promulgamos, sob a proteção de Deus, a seguinte Constituição da República Federativa do Brasil.”\n\nTexto 2 – Declaração de guerra feita pelo ditador fascista italiano Mussolini (1940):\n“Soldados, marinheiros e aviadores! Camisas-pretas da revolução e das legiões! Homens e mulheres de Itália […]! Uma hora marcada pelo destino se abateu nos céus da nossa pátria! A declaração de guerra já foi entregue para os embaixadores da Grã-Bretanha e França. Nós vamos para a batalha contra as plutocráticas e reacionárias democracias do Ocidente (1), que a cada momento têm impedido o avanço e muitas vezes colocando em perigo a própria existência do povo italiano. […] Se agora decidimos enfrentar os riscos e os sacrifícios de uma guerra, é por causa da honra, dos interesses, das imposições do futuro e de uma necessidade de ferro […] E nós saudamos com nossas vozes o Führer (2), o chefe da grande aliada Alemanha. A proletária e fascista Itália se levanta uma terceira vez, forte, orgulhosa e unida como nunca antes (3). […] Povo da Itália! Corram para as armas e mostrem a sua tenacidade, sua coragem, e seu valor! (4)”\n(Disponível em: <http://www.clubedosgenerais.org/site/projeto-atena/discursos/61/2014/06/discurso-de-mussolini---declaracao-de-guerra-contrafranca-e-gra-bretanha---10/06/1940/>. Acesso em: 26 jul. 2017.)",
+    "imagem": null,
+    "enunciado": "Considerando as diferenças entre os dois textos, analise as proposições e assinale a alternativa que apresenta as características do fascismo presentes nos trechos destacados no discurso de Mussolini:",
+    "alternativas": {
+      "A": "Comunismo (1); nacionalismo (2); culto ao chefe da nação (3); xenofobia (4).",
+      "B": "Antissemitismo (1); culto ao chefe da nação (2); xenofobia (3); desprezo pela guerra (4).",
+      "C": "Apoio à democracia (1); antissemitismo (2); nacionalismo (3); valorização da guerra (4).",
+      "D": "Desprezo pelas democracias do Ocidente (1); culto ao chefe da nação (2); nacionalismo (3); valorização da guerra (4).",
+      "E": "Desprezo pelas democracias do Ocidente (1); anticomunismo (2); incentivo à luta entre classes (3); valorização da guerra (4)."
+    },
+    "gabarito": "D",
+    "correcao": "Relacionando cada trecho numerado no discurso de Mussolini (Texto 2):\n• (1) 'contra as plutocráticas e reacionárias democracias do Ocidente' → desprezo pelas democracias do Ocidente (antidemocratismo).\n• (2) 'saudamos com nossas vozes o Führer, o chefe da grande aliada Alemanha' → culto ao chefe da nação / culto ao líder.\n• (3) 'Itália se levanta uma terceira vez, forte, orgulhosa e unida' → nacionalismo exacerbado.\n• (4) 'Corram para as armas e mostrem a sua tenacidade, sua coragem, e seu valor!' → valorização da guerra (militarismo).\nA alternativa D corresponde exatamente aos quatro itens.",
+    "explicacaoConteudo": "Os regimes totalitários de extrema-direita do período entreguerras (como o Fascismo italiano de Benito Mussolini e o Nazismo alemão de Adolf Hitler) caracterizavam-se por: autoritarismo e rejeição à democracia liberal, nacionalismo extremado, militarismo (glorificação da guerra e da força), unipartidarismo, corporativismo (negando a luta de classes), anticomunismo e culto ao líder ('Duce' na Itália, 'Führer' na Alemanha).",
+    "analiseAlternativas": {
+      "A": "Incorreta. O fascismo é anticomunista (nunca comunista), e (2) e (3) estão trocados.",
+      "B": "Incorreta. O fascismo valorizava a guerra (não desprezava), e o trecho (1) ataca as democracias ocidentais, não menciona antissemitismo.",
+      "C": "Incorreta. O fascismo opunha-se frontalmente à democracia liberal ('contra as... democracias').",
+      "D": "Correta. Cada um dos quatro números associa-se fielmente a um pilar ideológico do fascismo expresso no discurso.",
+      "E": "Incorreta. O fascismo pregava união nacional corporativista e reprimia a luta de classes (era contra o marxismo); além disso, (2) mostra culto ao Führer, não anticomunismo."
+    },
+    "dica": "Combine a leitura direta dos trechos (1) a (4) com os pilares do fascismo: antidemocracia + culto ao líder + nacionalismo + militarismo (opostos exatos do preâmbulo democrático e pacífico da CF/1988).",
+    "visual": {
+      "type": "table",
+      "title": "Características do Fascismo no Discurso de Mussolini (1940)",
+      "headers": ["Trecho", "Passagem do discurso", "Característica fascista"],
+      "rows": [
+        ["(1)", "'contra as plutocráticas e reacionárias democracias do Ocidente'", "Desprezo pelas democracias (antiliberalismo)"],
+        ["(2)", "'saudamos com nossas vozes o Führer, o chefe...'", "Culto ao chefe da nação"],
+        ["(3)", "'Itália se levanta... forte, orgulhosa e unida'", "Nacionalismo exacerbado"],
+        ["(4)", "'Corram para as armas e mostrem a sua tenacidade...'", "Valorização da guerra (militarismo)"]
+      ]
+    }
+  },
+  {
+    "id": "2018-Q30",
+    "ano": 2018,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H2",
+    "topico": "História e Geografia de Santa Catarina",
+    "textoApoio": "“Revoltas, lutas e resistências são presentes na história do Brasil. No interior do estado da Bahia, ocorreu o confronto entre o movimento popular de fundo sócio-religioso – Canudos – e o Exército da República. Em Santa Catarina, como no Canudos, houve a Guerra do Contestado, que se originou quando um grande número de pessoas pobres começou a seguir um líder religioso, o beato José Maria”\n(VICENTINO C. História. 9 ano. São paulo: Scipione, 2011, p. 51).",
+    "imagem": null,
+    "enunciado": "Sobre a Guerra do Contestado, analise as afirmativas a seguir. Depois assinale a alternativa que corretamente identifica a Guerra do Contestado:\n\nI. A região do Contestado recebeu este nome pela sua localização na divisa entre Paraná e Santa Catarina, sendo disputada pelos dois estados.\nII. O conflito do Contestado é iniciado após a concessão de uma grande área da região, por parte do governo, à empresa Brazil Railway Company, para a construção de parte da estrada de ferro que ligava São Paulo ao Rio Grande do Sul.\nIII. Os camponeses reagiram à intervenção da companhia férrea, que favorecia apenas os grandes empresários e a oligarquia da região.\nIV. Após a morte do beato José Maria, não houve mais mobilização camponesa, manifestações populares ou rebeliões na região.",
+    "alternativas": {
+      "A": "Somente as afirmativas I e IV estão corretas.",
+      "B": "Somente as afirmativas II e III estão corretas.",
+      "C": "Somente as afirmativas II e IV estão corretas.",
+      "D": "Somente as afirmativas I, III e IV estão corretas.",
+      "E": "Somente as afirmativas I, II e III estão corretas."
+    },
+    "gabarito": "E",
+    "correcao": "Analisando as afirmativas sobre a Guerra do Contestado (1912–1916):\n• I (Correta): A área rica em erva-mate e madeira (pinho) era disputada (contestada) judicial e politicamente entre Paraná e Santa Catarina.\n• II (Correta): O governo federal concedeu uma faixa de 15 km de cada lado da ferrovia São Paulo–Rio Grande à empresa norte-americana Brazil Railway Company (de Percival Farquhar), além de terras para a madeireira Southern Brazil Lumber & Colonization Co., expulsando milhares de posseiros.\n• III (Correta): Os sertanejos/caboclos desapropriados organizaram-se em torno de lideranças messiânicas contra o poder dos coronéis, das empresas estrangeiras e do governo.\n• IV (Incorreta): O monge/beato José Maria morreu logo no início do conflito armado (Batalha do Irani, 1912), mas os caboclos continuaram resistindo por anos (até 1916), criando as 'cidades santas' como Taquaruçu e Caraguatá e enfrentando tropas federais.\nPortanto, apenas I, II e III estão corretas (alternativa E).",
+    "explicacaoConteudo": "A Guerra do Contestado (1912–1916) foi um dos maiores conflitos socioambientais e messiânicos da Primeira República brasileira, ocorrido no atual meio-oeste/planalto norte catarinense. Suas causas combinam disputa territorial entre PR e SC, expulsão de caboclos pela construção da ferrovia SP–RS (Brazil Railway Company) e pela indústria madeireira (Lumber), além do coronelismo e da religiosidade popular (monges João Maria e José Maria).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A afirmativa IV é falsa (o conflito durou até 1916, muito depois da morte de José Maria em 1912) e faltam II e III.",
+      "B": "Incorreta. A afirmativa I também está correta.",
+      "C": "Incorreta. A afirmativa IV é falsa e omite I e III.",
+      "D": "Incorreta. Inclui a IV (falsa) e exclui a II (verdadeira).",
+      "E": "Correta. I, II e III descrevem com precisão a origem geográfica, econômica e social do Contestado."
+    },
+    "dica": "Na história de Santa Catarina, lembre que a morte de José Maria na Batalha do Irani (1912) NÃO encerrou a Guerra do Contestado — ela só terminou em 1916, após intensas expedições militares!",
+    "visual": {
+      "type": "timeline",
+      "title": "Cronologia da Guerra do Contestado (1912–1916)",
+      "events": [
+        {"year": "1908–1910", "label": "Construção da ferrovia SP–RS (Brazil Railway) e expulsão de posseiros"},
+        {"year": "Out/1912", "label": "Batalha do Irani: morre o beato José Maria, mas o movimento se intensifica"},
+        {"year": "1913–1915", "label": "Organização das 'cidades santas' (Taquaruçu, Caraguatá) pelos caboclos"},
+        {"year": "1916", "label": "Derrota militar dos redutos e acordo oficial de limites entre PR e SC"}
+      ]
+    }
+  }
+]

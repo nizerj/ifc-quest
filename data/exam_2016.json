@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "2016-Q01",
+    "ano": 2016,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "TRABALHAR FORA\n\nUm novo estudo da Harvard Bussiness School prova que ter uma mãe que trabalha fora de casa tem vantagens, ao contrário do que diz o senso comum. A pesquisa, liderada pela professora Kathleen McGinn, aponta que as filhas de mães que trabalham ganham salários 23% mais altos e 33% delas ocupam cargos de supervisão, contra apenas 25% das rebentas de mães que ficam em casa. Para os filhos de trabalhadoras, os efeitos são diferentes, mas ainda assim positivos: eles gastam mais tempo cuidando da casa e da família – uma média de 16 horas por semana, contra 8 horas do outro grupo.\n\nFonte: FERNANDES, Ana Luísa, Revista Superinteressante, p. 13, julho 2015.",
+    "imagem": null,
+    "enunciado": "Assinale a alternativa correta segundo o texto:",
+    "alternativas": {
+      "A": "Os filhos e filhas das mulheres que trabalham fora são beneficiados.",
+      "B": "Os filhos são prejudicados e as filhas beneficiadas.",
+      "C": "As filhas são prejudicadas e os filhos beneficiados.",
+      "D": "Só as mulheres se beneficiam do fato de trabalhar fora.",
+      "E": "Só as filhas de mães que ficam em casa têm sucesso profissional."
+    },
+    "gabarito": "A",
+    "correcao": "O texto apresenta os resultados de um estudo da Harvard Business School sobre os impactos de ter uma mãe que trabalha fora de casa. Para as filhas, há benefícios profissionais e salariais (salários 23% mais altos e 33% em cargos de supervisão, contra 25% do outro grupo). Para os filhos homens, o texto afirma explicitamente: \"os efeitos são diferentes, mas ainda assim positivos: eles gastam mais tempo cuidando da casa e da família – uma média de 16 horas por semana, contra 8 horas do outro grupo\". Portanto, tanto os filhos quanto as filhas são beneficiados, o que confirma a alternativa (A).",
+    "explicacaoConteudo": "Em questões de interpretação textual objetiva (\"segundo o texto\"), a resposta correta deve estar diretamente ancorada nas informações explícitas apresentadas pelo autor, sem extrapolações ou contradições em relação aos dados citados (aqui, uma nota de divulgação científica da revista Superinteressante).",
+    "analiseAlternativas": {
+      "A": "Correta. O texto comprova efeitos positivos tanto para as filhas (salários maiores e mais cargos de supervisão) quanto para os filhos (maior participação nos cuidados com a casa e a família).",
+      "B": "Incorreta. Os filhos não são prejudicados; o texto afirma textualmente que os efeitos para eles são \"ainda assim positivos\".",
+      "C": "Incorreta. Contraria os dados da pesquisa, pois as filhas têm salários 23% maiores e mais cargos de chefia.",
+      "D": "Incorreta. Além das filhas (mulheres), os filhos homens também apresentam efeitos positivos no convívio doméstico e familiar.",
+      "E": "Incorreta. A pesquisa mostra exatamente o oposto: filhas de mães que trabalham fora ocupam mais cargos de supervisão (33% contra 25%)."
+    },
+    "dica": "Em enunciados que começam com \"segundo o texto\", busque palavras-chave que funcionam como síntese da ideia central — neste caso, \"efeitos são diferentes, mas ainda assim positivos\".",
+    "visual": {
+      "type": "table",
+      "title": "Comparativo da pesquisa (Harvard Business School)",
+      "headers": ["Grupo analisado", "Filhos(as) de mães que trabalham fora", "Filhos(as) de mães que ficam em casa"],
+      "rows": [
+        ["Filhas — Salário", "23% mais alto", "Referência (menor)"],
+        ["Filhas — Cargos de supervisão", "33%", "25%"],
+        ["Filhos — Cuidados com casa/família", "16 horas/semana", "8 horas/semana"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q02",
+    "ano": 2016,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "TRABALHAR FORA\n\nUm novo estudo da Harvard Bussiness School prova que ter uma mãe que trabalha fora de casa tem vantagens, ao contrário do que diz o senso comum. A pesquisa, liderada pela professora Kathleen McGinn, aponta que as filhas de mães que trabalham ganham salários 23% mais altos e 33% delas ocupam cargos de supervisão, contra apenas 25% das rebentas de mães que ficam em casa. Para os filhos de trabalhadoras, os efeitos são diferentes, mas ainda assim positivos: eles gastam mais tempo cuidando da casa e da família – uma média de 16 horas por semana, contra 8 horas do outro grupo.\n\nFonte: FERNANDES, Ana Luísa, Revista Superinteressante, p. 13, julho 2015.",
+    "imagem": null,
+    "enunciado": "Considerando as formas nominais dos verbos, temos, respectivamente, infinitivo, gerúndio e particípio em qual alternativa?",
+    "alternativas": {
+      "A": "liderada, gastam, ter",
+      "B": "ganham, cuidando, contra",
+      "C": "ter, cuidando, liderada",
+      "D": "trabalham, apontam, liderada",
+      "E": "cuidando, ter, liderada"
+    },
+    "gabarito": "C",
+    "correcao": "As três formas nominais do verbo na língua portuguesa são identificadas pelas suas terminações características:\n1) Infinitivo (terminação -R: -ar, -er, -ir): \"ter\" (2ª conjugação).\n2) Gerúndio (terminação -NDO): \"cuidando\" (indica ação em curso/processo).\n3) Particípio (terminação regular -ADO/-IDO, com flexão de gênero/número quando funciona como adjetivo): \"liderada\" (particípio feminino de \"liderar\").\nNa ordem pedida (respectivamente: infinitivo, gerúndio e particípio), a sequência correta está na alternativa (C).",
+    "explicacaoConteudo": "Chamam-se formas nominais do verbo aquelas que não apresentam flexão de tempo ou modo por si sós e podem exercer funções semelhantes às de substantivos, advérbios ou adjetivos:\n• Infinitivo (-ar, -er, -ir): equivale a um substantivo (ex.: ter, trabalhar, cuidar).\n• Gerúndio (-ndo): indica ação contínua, com valor próximo ao de advérbio ou adjetivo (ex.: cuidando, trabalhando).\n• Particípio (-ado/-ido ou irregular): indica ação concluída, muito usado na voz passiva e com valor de adjetivo (ex.: liderada, feito).",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"liderada\" é particípio, \"gastam\" é verbo conjugado (presente do indicativo) e \"ter\" é infinitivo — fora de ordem e com forma finita.",
+      "B": "Incorreta. \"ganham\" é forma conjugada (presente do indicativo) e \"contra\" é preposição, não verbo.",
+      "C": "Correta. \"ter\" = infinitivo; \"cuidando\" = gerúndio; \"liderada\" = particípio.",
+      "D": "Incorreta. \"trabalham\" e \"apontam\" são verbos conjugados na 3ª pessoa do plural do presente do indicativo, não formas nominais.",
+      "E": "Incorreta. Inverte infinitivo e gerúndio: traz gerúndio (\"cuidando\") antes de infinitivo (\"ter\")."
+    },
+    "dica": "Decore as terminações das três formas nominais: Infinitivo termina em -R (teR), Gerúndio em -NDO (cuidaNDO) e Particípio geralmente em -DO/-DA (lideraDA).",
+    "visual": {
+      "type": "table",
+      "title": "As três formas nominais dos verbos",
+      "headers": ["Forma nominal", "Terminação típica", "Exemplo no texto", "Valor / função"],
+      "rows": [
+        ["Infinitivo", "-ar, -er, -ir", "ter", "Nomeia o processo verbal (valor de substantivo)"],
+        ["Gerúndio", "-ndo", "cuidando", "Ação em andamento (valor adverbial/adjetivo)"],
+        ["Particípio", "-ado(a), -ido(a)", "liderada", "Ação concluída / voz passiva (valor de adjetivo)"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q03",
+    "ano": 2016,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "[Trecho do texto \"Trabalhar Fora\", com destaque na palavra \"pela\"]:\n\"A pesquisa, liderada pela professora Kathleen McGinn...\"",
+    "imagem": null,
+    "enunciado": "Na frase “A pesquisa, liderada pela professora Kathleen McGinn”, a palavra grifada [\"pela\"] é:",
+    "alternativas": {
+      "A": "contração da preposição com pronome",
+      "B": "contração da preposição com artigo",
+      "C": "combinação da preposição com artigo",
+      "D": "combinação da preposição com pronome",
+      "E": "combinação de pronome e artigo"
+    },
+    "gabarito": "B",
+    "correcao": "A palavra \"pela\" resulta da união da preposição \"por\" (em sua forma arcaica \"per\") com o artigo definido feminino singular \"a\" (per + a = pela), acompanhando o substantivo feminino \"professora\". Como há alteração/perda fonética na junção das palavras (\"per\" + \"a\" transforma-se em \"pela\"), o processo morfológico chama-se CONTRAÇÃO (e não combinação, na qual não há perda sonora, como em \"ao\" = a + o). Portanto, a resposta correta é (B).",
+    "explicacaoConteudo": "Quando uma preposição se une a outra classe gramatical (artigo ou pronome), há dois processos:\n• Combinação: união sem perda ou alteração fonética (ex.: a + o = ao; a + os = aos; a + onde = aonde).\n• Contração: união com alteração ou redução fonética (ex.: em + a = na; de + o = do; por/per + a = pela; por/per + o = pelo; a + a = à).",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"a\" antes do substantivo \"professora\" é artigo definido feminino, e não pronome.",
+      "B": "Correta. \"pela\" = preposição \"por\" (forma \"per\") + artigo definido \"a\", formando contração.",
+      "C": "Incorreta. Na combinação não ocorre perda ou modificação sonora (como em \"ao\"), ao passo que \"pela\" sofre modificação fonética (contração).",
+      "D": "Incorreta. Erra tanto o processo (é contração) quanto a classe (é artigo, não pronome).",
+      "E": "Incorreta. Não envolve dois pronomes/artigos; \"por/per\" é preposição."
+    },
+    "dica": "Diferencie rápido: na COMBINAÇÃO nenhum som se perde (a + o = ao). Na CONTRAÇÃO há fusão com mudança/perda de som (de + a = da; em + o = no; per + a = pela).",
+    "visual": {
+      "type": "table",
+      "title": "Combinação × Contração de preposições",
+      "headers": ["Processo", "Definição", "Exemplos"],
+      "rows": [
+        ["Combinação", "Preposição + outra palavra sem perda sonora", "a + o = ao | a + os = aos | a + onde = aonde"],
+        ["Contração", "Preposição + outra palavra com perda/alteração sonora", "per + a = pela | de + o = do | em + a = na | a + a = à"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q04",
+    "ano": 2016,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Coesão, Intertextualidade e Argumentação",
+    "textoApoio": "DAS UTOPIAS\n\nSe as coisas são inatingíveis... ora!\nNão é motivo para não querê-las\nQue tristes os caminhos, se não fora\nA presença distante das estrelas!\n\n[No segundo verso, o pronome destacado é \"-las\" em \"querê-las\".]\nFonte: QUINTANA, Mario. Rua dos cataventos e outros poemas, L&PM. Porto Alegre, 2008.",
+    "imagem": null,
+    "enunciado": "Observe o verso “Não é motivo para não querê-las”. O elemento grifado [\"-las\"] é um pronome e se refere a qual palavra?",
+    "alternativas": {
+      "A": "caminhos",
+      "B": "estrelas",
+      "C": "utopias",
+      "D": "inatingíveis",
+      "E": "coisas"
+    },
+    "gabarito": "E",
+    "correcao": "O pronome oblíquo átono \"-las\" (variante de \"as\" após verbo terminado em -r, que cai: querer + as = querê-las) exerce função anafórica, retomando um termo feminino plural citado imediatamente antes no primeiro verso: \"Se as coisas são inatingíveis... ora! / Não é motivo para não querê-las [= querer as coisas]\". Logo, refere-se ao substantivo \"coisas\" (alternativa E).",
+    "explicacaoConteudo": "Coesão referencial (anáfora) é o mecanismo pelo qual um pronome retoma um termo já mencionado no texto, evitando repetições desnecessárias.\nQuando o pronome oblíquo átono de 3ª pessoa (o, a, os, as) se liga a verbos terminados em -R, -S ou -Z, essas consoantes finais desaparecem e o pronome assume as formas -lo, -la, -los, -las (ex.: querer + as = querê-las; fazer + o = fazê-lo).",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"caminhos\" é substantivo masculino plural (exigiria \"-los\") e só aparece no verso seguinte.",
+      "B": "Incorreta. \"estrelas\" aparece apenas no quarto verso (final do poema), funcionando como imagem poética para ilustrar os ideais distantes.",
+      "C": "Incorreta. \"utopias\" está apenas no título; dentro do primeiro verso o termo antecedente direto de \"querê-las\" é o sujeito \"coisas\".",
+      "D": "Incorreta. \"inatingíveis\" é um adjetivo que qualifica \"coisas\"; o pronome retoma o núcleo nominal (o substantivo \"coisas\").",
+      "E": "Correta. \"querê-las\" = querer as coisas (substantivo feminino plural do 1º verso)."
+    },
+    "dica": "Substitua o pronome pelo termo candidato na frase: \"Não é motivo para não querer as COISAS\". Se o gênero (feminino), o número (plural) e o sentido fecharem perfeitamente com o verso anterior, achou o referente!",
+    "visual": {
+      "type": "formula",
+      "title": "Mecanismo de coesão e alomorfia verbal",
+      "steps": [
+        "1) 1º verso: \"Se as COISAS (feminino plural) são inatingíveis...\"",
+        "2) 2º verso: querer + as (retomando \"as coisas\")",
+        "3) Verbo terminado em -R perde o R e o pronome vira -LAS"
+      ],
+      "highlight": "querer + as  ──▶  querê-las (= querer as coisas)"
+    }
+  },
+  {
+    "id": "2016-Q05",
+    "ano": 2016,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "DAS UTOPIAS\n\nSe as coisas são inatingíveis... ora!\nNão é motivo para não querê-las\nQue tristes os caminhos, se não fora\nA presença distante das estrelas!\n\nFonte: QUINTANA, Mario. Rua dos cataventos e outros poemas, L&PM. Porto Alegre, 2008.",
+    "imagem": null,
+    "enunciado": "As palavras “inatingíveis”, “tristes”, “distante” pertencem a qual classe gramatical?",
+    "alternativas": {
+      "A": "Verbos",
+      "B": "Advérbios",
+      "C": "Substantivos",
+      "D": "Adjetivos",
+      "E": "Pronomes"
+    },
+    "gabarito": "D",
+    "correcao": "Todas as três palavras caracterizam ou atribuem qualidades/estados a substantivos no poema de Mario Quintana:\n• \"inatingíveis\" qualifica o substantivo \"coisas\" (\"as coisas são inatingíveis\").\n• \"tristes\" qualifica o substantivo \"caminhos\" (\"Que tristes os caminhos\").\n• \"distante\" qualifica o substantivo \"presença\" (\"A presença distante\").\nPalavras que modificam substantivos atribuindo-lhes características, qualidades ou estados pertencem à classe dos ADJETIVOS (alternativa D).",
+    "explicacaoConteudo": "Adjetivo é a classe de palavras variável que caracteriza, qualifica ou restringe um substantivo, concordando com ele em gênero e número (ex.: coisas inatingíveis; caminhos tristes; presença distante). Não deve ser confundido com o advérbio, que é invariável e modifica verbos, adjetivos ou outros advérbios.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Verbos indicam ações, estados ou fenômenos e se conjugam em tempo e pessoa (no poema, são verbos: \"são\", \"é\", \"querer\", \"fora\").",
+      "B": "Incorreta. Advérbios são invariáveis e modificam verbos/adjetivos/advérbios; já \"inatingíveis\" e \"tristes\" flexionam-se no plural para concordar com substantivos.",
+      "C": "Incorreta. Os substantivos a que elas se ligam no texto são \"coisas\", \"caminhos\" e \"presença\".",
+      "D": "Correta. As três palavras atribuem características aos substantivos \"coisas\", \"caminhos\" e \"presença\".",
+      "E": "Incorreta. Pronomes substituem ou acompanham substantivos situando-os no discurso (como \"-las\"), sem dar qualidade descritiva."
+    },
+    "dica": "Para saber se uma palavra é adjetivo, pergunte a qual substantivo ela se refere e teste a flexão no plural: \"coisa inatingível / coisas inatingíveis\"; \"caminho triste / caminhos tristes\".",
+    "visual": {
+      "type": "table",
+      "title": "Relação Adjetivo × Substantivo no poema",
+      "headers": ["Adjetivo", "Substantivo caracterizado", "Verso no poema"],
+      "rows": [
+        ["inatingíveis", "coisas", "\"Se as coisas são inatingíveis...\""],
+        ["tristes", "caminhos", "\"Que tristes os caminhos...\""],
+        ["distante", "presença", "\"A presença distante das estrelas!\""]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q06",
+    "ano": 2016,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "Refrão da música “Vou pra Santa Catarina”, do grupo Terceira Dimensão:\n\n“[…] Talvez esteja em Jaraguá,\nJoinville ou Blumenau,\nlá por Santa Catarina.\nOu talvez em Rio do Sul,\nou Timbó, ou Indaial,\nsei que é linda esta menina […]”\n\nDisponível em: <http://www.letras.com.br/#!terceira-dimensao/vou-pra-santa-catarina>. Acesso em: 07 de jul. de 2015.",
+    "imagem": null,
+    "enunciado": "Percebe-se que o locutor não está no estado de Santa Catarina a partir do advérbio de lugar:",
+    "alternativas": {
+      "A": "ou",
+      "B": "linda",
+      "C": "talvez",
+      "D": "lá",
+      "E": "menina"
+    },
+    "gabarito": "D",
+    "correcao": "No verso \"lá por Santa Catarina\", o advérbio de lugar \"lá\" indica distanciamento espacial em relação ao local onde o falante (locutor) se encontra no momento da enunciação — reforçado pelo próprio título \"Vou pra Santa Catarina\". Se ele já estivesse no estado, usaria \"aqui\". Portanto, o advérbio de lugar é \"lá\" (alternativa D).",
+    "explicacaoConteudo": "Advérbios de lugar expressam referência espacial em relação aos participantes do discurso (dêixis espacial):\n• \"Aqui\" / \"cá\": próximo ao falante.\n• \"Aí\": próximo ao ouvinte.\n• \"Ali\" / \"lá\": distante do falante (e muitas vezes também do ouvinte).\nPor isso, \"lá\" evidencia que o locutor está fora de Santa Catarina.",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"ou\" é conjunção coordenativa alternativa (indica alternância/opção entre cidades).",
+      "B": "Incorreta. \"linda\" é adjetivo que qualifica \"menina\".",
+      "C": "Incorreta. \"talvez\" é advérbio de dúvida, não de lugar.",
+      "D": "Correta. \"lá\" é advérbio de lugar que indica distância espacial em relação ao locutor.",
+      "E": "Incorreta. \"menina\" é substantivo comum."
+    },
+    "dica": "Dica rápida de dêixis espacial: \"aqui\" = onde eu estou; \"lá\" = longe de onde eu estou!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação morfológica das opções no trecho",
+      "headers": ["Palavra", "Classe gramatical", "Subtipo / sentido"],
+      "rows": [
+        ["ou", "Conjunção", "Alternativa (ligação entre cidades)"],
+        ["linda", "Adjetivo", "Qualifica \"menina\""],
+        ["talvez", "Advérbio", "Dúvida / hipótese"],
+        ["lá", "Advérbio", "Lugar (distante do falante)"],
+        ["menina", "Substantivo", "Nomeia o ser"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q07",
+    "ano": 2016,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "QUEM TEM MEDO DE DIZER NÃO?\n\nA gente vive aprendendo\nA ser bonzinho, legal,\nA dizer que sim pra tudo,\nA ser sempre cordial...\nA concordar, a ceder,\nA não causar confusão,\nA ser vaca-de-presépio\nQue não sabe dizer não!\nAcontece todo dia,\nPois eu mesma não escapo.\nDe tanto ser boazinha,\n“Tô” sempre engolindo sapo […]\n\n[Destaque no 1º verso: \"A gente\"]\nFonte: ROCHA, Ruth. Quem tem medo de dizer não? São Paulo: Editora Salamandra, 2012.",
+    "imagem": null,
+    "enunciado": "No enunciado “A gente vive aprendendo [...]”, trocando a expressão em destaque [\"A gente\"] por um pronome equivalente e fazendo as devidas adequações, teremos:",
+    "alternativas": {
+      "A": "Vós viveis aprendendo",
+      "B": "Nós vive aprendendo",
+      "C": "Eles vivem aprendendo",
+      "D": "Eles vive aprendendo",
+      "E": "Nós vivemos aprendendo"
+    },
+    "gabarito": "E",
+    "correcao": "A expressão coloquial pronominalizada \"a gente\" inclui o próprio falante (\"eu mesma não escapo\") junto a outras pessoas, equivalendo semanticamente ao pronome pessoal reto da 1ª pessoa do plural: \"nós\".\nNa concordância verbal segundo a norma padrão:\n• \"A gente\" exige verbo na 3ª pessoa do singular (\"A gente vive aprendendo\").\n• Ao substituir por \"Nós\", o verbo deve concordar na 1ª pessoa do plural: \"Nós vivemos aprendendo\" (alternativa E).",
+    "explicacaoConteudo": "Embora \"a gente\" signifique \"nós\" (1ª pessoa do plural no sentido), gramaticalmente é um substantivo/locução pronominal de núcleo feminino singular, levando o verbo para a 3ª pessoa do singular (\"a gente vive\"). Já o pronome reto \"nós\" exige desinência verbal -MOS na 1ª pessoa do plural (\"nós vivemos\").",
+    "analiseAlternativas": {
+      "A": "Incorreta. \"Vós\" é 2ª pessoa do plural (equivale a \"vocês\"), não inclui o falante como \"a gente\".",
+      "B": "Incorreta. Erro grave de concordância verbal (\"Nós vive\" em vez de \"Nós vivemos\").",
+      "C": "Incorreta. \"Eles\" (3ª pessoa do plural) exclui o emissor do discurso, mudando o sentido de \"a gente\".",
+      "D": "Incorreta. Além de trocar o sentido para 3ª pessoa (\"Eles\"), erra a concordância (\"vive\").",
+      "E": "Correta. Substitui \"a gente\" pelo pronome equivalente \"Nós\" e adequa o verbo para \"vivemos\"."
+    },
+    "dica": "Lembre sempre: sentido de \"a gente\" = \"nós\" (inclui quem fala). Mas atenção à concordância: a gente VIVE (3ª sing.) ↔ nós VIVEMOS (1ª plur.).",
+    "visual": {
+      "type": "table",
+      "title": "Equivalência e concordância verbal",
+      "headers": ["Sujeito", "Pessoa gramatical", "Concordância correta"],
+      "rows": [
+        ["A gente", "3ª pessoa do singular (forma)", "A gente vive aprendendo"],
+        ["Nós", "1ª pessoa do plural (equivalente em sentido)", "Nós vivemos aprendendo"],
+        ["Eles", "3ª pessoa do plural (exclui o falante)", "Eles vivem aprendendo"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q08",
+    "ano": 2016,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Tirinha da personagem Mafalda, de Quino:\n• 1º quadrinho: Mafalda lê um livro que diz: \"DEVES SEGUIR SEMPRE O CAMINHO DO BEM\".\n• 2º quadrinho: Mafalda olha pensativa e conclui: \"LÓGICO!... COM O ENGARRAFAMENTO QUE DEVE TER NA ESTRADA DO MAL!...\"\n\nFonte: Toda Mafalda. São Paulo: Martins Fontes, 2003.",
+    "imagem": "img/2016/p07_0.jpeg",
+    "enunciado": "De acordo com a tirinha, no segundo quadrinho, Mafalda constata que a maioria das pessoas são:",
+    "alternativas": {
+      "A": "más",
+      "B": "boas",
+      "C": "estranhas",
+      "D": "corajosas",
+      "E": "estudiosas"
+    },
+    "gabarito": "A",
+    "correcao": "O humor e a crítica social da tirinha de Quino surgem da ironia de Mafalda: ao ler no livro o conselho moral \"Deves seguir sempre o caminho do bem\", ela concorda dizendo \"Lógico!\", mas não por idealismo moral — e sim porque imagina que há um grande \"engarrafamento\" na \"estrada do mal\". Se a estrada do mal está engarrafada (congestionada de gente), isso significa que Mafalda constata que a maioria das pessoas segue o caminho do mal, ou seja, são más (alternativa A).",
+    "explicacaoConteudo": "As tirinhas (como as da Mafalda, de Quino) articulam linguagem verbal e não verbal (expressão facial, balão de fala × balão de pensamento) para construir humor crítico e ironia. A leitura inferencial exige relacionar a metáfora do \"engarrafamento na estrada do mal\" com o comportamento humano criticado pela personagem.",
+    "analiseAlternativas": {
+      "A": "Correta. \"Engarrafamento na estrada do mal\" significa excesso de pessoas escolhendo o mal — portanto, a maioria das pessoas é má.",
+      "B": "Incorreta. Se a maioria fosse boa, o engarrafamento estaria no caminho do bem.",
+      "C": "Incorreta. A tirinha contrapõe \"bem\" e \"mal\", não havendo referência a \"estranhas\".",
+      "D": "Incorreta. Não há menção à coragem na fala ou no pensamento de Mafalda.",
+      "E": "Incorreta. Embora Mafalda esteja lendo um livro, sua reflexão trata de ética humana (bem × mal), não de estudo."
+    },
+    "dica": "Em tirinhas da Mafalda, preste atenção no contraste entre o discurso idealista (o livro) e a resposta irônica da personagem (balão de pensamento): aí sempre mora a crítica social.",
+    "visual": {
+      "type": "table",
+      "title": "Leitura das metáforas na tirinha",
+      "headers": ["Elemento da tirinha", "Sentido figurado"],
+      "rows": [
+        ["\"Caminho do bem\"", "Atitudes éticas, honestas e solidárias (estrada vazia)"],
+        ["\"Estrada do mal\"", "Egoísmo, injustiça e maldade humana"],
+        ["\"Engarrafamento\"", "Grande quantidade de pessoas trafegando nela (maioria má)"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q09",
+    "ano": 2016,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M1a",
+    "topico": "Naturais/Inteiros: MMC, MDC, Sequências",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em São Joaquim, cidade localizada na serra catarinense, a temperatura cai, uniformemente, devido a sua elevada altitude. No centro da cidade há um termômetro que em determinado dia, às 14h, registra uma temperatura de 18ºC. Sabendo que a temperatura a cada hora cai aproximadamente 4ºC, pode-se concluir que, às 19h do mesmo dia, a temperatura será de:",
+    "alternativas": {
+      "A": "0 ºC",
+      "B": "-2 ºC",
+      "C": "2 ºC",
+      "D": "6 ºC",
+      "E": "7 ºC"
+    },
+    "gabarito": "B",
+    "correcao": "Calculamos o intervalo de tempo e a variação total da temperatura:\n1) Intervalo de tempo entre 14h e 19h: 19 − 14 = 5 horas.\n2) Como a temperatura cai 4 °C a cada hora, em 5 horas a queda total é: 5 × 4 °C = 20 °C.\n3) Temperatura às 19h: 18 °C − 20 °C = −2 °C.\nPortanto, a resposta correta é −2 °C (alternativa B).",
+    "explicacaoConteudo": "O problema envolve operações com números inteiros (números negativos) e uma variação linear uniforme (progressão aritmética decrescente de razão r = −4):\nT(t) = T₀ − 4 · Δt\nQuando subtraímos um valor maior do que o inicial (18 − 20), o resultado é negativo (−2), representando temperatura abaixo de zero na escala Celsius.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 0 °C ocorreria após 4,5 horas (às 18h30), não às 19h.",
+      "B": "Correta. 18 − (5 × 4) = 18 − 20 = −2 °C.",
+      "C": "Incorreta. Erro de sinal na subtração (20 − 18 = +2 em vez de 18 − 20 = −2), ou cálculo para apenas 4 horas (18 − 16 = 2 °C às 18h).",
+      "D": "Incorreta. Corresponderia a apenas 3 horas de queda (18 − 12 = 6 °C, às 17h).",
+      "E": "Incorreta. Não corresponde a nenhum instante inteiro da sequência (18, 14, 10, 6, 2, −2)."
+    },
+    "dica": "Cuidado clássico com números inteiros: 18 − 20 não é +2, é −2! E sempre confira quantas horas há entre 14h e 19h (5 horas).",
+    "visual": {
+      "type": "line",
+      "title": "Queda uniforme de temperatura em São Joaquim (°C)",
+      "xLabel": "Horário",
+      "yLabel": "°C",
+      "points": [
+        {"x": "14h", "y": 18},
+        {"x": "15h", "y": 14},
+        {"x": "16h", "y": 10},
+        {"x": "17h", "y": 6},
+        {"x": "18h", "y": 2},
+        {"x": "19h", "y": -2}
+      ]
+    }
+  },
+  {
+    "id": "2016-Q10",
+    "ano": 2016,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Para se deslocar todos os dias de sua casa até o trabalho, Manoel costuma utilizar transporte coletivo. Ele possui certa quantidade em dinheiro que é possível comprar 21 passagens ao custo unitário de R$ 1,80. Segundo informações divulgadas na mídia, o valor das passagens teria um aumento e passaria a custar R$ 2,10. Quantas passagens Manoel poderá comprar com a mesma quantidade de dinheiro?",
+    "alternativas": {
+      "A": "16",
+      "B": "24",
+      "C": "18",
+      "D": "17",
+      "E": "20"
+    },
+    "gabarito": "C",
+    "correcao": "Podemos resolver descobrindo o dinheiro total de Manoel ou usando grandezas inversamente proporcionais:\n• Método 1 (valor total): 21 × R$ 1,80 = R$ 37,80. Dividindo pelo novo preço: 37,80 ÷ 2,10 = 378 ÷ 21 = 18 passagens.\n• Método 2 (proporção inversa): quanto maior o preço da passagem, menor o número de passagens compradas com o mesmo valor: 21 · 1,80 = x · 2,10 → x = (21 · 1,80) / 2,10 = 10 · 1,80 = 18.\nPortanto, Manoel poderá comprar 18 passagens (alternativa C).",
+    "explicacaoConteudo": "Duas grandezas são inversamente proporcionais quando, mantendo-se o produto constante (Preço × Quantidade = Dinheiro total), ao aumentar uma delas, a outra diminui na mesma proporção:\nP₁ · Q₁ = P₂ · Q₂.\nNeste caso, o preço aumentou de 1,80 para 2,10 (razão 7/6), então a quantidade diminuiu na razão inversa (6/7 de 21 = 18).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 16 × 2,10 = R$ 33,60 (sobraria dinheiro para mais 2 passagens).",
+      "B": "Incorreta. Erro típico de regra de três direta (21 × 2,10 / 1,80 = 24,5): se a passagem ficou mais cara, não dá para comprar MAIS passagens!",
+      "C": "Correta. 18 × R$ 2,10 = R$ 37,80 = 21 × R$ 1,80.",
+      "D": "Incorreta. 17 × 2,10 = R$ 35,70.",
+      "E": "Incorreta. 20 × 2,10 = R$ 42,00 (ultrapassa os R$ 37,80 disponíveis)."
+    },
+    "dica": "Sempre faça o teste de bom senso: se o preço AUMENTOU, a quantidade comprada com o mesmo dinheiro tem que DIMINUIR (já elimina 24!). Simplifique 21 ÷ 2,10 = 10 antes de multiplicar por 1,80 para fazer a conta de cabeça!",
+    "visual": {
+      "type": "formula",
+      "title": "Grandezas Inversamente Proporcionais",
+      "steps": [
+        "1) Dinheiro total de Manoel = 21 × R$ 1,80 = R$ 37,80",
+        "2) Com a tarifa a R$ 2,10: x × 2,10 = 37,80",
+        "3) Atalho por simplificação: x = (21 × 1,80) / 2,10 = 10 × 1,80"
+      ],
+      "highlight": "x = 18 passagens"
+    }
+  },
+  {
+    "id": "2016-Q11",
+    "ano": 2016,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M3a",
+    "topico": "Unidades de Medida",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma empresa de abastecimento de água de uma cidade catarinense informa em sua fatura a seguinte mensagem: “Uma torneira gotejando desperdiça em média 46 litros por dia.”\nDiante desta informação e considerando que 1 m³ = 1000 litros, pode-se afirmar que o desperdício desta torneira gotejando por um período de 30 dias, em m³, é:",
+    "alternativas": {
+      "A": "4600 m³",
+      "B": "1380 m³",
+      "C": "138 m³",
+      "D": "1,38 m³",
+      "E": "0,138 m³"
+    },
+    "gabarito": "D",
+    "correcao": "Em dois passos simples:\n1) Desperdício em litros durante 30 dias: 46 litros/dia × 30 dias = 1.380 litros.\n2) Conversão de litros para metros cúbicos (como 1 m³ = 1.000 litros, dividimos por 1.000): 1.380 ÷ 1.000 = 1,38 m³.\nPortanto, a alternativa correta é (D).",
+    "explicacaoConteudo": "Na conversão entre unidades de volume e capacidade:\n• 1 m³ = 1.000 L (e 1 dm³ = 1 L).\n• Para passar de litros (L) para metros cúbicos (m³), divide-se o valor por 1.000 (desloca-se a vírgula 3 casas para a esquerda).\n• Para passar de m³ para litros, multiplica-se por 1.000.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Multiplicou 46 × 100 sem considerar os 30 dias nem a divisão por 1.000.",
+      "B": "Incorreta. 1.380 é o desperdício em LITROS, e não em metros cúbicos (m³) como pediu o enunciado.",
+      "C": "Incorreta. Dividiu 1.380 por 10 em vez de dividir por 1.000.",
+      "D": "Correta. 46 × 30 = 1.380 L → 1.380 ÷ 1.000 = 1,38 m³.",
+      "E": "Incorreta. Deslocou a vírgula 4 casas para a esquerda (dividiu por 10.000 em vez de 1.000)."
+    },
+    "dica": "Pegadinha clássica: 1.380 aparece na letra (B) para fisgar quem esquece de converter litros em m³! Sempre verifique a unidade pedida no final da pergunta.",
+    "visual": {
+      "type": "formula",
+      "title": "Conversão de litros para metros cúbicos (m³)",
+      "steps": [
+        "1) Consumo em 30 dias = 46 L/dia × 30 dias = 1.380 L",
+        "2) Relação métrica: 1 m³ = 1.000 L",
+        "3) Conversão: 1.380 ÷ 1.000 (anda 3 casas para a esquerda)"
+      ],
+      "highlight": "Desperdício = 1,38 m³"
+    }
+  },
+  {
+    "id": "2016-Q12",
+    "ano": 2016,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equações e Sistemas do 1º Grau",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Uma pessoa pagou uma conta no valor de R$ 500,00, usando notas de R$ 5,00 e R$ 10,00. Quantas notas de cada valor ela usou, se o pagamento foi realizado com um total de 60 notas?",
+    "alternativas": {
+      "A": "20 notas de R$ 5,00 e 40 notas de R$ 10,00.",
+      "B": "40 notas de R$ 5,00 e 20 notas de R$ 10,00.",
+      "C": "10 notas de R$ 5,00 e 50 notas de R$ 10,00.",
+      "D": "25 notas de R$ 5,00 e 35 notas de R$ 10,00.",
+      "E": "20 notas de R$ 5,00 e 50 notas de R$ 10,00."
+    },
+    "gabarito": "A",
+    "correcao": "Sejam x a quantidade de notas de R$ 5,00 e y a quantidade de notas de R$ 10,00. Montamos o sistema do 1º grau:\n• Equação da quantidade de notas: x + y = 60  →  x = 60 − y\n• Equação do valor pago: 5x + 10y = 500\nSubstituindo x na segunda equação (ou dividindo a 2ª equação por 5: x + 2y = 100):\n(60 − y) + 2y = 100  →  60 + y = 100  →  y = 40 notas de R$ 10,00.\nLogo, x = 60 − 40 = 20 notas de R$ 5,00.\nConferência: 20 × 5 + 40 × 10 = 100 + 400 = R$ 500,00. Alternativa correta: (A).",
+    "explicacaoConteudo": "Problemas envolvendo duas quantidades desconhecidas e duas informações (total de itens e soma dos valores) são modelados por sistemas lineares de duas equações do 1º grau:\n{ x + y = Total de itens\n{ v₁·x + v₂·y = Valor total\nPodem ser resolvidos por substituição, adição ou até mesmo testando rapidamente as alternativas em provas objetivas.",
+    "analiseAlternativas": {
+      "A": "Correta. 20 + 40 = 60 notas e 20·5 + 40·10 = 100 + 400 = R$ 500,00.",
+      "B": "Incorreta. Soma 60 notas, mas dá 40·5 + 20·10 = 200 + 200 = R$ 400,00 (faltam R$ 100).",
+      "C": "Incorreta. Soma 60 notas, mas dá 10·5 + 50·10 = 50 + 500 = R$ 550,00.",
+      "D": "Incorreta. Soma 60 notas, mas dá 25·5 + 35·10 = 125 + 350 = R$ 475,00.",
+      "E": "Incorreta. Dá 20 + 50 = 70 notas (e R$ 600,00), descumprindo as duas condições."
+    },
+    "dica": "Em questão objetiva com alternativas numéricas, além de montar o sistema, você pode conferir multiplicando direto: 20×5 + 40×10 = 100 + 400 = 500!",
+    "visual": {
+      "type": "formula",
+      "title": "Resolução do sistema do 1º grau",
+      "steps": [
+        "1) x + y = 60  (total de notas)",
+        "2) 5x + 10y = 500  ÷ 5  ──▶  x + 2y = 100",
+        "3) Subtraindo (1) de (2): (x + 2y) − (x + y) = 100 − 60  ──▶  y = 40",
+        "4) x = 60 − 40 = 20"
+      ],
+      "highlight": "20 notas de R$ 5,00 e 40 notas de R$ 10,00"
+    }
+  },
+  {
+    "id": "2016-Q13",
+    "ano": 2016,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um anagrama é uma palavra que é construída através do rearranjo das letras de uma outra palavra, utilizando-se todas as letras originais uma única vez. Por exemplo, PERDA e PEDRA são anagramas de PADRE. Quantos anagramas consegue-se formar com a palavra “ALÔ”, incluindo-se esta palavra e aquelas que não fazem sentido?",
+    "alternativas": {
+      "A": "4 anagramas.",
+      "B": "2 anagramas.",
+      "C": "3 anagramas.",
+      "D": "6 anagramas.",
+      "E": "5 anagramas."
+    },
+    "gabarito": "D",
+    "correcao": "A palavra \"ALÔ\" possui 3 letras distintas (A, L, Ô). O número total de anagramas (permutações simples) de 3 letras distintas é:\nP₃ = 3! = 3 × 2 × 1 = 6.\nListando todos eles: ALÔ, AÔL, LAÔ, LÔA, ÔAL e ÔLA.\nPortanto, formam-se 6 anagramas (alternativa D).",
+    "explicacaoConteudo": "Em Análise Combinatória (princípio fundamental da contagem), a quantidade de maneiras de ordenar n elementos distintos (permutação simples) é dada pelo fatorial:\nPₙ = n! = n · (n − 1) · ... · 2 · 1.\nPara a 1ª posição há 3 escolhas de letra; para a 2ª posição restam 2 escolhas; para a 3ª posição resta 1 escolha: 3 × 2 × 1 = 6.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Subestima as combinações possíveis de 3 posições.",
+      "B": "Incorreta. 2! = 2 seria para palavras com apenas 2 letras distintas.",
+      "C": "Incorreta. Confunde o número de letras (3) com o fatorial 3! = 6.",
+      "D": "Correta. 3! = 3 × 2 × 1 = 6 anagramas.",
+      "E": "Incorreta. O enunciado inclui explicitamente a própria palavra \"ALÔ\" na contagem (3! = 6, não 6 − 1 = 5)."
+    },
+    "dica": "Quando são poucas letras (3 ou 4), além de aplicar o fatorial (3! = 6), você pode listar todas as possibilidades em 10 segundos para ter certeza absoluta!",
+    "visual": {
+      "type": "table",
+      "title": "Todos os 6 anagramas de \"ALÔ\" (3! = 3 × 2 × 1)",
+      "headers": ["1ª letra", "Anagrama 1", "Anagrama 2"],
+      "rows": [
+        ["Começa com A", "ALÔ", "AÔL"],
+        ["Começa com L", "LAÔ", "LÔA"],
+        ["Começa com Ô", "ÔAL", "ÔLA"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q14",
+    "ano": 2016,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": "Os medicamentos genéricos são medicamentos cujas patentes já expiraram, “contém o mesmo princípio ativo, na mesma dose e forma farmacêutica, é administrado pela mesma via e com a mesma indicação terapêutica do medicamento de referência (...) apresentando a mesma segurança”.\n\nAdaptado de: http://portal.anvisa.gov.br/wps/content/Anvisa+Portal/Anvisa/Inicio/Medicamentos/Assunto+de+Interesse/Medicamentos+genericos/Medicamento+generico.",
+    "imagem": null,
+    "enunciado": "Carlos Eduardo faz uso de medicamento que é fabricado pelos laboratórios A, B e C. Sabe-se que o medicamento fabricado pelo laboratório B é vendido por 20% menos que o fabricado pelo laboratório A, e que o preço do medicamento fabricado pelo laboratório C é 10% menor que o fabricado pelo laboratório B. Considerando que uma caixa com 30 comprimidos deste medicamento fabricado pelo laboratório A custa R$ 60,00, quanto custa a mesma quantidade deste medicamento fabricado pelo laboratório C?",
+    "alternativas": {
+      "A": "R$ 42,00",
+      "B": "R$ 43,20",
+      "C": "R$ 48,00",
+      "D": "R$ 52,80",
+      "E": "R$ 55,30"
+    },
+    "gabarito": "B",
+    "correcao": "Calculamos os descontos sucessivos passo a passo:\n1) Preço no laboratório A = R$ 60,00.\n2) Preço no laboratório B (20% menor que A):\n   20% de 60 = 0,20 × 60 = R$ 12,00  →  B = 60,00 − 12,00 = R$ 48,00.\n3) Preço no laboratório C (10% menor que B):\n   10% de 48 = 0,10 × 48 = R$ 4,80  →  C = 48,00 − 4,80 = R$ 43,20.\nPortanto, o medicamento do laboratório C custa R$ 43,20 (alternativa B).",
+    "explicacaoConteudo": "Descontos sucessivos NÃO se somam diretamente! Um desconto de 20% seguido de 10% sobre o novo preço equivale a multiplicar o valor inicial pelos fatores de redução:\nV_final = V_inicial × (1 − 0,20) × (1 − 0,10) = V_inicial × 0,80 × 0,90 = V_inicial × 0,72 (desconto total de 28%, e não de 30%).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Erro clássico de somar as porcentagens: 20% + 10% = 30% de desconto sobre R$ 60,00 (60 − 18 = R$ 42,00).",
+      "B": "Correta. 60 × 0,80 = 48,00; depois 48,00 × 0,90 = R$ 43,20.",
+      "C": "Incorreta. R$ 48,00 é o preço do laboratório B, faltando aplicar a redução de 10% para chegar ao laboratório C.",
+      "D": "Incorreta. Corresponde a 60 − 12% de 60, sem relação com o problema.",
+      "E": "Incorreta. Não resulta das porcentagens informadas."
+    },
+    "dica": "Descontos sucessivos NUNCA se somam! 20% + 10% ≠ 30% (a letra A é a armadilha clássica). Aplique um desconto por vez ou multiplique os fatores: 0,80 × 0,90 = 0,72.",
+    "visual": {
+      "type": "bar",
+      "title": "Comparação de preço entre os laboratórios (R$)",
+      "unit": "R$",
+      "labels": ["Laboratório A (base)", "Laboratório B (-20% de A)", "Laboratório C (-10% de B)"],
+      "values": [60, 48, 43.2],
+      "highlight": 2
+    }
+  },
+  {
+    "id": "2016-Q15",
+    "ano": 2016,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": "O mercado financeiro sofre mudanças diárias. Um dos reflexos pode ser observado na variação das unidades monetárias de diversos países. O gráfico abaixo mostra a variação do dólar na semana correspondente ao final do mês de setembro e início do mês de outubro de 2015.\n\nFonte: Adaptado de http://economia.uol.com.br/cotacoes/cambio/",
+    "imagem": "img/2016/p11_0.png",
+    "enunciado": "Um investidor comprou 20 dólares no dia 29/09 e mais 30 dólares no dia 01/10. Com base no gráfico, determine quantos reais investiu nas duas compras efetuadas.",
+    "alternativas": {
+      "A": "R$ 50,00",
+      "B": "R$ 200,00",
+      "C": "R$ 120,00",
+      "D": "R$ 201,50",
+      "E": "R$ 201,00"
+    },
+    "gabarito": "E",
+    "correcao": "Lendo atentamente a cotação do dólar no gráfico para cada data pedida:\n• Dia 29/Set: o ponto está exatamente sobre a linha 4,05 (R$ 4,05 por dólar).\n  Compra de 20 dólares: 20 × 4,05 = R$ 81,00.\n• Dia 01/Out: o ponto está exatamente sobre a linha 4 (R$ 4,00 por dólar).\n  Compra de 30 dólares: 30 × 4,00 = R$ 120,00.\n• Total investido nas duas compras: R$ 81,00 + R$ 120,00 = R$ 201,00.\nPortanto, a alternativa correta é (E).",
+    "explicacaoConteudo": "A leitura de gráficos de linha exige identificar corretamente os valores nos eixos horizontal (datas: 28/Set, 29/Set, 30/Set, 01/Out, 02/Out) e vertical (cotação em reais, com escala de 0,01 em 0,01 a partir de 3,90 até 4,06), multiplicando a cotação pela quantidade comprada em cada data.",
+    "analiseAlternativas": {
+      "A": "Incorreta. R$ 50,00 corresponde apenas à soma da quantidade de dólares (20 + 30 = 50 dólares), sem multiplicar pela cotação.",
+      "B": "Incorreta. Considera ambos os dias a R$ 4,00 (50 × 4,00 = 200,00), ignorando que em 29/Set o dólar estava a R$ 4,05.",
+      "C": "Incorreta. R$ 120,00 refere-se apenas à segunda compra (30 × 4,00), esquecendo a compra de 29/09.",
+      "D": "Incorreta. Resultado de erro na leitura do gráfico ou na multiplicação decimal.",
+      "E": "Correta. (20 × 4,05) + (30 × 4,00) = 81,00 + 120,00 = R$ 201,00."
+    },
+    "dica": "Em gráficos com eixo Y que não começa no zero (aqui começa em 3,90), trace o dedo na horizontal até a escala à esquerda para não errar nenhum centavo!",
+    "visual": {
+      "type": "line",
+      "title": "Cotação do dólar na semana (R$)",
+      "xLabel": "Data",
+      "yLabel": "R$/US$",
+      "points": [
+        {"x": "28/Set", "y": 4.01},
+        {"x": "29/Set", "y": 4.05},
+        {"x": "30/Set", "y": 3.96},
+        {"x": "01/Out", "y": 4.0},
+        {"x": "02/Out", "y": 3.95}
+      ]
+    }
+  },
+  {
+    "id": "2016-Q16",
+    "ano": 2016,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um professor de educação física deseja criar, num dos Campus do IFC, uma trilha para corrida e caminhada, informando, através de placas de sinalização, a distância total a ser percorrida. Para determinar esse valor o professor parte de um ponto A, percorre 800 metros para o norte, marcando assim o ponto B. Deste ponto percorre 600 metros para o leste, marcando o ponto C. Com conhecimentos matemáticos, consegue-se determinar, através de cálculos, quantos metros são necessários percorrer do ponto C ao ponto inicial A, em linha reta. Qual é o valor que o professor deverá colocar na placa de sinalização para indicar a distância, em metros, total a ser percorrida?",
+    "alternativas": {
+      "A": "1400 m",
+      "B": "2200 m",
+      "C": "1800 m",
+      "D": "1000 m",
+      "E": "2400 m"
+    },
+    "gabarito": "E",
+    "correcao": "Os deslocamentos Norte (AB = 800 m) e Leste (BC = 600 m) são perpendiculares (formam um ângulo de 90° em B). Assim, o trajeto fechado A → B → C → A forma um triângulo retângulo.\n1) Calculamos a distância em linha reta de C até A (hipotenusa) pelo Teorema de Pitágoras:\n   CA² = 800² + 600² = 640.000 + 360.000 = 1.000.000\n   CA = √1.000.000 = 1.000 m.\n   (Dica rápida: é o triângulo pitagórico 3-4-5 multiplicado por 200 → 600-800-1000!)\n2) Calculamos a distância TOTAL da trilha (perímetro completo A → B → C → A):\n   Total = 800 + 600 + 1.000 = 2.400 m.\nPortanto, a placa deverá indicar 2400 m (alternativa E).",
+    "explicacaoConteudo": "As direções cardeais Norte-Sul e Leste-Oeste são perpendiculares entre si (90°). Sempre que um problema descrever deslocamentos nessas duas direções e pedir a distância em linha reta de volta à origem, aplica-se o Teorema de Pitágoras (a² = b² + c²). Reconhecer a terna pitagórica clássica (3, 4, 5) e seus múltiplos — como (600, 800, 1000) — economiza muito tempo na prova.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 1400 m é apenas a soma dos trechos AB + BC (800 + 600), sem o retorno CA.",
+      "B": "Incorreta. Valor sem correspondência com o perímetro do triângulo retângulo.",
+      "C": "Incorreta. Valor incompatível com a hipotenusa 1000 m.",
+      "D": "Incorreta. Armadilha clássica! 1000 m é apenas o trecho de volta CA, mas a pergunta pede a distância TOTAL da trilha (AB + BC + CA).",
+      "E": "Correta. 800 + 600 + 1000 = 2400 m."
+    },
+    "dica": "Atenção ao comando final: ele não pediu só a distância de C a A (1000 m, letra D), e sim a distância TOTAL da trilha fechada (800 + 600 + 1000 = 2400 m)!",
+    "visual": {
+      "type": "diagram",
+      "kind": "pitagoras",
+      "title": "Trajeto da trilha no Campus (triângulo 600 - 800 - 1000)",
+      "params": {
+        "b": "AB = 800 m (N)",
+        "c": "BC = 600 m (L)",
+        "a": "CA = 1.000 m"
+      }
+    }
+  },
+  {
+    "id": "2016-Q17",
+    "ano": 2016,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A digestão é um processo essencial para os seres vivos, pois é responsável por fornecer as substâncias necessárias para o metabolismo, crescimento e desenvolvimento dos organismos. Sobre o sistema digestório humano, é correto afirmar que:",
+    "alternativas": {
+      "A": "O processo de digestão inicia-se no fígado, onde é produzida a saliva.",
+      "B": "O estômago é um órgão em forma de bolsa onde ocorre a digestão química de proteínas.",
+      "C": "A bile é produzida no esôfago e ajuda nos movimentos peristálticos.",
+      "D": "O pâncreas é responsável pela produção das fezes.",
+      "E": "O intestino delgado é um tubo inteiro, situado na região da garganta."
+    },
+    "gabarito": "B",
+    "correcao": "O estômago é um órgão muscular em forma de bolsa que secreta o suco gástrico (rico em ácido clorídrico e na enzima pepsina), promovendo a digestão química inicial das proteínas (quebrando-as em peptídeos menores) e transformando o bolo alimentar no quimo. Portanto, a alternativa correta é (B).",
+    "explicacaoConteudo": "Resumo das funções dos órgãos do sistema digestório humano:\n• Boca: início da digestão (mastigação mecânica + saliva com amilase salivar/ptialina, que digere amido).\n• Esôfago: conduz o bolo alimentar da faringe ao estômago por movimentos peristálticos.\n• Estômago: bolsa muscular onde o suco gástrico (HCl + pepsina) digere proteínas.\n• Fígado: produz a bile (armazenada na vesícula biliar), que emulsifica gorduras no duodeno.\n• Pâncreas: produz o suco pancreático (enzimas digestivas) e hormônios (insulina/glucagon).\n• Intestino delgado: principal local de digestão final e absorção de nutrientes.\n• Intestino grosso: absorve água e sais minerais e forma as fezes.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A digestão inicia-se na BOCA, onde as glândulas salivares produzem a saliva (não no fígado).",
+      "B": "Correta. O estômago é um órgão em forma de bolsa que realiza a digestão química de proteínas via pepsina e ácido clorídrico.",
+      "C": "Incorreta. A bile é produzida no FÍGADO e atua na emulsificação de gorduras no duodeno (intestino delgado), não no esôfago.",
+      "D": "Incorreta. A formação das fezes ocorre no INTESTINO GROSSO; o pâncreas produz enzimas digestivas e hormônios.",
+      "E": "Incorreta. O intestino delgado fica na cavidade abdominal (entre o estômago e o intestino grosso), não na garganta (faringe/esôfago)."
+    },
+    "dica": "Associe cada órgão à sua função-chave: Boca = amido (saliva); Estômago = proteínas (pepsina + HCl); Fígado = bile (gorduras); Intestino delgado = absorção de nutrientes; Intestino grosso = absorção de água e formação das fezes.",
+    "visual": {
+      "type": "table",
+      "title": "Órgãos do Sistema Digestório e suas funções",
+      "headers": ["Órgão", "Secreção / ação principal", "Alvo principal"],
+      "rows": [
+        ["Boca", "Mastigação + saliva (amilase salivar)", "Carboidratos (amido)"],
+        ["Estômago", "Suco gástrico (HCl + pepsina)", "Proteínas"],
+        ["Fígado", "Produz bile (sem enzimas)", "Emulsifica lipídios (gorduras)"],
+        ["Intestino delgado", "Suco entérico + pancreático + vilosidades", "Digestão final e absorção"],
+        ["Intestino grosso", "Reabsorção de água e sais", "Formação das fezes"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q18",
+    "ano": 2016,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": "Charge de Duke (www.dukechargista.com.br): dois mosquitos conversam e um diz ao outro: \"NÃO SE PREOCUPE! EM PERÍODO DE CHUVA, NOSSO EMPREGO TÁ GARANTIDO!!!\"",
+    "imagem": "img/2016/p13_0.jpeg",
+    "enunciado": "Observe a Figura abaixo:\nFonte: http://www.leoquintino.com.br/\nA dengue é uma doença epidêmica, mas é possível reduzir o número de casos com medidas simples. Todas as opções abaixo são formas de conter a proliferação do mosquito transmissor da dengue, EXCETO:",
+    "alternativas": {
+      "A": "Regar bromélias com uma mistura de 1 litro de água e uma colher de água sanitária.",
+      "B": "Colocar garrafas e vasilhames com o bocal virado para baixo.",
+      "C": "Não deixar água parada em pneus fora de uso.",
+      "D": "Evitar a construção de casas de pau-a-pique, pois são locais onde o mosquito se aloja para reprodução.",
+      "E": "Desativar piscinas não utilizadas, retirando toda água."
+    },
+    "gabarito": "D",
+    "correcao": "O enunciado pede a alternativa INCORRETA (\"EXCETO\") sobre o controle do mosquito Aedes aegypti, transmissor da dengue (além de Zika e Chikungunya). Como a fêmea do Aedes deposita seus ovos em recipientes com água parada, todas as medidas de eliminação ou tratamento de água parada combatem o mosquito. Já evitar casas de pau-a-pique (feitas de barro e madeira, cheias de frestas) é uma medida de prevenção contra o inseto BARBEIRO (Triatoma infestans), transmissor da Doença de Chagas — e não contra o mosquito da dengue! Portanto, a exceção é a alternativa (D).",
+    "explicacaoConteudo": "Comparação importante de saúde pública no IFC:\n• Dengue (vírus; vetor: mosquito Aedes aegypti): reproduz-se em água limpa e parada (pneus, garrafas, calhas, pratos de plantas, bromélias, piscinas sem cloro).\n• Doença de Chagas (protozoário Trypanosoma cruzi; vetor: percevejo barbeiro): aloja-se em frestas de casas de pau-a-pique (taipa) e sai à noite para sugar sangue.",
+    "analiseAlternativas": {
+      "A": "Incorreta (é medida válida contra a dengue). Bromélias acumulam água nas folhas; a solução diluída de água sanitária impede o desenvolvimento das larvas.",
+      "B": "Incorreta (é medida válida contra a dengue). Garrafas viradas para baixo não acumulam água da chuva.",
+      "C": "Incorreta (é medida válida contra a dengue). Pneus velhos acumulam água parada e são um dos principais criadouros do Aedes.",
+      "D": "Correta (é a EXCEÇÃO pedida). Casas de pau-a-pique abrigam o inseto barbeiro (Doença de Chagas), não o mosquito da dengue.",
+      "E": "Incorreta (é medida válida contra a dengue). Retirar a água de piscinas desativadas elimina o criadouro."
+    },
+    "dica": "Questão com \"EXCETO\" pede a opção FALSA para o tema: sempre que aparecer \"casas de pau-a-pique\" em provas de Ciências, lembre do BARBEIRO (Doença de Chagas), nunca da dengue!",
+    "visual": {
+      "type": "table",
+      "title": "Dengue × Doença de Chagas (pegadinha clássica de vetores)",
+      "headers": ["Doença", "Agente causador", "Vetor", "Onde se aloja / reproduz", "Prevenção principal"],
+      "rows": [
+        ["Dengue", "Vírus (arbovírus)", "Mosquito Aedes aegypti", "Água limpa e parada", "Eliminar focos de água parada"],
+        ["Doença de Chagas", "Protozoário (Trypanosoma cruzi)", "Percevejo barbeiro", "Frestas de casas de pau-a-pique", "Substituir casas de taipa por alvenaria"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q19",
+    "ano": 2016,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A energia nuclear, obtida a partir da energia do núcleo de um átomo, é uma das alternativas para a produção de energia elétrica. Esse tipo de energia vem sendo defendida por alguns estudiosos como vantajosa por não gerar gases agravadores do efeito estufa e muito menos a utilização de combustíveis ameaçados de esgotamento, como é o caso dos combustíveis fósseis. Considerando as regiões do átomo, na região do núcleo de um átomo encontram-se:",
+    "alternativas": {
+      "A": "Prótons e Nêutrons",
+      "B": "Elétrons e Nêutrons",
+      "C": "Partículas neutras e Partículas negativas",
+      "D": "Elétrons e Prótons",
+      "E": "Partículas Negativas e Partículas Positivas"
+    },
+    "gabarito": "A",
+    "correcao": "Na estrutura atômica (modelo de Rutherford-Bohr), o átomo divide-se em duas regiões:\n1) Núcleo atômico (região central, muito pequena e densa): concentra praticamente toda a massa do átomo e é formado por PRÓTONS (carga elétrica positiva, +1) e NÊUTRONS (sem carga elétrica, carga 0).\n2) Eletrosfera (região externa): onde orbitam os ELÉTRONS (carga elétrica negativa, −1).\nPortanto, no núcleo encontram-se prótons e nêutrons (alternativa A).",
+    "explicacaoConteudo": "Partículas subatômicas fundamentais:\n• Próton (p⁺): no núcleo, carga positiva (+1), define o número atômico (Z) e o elemento químico.\n• Nêutron (n⁰): no núcleo, carga nula (0), ajuda a estabilizar o núcleo (A = Z + N).\n• Elétron (e⁻): na eletrosfera, carga negativa (−1), responsável pelas ligações químicas e pela corrente elétrica.",
+    "analiseAlternativas": {
+      "A": "Correta. O núcleo atômico é composto exclusivamente por prótons (+) e nêutrons (0).",
+      "B": "Incorreta. Elétrons ficam na eletrosfera, não no núcleo.",
+      "C": "Incorreta. \"Partículas negativas\" são os elétrons, que ficam na eletrosfera.",
+      "D": "Incorreta. Elétrons ficam na eletrosfera; no núcleo estão prótons e nêutrons.",
+      "E": "Incorreta. No núcleo há partículas positivas (prótons) e neutras (nêutrons), não negativas."
+    },
+    "dica": "Macete: Núcleo tem P e N (Prótons e Nêutrons = carga positiva + neutra). Eletrosfera tem E (Elétrons = carga negativa).",
+    "visual": {
+      "type": "diagram",
+      "kind": "atomo",
+      "title": "Regiões e partículas do átomo"
+    }
+  },
+  {
+    "id": "2016-Q20",
+    "ano": 2016,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria: Estados, Átomos, Reações",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O ciclo da água ou ciclo hidrológico é a contínua circulação da água em nosso planeta. São transformações físicas entre os estados da matéria: sólido, líquido e gasoso. Sob resfriamento contínuo, o estado gasoso transforma-se em líquido e, posteriormente, o líquido em sólido. As duas mudanças de estado mencionadas são denominadas, respectivamente:",
+    "alternativas": {
+      "A": "Vaporização e Solidificação",
+      "B": "Solidificação e Vaporização",
+      "C": "Condensação e Solidificação",
+      "D": "Fusão e Solidificação",
+      "E": "Condensação e Fusão"
+    },
+    "gabarito": "C",
+    "correcao": "Analisando as duas mudanças de estado por resfriamento (perda de calor) na ordem pedida:\n1) Gasoso → Líquido: denomina-se CONDENSAÇÃO (ou liquefação), como ocorre na formação das nuvens e do orvalho.\n2) Líquido → Sólido: denomina-se SOLIDIFICAÇÃO, como no congelamento da água em gelo.\nRespectivamente, temos Condensação e Solidificação (alternativa C).",
+    "explicacaoConteudo": "Mudanças de estado físico da matéria:\n• Por aquecimento (absorção de calor): Sólido → Líquido (Fusão); Líquido → Gasoso (Vaporização: evaporação, ebulição ou calefação); Sólido → Gasoso (Sublimação).\n• Por resfriamento (liberação de calor): Gasoso → Líquido (Condensação ou Liquefação); Líquido → Sólido (Solidificação); Gasoso → Sólido (Ressublimação ou Sublimação inversa).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Vaporização é o contrário (líquido → gasoso, por aquecimento).",
+      "B": "Incorreta. Além de inverter a ordem, traz vaporização (aquecimento) em vez de condensação.",
+      "C": "Correta. Gasoso → Líquido = Condensação; Líquido → Sólido = Solidificação.",
+      "D": "Incorreta. Fusão é a passagem do sólido para o líquido (aquecimento).",
+      "E": "Incorreta. Acerta a primeira (Condensação), mas erra a segunda (Fusão é sólido → líquido, não líquido → sólido)."
+    },
+    "dica": "Resfriamento = as moléculas se aproximam e perdem energia: Vapor se CONDENSA em líquido (nuvens) → Líquido se SOLIDIFICA em gelo.",
+    "visual": {
+      "type": "table",
+      "title": "Mudanças de estado físico da matéria",
+      "headers": ["Transformação", "Processo", "Troca térmica"],
+      "rows": [
+        ["Sólido → Líquido", "Fusão", "Recebe calor (aquecimento)"],
+        ["Líquido → Gasoso", "Vaporização", "Recebe calor (aquecimento)"],
+        ["Gasoso → Líquido", "Condensação / Liquefação", "Perde calor (resfriamento)"],
+        ["Líquido → Sólido", "Solidificação", "Perde calor (resfriamento)"],
+        ["Sólido ↔ Gasoso", "Sublimação", "Direta sem passar pelo líquido"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q21",
+    "ano": 2016,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2b",
+    "topico": "Ecologia e Meio Ambiente",
+    "textoApoio": "Charge de Jean Galvão com dois quadros:\n• 1912: Navio TITANIC prestes a colidir com um imenso iceberg no oceano.\n• 2012: Um navio moderno passa pelo oceano aberto, sem icebergs, e o capitão observa apenas um urso polar equilibrado sobre um minúsculo bloco de gelo derretendo.\n\nDisponível em: https://peripeciasdavida.wordpress.com/. Acesso em: 07 jun. 2015.",
+    "imagem": "img/2016/p15_0.jpeg",
+    "enunciado": "A discussão retratada na tirinha acima nos alerta para um fenômeno provocado principalmente pela queima de combustíveis fósseis. O fenômeno ao qual a tirinha faz referência é o (a):",
+    "alternativas": {
+      "A": "Efeito estufa",
+      "B": "Pororoca",
+      "C": "Aurora Boreal",
+      "D": "El Niño",
+      "E": "Chuva ácida"
+    },
+    "gabarito": "A",
+    "correcao": "A charge compara o ano de 1912 (quando havia gigantescos icebergs no Atlântico Norte, como o que afundou o Titanic) com o ano de 2012 (em que restam apenas pequenos fragmentos de gelo com um urso polar ameaçado). Isso retrata o derretimento das calotas polares e geleiras causado pelo aquecimento global, decorrente da intensificação do EFEITO ESTUFA pela emissão de gases (como o CO₂) na queima de combustíveis fósseis (petróleo, carvão mineral e gás natural). Alternativa correta: (A).",
+    "explicacaoConteudo": "O efeito estufa é um fenômeno natural que retém parte do calor solar na atmosfera e mantém a Terra habitável. Porém, a queima excessiva de combustíveis fósseis e o desmatamento aumentam a concentração de gases do efeito estufa (CO₂, CH₄, N₂O), intensificando o aquecimento global, que provoca o degelo das regiões polares, a elevação do nível dos oceanos e a perda de habitat de espécies como o urso polar.",
+    "analiseAlternativas": {
+      "A": "Correta. A intensificação do efeito estufa pela queima de combustíveis fósseis causa aquecimento global e derretimento dos gelos polares.",
+      "B": "Incorreta. Pororoca é o encontro violento das águas do mar com as águas de um rio (como o Amazonas), sem relação com degelo.",
+      "C": "Incorreta. Aurora Boreal é um fenômeno luminoso atmosférico causado pela interação do vento solar com o campo magnético terrestre.",
+      "D": "Incorreta. El Niño é um fenômeno natural periódico de aquecimento anormal das águas do Oceano Pacífico Equatorial.",
+      "E": "Incorreta. Embora a chuva ácida também seja causada pela queima de combustíveis fósseis (óxidos de enxofre e nitrogênio), ela provoca acidificação de solos/rios e corrosão, não o derretimento de icebergs mostrado na charge."
+    },
+    "dica": "Sempre que aparecer charge com urso polar em bloquinho de gelo derretendo ou comparação de geleiras ao longo dos anos, a resposta aponta para aquecimento global / intensificação do efeito estufa.",
+    "visual": {
+      "type": "formula",
+      "title": "Relação: Combustíveis fósseis → Degelo polar",
+      "steps": [
+        "1) Queima de petróleo, carvão e gás natural libera excesso de CO₂ na atmosfera",
+        "2) Mais gases retêm maior quantidade de radiação infravermelha (intensificação do Efeito Estufa)",
+        "3) Aumento da temperatura média global acelera o derretimento das calotas polares e geleiras"
+      ],
+      "highlight": "Efeito estufa intensificado = Aquecimento Global e degelo"
+    }
+  },
+  {
+    "id": "2016-Q22",
+    "ano": 2016,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": "Ilustração de um automóvel colidindo a 60 km/h: o motorista, usando cinto de segurança, permanece preso ao banco, enquanto o passageiro do banco traseiro, sem cinto de segurança, é arremessado para a frente (\"15x o peso do ocupante\").\n\nFonte: https://www.youtube.com/watch?v=E664H6ZMUe8",
+    "imagem": "img/2016/p16_0.jpeg",
+    "enunciado": "A lei 9.503 que trata do Código de Trânsito Brasileiro estabelece no artigo n°65 que “É obrigatório o uso do cinto de segurança para condutor e passageiros em todas as vias do território nacional”. Quando um passageiro no banco traseiro não segue as normas de segurança estabelecidas em lei, fica sujeito, em caso de freadas bruscas, a “continuar em movimento retilíneo e uniforme”, sofrendo o impacto contra o banco dianteiro do veículo. A lei que explica esse fenômeno é denominada de:",
+    "alternativas": {
+      "A": "Lei da Ação e Reação",
+      "B": "Lei da Inércia",
+      "C": "Lei de Trânsito",
+      "D": "Lei da Gravidade",
+      "E": "Lei do Impacto"
+    },
+    "gabarito": "B",
+    "correcao": "O próprio enunciado dá a definição literal da 1ª Lei de Newton, conhecida como LEI DA INÉRCIA: todo corpo tende a permanecer em repouso ou em movimento retilíneo e uniforme (MRU) a menos que uma força resultante atue sobre ele. Quando o carro freia ou colide bruscamente, o veículo para, mas o passageiro sem cinto tende a continuar com a velocidade de 60 km/h que já possuía, sendo projetado contra o banco dianteiro. O cinto de segurança fornece a força necessária para desacelerar o passageiro junto com o carro. Alternativa correta: (B).",
+    "explicacaoConteudo": "As Três Leis de Newton na Mecânica:\n1ª Lei (Lei da Inércia): um corpo livre de força resultante permanece em repouso ou em MRU (ex.: passageiro arremessado para a frente em freada; uso de cinto e encosto de cabeça).\n2ª Lei (Princípio Fundamental da Dinâmica): F_R = m · a.\n3ª Lei (Ação e Reação): a toda ação corresponde uma reação de mesma intensidade, mesma direção e sentido oposto, aplicada em corpos distintos.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A 3ª Lei de Newton (Ação e Reação) explica pares de forças entre dois corpos interagindo (como o foguete e os gases), não a tendência de continuar em movimento retilíneo uniforme.",
+      "B": "Correta. \"Continuar em movimento retilíneo e uniforme\" é o enunciado direto da 1ª Lei de Newton — Lei da Inércia.",
+      "C": "Incorreta. O Código de Trânsito é uma lei jurídica; o fenômeno físico é explicado pela Lei da Inércia.",
+      "D": "Incorreta. A gravidade atua na direção vertical (atração pela Terra), não explica o arremesso horizontal para a frente na freada.",
+      "E": "Incorreta. Não existe essa denominação entre as leis da Mecânica."
+    },
+    "dica": "Viu no enunciado as palavras \"continuar em movimento retilíneo e uniforme\", \"freada brusca\", \"cinto de segurança\" ou \"ônibus arranca e passageiro cai para trás\"? É 100% Lei da Inércia (1ª Lei de Newton)!",
+    "visual": {
+      "type": "table",
+      "title": "As 3 Leis de Newton aplicadas ao cotidiano",
+      "headers": ["Lei de Newton", "Nome", "Conceito central", "Exemplo clássico"],
+      "rows": [
+        ["1ª Lei", "Lei da Inércia", "Tendência de manter repouso ou MRU", "Cinto de segurança na freada brusca"],
+        ["2ª Lei", "Princípio da Dinâmica", "F = m · a (força gera aceleração)", "Empurrar um carrinho cheio exige mais força"],
+        ["3ª Lei", "Ação e Reação", "Forças em pares, sentidos opostos, corpos distintos", "Propulsão de foguete / remo na água"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q23",
+    "ano": 2016,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "Sobre um período da geopolítica mundial no século XX, o historiador britânico Eric Hobsbawm (1917 – 2012) em seu livro “A era dos extremos – O breve século XX”, escreveu: “A Segunda Guerra Mundial mal terminara quando a humanidade mergulhou no que se pode encarar, razoavelmente, como uma Terceira Guerra Mundial, embora uma guerra muito peculiar” (1995:223).\n\nFonte: Hobsbawm, E. A era dos extremos: O breve século XX. São Paulo: Companhia das Letras, 1995.",
+    "imagem": null,
+    "enunciado": "Sobre a afirmação do historiador a respeito de uma guerra muito peculiar, podemos afirmar que:",
+    "alternativas": {
+      "A": "Trata-se de uma guerra cibernética, protagonizada pela China e Cuba, por meio de hackers, para obter informações estratégicas na rede mundial de computadores.",
+      "B": "Trata-se de uma guerra convencional que ocorreu entre as principais potências militares daquela época (EUA e URSS), protagonizadas na Ásia.",
+      "C": "Trata-se de uma guerra de tensões, denominada também de Guerra Fria, onde a qualquer momento um ataque nuclear poderia acontecer.",
+      "D": "Trata-se de uma guerra moderna, com a utilização de equipamentos de alta tecnologia, operando em lugares estratégicos como Iraque e Arábia Saudita.",
+      "E": "Trata-se de uma guerra convencional que aconteceu na América Latina e África, na qual os países aliados à URSS lutaram contra os extremistas islâmicos."
+    },
+    "gabarito": "C",
+    "correcao": "Logo após o fim da Segunda Guerra Mundial (1945), o mundo dividiu-se em dois blocos antagônicos liderados pelos Estados Unidos (capitalista) e pela União Soviética — URSS (socialista). Esse período (1947–1991) ficou conhecido como GUERRA FRIA: uma \"guerra muito peculiar\" porque nunca houve confronto militar direto e declarado entre EUA e URSS, mas sim uma intensa guerra ideológica, diplomática, corrida espacial e corrida armamentista nuclear sob constante risco de destruição mútua (\"a qualquer momento um ataque nuclear poderia acontecer\"). Alternativa correta: (C).",
+    "explicacaoConteudo": "Características principais da Guerra Fria (1947–1991):\n• Ordem mundial bipolar (EUA × URSS), simbolizada pela \"Cortina de Ferro\" e pelo Muro de Berlim (1961–1989).\n• Corrida armamentista nuclear (equilíbrio do terror — MAD) e corrida espacial.\n• Alianças militares: OTAN (bloco ocidental/capitalista) × Pacto de Varsóvia (bloco soviético/socialista).\n• Conflitos indiretos (guerras por procuração): Guerra da Coreia (1950–1953), Crise dos Mísseis em Cuba (1962), Guerra do Vietnã (1955–1975).",
+    "analiseAlternativas": {
+      "A": "Incorreta. Em 1945 (logo após a 2ª Guerra Mundial) não existia internet nem guerra cibernética, e os protagonistas eram EUA e URSS.",
+      "B": "Incorreta. Não foi uma guerra convencional direta entre as tropas dos EUA e da URSS (por isso chamou-se Guerra \"Fria\").",
+      "C": "Correta. Descreve com precisão a Guerra Fria: tensão geopolítica permanente e ameaça nuclear iminente após 1945.",
+      "D": "Incorreta. Refere-se à Guerra do Golfo (1990–1991) ou à Guerra do Iraque (2003), já no fim ou depois da Guerra Fria.",
+      "E": "Incorreta. Não houve guerra convencional conjunta da URSS contra extremistas islâmicos na América Latina e África (a invasão soviética ao Afeganistão em 1979 foi um caso específico na Ásia Central)."
+    },
+    "dica": "Ficou com dúvida quando o texto cita \"após a Segunda Guerra Mundial\" + \"guerra peculiar\"? É a definição clássica de Guerra Fria: sem combate direto entre EUA e URSS, mas com tensão nuclear constante!",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos da Guerra Fria (1945–1991)",
+      "events": [
+        {"year": "1945", "label": "Fim da 2ª Guerra Mundial e início da bipolaridade EUA × URSS"},
+        {"year": "1949", "label": "Criação da OTAN e primeiro teste nuclear soviético"},
+        {"year": "1961", "label": "Construção do Muro de Berlim"},
+        {"year": "1962", "label": "Crise dos Mísseis em Cuba (pico da tensão nuclear)"},
+        {"year": "1989–1991", "label": "Queda do Muro de Berlim e dissolução da URSS"}
+      ]
+    }
+  },
+  {
+    "id": "2016-Q24",
+    "ano": 2016,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": "Pelo campeonato brasileiro de futebol, haverá uma partida oficial no Estádio Orlando Scarpelli, onde o time Figueirense será o anfitrião e receberá o time da Chapecoense como visitante.\nO time da Chapecoense freta um avião que decola do aeroporto Serafin Enoss Bertasso em Chapecó-SC, com destino final ao aeroporto Hercílio Luz em Florianópolis-SC. Sabe-se que o avião faz um voo único, decolagem-aterrisagem, de 50 minutos, sem paradas e sem desvio de rota.\n\nFonte do mapa: http://www.sie.sc.gov.br/conteudo/aeroviario",
+    "imagem": "img/2016/p18_0.jpeg",
+    "enunciado": "Com base no texto e no mapa, o destino final desta aeronave terá como ponto de referência o:",
+    "alternativas": {
+      "A": "Sul",
+      "B": "Oeste",
+      "C": "Leste",
+      "D": "Norte",
+      "E": "Noroeste"
+    },
+    "gabarito": "C",
+    "correcao": "Observando o mapa \"Aeroportos de Santa Catarina\" e sua seta de orientação indicando o Norte (N) para cima:\n• Chapecó (ponto de partida) localiza-se na porção Oeste do estado de Santa Catarina (à esquerda no mapa).\n• Florianópolis (destino final) localiza-se no litoral, na porção Leste do estado (à direita no mapa).\nDeslocando-se em linha reta de Chapecó para Florianópolis (da esquerda para a direita, ligeiramente para baixo/sudeste, mas tendo o litoral/Leste como grande ponto cardeal de referência entre as opções), o sentido da viagem tem como ponto cardeal de referência o LESTE (alternativa C).",
+    "explicacaoConteudo": "Em Cartografia, a orientação no mapa é determinada pela rosa dos ventos ou pela seta indicativa do Norte (N):\n• Com o Norte para cima: Sul fica para baixo, Leste (Oriente) fica à direita e Oeste (Ocidente) fica à esquerda.\n• Pontos colaterais: Nordeste (NE), Sudeste (SE), Sudoeste (SO) e Noroeste (NO).\nEm Santa Catarina, o Oeste catarinense (Chapecó, São Miguel do Oeste) fica na parte ocidental, enquanto a capital Florianópolis e o litoral ficam a Leste.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Ir para o Sul seria deslocar-se em direção ao Rio Grande do Sul (como para Lages ou Criciúma/Jaguaruna a partir do norte), não atravessar o estado do Oeste para o litoral.",
+      "B": "Incorreta. Oeste é a origem (Chapecó fica no Oeste catarinense); quem sai do Oeste rumo ao litoral vai para o Leste.",
+      "C": "Correta. Com o Norte apontando para cima, deslocar-se de Chapecó (esquerda) para Florianópolis (direita/litoral) segue a direção Leste.",
+      "D": "Incorreta. Norte apontaria em direção ao Paraná.",
+      "E": "Incorreta. Noroeste seria o sentido inverso aproximado (de Florianópolis rumo a Dionísio Cerqueira / São Miguel do Oeste)."
+    },
+    "dica": "Sempre confira a seta do Norte (N) no mapa! Com o N para cima, lembre do macete \"N-S-L-O\": Norte em cima, Sul embaixo, Leste à direita (onde nasce o sol no litoral brasileiro) e Oeste à esquerda.",
+    "visual": {
+      "type": "table",
+      "title": "Orientação geográfica entre as regiões de Santa Catarina",
+      "headers": ["Cidade", "Posição no mapa de SC", "Sentido do voo"],
+      "rows": [
+        ["Chapecó (Origem)", "Oeste catarinense (esquerda)", "Ponto de partida"],
+        ["Florianópolis (Destino)", "Litoral / Leste (direita)", "Rumo ao LESTE (ponto cardeal)"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q25",
+    "ano": 2016,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "O acesso à água potável e segura é um direito humano essencial, fundamental e universal, porque determina a sobrevivência das pessoas e, portanto, é condição para o exercício dos outros direitos humanos. Entretanto nota-se um desperdício de água não só nos países desenvolvidos, mas também naqueles em vias de desenvolvimento que possuem grandes reservas. Isto mostra que o problema da água é, em parte, uma questão educativa e cultural, porque não há consciência da gravidade destes comportamentos num contexto de grande desigualdade.\n\nFonte do texto: FRANCISCO. Laudato Si. Carta Encíclica. Vaticano, 18 de junho de 2015. p. 24.\nFonte do gráfico: Organizado com base nos dados de UNICEF / OMS (2013).",
+    "imagem": "img/2016/p19_chart.png",
+    "enunciado": "A partir da análise do texto do Papa Francisco e do gráfico acima, assinale a alternativa correta:",
+    "alternativas": {
+      "A": "O gráfico apresenta informações que não confirmam as ideias contidas no texto porque traz como exemplo a área desértica da África Subsaariana, onde não é possível consumir água potável.",
+      "B": "O gráfico apresenta informações que confirmam as ideias presentes no texto e o Japão é o exemplo de país em desenvolvimento, com grandes reservas e pequeno consumo de água potável.",
+      "C": "O gráfico apresenta informações que não confirmam as ideias defendidas no texto porque o consumo de água por habitante no Brasil ainda é baixo quando comparado ao recomendado pela OMS.",
+      "D": "O gráfico apresenta informações que confirmam as ideias presentes no texto e os dois países com maior consumo de água potável por habitante encontram-se na América Anglo Saxônica",
+      "E": "O gráfico apresenta informações que não tem relação com as ideias contidas no texto, porque a água é um bem natural e, portanto, seu consumo não pode ser considerado desperdício."
+    },
+    "gabarito": "D",
+    "correcao": "Relacionando o texto da Encíclica \"Laudato Si\" com os dados do gráfico (Consumo de Água Potável em litros/habitante/dia):\n• A OMS recomenda 50 L/hab/dia.\n• Países desenvolvidos consomem muito acima disso: Canadá (600 L), Estados Unidos (350 L), Japão (350 L) e Europa (200 L).\n• O Brasil, país em desenvolvimento com grandes reservas hídricas, consome 187 L/hab/dia (quase 4 vezes o recomendado pela OMS), enquanto a África Subsaariana consome apenas 20 L/hab/dia (abaixo do mínimo recomendado) — confirmando a \"grande desigualdade\" e o \"desperdício\" citados no texto.\n• Os dois países com maior consumo no gráfico são Canadá (600 L) e Estados Unidos (350 L, empatado com o Japão no 2º lugar), ambos localizados na América Anglo-Saxônica (América do Norte de colonização majoritariamente inglesa/francesa).\nPortanto, a alternativa correta é (D).",
+    "explicacaoConteudo": "Na Geografia Humana, a América pode ser regionalizada por critério histórico-cultural e econômico em:\n• América Anglo-Saxônica: Estados Unidos e Canadá (países desenvolvidos, de língua predominante inglesa, com altíssimos padrões de consumo de recursos naturais).\n• América Latina: México, América Central e América do Sul (países em desenvolvimento de colonização ibérica/latina).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A África Subsaariana consome 20 L/hab/dia (há consumo, porém muito abaixo dos 50 L recomendados pela OMS), o que justamente confirma a desigualdade citada no texto.",
+      "B": "Incorreta. O Japão é um país DESENVOLVIDO (não \"em desenvolvimento\") e apresenta consumo altíssimo (350 L/hab/dia, 7× o recomendado).",
+      "C": "Incorreta. O Brasil consome 187 L/hab/dia — quase 4 vezes MAIS que os 50 L recomendados pela OMS.",
+      "D": "Correta. O gráfico confirma o desperdício nos países ricos e emergentes e a desigualdade frente à África Subsaariana; Canadá (600 L) e EUA (350 L) estão na América Anglo-Saxônica.",
+      "E": "Incorreta. O consumo excessivo e desigual de um recurso finito e essencial gera escassez e caracteriza desperdício, tema central do texto."
+    },
+    "dica": "Leia os números do gráfico com calma: Recomendado OMS = 50 L; Brasil = 187 L (não é baixo!); Japão = 350 L (país desenvolvido!). Canadá (600) e EUA (350) = América Anglo-Saxônica.",
+    "visual": {
+      "type": "bar",
+      "title": "Consumo de água potável (Litros por habitante/dia)",
+      "unit": "L",
+      "labels": ["Canadá", "Estados Unidos", "Japão", "Europa", "Brasil", "Recomendado (OMS)", "África Subsaariana"],
+      "values": [600, 350, 350, 200, 187, 50, 20],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2016-Q26",
+    "ano": 2016,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil: Biomas, Urbanização, Campo",
+    "textoApoio": "O ano de 2015 foi declarado pela ONU- Organização das Nações Unidas, como o “Ano Internacional do Solo”. A entidade espera que a iniciativa possa mobilizar a sociedade sobre a importância dos solos como parte fundamental para o equilíbrio ambiental e para subsistência de muitos povos. O Brasil é um país continental com um grande potencial agrícola. O uso do solo de uma forma consciente e com cuidados de manejo, ajudará a preservar o solo e promover um maior equilíbrio ambiental.\n\nFonte: http://www.spcs.pt/index.php?/Galeria/Dia-do-Solo-Ano-Internacional-dos-Solos-2015 - Acessado em Julho/2015.",
+    "imagem": "img/2016/p20_0.png",
+    "enunciado": "Sobre os solos do Brasil assinale a alternativa correta:",
+    "alternativas": {
+      "A": "O tipo de solo da região sul do país é o Terra Roxa. Solo fértil de formação vulcânica.",
+      "B": "Os solos da região norte do país são altamente férteis o que explica a grande floresta densa na região.",
+      "C": "Os solos da região centro-oeste do país apresentam alta fertilidade. Solos muito utilizados para a agropecuária, com destaque para a produção de açúcar e café.",
+      "D": "Os solos do litoral do nordeste brasileiro são de baixa fertilidade. Solos pedregosos devido ao baixo índice pluviométrico (chuva).",
+      "E": "A região Sudeste do país apresenta solos de baixíssima fertilidade, o que explica a região ter investido na produção industrial em detrimento da agropecuária."
+    },
+    "gabarito": "ANULADA",
+    "correcao": "⚠️ QUESTÃO ANULADA OFICIALMENTE PELO IFC.\nMotivo da anulação: enquanto as alternativas (B), (C), (D) e (E) contêm erros geográficos graves e explícitos sobre a pedologia brasileira, a alternativa (A) — provável gabarito preliminar — incorre em generalização incorreta ao afirmar que \"o tipo de solo da região sul do país é o Terra Roxa\".\nNa realidade, a Terra Roxa (nitossolo/latossolo roxo originado da decomposição do basalto vulcânico da Bacia do Paraná) ocorre em manchas específicas do Norte/Oeste do Paraná, Oeste de Santa Catarina e Norte do Rio Grande do Sul, além de ser muito famosa no interior de São Paulo e sul de Mato Grosso do Sul — mas NÃO é \"o\" tipo de solo exclusivo nem predominante de toda a Região Sul, que apresenta grande diversidade de solos (cambissolos, argissolos, latossolos, solos arenosos dos Pampas etc.). Por não haver nenhuma alternativa totalmente correta do ponto de vista científico, a questão foi anulada após recursos.",
+    "explicacaoConteudo": "Principais solos do Brasil cobrados em vestibulares e no IFC:\n• Terra Roxa (Nitossolo Vermelho): solo muito fértil de origem vulcânica (basalto), presente principalmente em SP, PR, oeste de SC, norte do RS e sul de MS; muito associado à cafeicultura e à agricultura de grãos.\n• Massapê: solo escuro e fértil formado pela decomposição de calcário e gnaisse no litoral úmido do Nordeste (Zona da Mata), base histórica da cana-de-açúcar.\n• Solos da Amazônia (Norte): em geral ácidos e pobres em nutrientes (latossolos/argissolos lixiviados); a floresta se mantém graças à ciclagem contínua da matéria orgânica (serrapilheira/húmus).\n• Solos do Cerrado (Centro-Oeste): naturalmente ácidos e pobres, mas corrigidos com calagem e adubação para grande produção de soja, milho e pecuária.",
+    "analiseAlternativas": {
+      "A": "Motivo da anulação (generalização imprecisa). É verdade que a Terra Roxa é fértil e de origem vulcânica (basalto), mas ela não é \"o\" solo de toda a Região Sul (ocorre também fortemente em SP/MS, e o Sul possui muitos outros tipos de solo).",
+      "B": "Incorreta. Os solos amazônicos têm baixa fertilidade natural; a floresta exuberante depende da rápida reciclagem de nutrientes da própria vegetação (serrapilheira).",
+      "C": "Incorreta. Os solos do Centro-Oeste (Cerrado) são naturalmente ácidos e de baixa fertilidade (corrigidos por calagem), e os destaques lá são soja, milho e pecuária, não café.",
+      "D": "Incorreta. O litoral nordestino é úmido (chuvas abundantes) e possui solo fértil de massapê; solos rasos e pedregosos de baixo índice pluviométrico pertencem ao Sertão semiárido, não ao litoral.",
+      "E": "Incorreta. O Sudeste tem solos muito férteis (incluindo Terra Roxa em SP e áreas agrícolas produtivas em MG/SP) e forte agropecuária; a industrialização resultou do acúmulo de capital cafeeiro, ferrovias e mercado consumidor."
+    },
+    "dica": "Guarde a lição de Ouro da Geografia Física do Brasil: Floresta Amazônica densa NÃO significa solo fértil (o solo lá é pobre e depende da serrapilheira!), e o litoral nordestino tem solo fértil (massapê) e chuva abundante — quem é seco e pedregoso é o Sertão!",
+    "visual": {
+      "type": "table",
+      "title": "Panorama real dos principais solos brasileiros",
+      "headers": ["Região / Área", "Característica real do solo", "Cultura / observação"],
+      "rows": [
+        ["Sul e SP (manchas de basalto)", "Terra Roxa — muito fértil (origem vulcânica)", "Café (SP/PR), soja, milho; divide espaço com outros solos no Sul"],
+        ["Norte (Amazônia)", "Baixa fertilidade natural (ácido e lixiviado)", "Floresta se mantém pela ciclagem da serrapilheira"],
+        ["Centro-Oeste (Cerrado)", "Naturalmente ácido e pobre", "Corrigido por calagem para soja, milho e pecuária"],
+        ["Litoral do Nordeste", "Massapê — fértil, clima tropical úmido", "Histórico cultivo da cana-de-açúcar (Zona da Mata)"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q27",
+    "ano": 2016,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em 13 de dezembro de 1968 o regime militar brasileiro promulgou o Ato Institucional número 5 – o AI-5, considerado um importante marco do período da ditadura militar. Sobre o AI-5 e o período da ditadura militar brasileira, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "O AI-5 foi uma das primeiras ações do então recente regime militar, instituindo o bipartidarismo e a legalidade do uso da tortura como forma de punir crimes políticos.",
+      "B": "A promulgação do AI-5 instituiu a anistia política e marcou a abertura do regime militar, sendo considerado o início do processo de redemocratização do Brasil.",
+      "C": "O AI-5 foi a resposta do governo militar à campanha “Diretas já”, instituindo o voto direto para presidente e nomeando parlamentares para a elaboração de uma nova Constituição democrática no Brasil.",
+      "D": "O AI-5 foi uma importante legislação aprovada por Getúlio Vargas que garantiu direitos trabalhistas que temos até hoje, como o salário mínimo e as férias remuneradas.",
+      "E": "O AI-5 é considerado um marco do endurecimento do regime militar no Brasil, dando amplos poderes ao presidente e limitando ainda mais os direitos políticos dos cidadãos."
+    },
+    "gabarito": "E",
+    "correcao": "Editado em 13 de dezembro de 1968, durante o governo do general Costa e Silva, o Ato Institucional nº 5 (AI-5) inaugurou o período mais repressivo da Ditadura Militar brasileira (os chamados \"anos de chumbo\"). Entre outras medidas, o AI-5 permitiu ao presidente fechar o Congresso Nacional, cassar mandatos parlamentares, suspender direitos políticos por 10 anos, intervir em estados e municípios, impor censura prévia e suspender o direito de habeas corpus para crimes políticos. Portanto, a alternativa correta é (E).",
+    "explicacaoConteudo": "Linha histórica dos principais Atos Institucionais e da Ditadura Militar (1964–1985):\n• AI-1 (1964): início do regime, suspensão de direitos políticos e eleições indiretas.\n• AI-2 (1965): extinção dos partidos existentes e criação do bipartidarismo (ARENA e MDB).\n• AI-5 (1968): endurecimento máximo do regime (fechamento do Congresso, censura, suspensão do habeas corpus).\n• Lei da Anistia (1979) e fim do AI-5 (1978/1979): início da abertura \"lenta, gradual e segura\".\n• Diretas Já (1983–1984) e Constituição Cidadã (1988): consolidação da redemocratização.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O bipartidarismo foi instituído pelo AI-2 (1965), não pelo AI-5 (1968), e a tortura, embora praticada sistematicamente nos porões do regime, nunca foi legalizada em lei.",
+      "B": "Incorreta. O AI-5 marcou o fechamento e endurecimento do regime; a Anistia veio apenas em 1979 (governo Figueiredo).",
+      "C": "Incorreta. A campanha \"Diretas Já\" ocorreu em 1983–1984, na fase final da ditadura, quando o AI-5 já havia sido revogado.",
+      "D": "Incorreta. A legislação trabalhista de Vargas (CLT) é de 1943, sem qualquer relação com o AI-5 de 1968.",
+      "E": "Correta. O AI-5 concentrou poderes excepcionais no Executivo e restringiu profundamente os direitos civis e políticos."
+    },
+    "dica": "Memorize as datas-chave da Ditadura Militar: 1964 (Golpe / AI-1) → 1965 (AI-2: bipartidarismo) → 1968 (AI-5: auge da repressão / anos de chumbo) → 1979 (Anistia) → 1985 (fim do regime).",
+    "visual": {
+      "type": "timeline",
+      "title": "Principais marcos da Ditadura Militar no Brasil (1964–1985)",
+      "events": [
+        {"year": "1964", "label": "Golpe Militar e AI-1 (eleição indireta de Castelo Branco)"},
+        {"year": "1965", "label": "AI-2 institui o bipartidarismo (ARENA e MDB)"},
+        {"year": "1968", "label": "AI-5 (Costa e Silva): auge da repressão, censura e sem habeas corpus"},
+        {"year": "1979", "label": "Revogação do AI-5 entra em vigor e aprovação da Lei da Anistia"},
+        {"year": "1983–1985", "label": "Campanha Diretas Já e eleição de Tancredo Neves (fim da ditadura)"}
+      ]
+    }
+  },
+  {
+    "id": "2016-Q28",
+    "ano": 2016,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "História Contemporânea: Guerras, Totalitarismos, Guerra Fria",
+    "textoApoio": "Em 1944, Raphael Lemkin (1900-1959), um advogado judeu polonês, ao tentar encontrar palavras para descrever as políticas nazistas de assassinato sistemático, incluindo a destruição dos judeus europeus, criou a palavra 'genocídio' combinando a palavra grega geno-, que significa raça ou tribo, com a palavra latina -cídio, que quer dizer matar. Com este termo, Lemkin definiu o genocídio como 'um plano coordenado, com ações de vários tipos, que objetiva à destruição dos alicerces fundamentais da vida de grupos nacionais com o objetivo de aniquilá-los'. No ano seguinte, o Tribunal Militar Internacional instituído em Nuremberg, Alemanha, acusou os líderes nazistas de haverem cometido 'crimes contra a humanidade', e a palavra 'genocídio' foi incluída no processo, embora de forma apenas descritiva, sem cunho jurídico.\n\nFonte: O que é genocídio? In: Enciclopédia do Holocausto. Disponível em: http://www.ushmm.org/wlc/ptbr/article.php?ModuleId=10007043, acesso em 15 de julho de 2015.",
+    "imagem": null,
+    "enunciado": "Assinale a alternativa que indica, respectivamente, o conflito no qual aconteceram as “políticas nazistas de assassinato sistemático” (citadas no texto acima) e um massacre, ocorrido em 1915, que é considerado um genocídio mesmo antes da palavra ter sido criada.",
+    "alternativas": {
+      "A": "Segunda Guerra Mundial e genocídio turco",
+      "B": "Primeira Guerra Mundial e genocídio turco",
+      "C": "Segunda Guerra Mundial e holocausto judeu",
+      "D": "Primeira Guerra Mundial e genocídio armênio",
+      "E": "Segunda Guerra Mundial e genocídio armênio"
+    },
+    "gabarito": "E",
+    "correcao": "Respondendo respectivamente aos dois eventos pedidos no enunciado:\n1) As \"políticas nazistas de assassinato sistemático\" (o Holocausto / Shoah, que vitimou cerca de 6 milhões de judeus, além de ciganos, opositores e pessoas com deficiência) ocorreram durante a SEGUNDA GUERRA MUNDIAL (1939–1945).\n2) Em 1915 (durante a Primeira Guerra Mundial), o governo do Império Otomano promoveu a deportação forçada e o extermínio de cerca de 1 a 1,5 milhão de armênios — episódio historicamente conhecido como o GENOCÍDIO ARMÊNIO (e que inspirou Raphael Lemkin a cunhar o termo décadas depois).\nPortanto, a sequência correta está na alternativa (E).",
+    "explicacaoConteudo": "Em 1948, após os horrores do Holocausto na Segunda Guerra Mundial e o julgamento de Nuremberg, a ONU aprovou a Convenção para a Prevenção e a Repressão do Crime de Genocídio, incorporando o termo jurídico criado por Raphael Lemkin. O Genocídio Armênio (1915, Império Otomano/atual Turquia) é considerado o primeiro grande genocídio do século XX.",
+    "analiseAlternativas": {
+      "A": "Incorreta. As vítimas do massacre de 1915 foram os armênios (perseguidos pelo Império Otomano/turco), por isso chama-se genocídio armênio, não \"turco\".",
+      "B": "Incorreta. Erra ambos: o Holocausto nazista ocorreu na Segunda Guerra Mundial (não na Primeira), e o massacre de 1915 foi contra os armênios.",
+      "C": "Incorreta. O Holocausto judeu ocorreu durante a Segunda Guerra Mundial (1939–1945), não em 1915.",
+      "D": "Incorreta. Coloca os crimes nazistas na Primeira Guerra Mundial, quando o regime nazista só chegou ao poder em 1933 e promoveu o Holocausto na Segunda Guerra Mundial.",
+      "E": "Correta. Políticas nazistas = Segunda Guerra Mundial; massacre de 1915 = genocídio armênio."
+    },
+    "dica": "Associe as datas: 1915 (dentro da 1ª Guerra Mundial) = Genocídio Armênio no Império Otomano; 1939–1945 (2ª Guerra Mundial) = Holocausto nazista e criação do termo \"genocídio\" por Lemkin em 1944.",
+    "visual": {
+      "type": "timeline",
+      "title": "Linha do tempo do conceito de genocídio",
+      "events": [
+        {"year": "1915", "label": "Genocídio Armênio no Império Otomano (durante a 1ª Guerra Mundial)"},
+        {"year": "1939–1945", "label": "Segunda Guerra Mundial e Holocausto nazista"},
+        {"year": "1944", "label": "Raphael Lemkin cria o termo \"genocídio\" (geno + cídio)"},
+        {"year": "1945–1946", "label": "Tribunal de Nuremberg julga líderes nazistas"},
+        {"year": "1948", "label": "ONU aprova a Convenção contra o Genocídio"}
+      ]
+    }
+  },
+  {
+    "id": "2016-Q29",
+    "ano": 2016,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "“O racismo, que não é exclusividade do Ocidente ou da situação colonial (o caso do antissemitismo é um exemplo), é, de um ponto de vista histórico, um aliado e um produto parcial do colonialismo. As vítimas mais óbvias do racismo são aqueles cujas identidades foram forjadas no caldeirão colonial: os africanos, os asiáticos e os povos nativos das Américas, assim como aqueles que foram deslocados pelo colonialismo, como é o caso dos asiáticos e os caribenhos na Grã-Bretanha ou os árabes na França”.\n\nSHOHAT, Ella; STAM, Robert. Crítica da imagem eurocêntrica: multiculturalismo e representação. São Paulo: Cosac Naify, 2006, p. 45.",
+    "imagem": null,
+    "enunciado": "Duas nações da América, cujos territórios foram colonizados por europeus, enfrentam até hoje as consequências do racismo em suas relações sociais, adotando políticas de ações afirmativas de ingresso às universidades para as populações marginalizadas através da discriminação racial. Com base no texto acima e nesta afirmação, assinale a alternativa correta:",
+    "alternativas": {
+      "A": "Estados Unidos da América (colônia holandesa) e Jamaica (colônia espanhola).",
+      "B": "Brasil (colônia espanhola) e México (colônia francesa).",
+      "C": "Estados Unidos da América (colônia inglesa) e Jamaica (colônia portuguesa).",
+      "D": "Brasil (colônia portuguesa) e Estados Unidos da América (colônia inglesa).",
+      "E": "Brasil (colônia portuguesa) e Estados Unidos da América (colônia holandesa)."
+    },
+    "gabarito": "D",
+    "correcao": "Tanto o Brasil quanto os Estados Unidos da América passaram por séculos de colonização europeia com forte emprego do trabalho escravo africano e marginalização de populações negras e indígenas, e ambos adotam políticas contemporâneas de ações afirmativas (como cotas raciais nas universidades públicas brasileiras e programas de ação afirmativa no ensino superior norte-americano). Historicamente:\n• O Brasil foi colonizado por Portugal (1500–1822) — colônia portuguesa.\n• Os Estados Unidos (Treze Colônias na costa leste) foram colonizados pela Inglaterra (Grã-Bretanha) até 1776 — colônia inglesa.\nPortanto, a alternativa correta é (D).",
+    "explicacaoConteudo": "Colonização europeia nas Américas:\n• Portugal: Brasil (América Portuguesa).\n• Espanha: maior parte da América do Sul (Argentina, Peru, Colômbia, etc.), América Central e México.\n• Inglaterra: Treze Colônias (origem dos EUA), Canadá (junto com a França) e ilhas caribenhas como a Jamaica (após tomada dos espanhóis em 1655).\n• França: Haiti (São Domingos), Guiana Francesa, Quebec (Canadá).\nO legado da escravidão negra nas Américas deixou profundas desigualdades socioeconômicas combatidas hoje por políticas de reparação e ações afirmativas.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Os EUA foram colonizados pela Inglaterra (apenas Nova Amsterdã/NY foi brevemente holandesa antes de 1664), e a Jamaica teve colonização britânica duradoura após 1655.",
+      "B": "Incorreta. O Brasil foi colônia PORTUGUESA (não espanhola), e o México foi colônia ESPANHOLA (não francesa).",
+      "C": "Incorreta. A Jamaica nunca foi colônia portuguesa; foi colônia espanhola e depois britânica/inglesa.",
+      "D": "Correta. Brasil (colônia portuguesa) e Estados Unidos da América (colônia inglesa).",
+      "E": "Incorreta. Os Estados Unidos (Treze Colônias) foram colônia inglesa, não holandesa."
+    },
+    "dica": "Basta associar corretamente as metrópoles europeias às suas principais colônias americanas: Brasil = Portugal; EUA = Inglaterra; México/Argentina/Peru = Espanha!",
+    "visual": {
+      "type": "table",
+      "title": "Metrópoles europeias e colônias citadas na questão",
+      "headers": ["País americano", "Metrópole colonizadora principal", "Legado e políticas atuais"],
+      "rows": [
+        ["Brasil", "Portugal (colônia portuguesa)", "Escravidão africana até 1888; cotas raciais nas universidades"],
+        ["Estados Unidos (EUA)", "Inglaterra (Treze Colônias inglesas)", "Escravidão até 1865 e segregação; ações afirmativas"],
+        ["México", "Espanha (Vice-Reino da Nova Espanha)", "Colonização espanhola, não francesa"],
+        ["Jamaica", "Espanha (até 1655) e Inglaterra (após 1655)", "Colonização britânica (língua inglesa), não portuguesa"]
+      ]
+    }
+  },
+  {
+    "id": "2016-Q30",
+    "ano": 2016,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "“[…] O governo imperial, pelo contrário, esmagou a nossa principal indústria, vezando-a ainda mais. A carne, o couro, o sebo, a graxa, além de pagarem nas alfândegas do país o duplo do dízimo que se propuserem aliviar-nos, exigem mais 15% em qualquer dos pontos do império. Imprudentes, legisladores nos puseram, desde esse momento, na linha dos povos estrangeiros, desnacionalizaram a nossa província e de fato a separaram da comunidade brasileira […]”",
+    "imagem": null,
+    "enunciado": "Com base no trecho do texto de manifesto de Bento Gonçalves, presidente da República do Piratini e datado de 1838, podemos afirmar que:\nI – as revoltas do período regencial devem ser compreendidas sob o prisma do embate político existente entre o centralismo administrativo e os defensores do federalismo.\nII – o texto faz referência à Cabanagem, conflito ocorrido durante o período imperial na região sul do Brasil.\nIII – de modo geral, as revoltas uniram os diversos grupos da sociedade em torno de um ideal comum, qual seja, a separação do Brasil e a instalação de governos republicanos.\nIV – apesar dos conflitos políticos entre as províncias e o Estado, deve se interpretar este período como um embate entre centralismo e federalismo que se reproduzia também entre os grupos políticos no interior das províncias.\nV – os debates ocorridos sobre a antecipação da maioridade de D. Pedro II podem ser interpretados como uma forma que os grupos conservadores encontraram de garantir a unidade territorial, ameaçada pelas inúmeras revoltas ocorridas durante o período regencial.",
+    "alternativas": {
+      "A": "estão corretas as afirmativas I, II e V.",
+      "B": "estão corretas as afirmativas I, IV e V.",
+      "C": "estão corretas as afirmativas I, II, IV e V.",
+      "D": "estão corretas as afirmativas I, II, III e IV.",
+      "E": "todas as afirmativas estão corretas."
+    },
+    "gabarito": "B",
+    "correcao": "Analisando cada afirmativa sobre o Período Regencial (1831–1840) e o manifesto de Bento Gonçalves (1838):\n• I (CORRETA): As revoltas regenciais refletiram a disputa entre o centralismo do governo imperial no Rio de Janeiro e a busca por autonomia provincial (federalismo).\n• II (INCORRETA): Bento Gonçalves foi líder da REVOLUÇÃO FARROUPILHA (Guerra dos Farrapos, 1835–1845) no Rio Grande do Sul (e República Juliana em SC). A Cabanagem (1835–1840) ocorreu no Grão-Pará (região Norte), e não no Sul!\n• III (INCORRETA): Nem todas as revoltas tinham caráter separatista e republicano (a Revolta dos Malês na Bahia lutava pelo fim da escravidão e liberdade religiosa; a Balaiada no Maranhão envolveu camadas populares contra elites locais), e tampouco havia unidade entre os diversos grupos sociais.\n• IV (CORRETA): A tensão entre centralizadores (regressistas/conservadores) e federalistas (liberais/autonomistas) também dividia as elites e grupos políticos dentro de cada província.\n• V (CORRETA): O Golpe da Maioridade (1840), que coroou D. Pedro II aos 14 anos, buscou restaurar a autoridade central do trono para conter as revoltas e preservar a unidade territorial do Império.\nPortanto, apenas I, IV e V estão corretas (alternativa B).",
+    "explicacaoConteudo": "Principais revoltas do Período Regencial (1831–1840):\n• Guerra dos Farrapos / Farroupilha (1835–1845, RS e SC): liderada por estancieiros (como Bento Gonçalves) contra os altos impostos sobre o charque gaúcho frente ao charque platino; proclamou a República do Piratini (RS) e a República Juliana (Laguna-SC).\n• Cabanagem (1835–1840, Grão-Pará/Norte): revolta popular de cabanos, indígenas e negros pobres.\n• Sabinada (1837–1838, Bahia): classe média/militares, república provisória até a maioridade de D. Pedro II.\n• Balaiada (1838–1841, Maranhão): sertanejos, vaqueiros e escravizados fugidos.\n• Revolta dos Malês (1835, Salvador-BA): revolta de escravizados africanos muçulmanos.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Inclui a afirmativa II, que confunde Farroupilha (Sul) com Cabanagem (Norte/Pará).",
+      "B": "Correta. Apenas as afirmativas I, IV e V estão historicamente corretas.",
+      "C": "Incorreta. Inclui a afirmativa II (Cabanagem não foi no Sul).",
+      "D": "Incorreta. Inclui as afirmativas II e III, ambas incorretas.",
+      "E": "Incorreta. As afirmativas II e III são falsas."
+    },
+    "dica": "Em questões com algarismos romanos, elimine primeiro os erros óbvios: \"Cabanagem no Sul\" (II) é falso na hora — a Cabanagem foi no Pará (Norte), e Bento Gonçalves/Piratini é da Farroupilha! Eliminando a II, só sobra a letra (B)!",
+    "visual": {
+      "type": "table",
+      "title": "Principais revoltas do Período Regencial (1831–1840)",
+      "headers": ["Revolta", "Local (Região)", "Período", "Características principais"],
+      "rows": [
+        ["Farroupilha (Farrapos)", "RS e SC (Sul)", "1835–1845", "Impostos sobre o charque; Bento Gonçalves; Repúblicas do Piratini e Juliana"],
+        ["Cabanagem", "Grão-Pará (Norte)", "1835–1840", "Forte participação popular/indígena; tomada de Belém"],
+        ["Revolta dos Malês", "Salvador-BA (Nordeste)", "1835", "Escravizados africanos muçulmanos contra a escravidão"],
+        ["Sabinada", "Bahia (Nordeste)", "1837–1838", "República provisória até D. Pedro II atingir a maioridade"],
+        ["Balaiada", "Maranhão (Nordeste)", "1838–1841", "Revolta popular de sertanejos, artesãos e quilombolas"]
+      ]
+    }
+  }
+]

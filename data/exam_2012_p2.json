@@ -1,0 +1,844 @@
+[
+  {
+    "id": "2012-Q26",
+    "ano": 2012,
+    "numero": 26,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Num triângulo retângulo as medidas dos lados estão expressas em centímetros. A medida da hipotenusa vale x, um cateto mede 6 e outro cateto tem medida x – 2. É CORRETO afirmar a respeito deste triângulo:",
+    "alternativas": {
+      "A": "Um cateto mede 4 cm.",
+      "B": "Os lados tem medidas iguais a 6 cm, 10 cm e 12 cm.",
+      "C": "A área é igual a 24 cm.",
+      "D": "A medida da hipotenusa vale 8 cm.",
+      "E": "O perímetro mede 24 cm."
+    },
+    "gabarito": "E",
+    "correcao": "Aplicamos o Teorema de Pitágoras (hipotenusa² = cateto₁² + cateto₂²):\n1) x² = 6² + (x − 2)²\n2) x² = 36 + (x² − 4x + 4)\n3) x² = x² − 4x + 40\n4) Subtraindo x² dos dois lados: 0 = −4x + 40 → 4x = 40 → x = 10 cm.\n\nAssim, as medidas dos lados são:\n• Hipotenusa: x = 10 cm\n• Cateto 1: 6 cm\n• Cateto 2: x − 2 = 10 − 2 = 8 cm\n\nCalculando o perímetro (soma dos três lados):\n• Perímetro = 6 + 8 + 10 = 24 cm.\n(Atenção à pegadinha da letra C: a área é (6 × 8) / 2 = 24 cm², e não '24 cm', pois área se mede em unidade quadrada!)",
+    "explicacaoConteudo": "Em todo triângulo retângulo, o Teorema de Pitágoras estabelece que a² = b² + c², onde 'a' é a hipotenusa (sempre o maior lado, oposto ao ângulo de 90°) e 'b' e 'c' são os catetos. Quando os lados dependem de uma incógnita x, expandimos o produto notável (x − 2)² = x² − 4x + 4. Também é muito útil reconhecer a trinca pitagórica clássica (3, 4, 5) e seu dobro (6, 8, 10).",
+    "analiseAlternativas": "A) Incorreta — Os catetos medem 6 cm e 8 cm (nenhum mede 4 cm).\nB) Incorreta — Os lados medem 6 cm, 8 cm e 10 cm.\nC) Incorreta — Pegadinha de unidade: embora o valor numérico da área seja (6 × 8)/2 = 24, a unidade correta de área é cm² (24 cm²), e não cm (unidade linear).\nD) Incorreta — 8 cm é a medida do outro cateto (x − 2); a hipotenusa mede 10 cm.\nE) Correta — O perímetro é a soma dos lados: 6 cm + 8 cm + 10 cm = 24 cm.",
+    "dica": "Suspeitou de triângulo retângulo com um cateto 6 e hipotenusa x? Teste mentalmente a famosa trinca pitagórica (6, 8, 10): 8 = 10 − 2 bate na hora! E nunca esqueça de conferir a unidade (cm para perímetro, cm² para área).",
+    "visual": {
+      "type": "diagram",
+      "kind": "pitagoras",
+      "title": "Triângulo retângulo de lados 6 cm, 8 cm e 10 cm",
+      "params": {
+        "b": "6 cm",
+        "c": "x − 2 = 8 cm",
+        "a": "x = 10 cm"
+      }
+    }
+  },
+  {
+    "id": "2012-Q27",
+    "ano": 2012,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O padre jesuíta André João Antonil escreveu em seu livro Cultura e Opulência do Brasil por suas Drogas e Minas (1711) que os “escravos eram as mãos e os pés do Senhor de Engenho”. Com esta frase André João Antonil quis dizer que:",
+    "alternativas": {
+      "A": "a vinda de escravos para o Brasil foi importante para que houvesse uma grande diversidade étnica no Brasil atual.",
+      "B": "os escravos eram essenciais à economia colonial pois eram eles que produziam o açúcar, um dos principais produtos de exportação do Brasil no período colonial.",
+      "C": "a escravidão dos indígenas brasileiros durante o período colonial foi fundamental para o desenvolvimento da atividade açucareira e mineradora.",
+      "D": "a vinda de escravos para o Brasil substituiu a mão-de-obra do imigrante italiano, principalmente, na produção de café.",
+      "E": "o tráfico negreiro foi elemento fundamental na acumulação primitiva de capitais realizada pelos Senhores de Engenho."
+    },
+    "gabarito": "B",
+    "correcao": "Na célebre obra 'Cultura e Opulência do Brasil por suas Drogas e Minas' (1711), o jesuíta Antonil descreve o funcionamento da economia colonial açucareira. Ao afirmar que os escravos africanos eram 'as mãos e os pés do Senhor de Engenho', ele destaca que o trabalho compulsório dos cativos sustentava todas as etapas da produção do açúcar (plantio, colheita, moagem e purgação) e sem eles o senhor de engenho nada produzia. Logo, os escravizados eram o pilar indispensável da economia colonial (alternativa B).",
+    "explicacaoConteudo": "Durante o Brasil Colônia (séculos XVI–XVIII), o modelo econômico da plantation açucareira baseava-se em quatro pilares: latifúndio, monocultura de cana-de-açúcar, produção voltada para exportação (pacto colonial) e mão de obra escravizada africana em larga escala. Os senhores de engenho detinham o poder político e fundiário, mas todo o trabalho físico e produtivo recaía sobre as pessoas escravizadas.",
+    "analiseAlternativas": "A) Incorreta — Antonil escreveu em 1711 analisando a economia colonial açucareira, não a diversidade étnica do Brasil contemporâneo.\nB) Correta — A metáfora 'mãos e pés' expressa a dependência total da produção açucareira (e da riqueza dos senhores de engenho) em relação ao trabalho escravo.\nC) Incorreta — Embora tenha havido escravização indígena (sobretudo no início da colonização e em São Vicente), a grande produção açucareira do Nordeste e a mineração apoiaram-se sobretudo no trabalho escravo africano.\nD) Incorreta — Ocorreu o inverso e bem mais tarde: no século XIX (Império), com o fim do tráfico e a abolição, a imigração europeia (como a italiana) veio substituir a mão de obra escravizada nas lavouras de café.\nE) Incorreta — Quem acumulou grande parte dos capitais com o tráfico negreiro foram os traficantes e a burguesia mercantil metropolitana/atlântica, e não Antonil ao referir-se ao trabalho dentro do engenho.",
+    "dica": "Sempre que aparecer a clássica citação de Antonil ('os escravos são as mãos e os pés do senhor de engenho'), lembre-se imediatamente da centralidade do trabalho escravo na economia açucareira do Brasil Colônia.",
+    "visual": {
+      "type": "table",
+      "title": "Estrutura da Economia Açucareira Colonial (Plantation)",
+      "headers": ["Elemento", "Característica no Brasil Colônia"],
+      "rows": [
+        ["Propriedade da terra", "Latifúndio (grandes sesmarias e engenhos)"],
+        ["Produção", "Monocultura da cana-de-açúcar"],
+        ["Destino", "Exportação para a metrópole (Portugal / mercado europeu)"],
+        ["Mão de obra", "Trabalho escravizado africano ('mãos e pés do senhor')"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q28",
+    "ano": 2012,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Sobre o Brasil Império (1822-1889), assinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "Durante o Período Imperial a atividade canavieira foi responsável pela estabilidade econômica.",
+      "B": "Durante o Período Imperial o café tornou-se nosso produto de exportação mais importante.",
+      "C": "A mineração foi atividade econômica principal do Brasil durante o Período Imperial.",
+      "D": "O chamado Ciclo da Borracha garantiu a prosperidade econômica do Brasil durante o Período Imperial.",
+      "E": "A industrialização iniciada durante a chamada Era Mauá foi a principal atividade econômica do Brasil Império."
+    },
+    "gabarito": "B",
+    "correcao": "Ao longo do Período Imperial (1822–1889), especialmente a partir da década de 1830–1840 no Segundo Reinado, a cafeicultura expandiu-se pelo Vale do Paraíba (RJ/SP) e depois pelo Oeste Paulista, consolidando o café como o principal produto da pauta de exportações do Brasil e o grande motor econômico e político do Império (alternativa B).",
+    "explicacaoConteudo": "Cada período histórico brasileiro teve um produto agroexportador ou extrativista hegemônico:\n• Brasil Colônia: Pau-brasil (séc. XVI), Açúcar (séc. XVI–XVII) e Ouro/Mineração (séc. XVIII).\n• Brasil Império (1822–1889): Café (principalmente no Segundo Reinado, sustentando a economia imperial e o poder dos 'barões do café').\n• República Velha (1889–1930): Café continuou dominante, acompanhado pelo auge do Ciclo da Borracha na Amazônia (1879–1912) e pelos primeiros surtos industriais (intensificados após 1930).",
+    "analiseAlternativas": "A) Incorreta — O açúcar foi o carro-chefe da economia nos séculos XVI e XVII (Brasil Colônia); no Império já enfrentava forte concorrência antilhana e do açúcar de beterraba.\nB) Correta — O café tornou-se o principal item de exportação brasileiro durante o Império, chegando a responder por mais da metade das receitas externas.\nC) Incorreta — O ciclo do ouro/mineração teve seu auge no século XVIII, ainda no período colonial.\nD) Incorreta — O auge do Ciclo da Borracha ocorreu na virada do século XIX para o XX (principalmente na Primeira República), na região Amazônica, sem ser a base central de todo o Império.\nE) Incorreta — Embora o Barão de Mauá tenha promovido surtos industriais, ferrovias e bancos na metade do século XIX, a economia imperial permaneceu essencialmente agrário-exportadora, liderada pelo café.",
+    "dica": "Associe a linha do tempo econômica do Brasil: Colônia = Açúcar e Ouro; Império (e República Velha) = Café; Era Vargas (pós-1930) = Industrialização.",
+    "visual": {
+      "type": "timeline",
+      "title": "Principais Ciclos Econômicos da História do Brasil",
+      "events": [
+        {"year": "Séc. XVI–XVII", "label": "Colônia: Pau-brasil e Açúcar (Nordeste)"},
+        {"year": "Séc. XVIII", "label": "Colônia: Mineração de ouro e diamantes (MG, GO, MT)"},
+        {"year": "1822–1889", "label": "Império: Ascensão e liderança absoluta do Café (Sudeste)"},
+        {"year": "1930 em diante", "label": "República: Substituição de importações e Industrialização"}
+      ]
+    }
+  },
+  {
+    "id": "2012-Q29",
+    "ano": 2012,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "“(…) A principal tarefa agora era implantar um setor industrial que produzisse bens de produção [que servem para produzir outros bens, como, por exemplo, fábricas de aço, máquinas, tratores, peças, etc.], isto é, um setor de indústria de base ou pesadas. Somente com a sua criação haveria chances de êxito para o processo de substituição das importações, sem o país precisar importar do exterior tudo o que necessitasse em matéria de equipamentos ou matérias-primas industriais (…) A burguesia brasileira não tinha condições de aplicar seus recursos nesse tipo de empreendimento. (…) O empresariado voltou-se para o Estado e dele exigiu uma postura intervencionista naqueles setores onde a iniciativa privada fosse insuficiente.”\n\n(MENDONÇA, S. A Industrialização Brasileira. São Paulo: Moderna, 1996, p.40-44).",
+    "imagem": null,
+    "enunciado": "O texto acima trata da industrialização brasileira, um dos aspectos mais marcantes do governo de Getúlio Vargas. Com base na interpretação deste texto e seus conhecimentos sobre o assunto, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Foi a burguesia brasileira que promoveu a industrialização do Brasil durante o governo Vargas.",
+      "B": "Foi o Estado brasileiro que promoveu a industrialização do Brasil durante o governo de Vargas.",
+      "C": "Foi o empresariado que promoveu a industrialização do Brasil durante o governo de Vargas.",
+      "D": "Foi a iniciativa privada a grande promotora da industrialização brasileira durante o governo de Vargas.",
+      "E": "Foi o investimento internacional no Brasil que promoveu a industrialização durante o governo de Vargas."
+    },
+    "gabarito": "B",
+    "correcao": "O texto afirma explicitamente que a burguesia brasileira não tinha condições de investir na indústria de base (aço, máquinas, infraestrutura) e que 'o empresariado voltou-se para o Estado e dele exigiu uma postura intervencionista'. Historicamente, o governo Getúlio Vargas assumiu esse papel protagonista criando empresas estatais estratégicas — como a Companhia Siderúrgica Nacional (CSN), a Vale do Rio Doce e, mais tarde, a Petrobras — para impulsionar a industrialização nacional por substituição de importações (alternativa B).",
+    "explicacaoConteudo": "Na Era Vargas (1930–1945) e em seu segundo governo (1951–1954), o Brasil transitou de um modelo exclusivamente agrário-exportador para uma economia urbano-industrial. Como o setor privado nacional não dispunha de grande volume de capital de longo prazo para indústrias pesadas (siderurgia, energia, mineração), coube ao Estado intervir diretamente como planejador e investidor, criando a infraestrutura necessária para o parque industrial brasileiro.",
+    "analiseAlternativas": "A) Incorreta — O texto diz o oposto: 'A burguesia brasileira não tinha condições de aplicar seus recursos nesse tipo de empreendimento'.\nB) Correta — O Estado interveio diretamente na economia, implantando a indústria de base e conduzindo a industrialização.\nC) Incorreta — O empresariado recorreu ao Estado por não conseguir financiar sozinho a indústria pesada.\nD) Incorreta — A iniciativa privada foi considerada 'insuficiente' para os bens de produção naquele momento.\nE) Incorreta — A entrada maciça de multinacionais estrangeiras (sobretudo de bens de consumo duráveis, como automóveis) caracterizou principalmente o governo JK (1956–1961), e não o modelo estatal-nacionalista de Vargas.",
+    "dica": "Compare os dois grandes momentos da industrialização brasileira: Vargas (anos 1930–1954) = Estado cria indústria de BASE (CSN, Vale, Petrobras); JK (1956–1961) = capital estrangeiro + Estado + bens duráveis (automóveis).",
+    "visual": {
+      "type": "timeline",
+      "title": "O Papel do Estado na Industrialização da Era Vargas",
+      "events": [
+        {"year": "1930", "label": "Crise do café e início da substituição de importações"},
+        {"year": "1941", "label": "Criação da CSN (Companhia Siderúrgica Nacional) em Volta Redonda"},
+        {"year": "1942", "label": "Criação da Companhia Vale do Rio Doce (mineração)"},
+        {"year": "1953", "label": "Criação da Petrobras (monopólio estatal do petróleo)"}
+      ]
+    }
+  },
+  {
+    "id": "2012-Q30",
+    "ano": 2012,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em 1976, durante a Ditadura Militar (1964-1985), foi aprovada a Lei Falcão, que determinava que na propaganda eleitoral no rádio e na televisão só poderiam aparecer uma foto 3X4 do candidato e seu currículo, nenhuma proposta ou crítica podia ser apresentada. A Lei Falcão exemplifica uma das características da nossa Ditadura Militar que é:",
+    "alternativas": {
+      "A": "a perseguição ao movimento estudantil e aos opositores políticos.",
+      "B": "o uso intensivo da propaganda como meio de manipulação da população.",
+      "C": "o voto como expressão da vontade popular.",
+      "D": "a ausência de eleições.",
+      "E": "a falta de liberdade de expressão."
+    },
+    "gabarito": "E",
+    "correcao": "Ao proibir que candidatos apresentassem propostas ou críticas ao governo no rádio e na televisão — limitando o horário eleitoral a uma foto 3×4, nome, número e breve currículo lidos por um locutor —, a Lei Falcão (Decreto-Lei nº 6.339/1976, no governo Ernesto Geisel) restringia o debate político e a crítica pública, evidenciando a censura e a falta de liberdade de expressão durante o regime militar (alternativa E).",
+    "explicacaoConteudo": "Durante o Regime Militar brasileiro (1964–1985), embora o Congresso funcionasse de forma controlada e houvesse eleições legislativas e municipais com bipartidarismo (ARENA e MDB), o governo editava regras de exceção sempre que a oposição ameaçava crescer. Após a vitória expressiva do MDB nas eleições de 1974, o governo criou a Lei Falcão (1976) para calar os debates eleitorais na TV e no rádio, cerceando a liberdade de expressão e informação dos eleitores.",
+    "analiseAlternativas": "A) Incorreta — Embora a repressão a estudantes e opositores tenha existido no regime (como via AI-5 e DOI-CODI), a Lei Falcão tratava especificamente da censura à propaganda eleitoral no rádio e na TV.\nB) Incorreta — A Lei Falcão restringiu o conteúdo da propaganda dos candidatos (proibindo discursos e críticas), e não foi uma campanha publicitária ufanista do governo (como o 'Brasil: Ame-o ou Deixe-o').\nC) Incorreta — Impedir o eleitor de conhecer propostas e críticas justamente esvaziava a autenticidade democrática do voto.\nD) Incorreta — A existência de propaganda eleitoral na Lei Falcão mostra que havia eleições (legislativas/municipais), embora controladas; não havia ausência total de eleições.\nE) Correta — Proibir propostas e críticas nos meios de comunicação demonstra claramente a ausência de liberdade de expressão.",
+    "dica": "Leia com precisão o fato descrito: 'nenhuma proposta ou crítica podia ser apresentada'. Se alguém é impedido de expressar ideias e críticas políticas, o conceito direto é falta de liberdade de expressão!",
+    "visual": {
+      "type": "table",
+      "title": "Mecanismos de Controle Eleitoral na Ditadura Militar",
+      "headers": ["Medida", "Ano / Governo", "Objetivo político"],
+      "rows": [
+        ["AI-2 (Bipartidarismo)", "1965 (Castelo Branco)", "Extinguiu partidos antigos; criou ARENA e MDB"],
+        ["AI-5", "1968 (Costa e Silva)", "Fechou o Congresso, instituiu censura prévia e cassações"],
+        ["Lei Falcão", "1976 (Geisel)", "Limitou TV/rádio eleitoral a foto 3×4 e currículo, proibindo críticas"],
+        ["Pacote de Abril", "1977 (Geisel)", "Criou os 'senadores biônicos' para manter maioria governista"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q31",
+    "ano": 2012,
+    "numero": 31,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Brasil Colônia, Império e Escravidão",
+    "textoApoio": "“É este o verdadeiro sentido da colonização tropical, de que o Brasil é uma das resultantes; e ele explicará os elementos fundamentais, tanto no social, como no econômico, da formação e evolução histórica dos trópicos americanos. Se vamos à essência da nossa formação, veremos que na realidade nos constituímos para fornecer açúcar, tabaco, alguns outros gêneros; mais tarde ouro e diamantes; depois algodão e em seguida café para o comércio europeu. Nada mais que isto.”\n\n(PRADO JÚNIOR, Caio. História Econômica do Brasil. 7. Ed. São Paulo: Brasiliense, 1962. P.22-23.)",
+    "imagem": null,
+    "enunciado": "Com base no texto, pode-se afirmar que:",
+    "alternativas": {
+      "A": "O Brasil foi uma colônia de povoamento",
+      "B": "O Brasil foi uma colônia de exploração.",
+      "C": "Nossas riquezas não foram exploradas pelos colonizadores portugueses.",
+      "D": "A coroa portuguesa não demonstrou interesse em explorar as terras além-mar.",
+      "E": "O Brasil conseguiu manter suas riquezas dentro das fronteiras nacionais."
+    },
+    "gabarito": "B",
+    "correcao": "O historiador Caio Prado Júnior define o 'sentido da colonização' brasileira como uma empresa comercial voltada para fora: o Brasil constituiu-se para fornecer matérias-primas tropicais e metais preciosos (açúcar, tabaco, ouro, diamantes, algodão, café) ao comércio europeu. Essa subordinação econômica aos interesses da metrópole caracteriza o modelo clássico de colônia de exploração (alternativa B).",
+    "explicacaoConteudo": "Na história das Américas, distingue-se tradicionalmente:\n• Colônia de exploração (ex.: Brasil, Caribe, América Espanhola): voltada ao enriquecimento da metrópole por meio de latifúndios monocultores, extração mineral, trabalho escravo ou servil e pacto colonial (exclusivo comercial).\n• Colônia de povoamento (ex.: norte das Treze Colônias na América Inglesa): voltada ao mercado interno, pequenas e médias propriedades, trabalho livre/familiar e maior autonomia local.",
+    "analiseAlternativas": "A) Incorreta — Colônias de povoamento produzem principalmente para o próprio abastecimento interno com pequenas propriedades e trabalho livre, o oposto do descrito no texto.\nB) Correta — O texto descreve uma economia inteiramente orientada para exportar riquezas e gêneros tropicais à Europa: definição de colônia de exploração.\nC) Incorreta — Nossas riquezas (madeira, açúcar, ouro, diamantes) foram intensamente drenadas para a Europa.\nD) Incorreta — Portugal estruturou toda a colonização e o pacto colonial justamente para explorar economicamente as terras americanas.\nE) Incorreta — A produção existia 'para o comércio europeu', transferindo riqueza para fora.",
+    "dica": "Viu Caio Prado Júnior + 'sentido da colonização' + lista de produtos exportados para a Europa? A resposta certa é colônia de EXPLORAÇÃO!",
+    "visual": {
+      "type": "table",
+      "title": "Colônia de Exploração × Colônia de Povoamento",
+      "headers": ["Critério", "Colônia de Exploração (Brasil)", "Colônia de Povoamento (ex.: Nova Inglaterra)"],
+      "rows": [
+        ["Objetivo principal", "Fornecer mercadorias e lucros à metrópole", "Fixar população e desenvolver mercado interno"],
+        ["Propriedade", "Latifúndios monocultores", "Pequenas e médias propriedades policultoras"],
+        ["Trabalho", "Predominantemente escravo", "Predominantemente livre / familiar"],
+        ["Comércio", "Voltado para exportação (Pacto Colonial)", "Voltado ao consumo local e comércio próprio"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q32",
+    "ano": 2012,
+    "numero": 32,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H2",
+    "topico": "História e Geografia de Santa Catarina",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Movimento messiânico que ocorreu no estado de Santa Catarina nos primeiros anos da República:",
+    "alternativas": {
+      "A": "O movimento Operário",
+      "B": "Guerra de Canudos",
+      "C": "Revolta da Vacina",
+      "D": "A Revolta da Chibata",
+      "E": "Guerra do Contestado"
+    },
+    "gabarito": "E",
+    "correcao": "A Guerra do Contestado (1912–1916) foi um conflito social e religioso (messiânico) ocorrido na região de fronteira disputada entre Paraná e Santa Catarina (o atual Meio-Oeste/Oeste catarinense). Posseiros e trabalhadores rurais expulsos de suas terras pela construção da Estrada de Ferro São Paulo–Rio Grande e pela empresa madeireira Lumber reuniram-se em torno de líderes religiosos ('monges' como João Maria e José Maria), enfrentando forças estaduais e o Exército brasileiro até serem violentamente derrotados (alternativa E).",
+    "explicacaoConteudo": "A Guerra do Contestado (1912–1916) é um dos temas mais cobrados de História de Santa Catarina no IFC. Envolveu:\n• Disputa territorial entre SC e PR (resolvida após a guerra pelo Acordo de Limites de 1916).\n• Concentração fundiária e expulsão de sertanejos/caboclos após a concessão de terras à Brazil Railway Company e à Southern Brazil Lumber.\n• Forte caráter messiânico e milenarista, inspirado nos 'monges' João Maria e José Maria, com formação de redutos ('cidades santas' como Taquaruçu e Caraguatá).",
+    "analiseAlternativas": "A) Incorreta — O movimento operário urbano (greves de 1917, anarcossindicalismo) ocorreu sobretudo em grandes centros como São Paulo e Rio de Janeiro e não teve caráter messiânico.\nB) Incorreta — A Guerra de Canudos (1896–1897) foi um movimento messiânico liderado por Antônio Conselheiro, mas ocorreu no sertão da BAHIA, não em Santa Catarina.\nC) Incorreta — A Revolta da Vacina (1904) foi uma revolta urbana contra a vacinação obrigatória e a reforma sanitária no Rio de Janeiro.\nD) Incorreta — A Revolta da Chibata (1910) foi um motim de marinheiros contra castigos físicos na Baía de Guanabara (RJ).\nE) Correta — A Guerra do Contestado (1912–1916) ocorreu em território catarinense/paranaense e combinou luta pela terra com messianismo popular.",
+    "dica": "Não confunda os dois grandes movimentos messiânicos da República Velha: Canudos (1896–1897) = Bahia; Contestado (1912–1916) = Santa Catarina / Paraná!",
+    "visual": {
+      "type": "timeline",
+      "title": "Principais Conflitos da Primeira República e Guerra do Contestado",
+      "events": [
+        {"year": "1896–1897", "label": "Guerra de Canudos (BA) — movimento messiânico no Nordeste"},
+        {"year": "1904", "label": "Revolta da Vacina (RJ) — protesto urbano popular"},
+        {"year": "1910", "label": "Revolta da Chibata (RJ) — marinheiros contra castigos físicos"},
+        {"year": "1912–1916", "label": "Guerra do Contestado (SC/PR) — movimento messiânico e agrário no Sul"}
+      ]
+    }
+  },
+  {
+    "id": "2012-Q33",
+    "ano": 2012,
+    "numero": 33,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O governo de Juscelino Kubitschek adotou o modelo econômico nacional-desenvolvimentista, Seu Plano de Metas ficou conhecido sob o slogan: “Crescer 50 anos em 5.”, e tinha como principal objetivo:",
+    "alternativas": {
+      "A": "Conter a entrada de capital estrangeiro..",
+      "B": "Conter a inflação.",
+      "C": "Promover a industrialização acelerada do nosso país.",
+      "D": "Elevar o salário mínimo.",
+      "E": "Realizar a reforma agrária."
+    },
+    "gabarito": "C",
+    "correcao": "Durante o governo de Juscelino Kubitschek (1956–1961), o Plano de Metas ('50 anos em 5') estabeleceu 31 metas divididas em cinco grandes setores estratégicos (energia, transportes, alimentação, indústria de base e educação) além da construção de Brasília (meta-síntese). Seu objetivo central era promover a industrialização acelerada e a modernização da infraestrutura do Brasil, apoiado no tripé Estado + capital privado nacional + capital estrangeiro (alternativa C).",
+    "explicacaoConteudo": "O desenvolvimentismo de JK (1956–1961) abriu a economia para empresas multinacionais (como montadoras de automóveis — Volkswagen, Ford, GM), priorizou o transporte rodoviário em detrimento do ferroviário e impulsionou o crescimento industrial. Como consequência colateral, houve aumento da dívida externa e aceleração da inflação no final do mandato.",
+    "analiseAlternativas": "A) Incorreta — JK incentivou ativamente a entrada de capital e multinacionais estrangeiras (Instrução 113 da SUMOC) para acelerar a industrialização.\nB) Incorreta — Os grandes gastos públicos (como Brasília e rodovias) acabaram elevando a inflação e a dívida externa, não contendo-a.\nC) Correta — O Plano de Metas ('50 anos em 5') visava acelerar a industrialização e a infraestrutura nacional.\nD) Incorreta — Não era o foco principal do Plano de Metas; o reajuste marcante do salário mínimo (100%) ficou associado ao segundo governo Vargas (1954).\nE) Incorreta — A reforma agrária passou a integrar o debate das 'Reformas de Base' somente no governo João Goulart (1961–1964).",
+    "dica": "JK = '50 anos em 5' + Plano de Metas + Brasília + abertura ao capital estrangeiro (automóveis e rodovias) = industrialização acelerada!",
+    "visual": {
+      "type": "table",
+      "title": "Os 5 Pilares do Plano de Metas de JK (1956–1961)",
+      "headers": ["Setor", "Exemplos de investimentos"],
+      "rows": [
+        ["Energia", "Usinas hidrelétricas (Furnas, Três Marias) e eletrificação"],
+        ["Transportes", "Expansão rodoviária (Belém–Brasília) e indústria automobilística"],
+        ["Indústria de Base", "Aço, cimento, alumínio, química pesada e papel"],
+        ["Alimentação & Educação", "Mecanização agrícola e formação técnica"],
+        ["Meta-Síntese", "Construção e inauguração de Brasília (1960)"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q34",
+    "ano": 2012,
+    "numero": 34,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Leia as afirmativas a seguir sobre o território brasileiro.\n\nI. Localiza-se inteiramente nos hemisférios Sul e Ocidental.\nII. O Brasil é cortado ao sul pelo Trópico de Capricórnio e ao norte pela Linha do Equador.\nIII. É o quinto país do mundo em extensão territorial e localiza-se no Continente Americano.\nIV. Possui 4 diferentes fusos horários, com horários atrasados em relação ao Meridiano de Greenwich.\n\nAssinale a alternativa que apresenta somente as proposições CORRETAS:",
+    "alternativas": {
+      "A": "As afirmativas I, II e IV estão corretas.",
+      "B": "As afirmativas II, III e IV estão corretas.",
+      "C": "As afirmativas II e III estão corretas.",
+      "D": "As afirmativas I, III e IV estão corretas.",
+      "E": "As afirmativas I e III estão corretas."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada proposição no contexto da prova de 2012:\n• I (FALSA): O Brasil está 100% no Hemisfério Ocidental (a oeste de Greenwich), mas NÃO inteiramente no Hemisfério Sul — cerca de 7% de seu território (Roraima, Amapá e parte do Amazonas e Pará) fica ao norte da Linha do Equador (Hemisfério Norte).\n• II (VERDADEIRA): A Linha do Equador (0°) corta o extremo norte do país (RR, AP, AM, PA) e o Trópico de Capricórnio (23°27'S) corta o sul (SP, PR, MS).\n• III (VERDADEIRA): Com ~8,51 milhões de km², o Brasil é o 5º maior país do planeta (atrás de Rússia, Canadá, China e EUA) e localiza-se na América do Sul (Continente Americano).\n• IV (FALSA NA ÉPOCA DA PROVA): Entre 2008 e 2013 (Lei nº 11.662/2008), o Brasil possuía oficialmente apenas 3 fusos horários (pois o Acre havia sido incorporado ao fuso -4h). ATUALIZAÇÃO IMPORTANTE: desde novembro de 2013 (Lei nº 12.876/2013), o país voltou a ter 4 fusos horários (-2h, -3h, -4h e -5h GMT).\n\nPortanto, pelo gabarito oficial da prova de 2012, apenas II e III estão corretas (alternativa C).",
+    "explicacaoConteudo": "Coordenadas geográficas do Brasil:\n• Longitudes (todas a Oeste de Greenwich): Brasil 100% no Hemisfério Ocidental.\n• Latitudes: cortado pela Linha do Equador (norte) e pelo Trópico de Capricórnio (sul), situando-se predominantemente no Hemisfério Sul (cerca de 93%) e na Zona Intertropical (~92%), com uma pequena porção no Hemisfério Norte (~7%) e outra na Zona Temperada Sul (~8%, abaixo do Trópico de Capricórnio).\n• Fusos horários: sempre atrasados em relação a Greenwich (GMT−2 a GMT−5 atualmente). De 2008 a 2013 foram 3 fusos; de 2013 em diante são novamente 4 fusos.",
+    "analiseAlternativas": "A) Incorreta — Inclui I (parte do Brasil fica no Hemisfério Norte) e IV (em 2011/2012 vigorava a lei de 3 fusos horários).\nB) Incorreta — Inclui IV (falsa na vigência da Lei de 2008, embora hoje o país tenha voltado aos 4 fusos).\nC) Correta — II (Linha do Equador ao norte e Trópico de Capricórnio ao sul) e III (5º maior país, na América) são verdadeiras.\nD) Incorreta — Inclui I e IV.\nE) Incorreta — Inclui I e omite II.",
+    "dica": "Fique atento a dois pontos clássicos: 1) O Brasil NÃO está 100% no Hemisfério Sul (RR e AP passam da Linha do Equador!). 2) Para o Edital 2027, saiba que ATUALMENTE (desde 2013) o Brasil tem 4 fusos horários atrasados em relação a Greenwich — essa questão de 2012 cobrava a lei temporária de 2008–2013!",
+    "visual": {
+      "type": "table",
+      "title": "Posição Geográfica e Fusos Horários do Brasil",
+      "headers": ["Aspecto", "Situação Real", "Pegadinha Comum"],
+      "rows": [
+        ["Hemisférios (Longitude)", "100% Ocidental (Oeste de Greenwich)", "—"],
+        ["Hemisférios (Latitude)", "~93% Sul e ~7% Norte", "Dizer '100% no Hemisfério Sul' (FALSO)"],
+        ["Paralelos principais", "Equador (norte) e Capricórnio (sul)", "Inverter com Trópico de Câncer (fica no Norte)"],
+        ["Fusos horários", "3 fusos (2008–2013) | 4 fusos (desde nov/2013)", "Atenção à data da prova (2012)"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q35",
+    "ano": 2012,
+    "numero": 35,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H1",
+    "topico": "Conceitos Gerais, Cartografia e Relevo",
+    "textoApoio": "O mapa apresenta a divisão regional oficial do Brasil elaborada pelo IBGE (Grandes Regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul), acompanhado da legenda de limites estaduais, capitais e cores por grande região.",
+    "imagem": "img/2012/p17_0.png",
+    "enunciado": "O mapa a seguir apresenta a atual proposta de divisão regional do Brasil elaborada pelo IBGE.\n\nSobre as diferentes regiões do Brasil e sobre o processo de regionalização, assinale V para as alternativas verdadeiras e F para as falsas:\n\n(  ) Esta divisão respeita os limites estaduais e agrupa os Estados em 5 diferentes regiões.\n(  ) A Região Sul, a mais populosa do país, é composta pelos Estados do Rio Grande do Sul, Santa Catarina e Paraná.\n(  ) Esta divisão regional baseia-se na quantidade dos fluxos de mercadorias, capitais e informações presentes em cada uma das regiões.\n\nA sequência CORRETA de preenchimento dos parênteses, de cima para baixo é:",
+    "alternativas": {
+      "A": "V – V – V",
+      "B": "V – V – F",
+      "C": "V – F – F",
+      "D": "F – F – V",
+      "E": "F – V – V"
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada afirmação sobre o mapa do IBGE:\n1) (V) Verdadeira: A regionalização oficial do IBGE (estabelecida em 1970 e atualizada pela Constituição de 1988) respeita rigorosamente os limites político-administrativos dos estados e agrupa as 27 Unidades da Federação em 5 Grandes Regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul).\n2) (F) Falsa: Embora a Região Sul seja de fato formada por PR, SC e RS, ela NÃO é a mais populosa do Brasil — a região mais populosa é a Região Sudeste (que concentra mais de 40% da população brasileira).\n3) (F) Falsa: O critério baseado na densidade de fluxos de capitais, mercadorias e informações refere-se à proposta geoeconômica / dos 'Quatro Brasis' de Milton Santos (Região Concentrada, Centro-Oeste, Amazônia e Nordeste), e não à divisão oficial do IBGE, que combina características naturais e socioeconômicas respeitando divisas estaduais para fins estatísticos.\n\nSequência correta: V – F – F (alternativa C).",
+    "explicacaoConteudo": "Existem três grandes regionalizações brasileiras cobradas em provas:\n• Divisão Oficial do IBGE (5 Macrorregiões): respeita limites estaduais; serve à administração e às estatísticas oficiais.\n• Regiões Geoeconômicas / Complexos Regionais (Pedro Pinchas Geiger, 1967): 3 regiões (Amazônia, Nordeste e Centro-Sul) — NÃO respeita limites estaduais.\n• Os 'Quatro Brasis' (Milton Santos e Maria Laura Silveira, 2001): baseada no meio técnico-científico-informacional (fluxos de informação, finanças e técnica): Região Concentrada (Sudeste + Sul), Nordeste, Centro-Oeste e Amazônia.",
+    "analiseAlternativas": "A) Incorreta — Marca V para a 2ª (Sul não é a mais populosa) e para a 3ª (critério de fluxos não é o da divisão oficial do IBGE).\nB) Incorreta — Marca V para a 2ª afirmação, ignorando o erro 'a mais populosa do país'.\nC) Correta — Apenas a 1ª afirmação é verdadeira (V – F – F).\nD) Incorreta — Inverte completamente os valores (F – F – V).\nE) Incorreta — Marca F na 1ª e V nas duas falsas.",
+    "dica": "Sempre leia a frase inteira nas afirmações de V ou F! Na 2ª frase, os estados do Sul (PR, SC, RS) estão certinhos, mas a pegadinha está escondida no aposto 'a mais populosa do país' (quem lidera em população é o Sudeste!).",
+    "visual": {
+      "type": "table",
+      "title": "Comparação entre as Regionalizações do Brasil",
+      "headers": ["Proposta", "Nº de Regiões", "Respeita limites estaduais?", "Critério principal"],
+      "rows": [
+        ["IBGE (Oficial)", "5 (N, NE, CO, SE, S)", "Sim", "Aspectos naturais e socioeconômicos para estatística"],
+        ["Geoeconômica (Geiger)", "3 (Amazônia, NE, Centro-Sul)", "Não", "Formação histórico-econômica"],
+        ["Quatro Brasis (Milton Santos)", "4 (Amazônia, NE, CO, Concentrada)", "Sim", "Meio técnico-científico-informacional e fluxos"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q36",
+    "ano": 2012,
+    "numero": 36,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "No Brasil encontramos uma diversidade de climas. Não bastasse à variação latitudinal (norte a sul) e altimétrica, há ainda, por exemplo, a influência da maritimidade, da continentalidade e da circulação atmosférica na composição do clima. Sobre os diferentes tipos climáticos brasileiros é INCORRETO afirmar que:",
+    "alternativas": {
+      "A": "O clima equatorial domina a região amazônica e se caracteriza por temperaturas médias elevadas (entre 24º C e 26º C) e pouca amplitude térmica anual com chuvas regulares.",
+      "B": "O clima subtropical predomina ao norte do Trópico de Capricórnio, incluindo o Estado de Santa Catarina. Caracteriza-se por temperaturas médias superiores a 24º C, com um inverno com poucas chuvas.",
+      "C": "O clima tropical é encontrado em áreas de cerrado. Possui duas estações bem definidas, uma seca e a outra chuvosa. As temperaturas médias ultrapassam os 20º C.",
+      "D": "No litoral brasileiro, entre o Rio Grande do Norte e o Paraná, há o clima tropical úmido. As temperaturas variam entre 18º C e 26º C, e durante o verão, principalmente na região sudeste, as chuvas são mais intensas.",
+      "E": "O clima semi-árido predomina no sertão nordestino. Possui temperaturas médias elevadas, em torno de 27º C. As chuvas são irregulares e escassas, apresentando longos períodos de estiagem."
+    },
+    "gabarito": "B",
+    "correcao": "A questão pede a afirmação INCORRETA. A alternativa (B) contém três erros graves sobre o clima subtropical (predominante em Santa Catarina e em toda a Região Sul):\n1) O clima subtropical ocorre ao SUL do Trópico de Capricórnio (e não ao norte).\n2) Suas temperaturas médias anuais são amenas (geralmente abaixo de 18°C–20°C, com grande amplitude térmica e verões quentes/invernos frios com geadas), jamais 'superiores a 24°C'.\n3) As chuvas são bem distribuídas durante todo o ano (inclusive no inverno, por influência das frentes frias ligadas à massa Polar Atlântica), e não secas no inverno.",
+    "explicacaoConteudo": "Principais climas do Brasil:\n• Equatorial (Amazônia): quente (24–27°C), muito úmido, baixíssima amplitude térmica e chuvas abundantes o ano inteiro.\n• Tropical (Centro-Oeste/Cerrado): quente (>20°C), duas estações bem definidas (verão chuvoso e inverno seco).\n• Tropical Úmido / Litorâneo (faixa atlântica): quente e úmido pela maritimidade e mTa.\n• Semiárido (Sertão nordestino): quente (~27°C), chuvas escassas e irregulares.\n• Subtropical (Região Sul, ao sul do Trópico de Capricórnio): estações bem definidas, maior amplitude térmica do país, chuvas bem distribuídas nos 12 meses e médias amenas.",
+    "analiseAlternativas": "A) Correta (verdadeira) — Descreve perfeitamente o clima equatorial úmido da Amazônia.\nB) Incorreta (gabarito pedido!) — Erra a localização (ao sul do Trópico de Capricórnio, não ao norte), a temperatura (amena, não >24°C) e o regime de chuvas (regulares o ano todo, não inverno seco).\nC) Correta (verdadeira) — Descreve o clima tropical típico do Brasil Central (Cerrado).\nD) Correta (verdadeira) — Descreve o clima tropical úmido/atlântico da faixa costeira.\nE) Correta (verdadeira) — Descreve o clima semiárido do sertão nordestino.",
+    "dica": "Morando ou estudando em Santa Catarina para o IFC, lembre na hora das 3 marcas do clima subtropical: 1) Fica ao SUL do Trópico de Capricórnio; 2) Tem as 4 estações mais bem marcadas e invernos frios; 3) Chove o ano todo (sem estação seca definida).",
+    "visual": {
+      "type": "table",
+      "title": "Climas do Brasil — Resumo Comparativo",
+      "headers": ["Clima", "Localização", "Temperatura média", "Regime de chuvas"],
+      "rows": [
+        ["Equatorial", "Amazônia (Norte)", "Elevada (24–26 °C)", "Abundantes o ano inteiro"],
+        ["Tropical", "Brasil Central (Cerrado)", "Elevada (>20 °C)", "Verão chuvoso / Inverno seco"],
+        ["Tropical Úmido", "Litoral (RN ao PR)", "18–26 °C", "Úmido, chuvas intensas no verão"],
+        ["Semiárido", "Sertão Nordestino", "Elevada (~27 °C)", "Escassas e irregulares"],
+        ["Subtropical", "Sul do Trópico de Capricórnio (Sul/SC)", "Amena (<20 °C), alta amplitude", "Bem distribuídas o ano todo"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q37",
+    "ano": 2012,
+    "numero": 37,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": "Começa a temporada de enchentes na Grande SP\n“Córregos transbordados, carros cobertos pela água, trens parados e pedestres ilhados. O verão ainda nem chegou e a temporada de enchentes já complica a vida dos moradores da Grande SP. O temporal de ontem à tarde provocou ao menos 23 pontos de alagamento, só na capital.”\n\nFERRAZ, A.. BARBOSA,F. Começa a temporada de enchentes na Grande SP. Agora, São Paulo. 01 dez. 2010.",
+    "imagem": null,
+    "enunciado": "As enchentes têm sido assunto cada vez mais frequente nas manchetes dos jornais brasileiros. Sobre esse problema ambiental é INCORRETO afirmar que:",
+    "alternativas": {
+      "A": "Ocorrem devido ao crescimento urbano sem planejamento, com ocupação de áreas inadequadas, como vertentes de morros.",
+      "B": "Nas áreas urbanas a impermeabilização do solo contribui para a frequência e intensidade das enchentes.",
+      "C": "A retirada da vegetação ciliar, tanto em áreas urbanas, quanto em áreas rurais, contribui para o assoreamento dos rios.",
+      "D": "É impossível determinar quais áreas sofrerão com as enchentes.",
+      "E": "A canalização e a deposição inadequada de resíduos nos rios contribuem para as enchentes."
+    },
+    "gabarito": "D",
+    "correcao": "A questão solicita a afirmação INCORRETA. Dizer que 'é impossível determinar quais áreas sofrerão com as enchentes' (alternativa D) é falso: por meio do mapeamento geomorfológico e hidrográfico (identificando várzeas de inundação, planícies fluviais, bacias de drenagem e áreas impermeabilizadas), a Geografia, a Engenharia e a Defesa Civil mapeiam com precisão as áreas de risco de enchentes — o problema é a ocupação irregular e a falta de planejamento urbano nessas zonas já conhecidas.",
+    "explicacaoConteudo": "As enchentes e alagamentos urbanos decorrem de fatores naturais agravados pela ação humana:\n• Impermeabilização do solo (asfalto e concreto impedem a infiltração da água da chuva, aumentando o escoamento superficial rápido).\n• Ocupação das várzeas (leito maior dos rios) e retirada das matas ciliares (que aceleram a erosão e o assoreamento do leito).\n• Retificação/canalização de córregos e descarte de lixo, que entopem galerias pluviais e reduzem a vazão.",
+    "analiseAlternativas": "A) Correta (verdadeira) — A urbanização desordenada ocupa várzeas e encostas sem drenagem adequada.\nB) Correta (verdadeira) — Asfalto e concreto reduzem a infiltração e aceleram a chegada da água aos rios.\nC) Correta (verdadeira) — Sem mata ciliar, o solo desbarranca para o leito dos rios (assoreamento), diminuindo sua profundidade.\nD) Incorreta (gabarito pedido!) — É perfeitamente possível mapear planícies de inundação e áreas de risco hidrológico.\nE) Correta (verdadeira) — Lixo entope bueiros e rios canalizados perdem áreas naturais de absorção e extravasamento.",
+    "dica": "Desconfie de palavras absolutistas como 'impossível', 'nunca' ou 'sempre' quando a questão pede a INCORRETA! Mapear áreas de várzea e risco de inundação é justamente a base do planejamento urbano e da Defesa Civil.",
+    "visual": {
+      "type": "table",
+      "title": "Principais Causas Humanas das Enchentes Urbanas",
+      "headers": ["Fator antrópico", "Consequência hidrológica"],
+      "rows": [
+        ["Impermeabilização (asfalto/concreto)", "Menor infiltração no solo e maior escoamento superficial"],
+        ["Retirada da mata ciliar", "Erosão das margens e assoreamento (leito mais raso)"],
+        ["Ocupação das várzeas", "População instalada diretamente no leito de cheia do rio"],
+        ["Lixo e entulho em córregos", "Obstrução de galerias e bueiros, agravando alagamentos"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q38",
+    "ano": 2012,
+    "numero": 38,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em 2010, o IBGE realizou o Censo Demográfico para obter um grande retrato da população brasileira. Foram significativas as mudanças na estrutura etária brasileira, continuando a tendência da década anterior. Uma das principais foi a diminuição do número de jovens e aumento do número de idosos. Essas transformações da população brasileira são consequência:",
+    "alternativas": {
+      "A": "Do aumento da mortalidade de jovens por motivos violentos e do aumento da mortalidade de idosos, devido ao difícil acesso à saúde pública.",
+      "B": "Da contínua redução dos níveis de fecundidade observados no Brasil (menor número de nascimentos) e, em menor parte, do aumento da mortalidade.",
+      "C": "Do contínuo aumento dos níveis de fecundidade observados no Brasil (menor número de nascimentos) e, em menor parte, da intensa imigração de brasileiros para a Europa.",
+      "D": "Da contínua redução dos níveis de fecundidade observados no Brasil (menor número de nascimentos) e, em menor parte, da queda da mortalidade.",
+      "E": "Do contínuo aumento dos níveis de fecundidade observados no Brasil (maior número de nascimentos) e, em menor parte, da queda da mortalidade."
+    },
+    "gabarito": "D",
+    "correcao": "O estreitamento da base da pirâmide etária brasileira (menos crianças e jovens) resulta da forte e contínua REDUÇÃO da taxa de fecundidade (número médio de filhos por mulher caiu de mais de 6 na década de 1960 para menos de 1,9 no Censo de 2010, em razão da urbanização, entrada da mulher no mercado de trabalho e acesso a métodos contraceptivos). Já o alargamento do topo (mais idosos) deve-se à QUEDA da mortalidade e ao consequente aumento da expectativa de vida (saneamento, vacinas, antibióticos e avanços médicos). Isso corresponde exatamente à alternativa (D).",
+    "explicacaoConteudo": "Na transição demográfica brasileira, a pirâmide etária deixa de ter base larga e topo estreito (país jovem) para ganhar base mais estreita e topo mais largo (envelhecimento populacional):\n• Menos jovens = queda da fecundidade / natalidade.\n• Mais idosos = queda da mortalidade + aumento da esperança de vida ao nascer.\nObs.: Apesar do impacto da violência urbana entre jovens do sexo masculino, não é isso que explica o estreitamento geral da base, mas sim a queda da fecundidade.",
+    "analiseAlternativas": "A) Incorreta — Se houvesse aumento da mortalidade de idosos, haveria menos idosos (e não mais idosos!).\nB) Incorreta — A mortalidade caiu (não aumentou), elevando a expectativa de vida.\nC) Incorreta — Fecundidade menor significa redução, não 'aumento', e o conceito entre parênteses contradiz o próprio texto.\nD) Correta — Menos nascimentos (redução da fecundidade) estreitam a base, e a queda da mortalidade amplia a proporção de idosos.\nE) Incorreta — Se houvesse aumento da fecundidade (mais nascimentos), a quantidade de jovens aumentaria, não diminuiria.",
+    "dica": "Decore a dupla mágica da pirâmide etária moderna do Brasil: Base encolhendo = queda da FECUNDIDADE; Topo alargando = queda da MORTALIDADE (mais expectativa de vida).",
+    "visual": {
+      "type": "line",
+      "title": "Queda da Taxa de Fecundidade no Brasil (filhos por mulher — IBGE)",
+      "xLabel": "Censo",
+      "yLabel": "Filhos/mulher",
+      "points": [
+        {"x": "1960", "y": 6.3},
+        {"x": "1980", "y": 4.4},
+        {"x": "1991", "y": 2.9},
+        {"x": "2000", "y": 2.4},
+        {"x": "2010", "y": 1.9}
+      ]
+    }
+  },
+  {
+    "id": "2012-Q39",
+    "ano": 2012,
+    "numero": 39,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "Partilhando a vista da cidade com moradores de prédios, crianças divertem-se em uma favela de Caracas, cidade de 3 milhões de habitantes. Uma em cada sete pessoas vive hoje em condições precárias. Proporcionar a elas moradia e educação melhores é um dos grandes desafios de um mundo com 7 bilhões de habitantes (...) .\n\nKUNZIG, R. População mundial: já somos 7 bilhões. National Geographic. Jan. 2011. Disponível em: http://viajeaqui.abril.com.br/national-geographic/edicao-130/fotos/populacao-mundial-7-bilhoes-613877.shtml?foto=11p Acesso em: 29 ago. 2011.",
+    "imagem": "img/2012/p19_0.png",
+    "enunciado": "A imagem representa a pobreza e a exclusão social na cidade de Caracas, Venezuela. Assinale a alternativa CORRETA em relação às desigualdades sociais no mundo:",
+    "alternativas": {
+      "A": "A divisão centro-periferia expulsa para as extremidades das cidades aquela população que não pode ter acesso a moradia atendida pelos serviços públicos que agregam valores aos espaços.",
+      "B": "O intenso crescimento populacional mundial é o principal responsável pelas desigualdades sociais.",
+      "C": "Os avanços tecnológicos e a globalização têm diminuído as desigualdades sociais, viabilizando a cidade para todos.",
+      "D": "O desordenado crescimento das cidades associado à profunda desigualdade sócio-econômica justifica os atuais investimentos públicos serem destinados às áreas centrais das cidades, já providas de infra-estruturas.",
+      "E": "Nas cidades, as desigualdades expõem a exclusão social, porém as periferias, apesar de um crescimento desordenado, têm boas condições infra-estruturais."
+    },
+    "gabarito": "A",
+    "correcao": "Nas grandes metrópoles (especialmente nos países subdesenvolvidos e emergentes, como ilustra Caracas na imagem), a especulação imobiliária encarece os terrenos das áreas centrais e bem equipadas com transporte, saneamento, escolas e saúde. Esse processo de segregação socioespacial (divisão centro-periferia) empurra a população de baixa renda para as periferias e áreas de risco ou ocupações precárias, sem infraestrutura adequada (alternativa A).",
+    "explicacaoConteudo": "A urbanização desigual gera segregação socioespacial: o solo urbano funciona como mercadoria. Áreas atendidas por infraestrutura e serviços públicos tornam-se mais caras, expulsando os mais pobres para periferias distantes, loteamentos irregulares ou favelas — onde convivem lado a lado, muitas vezes, prédios de alto padrão e moradias precárias (como mostra a foto).",
+    "analiseAlternativas": "A) Correta — Descreve exatamente o mecanismo de segregação urbana centro-periferia ligado à valorização imobiliária e à desigualdade de acesso aos serviços públicos.\nB) Incorreta — A desigualdade social decorre da má distribuição de renda, riqueza e oportunidades, e não simplesmente do crescimento populacional (visão neomalthusiana refutada pela Geografia).\nC) Incorreta — A globalização e o avanço técnico concentraram renda e ampliaram disparidades socioespaciais em diversas metrópoles.\nD) Incorreta — A desigualdade não 'justifica' investir apenas no centro; ao contrário, exige políticas públicas voltadas às periferias deficitárias.\nE) Incorreta — As periferias e favelas são justamente marcadas pela precariedade ou ausência de infraestrutura urbana básica.",
+    "dica": "Atenção à teoria demográfica disfarçada na letra (B): dizer que 'o crescimento populacional é o principal responsável pela pobreza' é o discurso neomalthusiano clássico — a Geografia crítica mostra que a causa real é a má distribuição de renda e a especulação do espaço urbano!",
+    "visual": {
+      "type": "table",
+      "title": "Segregação Socioespacial Urbana (Centro × Periferia)",
+      "headers": ["Espaço urbano", "Valor da terra", "Infraestrutura e serviços", "População predominante"],
+      "rows": [
+        ["Áreas centrais / valorizadas", "Alto (especulação imobiliária)", "Saneamento, transporte, lazer e saúde completos", "Classes média alta e alta"],
+        ["Periferias e favelas", "Baixo ou ocupação irregular", "Precários ou insuficientes", "Trabalhadores de baixa renda"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q40",
+    "ano": 2012,
+    "numero": 40,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Analise as afirmativas a seguir e assinale a CORRETA em relação ao espaço agrário brasileiro:",
+    "alternativas": {
+      "A": "A revolução verde e a conseqüente mecanização da agricultura no Brasil geraram um intenso fluxo de migrantes da cidade em direção ao campo, o chamado êxodo rural.",
+      "B": "As ocupações de terra e os assentamentos rurais denunciam a situação do campo brasileiro, marcado pela concentração de terras, sendo estes os principais instrumentos de luta dos movimentos sociais no campo.",
+      "C": "A região centro-oeste se tornou, a partir do final da década de 1960 e início da década de 1970, a fronteira agropecuária brasileira. Esta área é constituída por pequenas propriedades.",
+      "D": "Apesar do campo brasileiro apresentar intensa concentração de terras, não há conflito ou violência contra trabalhadores rurais.",
+      "E": "A maioria da população ocupada nos estabelecimentos agropecuários se concentra no centro-oeste brasileiro, aonde há uma agricultura comercial voltada à exportação."
+    },
+    "gabarito": "B",
+    "correcao": "O espaço agrário brasileiro herdou uma estrutura fundiária altamente concentrada (poucos grandes latifúndios detêm a maior parte das terras). Diante da lentidão da reforma agrária, movimentos sociais rurais (como o MST) utilizam ocupações de terras improdutivas, acampamentos e a conquista de assentamentos como principais formas de pressão política e denúncia dessa concentração fundiária (alternativa B).",
+    "explicacaoConteudo": "Principais características do espaço agrário brasileiro:\n• Estrutura fundiária concentrada (alta desigualdade na posse da terra).\n• Modernização conservadora / Revolução Verde (anos 1960–1970): mecanização, insumos químicos e expansão da fronteira agrícola no Centro-Oeste em grandes latifúndios monocultores (soja, milho, pecuária), provocando intenso êxodo rural (saída do CAMPO para a CIDADE).\n• Conflitos agrários: disputas pela posse da terra, grilagem e violência no campo, sobretudo na Amazônia e Centro-Oeste.",
+    "analiseAlternativas": "A) Incorreta — Êxodo rural é o movimento do CAMPO para a CIDADE (e não da cidade para o campo), pois a mecanização reduziu postos de trabalho rurais.\nB) Correta — Retrata fielmente a concentração fundiária histórica e o papel das ocupações e assentamentos na luta dos movimentos sociais do campo.\nC) Incorreta — A fronteira agrícola no Centro-Oeste estruturou-se principalmente em GRANDES propriedades (latifúndios do agronegócio), não pequenas.\nD) Incorreta — O campo brasileiro registra milhares de conflitos por terra e assassinatos de trabalhadores rurais e lideranças (como Chico Mendes e Dorothy Stang).\nE) Incorreta — A agricultura comercial do Centro-Oeste é altamente mecanizada e emprega poucos trabalhadores; a maior parcela da população ocupada na agropecuária está na agricultura familiar (Nordeste, Sul e Sudeste).",
+    "dica": "Cuidado com definições invertidas na letra (A): ÊXODO RURAL = saída do campo rumo à cidade. Além disso, lembre: agricultura familiar (Sul/Nordeste) = mais empregos por hectare; agronegócio de exportação (Centro-Oeste) = grandes latifúndios e alta mecanização.",
+    "visual": {
+      "type": "table",
+      "title": "Dualidade do Espaço Agrário Brasileiro",
+      "headers": ["Modelo", "Tamanho das terras", "Mão de obra", "Destino principal"],
+      "rows": [
+        ["Agronegócio patronal", "Grandes latifúndios (ex.: Centro-Oeste)", "Poucos trabalhadores (alta mecanização)", "Exportação (soja, carne, milho)"],
+        ["Agricultura familiar", "Pequenas propriedades (ex.: Sul e Nordeste)", "Maioria da população ocupada no campo", "Abastecimento do mercado interno"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q41",
+    "ano": 2012,
+    "numero": 41,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N3",
+    "topico": "Terra e Universo (Astronomia)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "As estações do ano são uma forma de divisão do ano de acordo com padrões climáticos. A primavera se caracteriza pelo reflorescimento das plantas, o verão pelas altas temperaturas, o outono pela queda das folhas das árvores e o inverno pelas baixas temperaturas. Essas quatro estações, no planeta Terra, se devem a(o):",
+    "alternativas": {
+      "A": "movimento de precessão da Terra.",
+      "B": "variação natural da temperatura interna do Sol.",
+      "C": "fato da trajetória ao redor do Sol ser elíptica, fazendo com que nosso planeta varie sua distância em relação ao Sol ao longo do ano.",
+      "D": "posição da Terra em relação ao afélio ou periélio de sua trajetória.",
+      "E": "inclinação de seu eixo de rotação em relação a sua trajetória ao redor do Sol, associada ao seu movimento de translação."
+    },
+    "gabarito": "E",
+    "correcao": "As estações do ano ocorrem porque o eixo de rotação da Terra é inclinado em cerca de 23,5° em relação ao plano de sua órbita ao redor do Sol (eclíptica). À medida que a Terra realiza seu movimento de translação anual, essa inclinação faz com que os hemisférios Norte e Sul recebam quantidades diferentes de radiação solar (ângulos de incidência e duração dos dias) ao longo do ano: quando é verão no Hemisfério Sul, é inverno no Hemisfério Norte, e vice-versa (alternativa E).",
+    "explicacaoConteudo": "Um erro muito comum é achar que o verão ocorre quando a Terra está mais perto do Sol (periélio). Na realidade:\n• A órbita da Terra é quase circular (excentricidade muito pequena), e a diferença entre periélio (janeiro) e afélio (julho) não explica as estações — prova disso é que em janeiro é verão no Sul e INVERNO no Norte!\n• A verdadeira causa das estações é a combinação de dois fatores: 1) inclinação do eixo de rotação (~23,5°); 2) movimento de translação ao redor do Sol.",
+    "analiseAlternativas": "A) Incorreta — A precessão é um movimento lentíssimo do eixo terrestre (~26.000 anos), não responsável pelo ciclo anual das estações.\nB) Incorreta — A temperatura solar não oscila sazonalmente para gerar verão/inverno opostos nos dois hemisférios.\nC) Incorreta — Mito clássico! A pequena variação na distância Terra–Sol não causa as estações (em julho, no afélio, o Hemisfério Norte vive o verão!).\nD) Incorreta — Pelo mesmo motivo da C: afélio e periélio não determinam as estações do ano.\nE) Correta — Inclinação axial (~23,5°) + movimento de translação determinam a incidência desigual de luz solar nos hemisférios ao longo do ano.",
+    "dica": "Mito nº 1 de Astronomia nas provas: as estações NÃO acontecem pela órbita elíptica nem por 'perto/longe do Sol'! A resposta certa SEMPRE combina INCLINAÇÃO DO EIXO + TRANSLAÇÃO.",
+    "visual": {
+      "type": "table",
+      "title": "Movimentos da Terra e seus Efeitos",
+      "headers": ["Fator / Movimento", "Duração / Valor", "Consequência principal"],
+      "rows": [
+        ["Rotação", "~24 horas", "Sucessão dos dias e noites"],
+        ["Translação + Inclinação axial", "~365,25 dias + 23,5°", "Estações do ano (opostas nos hemisférios N e S)"],
+        ["Periélio / Afélio", "Jan (mais perto) / Jul (mais longe)", "NÃO causa as estações (excentricidade mínima)"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q42",
+    "ano": 2012,
+    "numero": 42,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": "O conselho brasileiro de oftalmologia afirma, em sua página na internet, que de cada 20 crianças do ensino fundamental, três tem algum problema nos olhos. Alguns especialistas afirmam ainda que 25% dos brasileiros são dependentes de óculos ou lentes de contato para verem com nitidez.\nAs imagens a seguir apresentam a visão de um senhor enquanto lê um jornal durante o desjejum, sem o uso de nenhum tipo de óculos ou lentes. Uma das imagens apresenta a visão normal nessa situação e a outra, a visão com defeito. Ao analisar a imagem da visão com defeito, percebe-se que o cidadão consegue observar com nitidez o jornal que se encontra próximo de si, mas tem dificuldade em visualizar com clareza objetos mais distantes.",
+    "imagem": "img/2012/p21_0.png",
+    "enunciado": "Os sintomas indicados levam a crer que o senhor em questão sofre de:",
+    "alternativas": {
+      "A": "vista cansada",
+      "B": "hipermetropia",
+      "C": "astigmatismo",
+      "D": "presbiopia",
+      "E": "miopia"
+    },
+    "gabarito": "E",
+    "correcao": "Tanto o texto ('consegue observar com nitidez o jornal que se encontra próximo de si, mas tem dificuldade em visualizar com clareza objetos mais distantes') quanto a imagem à direita (jornal nítido na mão e xícara/janela ao fundo borrados) descrevem exatamente a MIOPIA. Na miopia, a imagem de objetos distantes forma-se antes da retina (por globo ocular alongado ou excesso de convergência), sendo corrigida com lentes divergentes (alternativa E).",
+    "explicacaoConteudo": "Principais defeitos de refração da visão humana:\n• Miopia: enxerga bem de PERTO, embaçado de LONGE (imagem forma-se antes da retina; correção com lente divergente / côncava).\n• Hipermetropia: enxerga bem de LONGE, dificuldade de PERTO (imagem forma-se após a retina; correção com lente convergente / convexa).\n• Presbiopia ('vista cansada'): perda de elasticidade do cristalino com a idade, dificultando a leitura de PERTO.\n• Astigmatismo: curvatura irregular da córnea/cristalino, causando visão distorcida/borrada tanto de perto quanto de longe (lente cilíndrica).",
+    "analiseAlternativas": "A) Incorreta — 'Vista cansada' (presbiopia) causa dificuldade para enxergar de PERTO (ler o jornal), o oposto do que ocorre na figura.\nB) Incorreta — Na hipermetropia, a pessoa tem dificuldade de focar objetos PRÓXIMOS.\nC) Incorreta — No astigmatismo há borramento/distorção em várias distâncias por irregularidade da córnea, e o jornal está perfeitamente nítido na imagem.\nD) Incorreta — Presbiopia é o nome técnico da vista cansada (dificuldade para perto).\nE) Correta — Na miopia, vê-se bem de perto (o jornal) e embaçado de longe (mesa e janela ao fundo).",
+    "dica": "Macete rápido de Óptica e Saúde Visual: MIOPIA = enxerga de perto ('Mi-o-perto'), embaça de LONGE (corrige com lente divergente). HIPERMETROPIA e PRESBIOPIA = dificuldade para PERTO (corrige com lente convergente).",
+    "visual": {
+      "type": "table",
+      "title": "Defeitos da Visão Humana e suas Lentes Corretivas",
+      "headers": ["Ametropia", "Onde vê com nitidez?", "Formação da imagem", "Lente corretiva"],
+      "rows": [
+        ["Miopia", "Perto nítido / Longe borrado", "Antes da retina", "Divergente (côncava)"],
+        ["Hipermetropia", "Longe nítido / Perto borrado", "Depois da retina", "Convergente (convexa)"],
+        ["Presbiopia (vista cansada)", "Dificuldade para perto (idade)", "Falta de acomodação do cristalino", "Convergente"],
+        ["Astigmatismo", "Borrada em várias distâncias", "Múltiplos focos (córnea irregular)", "Cilíndrica"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q43",
+    "ano": 2012,
+    "numero": 43,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1b",
+    "topico": "Termodinâmica e Fontes de Energia",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A respeito do processo de obtenção de energia elétrica e do impacto ambiental causado pelo processo, analise as afirmações abaixo e indique se é verdadeira (V) ou falsa (F):\n\n(  ) As usinas hidrelétricas produzem energia a partir da passagem da água represada por uma turbina que move um gerador elétrico. Esse tipo de usina não causa impactos ambientais.\n(  ) As usinas nucleares produzem energia a partir da fissão nuclear. O processo de fissão libera energia aquecendo a água e gerando vapor. Por sua vez, esse vapor move uma turbina que, ligada a um gerador, produz a energia elétrica. Esse tipo de geração de energia traz um problema ambiental muito sério, a destinação do lixo radioativo.\n(  ) Os parques eólicos geram energia a partir do vento (ar em movimento). O vento movimenta grandes “cataventos” que estão ligados a um gerador elétrico. Dessa forma a energia do movimento do ar se transforma em energia elétrica. Embora seja considerada uma das energias de menor impacto ambiental, é atribuída a ela a poluição sonora e visual.\n\nAssinale a alternativa que apresenta a sequência CORRETA de indicações, de cima para baixo:",
+    "alternativas": {
+      "A": "F, F, F",
+      "B": "F, F, V",
+      "C": "F, V, V",
+      "D": "V, F, F",
+      "E": "V, V, F"
+    },
+    "gabarito": "C",
+    "correcao": "Analisando cada afirmação:\n1) (F) Falsa: Embora a hidreletricidade seja uma fonte renovável e sem queima direta de combustíveis fósseis, a construção de grandes reservatórios causa impactos ambientais e sociais severos: alagamento de florestas e terras férteis, perda de biodiversidade, alteração do regime fluvial, deslocamento de populações (ribeirinhos/indígenas) e emissão de metano pela decomposição da vegetação submersa.\n2) (V) Verdadeira: As usinas nucleares (como Angra I e II) utilizam a fissão nuclear (quebra de núcleos de urânio) para aquecer água, gerar vapor que gira turbinas e aciona o gerador, deixando como principal passivo ambiental os rejeitos radioativos de longa duração.\n3) (V) Verdadeira: Os aerogeradores convertem a energia cinética dos ventos em energia elétrica; apesar de renovável e limpa, a instalação dos parques pode gerar ruído (poluição sonora), alteração da paisagem (poluição visual) e risco para aves migratórias.\n\nSequência correta: F, V, V (alternativa C).",
+    "explicacaoConteudo": "Nenhuma fonte de geração elétrica em grande escala tem impacto ambiental zero. Mesmo as fontes renováveis (hidrelétrica, eólica, solar) provocam impactos específicos:\n• Hidrelétrica (renovável): inundação de biomas, alteração de ecossistemas aquáticos e desalojamento humano.\n• Nuclear (não renovável): não emite CO₂ na operação, mas gera lixo radioativo e risco de acidentes.\n• Eólica (renovável): não emite poluentes atmosféricos, mas gera poluição sonora, visual e impacto sobre aves/morcegos.",
+    "analiseAlternativas": "A) Incorreta — As afirmações 2 (nuclear) e 3 (eólica) são verdadeiras.\nB) Incorreta — A 2ª afirmação descreve corretamente a fissão nuclear e o problema do lixo radioativo.\nC) Correta — 1ª falsa (hidrelétricas causam sim impactos ambientais); 2ª e 3ª verdadeiras (F, V, V).\nD) Incorreta — Inverte completamente os valores.\nE) Incorreta — Marca a 1ª como verdadeira e a 3ª como falsa.",
+    "dica": "Regra de ouro em Ciências e Geografia: desconfie imediatamente de qualquer frase que diga que determinada usina 'NÃO causa impactos ambientais'. Toda fonte de energia tem impactos!",
+    "visual": {
+      "type": "table",
+      "title": "Comparativo de Usinas Elétricas e Impactos Ambientais",
+      "headers": ["Tipo de Usina", "Fonte / Princípio", "Renovável?", "Principais Impactos"],
+      "rows": [
+        ["Hidrelétrica", "Queda d'água em turbinas", "Sim", "Alagamento de áreas, perda de fauna/flora, deslocamento humano"],
+        ["Nuclear", "Fissão do urânio → vapor → turbina", "Não", "Lixo radioativo e risco de contaminação"],
+        ["Eólica", "Vento move pás do aerogerador", "Sim", "Poluição sonora, visual e impacto em aves"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q44",
+    "ano": 2012,
+    "numero": 44,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Ao adicionar algumas gotas de suco de limão em um copo de leite, promovemos a desnaturação e precipitação das proteínas do mesmo, processo conhecido popularmente como coalhar o leite.\n\nApós realizar esse processo, entre os métodos abaixo, qual seria o escolhido para separar o soro do coalho?",
+    "alternativas": {
+      "A": "Filtração à pressão reduzida",
+      "B": "Filtração Simples",
+      "C": "Dissolução fracionada",
+      "D": "Destilação",
+      "E": "Flotação"
+    },
+    "gabarito": "B",
+    "correcao": "Ao coalhar o leite, obtém-se uma mistura heterogênea formada por um sólido insolúvel (o coalho, proteína precipitada) disperso em um líquido (o soro). Para separar uma fase sólida dispersa em uma fase líquida por gravidade, utilizando apenas um filtro poroso (como um coador, pano ou papel de filtro), emprega-se o método da FILTRAÇÃO SIMPLES (alternativa B).",
+    "explicacaoConteudo": "Principais métodos de separação de misturas:\n• Filtração simples: separa sólido insolúvel de líquido (ou gás) com papel de filtro/pano sob pressão atmosférica normal (ex.: café coado, coalho do soro).\n• Filtração à pressão reduzida (a vácuo): versão de laboratório que usa funil de Büchner e bomba de sucção para acelerar filtrações difíceis, desnecessária no processo caseiro/simples de separar soro e coalho.\n• Dissolução fracionada: separa dois sólidos usando um solvente que dissolve apenas um deles.\n• Destilação: separa misturas homogêneas (líquido + sólido dissolvido ou líquido + líquido) pela diferença de ponto de ebulição.\n• Flotação: separa sólidos de densidades diferentes adicionando um líquido de densidade intermediária (ou bolhas de ar).",
+    "analiseAlternativas": "A) Incorreta — A filtração a vácuo (pressão reduzida) exige aparelhagem específica de sucção usada em laboratório para misturas de difícil escoamento, não sendo o método usual nem o gabarito para soro/coalho.\nB) Correta — O coalho sólido fica retido no filtro/pano enquanto o soro líquido escoa por gravidade: filtração simples.\nC) Incorreta — Dissolução fracionada serve para separar misturas de sólidos (como sal e areia com água), não sólido já suspenso em líquido.\nD) Incorreta — Destilação separa componentes de misturas homogêneas (soluções) via fervura/ebulição.\nE) Incorreta — Flotação separa sólidos por diferença de densidade em meio líquido/espuma.",
+    "dica": "Mistura heterogênea SÓLIDO + LÍQUIDO (como água barrenta, pó de café ou soro + coalho) se separa cotidianamente por FILTRAÇÃO SIMPLES (ou decantação).",
+    "visual": {
+      "type": "table",
+      "title": "Métodos de Separação de Misturas Mais Cobrados",
+      "headers": ["Método", "Tipo de mistura", "Propriedade usada"],
+      "rows": [
+        ["Filtração simples", "Heterogênea (Sólido + Líquido)", "Tamanho das partículas (retidas no filtro)"],
+        ["Decantação", "Heterogênea (Sólido+Líq. ou Líq.+Líq.)", "Densidade (repouso e gravidade)"],
+        ["Destilação simples", "Homogênea (Sólido dissolvido + Líq.)", "Ponto de ebulição"],
+        ["Dissolução fracionada", "Heterogênea (Sólido + Sólido)", "Solubilidade em um líquido"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q45",
+    "ano": 2012,
+    "numero": 45,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": "A figura mostra um recipiente cilíndrico contendo dois líquidos imiscíveis sobrepostos em duas camadas bem definidas: a camada A na parte superior e a camada B na parte inferior.",
+    "imagem": "img/2012/p23_0.png",
+    "enunciado": "A figura abaixo representa uma mistura de dois líquidos (A e B) imiscíveis, ou seja, que quando em repouso não se misturam. A respeito dessa situação, responda:\n\nQual a propriedade física da matéria que mantém os líquidos separados?",
+    "alternativas": {
+      "A": "Massa das substâncias",
+      "B": "Ponto de fusão",
+      "C": "Ponto de ebulição",
+      "D": "Densidade absoluta",
+      "E": "Temperatura dos líquidos"
+    },
+    "gabarito": "D",
+    "correcao": "Quando dois líquidos imiscíveis (que não se misturam por diferenças de polaridade, como água e óleo) são colocados juntos em repouso, eles se dispõem em camadas horizontais devido à diferença de DENSIDADE ABSOLUTA (d = m/V): o líquido menos denso (A) sobe para a parte superior e o líquido mais denso (B) afunda para a parte inferior (alternativa D).",
+    "explicacaoConteudo": "Densidade absoluta (ou massa específica) é uma propriedade específica da matéria definida pela razão entre massa e volume (d = m / V). Em misturas heterogêneas de líquidos imiscíveis (ex.: água com d = 1,0 g/cm³ e óleo com d ≈ 0,9 g/cm³), a fase mais densa sempre fica embaixo e a menos densa flutua por cima, independentemente da quantidade (massa total) de cada líquido no frasco.",
+    "analiseAlternativas": "A) Incorreta — A massa é uma propriedade geral (extensiva) que depende da quantidade de amostra; mesmo 1 tonelada de óleo flutua sobre a água porque sua densidade é menor.\nB) Incorreta — Ponto de fusão é a temperatura de passagem do sólido para o líquido.\nC) Incorreta — Ponto de ebulição é a temperatura de passagem do líquido para o gasoso (usado na destilação, não na decantação).\nD) Correta — A diferença de densidade absoluta determina qual líquido afunda (B, mais denso) e qual fica por cima (A, menos denso).\nE) Incorreta — Ambos os líquidos estão à mesma temperatura ambiente em equilíbrio térmico, não sendo isso o que mantém as fases em cima/embaixo.",
+    "dica": "Na questão clássica dos líquidos em camadas (tipo água e óleo): quem fica embaixo é o MAIS DENSO, quem fica em cima é o MENOS DENSO. Propriedade = DENSIDADE (d = m/V)!",
+    "visual": {
+      "type": "formula",
+      "title": "Densidade e Separação em Camadas",
+      "steps": [
+        "Fórmula: d = m / V (massa dividida pelo volume)",
+        "Líquido A (superior): menor densidade (ex.: óleo ≈ 0,9 g/cm³)",
+        "Líquido B (inferior): maior densidade (ex.: água = 1,0 g/cm³)",
+        "Método de separação ideal: Decantação com funil de bromo"
+      ],
+      "highlight": "d(B) > d(A) → B afunda e A flutua"
+    }
+  },
+  {
+    "id": "2012-Q46",
+    "ano": 2012,
+    "numero": 46,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Todo dia, a todo o momento, mesmo sem percebermos ocorrem transformações da matéria ao nosso redor: apodrecimento de frutos, a corrosão do ferro, a chuva, os raios e os relâmpagos. Chamamos de fenômeno qualquer transformação que ocorre com a matéria, sendo classificados em fenômenos químicos ou fenômenos físicos.\n\nRelacione as colunas abaixo classificando os fenômenos.\n\n1. ( ) Formação da ferrugem\n2. ( ) Derretimento das geleiras\n3. ( ) Transformação de um lingote de ouro em aliança\n4. ( ) Queima de fogos de artifício\n\na) Fenômeno Físico\nb) Fenômeno Químico\n\nAssinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "1 - b, 2 - a, 3 - a, 4 – b",
+      "B": "1 - a, 2 - b, 3 - a, 4 – b",
+      "C": "1 - b, 2 - a, 3 - b, 4 – a",
+      "D": "1 - a, 2 - b, 3 - b, 4 – a",
+      "E": "1 - b, 2 - b, 3 - a, 4 - b"
+    },
+    "gabarito": "A",
+    "correcao": "Classificando cada transformação quanto à alteração ou não da composição química da matéria:\n1) Formação da ferrugem: o ferro reage com oxigênio e umidade formando óxido de ferro hidratado (nova substância) → (b) Fenômeno Químico.\n2) Derretimento das geleiras: mudança de estado físico da água (sólido → líquido); a substância continua sendo H₂O → (a) Fenômeno Físico.\n3) Transformação de um lingote de ouro em aliança: moldagem/deformação mecânica (ou fusão e solidificação); o material continua sendo ouro puro (Au) → (a) Fenômeno Físico.\n4) Queima de fogos de artifício: combustão com reação química violenta, liberação de gases, luz e calor → (b) Fenômeno Químico.\n\nAssociação correta: 1 - b, 2 - a, 3 - a, 4 - b (alternativa A).",
+    "explicacaoConteudo": "Critério definitivo para diferenciar fenômenos:\n• Fenômeno Físico: altera forma, tamanho, posição ou estado de agregação (fusão, evaporação, corte, dobra), SEM formar novas substâncias.\n• Fenômeno Químico (Reação Química): transforma as substâncias iniciais (reagentes) em novas substâncias (produtos), como ocorre em oxidações (ferrugem), combustões (queima), fermentação, fotossíntese e apodrecimento.",
+    "analiseAlternativas": "A) Correta — 1-b (ferrugem = químico), 2-a (fusão do gelo = físico), 3-a (moldar ouro = físico), 4-b (combustão = químico).\nB) Incorreta — Classifica ferrugem como físico e derretimento das geleiras como químico.\nC) Incorreta — Classifica moldar ouro como químico e queima de fogos como físico.\nD) Incorreta — Erra todas as associações.\nE) Incorreta — Classifica derretimento das geleiras (2-b) como químico; toda mudança de estado físico é fenômeno físico.",
+    "dica": "Faça sempre a pergunta-chave: 'Formou uma substância NOVA?' Mudou apenas de estado físico (derreter gelo) ou de formato (fazer aliança de ouro)? NÃO formou substância nova = FÍSICO. Queimou, enferrujou ou apodreceu? Formou substância nova = QUÍMICO!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação dos Fenômenos da Questão 46",
+      "headers": ["Transformação", "Substância antes → depois", "Classificação"],
+      "rows": [
+        ["1. Formação da ferrugem", "Ferro (Fe) + O₂ → Óxido de ferro", "Fenômeno Químico (b)"],
+        ["2. Derretimento das geleiras", "H₂O sólida → H₂O líquida", "Fenômeno Físico (a)"],
+        ["3. Lingote de ouro → aliança", "Ouro (Au) → Ouro (Au) moldado", "Fenômeno Físico (a)"],
+        ["4. Queima de fogos", "Pólvora/sais → gases, óxidos, luz e calor", "Fenômeno Químico (b)"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q47",
+    "ano": 2012,
+    "numero": 47,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Seres Vivos e Reinos",
+    "textoApoio": "A gralha-azul é uma ave com ampla distribuição geográfica e ocorre, principalmente, nas regiões de clima temperado. No Brasil, esta espécie está associada às áreas de floresta com araucária, onde é comumente encontrada. No inverno, época em que diminui a quantidade de alimentos disponível em muitos ambientes, a gralha-azul alimenta-se de sementes de araucárias conhecidas por pinhões. Assim como outros corvídeos, a gralha-azul tem o hábito de armazenar alimento, que esquecido, germina nesses locais.",
+    "imagem": null,
+    "enunciado": "Com base no texto e nos conhecimentos sobre estas duas espécies, gralha-azul e araucária, qual das afirmações a seguir está CORRETA:",
+    "alternativas": {
+      "A": "As gimnospermas, como as araucárias, marcam evolutivamente o aparecimento das sementes como consequência da produção de dois tipos de esporos, um masculino e outro feminino.",
+      "B": "Por serem aves onívoras, as gralhas-azuis alimentam-se de pequenos frutos, pinhões e outras sementes, sem a ingestão de proteína de origem animal.",
+      "C": "A gralha-azul mantém com a araucária uma relação ecológica de mutualismo, por ser a principal disseminadora dessa gimnosperma, ao alimentar-se dos frutos repletos de pinhões.",
+      "D": "As gralhas-azuis são seres homeotérmicos, pois dependem da temperatura ambiente da mata de araucária onde se encontram.",
+      "E": "A araucária é uma espécie muito antiga só encontrada nos Campos Sulinos Brasileiros e, juntamente com seu ecossistema, corre risco de extinção."
+    },
+    "gabarito": "A",
+    "correcao": "Na evolução das plantas, as gimnospermas (como o pinheiro-do-paraná ou araucária) representam o grupo em que surgiram pela primeira vez as sementes ('sementes nuas', sem fruto ao redor), associadas à heterosporia — isto é, a produção de dois tipos de esporos distintos: micrósporos (masculinos, que originam o grão de pólen) e megásporos (femininos, no óvulo que após a fecundação origina a semente) — alternativa (A).",
+    "explicacaoConteudo": "Principais novidades evolutivas dos 4 grandes grupos vegetais:\n1. Briófitas (musgos): avasculares, sem sementes, dependentes de água para fecundação.\n2. Pteridófitas (samambaias): surgimento dos vasos condutores (traqueófitas), ainda sem sementes.\n3. Gimnospermas (araucária, pinheiros): surgimento das SEMENTES e do grão de pólen (independência da água para fecundação), porém SEM flores verdadeiras e SEM frutos (o pinhão é semente nua, não fruto!).\n4. Angiospermas (ipê, macieira): surgimento das FLORES e dos FRUTOS protegendo as sementes.",
+    "analiseAlternativas": "A) Correta — As gimnospermas inauguram evolutivamente as sementes (espermatófitas), ligadas à heterosporia (esporos masculino e feminino).\nB) Incorreta — Ser onívoro significa justamente comer alimentos de origem vegetal E animal (insetos, larvas, pequenos vertebrados).\nC) Incorreta — Pegadinha clássica de Botânica: gimnospermas NÃO produzem frutos! A pinha é um estróbilo, e o pinhão é uma semente nua. (Além disso, a relação ecológica é facultativa/protocooperação, não mutualismo obrigatório.)\nD) Incorreta — Homeotérmicos (aves e mamíferos) mantêm a temperatura corporal constante independentemente da temperatura do ambiente; quem depende do ambiente são os pecilotérmicos/ectotérmicos.\nE) Incorreta — A araucária ocorre na Floresta Ombrófila Mista (Mata de Araucárias, parte do bioma Mata Atlântica), do Sul até áreas de altitude do Sudeste (SP, MG, RJ), e não exclusivamente nos Campos Sulinos.",
+    "dica": "Pegadinha favorita do IFC em Botânica na letra (C): GIMNOSPERMA NÃO TEM FRUTO! Pinhão é SEMENTE NUA, e pinha é estróbilo! E lembre: onívoro = come vegetal + animal; homeotérmico = temperatura constante (aves e mamíferos).",
+    "visual": {
+      "type": "table",
+      "title": "Evolução dos Grandes Grupos de Plantas",
+      "headers": ["Grupo vegetal", "Vasos condutores", "Semente", "Flor e Fruto", "Exemplo"],
+      "rows": [
+        ["Briófitas", "Não (avascular)", "Não", "Não", "Musgos"],
+        ["Pteridófitas", "Sim", "Não", "Não", "Samambaias"],
+        ["Gimnospermas", "Sim", "Sim (semente nua)", "Não", "Araucária (pinhão)"],
+        ["Angiospermas", "Sim", "Sim (protegida)", "Sim", "Laranjeira, milho"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q48",
+    "ano": 2012,
+    "numero": 48,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2f",
+    "topico": "Evolução Biológica",
+    "textoApoio": "Tabela da questão:\nDescrição: A. Amamentação | B. Ecdise | C. Hibernação | D. Migração | E. Piracema\nAnimais: I. Andorinha | II. Baleia | III. Lagarto | IV. Lambari | V. Urso",
+    "imagem": null,
+    "enunciado": "O comportamento dos animais é consequência de uma estratégia evolutiva, é uma adaptação do organismo às condições externas, que aumenta sua capacidade de sobrevivência.\n\nObservando a tabela abaixo e de acordo com os conhecimentos sobre as estratégias animais de sobrevivência é CORRETO associar:",
+    "alternativas": {
+      "A": "A com V, B com I, C com II, D com III, E com IV.",
+      "B": "A com V, B com III, C com IV, D com I, E com II.",
+      "C": "A com III, B com I, C com V, D com II, E com IV.",
+      "D": "A com II, B com III, C com V, D com I, E com IV.",
+      "E": "A com V, B com IV, C com I, D com II, E com III."
+    },
+    "gabarito": "D",
+    "correcao": "Relacionando cada estratégia adaptativa ao animal correspondente:\n• A (Amamentação) → II (Baleia): embora viva no ambiente aquático, a baleia é um mamífero placentário e alimenta seus filhotes com leite materno.\n• B (Ecdise / muda) → III (Lagarto): répteis (lagartos, serpentes) realizam ecdise, trocando periodicamente a camada queratinizada da pele para permitir o crescimento e renovação.\n• C (Hibernação) → V (Urso): ursos de regiões frias reduzem drasticamente o metabolismo e dormem durante o inverno rigoroso para economizar energia.\n• D (Migração) → I (Andorinha): aves migratórias deslocam-se sazonalmente por grandes distâncias em busca de climas favoráveis e alimento.\n• E (Piracema) → IV (Lambari): peixes de água doce sobem o curso dos rios contra a correnteza na época da reprodução (desova).\n\nCombinação correta: A-II, B-III, C-V, D-I, E-IV (alternativa D).",
+    "explicacaoConteudo": "Adaptações fisiológicas e comportamentais evoluíram por seleção natural para maximizar sobrevivência e sucesso reprodutivo:\n• Amamentação: característica exclusiva da classe Mammalia (inclui baleias, golfinhos e morcegos!).\n• Ecdise (muda): troca periódica de exoesqueleto (artrópodes) ou da camada córnea da epiderme (répteis escamados).\n• Hibernação: estado de dormência invernal com queda de metabolismo e temperatura corporal.\n• Migração: deslocamento sazonal para reprodução ou busca de alimento.\n• Piracema: migração reprodutiva de peixes rio acima.",
+    "analiseAlternativas": "A) Incorreta — Associa ecdise à andorinha (ave) e hibernação à baleia.\nB) Incorreta — Associa hibernação ao lambari (peixe) e piracema à baleia.\nC) Incorreta — Associa amamentação ao lagarto (réptil não amamenta!) e ecdise à andorinha.\nD) Correta — Baleia amamenta (mamífero), lagarto faz ecdise (réptil), urso hiberna, andorinha migra e lambari faz piracema.\nE) Incorreta — Associa ecdise ao lambari e piracema ao lagarto.",
+    "dica": "Mesmo sem saber todas as 5 de cabeça, elimine rápido: 'Piracema' é só de PEIXE (E = IV, Lambari) e 'Amamentação' é só de MAMÍFERO (entre as opções, Baleia = II ou Urso = V, mas como Urso é o clássico da Hibernação C = V, sobra A = II!). Só a letra (D) fecha!",
+    "visual": {
+      "type": "table",
+      "title": "Estratégias Adaptativas de Sobrevivência",
+      "headers": ["Estratégia", "Animal associado", "Grupo / Explicação biológica"],
+      "rows": [
+        ["A. Amamentação", "II. Baleia", "Mamífero aquático; presença de glândulas mamárias"],
+        ["B. Ecdise", "III. Lagarto", "Réptil; troca periódica da camada superficial da pele"],
+        ["C. Hibernação", "V. Urso", "Redução do metabolismo no inverno para poupar energia"],
+        ["D. Migração", "I. Andorinha", "Deslocamento sazonal em busca de clima e alimento"],
+        ["E. Piracema", "IV. Lambari", "Subida dos peixes rio acima para a desova"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q49",
+    "ano": 2012,
+    "numero": 49,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
+    "textoApoio": "As células apresentam mecanismos que lhes permitem capturar moléculas do meio extracelular para dentro do seu citoplasma e processá-las. Ao entrar em contato com uma bactéria, por exemplo, o leucócito recebe um estímulo que faz com que sua membrana forme prolongamentos que se estendem sobre o micro-organismo e o capturam como na ilustração ao lado.\n\n[Ilustração: Representação de um leucócito englobando uma bactéria — etapas numeradas I, II e III]",
+    "imagem": "img/2012/p25_0.png",
+    "enunciado": "Desta forma, é CORRETO afirmar que os processos I, II e III, representados na figura, são:",
+    "alternativas": {
+      "A": "I – Exocitose, II - Secreção Celular, III - Pinocitose.",
+      "B": "I – Fagocitose, II - Digestão Celular, III - Exocitose.",
+      "C": "I – Endocitose, II - Secreção Celular, III - Exocitose.",
+      "D": "I – Pinocitose, II - Digestão Celular, III – Endocitose.",
+      "E": "I – Fagocitose, II - Secreção Celular, III - Endocitose."
+    },
+    "gabarito": "B",
+    "correcao": "Observando a sequência ilustrada na figura do leucócito:\n• Etapa I: A membrana plasmática emite pseudópodes ('prolongamentos') para englobar uma partícula sólida grande (uma bactéria) formando um fagossomo → FAGOCITOSE (um tipo de endocitose).\n• Etapa II: Um lisossomo (contendo enzimas digestivas) funde-se ao fagossomo, originando o vacúolo digestivo e quebrando a bactéria → DIGESTÃO CELULAR (intracelular).\n• Etapa III: O vacúolo residual funde-se à membrana plasmática e elimina os resíduos não aproveitáveis para o meio externo (clasmocitose) → EXOCITOSE.\n\nPortanto, a sequência exata é I – Fagocitose, II – Digestão Celular, III – Exocitose (alternativa B).",
+    "explicacaoConteudo": "Transporte em massa pela membrana plasmática (com gasto de ATP):\n• Endocitose (entrada na célula): divide-se em FAGOCITOSE (englobamento de partículas sólidas via pseudópodes, como bactérias por leucócitos) e PINOCITOSE (invaginação para capturar líquidos e macromoléculas dissolvidas).\n• Digestão intracelular: realizada pelos LISOSSOMOS, organelas ricas em enzimas hidrolíticas produzidas no retículo endoplasmático rugoso e empacotadas no complexo golgiense.\n• Exocitose (saída da célula): eliminação de resíduos da digestão (clasmocitose) ou liberação de secreções úteis (secreção celular).",
+    "analiseAlternativas": "A) Incorreta — Exocitose é saída (etapa III, não I), e pinocitose refere-se a líquidos.\nB) Correta — I: entrada por pseudópodes (Fagocitose); II: ação dos lisossomos sobre a bactéria (Digestão Celular); III: eliminação de restos pela membrana (Exocitose).\nC) Incorreta — A etapa II mostra a fusão com lisossomos quebrando a bactéria (digestão celular), e não secreção celular.\nD) Incorreta — Pinocitose captura líquidos, e III é saída (exocitose), não entrada (endocitose).\nE) Incorreta — II é digestão celular e III é saída (exocitose), não endocitose.",
+    "dica": "Lembre da palavra 'FAGO' = comer sólido (bactéria + pseudópodes) e 'EXO' = para fora (eliminação dos restos no final da seta III). Quem faz a etapa II no meio do caminho? Os LISOSSOMOS (Digestão Celular)!",
+    "visual": {
+      "type": "table",
+      "title": "Etapas da Fagocitose e Digestão Intracelular",
+      "headers": ["Etapa na figura", "Processo", "Organela / Estrutura envolvida"],
+      "rows": [
+        ["I", "Fagocitose", "Membrana plasmática emite pseudópodes e forma o fagossomo"],
+        ["II", "Digestão Celular", "Lisossomos fundem-se ao fagossomo (vacúolo digestivo)"],
+        ["III", "Exocitose (clasmocitose)", "Vacúolo residual libera restos para fora da célula"]
+      ]
+    }
+  },
+  {
+    "id": "2012-Q50",
+    "ano": 2012,
+    "numero": 50,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Citologia e Metabolismo (ATP, Fotossíntese)",
+    "textoApoio": "Tabela da questão:\nI — A dupla polaridade de sua molécula explica sua versatilidade como solvente, podendo associar-se com íons de carga elétrica positiva e negativa. Não dissolve substâncias orgânicas não polarizadas.\nII — É uma macromolécula presente nas células e é constituída por três tipos de componentes: glicídios, ácido fosfórico e bases nitrogenadas.\nIII — É uma substância orgânica necessária em pequeníssima quantidade e que o organismo não consegue produzir.",
+    "imagem": null,
+    "enunciado": "A análise da tabela abaixo permite identificar as moléculas orgânicas em I, II e III como, respectivamente:",
+    "alternativas": {
+      "A": "Lipídio, Proteína e Ácido Nucléico.",
+      "B": "Água, Ácido Nucléico e Vitamina",
+      "C": "Água, Glicídio e Ácido Nucléico.",
+      "D": "Lipídio, Vitamina e Ácido Nucléico.",
+      "E": "Glicídio, Proteína e Vitamina."
+    },
+    "gabarito": "B",
+    "correcao": "Analisando a descrição bioquímica de cada item na tabela:\n• I: Molécula polar ('dupla polaridade', polos δ+ e δ−), considerada o solvente universal da vida, capaz de dissolver íons mas incapaz de dissolver substâncias apolares (como gorduras/óleos) → ÁGUA. (Observação: rigorosamente, a água é uma substância INORGÂNICA essencial aos seres vivos, embora o enunciado tenha usado genericamente o cabeçalho 'molécula orgânica'.)\n• II: Macromolécula formada por unidades chamadas nucleotídeos, cada uma composta por três partes: um glicídio (pentose: ribose ou desoxirribose), ácido fosfórico (grupo fosfato) e uma base nitrogenada (A, T/U, C, G) → ÁCIDO NUCLEICO (DNA e RNA).\n• III: Substância orgânica micronutriente exigida em pequenas quantidades, geralmente atuando como coenzima no metabolismo e que o organismo humano não sintetiza em quantidade suficiente (precisando obter pela alimentação) → VITAMINA.\n\nSequência correta: Água, Ácido Nucléico e Vitamina (alternativa B).",
+    "explicacaoConteudo": "Composição química da célula:\n• Substâncias inorgânicas: Água (H₂O — solvente polar universal, regulação térmica, meio das reações químicas) e Sais Minerais.\n• Substâncias orgânicas: Carboidratos/Glicídios (energia), Lipídios (apolares, reserva e membranas), Proteínas (polímeros de aminoácidos), Ácidos Nucleicos (DNA e RNA, polímeros de nucleotídeos = fosfato + pentose + base nitrogenada) e Vitaminas (reguladores essenciais em pequenas doses).",
+    "analiseAlternativas": "A) Incorreta — Lipídios são apolares (não polares e insolúveis em água); proteínas são formadas por aminoácidos.\nB) Correta — I: Água (solvente polar); II: Ácido Nucleico (pentose + fosfato + base nitrogenada); III: Vitamina (essencial em pequeníssima quantidade).\nC) Incorreta — Glicídios (carboidratos) não contêm ácido fosfórico nem bases nitrogenadas em sua estrutura básica.\nD) Incorreta — Lipídio é apolar e vitamina não é formada por glicídio + ácido fosfórico + base nitrogenada.\nE) Incorreta — Glicídio não explica a polaridade solvente de íons nem proteína é formada por nucleotídeos.",
+    "dica": "Identificou 'pentose/glicídio + ácido fosfórico + base nitrogenada' na descrição II? Isso é a receita exata do nucleotídeo → ÁCIDO NUCLEICO (DNA/RNA)! E 'pequeníssima quantidade que o organismo não produz' = VITAMINA.",
+    "visual": {
+      "type": "table",
+      "title": "Substâncias Biológicas e suas Funções Principais",
+      "headers": ["Substância", "Natureza / Estrutura", "Função principal"],
+      "rows": [
+        ["Água (H₂O)", "Inorgânica, molécula polar", "Solvente universal, transporte e regulação térmica"],
+        ["Ácidos Nucleicos", "Orgânica (açúcar + fosfato + base nitrogenada)", "Armazenamento e expressão genética (DNA e RNA)"],
+        ["Vitaminas", "Orgânica (micronutriente)", "Atuam como coenzimas/reguladoras em pequenas doses"]
+      ]
+    }
+  }
+]

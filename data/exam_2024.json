@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "2024-Q01",
+    "ano": 2024,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Interpretação de poema: Soneto de Fidelidade",
+    "textoApoio": "Soneto de Fidelidade\nVinicius de Moraes\n\nDe tudo, ao meu amor serei atento\nAntes, e com tal zelo, e sempre, e tanto\nQue mesmo em face do maior encanto\nDele se encante mais meu pensamento.\n\nQuero vivê-lo em cada vão momento\nE em louvor hei de espalhar meu canto\nE rir meu riso e derramar meu pranto\nAo seu pesar ou seu contentamento.\n\nE assim, quando mais tarde me procure\nQuem sabe a morte, angústia de quem vive\nQuem sabe a solidão, fim de quem ama.\n\nEu possa me dizer do amor (que tive):\nQue não seja imortal, posto que é chama\nMas que seja infinito enquanto dure.\n\nDisponível em: https://www.viniciusdemoraes.com.br/pt-br/poesia/poesias-avulsas/soneto-de-fidelidade. Acesso em: 01 set. 2023.",
+    "imagem": null,
+    "enunciado": "Após ler o Soneto de Fidelidade, de Vinicius de Moraes, marque a alternativa correta quanto a sua interpretação:",
+    "alternativas": {
+      "A": "Para o eu lírico o amor é imortal, já que é um sentimento grandioso.",
+      "B": "Este poema aborda um desencanto do eu lírico com relação à pessoa amada, pois o amor é algo passageiro como uma chama.",
+      "C": "O poema Soneto de Fidelidade traz um eu lírico revoltado, já que seu amor não é correspondido.",
+      "D": "O zelo do eu lírico pela sua amada diminui a cada dia.",
+      "E": "O interlocutor em Soneto de Fidelidade é o próprio eu lírico."
+    },
+    "gabarito": "E",
+    "correcao": "Nos dois tercetos finais, o eu lírico projeta o momento em que a morte ou a solidão o procurarem no futuro e declara: 'Eu possa me dizer do amor (que tive): / Que não seja imortal, posto que é chama / Mas que seja infinito enquanto dure.' O pronome reflexivo 'me' em 'me dizer' evidencia que a fala do poema é um diálogo interior: o eu lírico dirige-se a si mesmo, refletindo sobre a intensidade com que deseja viver o amor.",
+    "explicacaoConteudo": "Em textos poéticos, o 'eu lírico' é a voz que fala no poema (não se confunde necessariamente com o autor biográfico), e o 'interlocutor' é a quem essa voz se dirige. Quando um poema apresenta verbos e pronomes reflexivos voltados para a própria 1ª pessoa ('eu possa me dizer'), o interlocutor coincide com o próprio eu lírico (autointerlocução). Além disso, a metáfora da 'chama' expressa que o amor não é eterno/imortal, mas intenso e pleno enquanto durar.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O penúltimo verso afirma explicitamente o contrário: 'Que não seja imortal, posto que é chama'.",
+      "B": "Incorreta. Não há desencanto com a pessoa amada; pelo contrário, o eu lírico promete atenção, zelo e entrega total tanto na alegria quanto na tristeza ('Ao seu pesar ou seu contentamento').",
+      "C": "Incorreta. O tom do poema é de serenidade, dedicação e celebração do amor vivido, sem revolta nem indicação de amor não correspondido.",
+      "D": "Incorreta. Na primeira estrofe, o eu lírico afirma que será atento ao seu amor 'antes, e com tal zelo, e sempre, e tanto', indicando constância e intensidade.",
+      "E": "Correta. O verso 'Eu possa me dizer do amor (que tive)' confirma que o eu lírico fala consigo mesmo, sendo ele próprio o interlocutor do poema."
+    },
+    "dica": "Sempre procure os pronomes e vocativos do poema para identificar o interlocutor: se o eu lírico diz 'eu possa me dizer', ele está conversando consigo mesmo.",
+    "visual": {
+      "type": "table",
+      "title": "Análise Estrutural do Soneto de Fidelidade",
+      "headers": ["Elemento", "Evidência no Poema", "Sentido"],
+      "rows": [
+        ["Voz poética (Eu lírico)", "1ª pessoa ('serei', 'Quero', 'Eu possa')", "Postura devotada e apaixonada"],
+        ["Interlocutor", "'Eu possa me dizer do amor'", "O próprio eu lírico (reflexão íntima)"],
+        ["Metáfora central", "'posto que é chama'", "O amor é finito, mas intenso enquanto dura"],
+        ["Estrutura", "2 quartetos + 2 tercetos (14 versos)", "Soneto clássico em decassílabos"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q02",
+    "ano": 2024,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Fonologia: contagem de letras e fonemas",
+    "textoApoio": "Soneto de Fidelidade (estrofes 2 e 4)\nVinicius de Moraes\n\nQuero vivê-lo em cada vão momento\nE em louvor hei de espalhar meu canto\nE rir meu riso e derramar meu pranto\nAo seu pesar ou seu contentamento.\n(...)\nEu possa me dizer do amor (que tive):\nQue não seja imortal, posto que é chama\nMas que seja infinito enquanto dure.",
+    "imagem": null,
+    "enunciado": "Quanto aos fonemas e letras das palavras retiradas na segunda e quarta estrofes do poema acima, podemos afirmar que:\nI. A palavra “hei” possui 3 letras e 3 fonemas.\nII. A palavra “espalhar” possui 8 letras e 7 fonemas.\nIII. A palavra “derramar” possui 8 letras e 7 fonemas.\nIV. A palavra “que” possui 3 letras e 3 fonemas.\nV. A palavra “enquanto” possui 8 letras e 6 fonemas.",
+    "alternativas": {
+      "A": "Estão corretas as alternativas II, III e V.",
+      "B": "Estão corretas as alternativas I, IV e V.",
+      "C": "Estão corretas as alternativas I, II e III.",
+      "D": "Estão corretas as alternativas II, III e IV.",
+      "E": "Estão corretas as alternativas III, IV e V."
+    },
+    "gabarito": "A",
+    "correcao": "Vamos contar letras e fonemas de cada palavra:\n• I (Incorreta): 'hei' tem 3 letras (h-e-i), mas o 'h' inicial não possui som, logo há apenas 2 fonemas (/ej/).\n• II (Correta): 'espalhar' tem 8 letras e o dígrafo 'lh' representa 1 único fonema (/ʎ/), totalizando 7 fonemas.\n• III (Correta): 'derramar' tem 8 letras e o dígrafo 'rr' representa 1 único fonema (/ʁ/), totalizando 7 fonemas.\n• IV (Incorreta): 'que' tem 3 letras, porém 'qu' antes de 'e' sem pronúncia do 'u' é dígrafo (/k/), resultando em apenas 2 fonemas (/ke/ ou /ki/).\n• V (Correta): 'enquanto' tem 8 letras; possui dois dígrafos vocálicos ('en' = /ẽ/ e 'an' = /ã/) que reduzem 2 sons, enquanto 'qu' antes de 'a' é pronunciado com dois fonemas (/k/ + /w/), resultando em 8 - 2 = 6 fonemas (/ẽ-k-w-ã-t-u/).\nPortanto, apenas II, III e V estão corretas.",
+    "explicacaoConteudo": "Em Fonologia, letra é o sinal gráfico da escrita e fonema é a unidade sonora da fala. Nem sempre coincidem:\n1) A letra 'h' no início da palavra não representa fonema.\n2) Dígrafos (duas letras com um único som, como ch, lh, nh, rr, ss, qu/gu sem u pronunciado, e vogal + m/n na mesma sílaba) reduzem em 1 a contagem de fonemas em relação ao número de letras.\n3) A letra 'x' com som de /ks/ (como em 'táxi') acrescenta 1 fonema.",
+    "analiseAlternativas": {
+      "A": "Correta. As afirmações II (espalhar: 8L/7F), III (derramar: 8L/7F) e V (enquanto: 8L/6F) são verdadeiras.",
+      "B": "Incorreta. I e IV são falsas porque 'hei' (h mudo) e 'que' (dígrafo 'qu') possuem apenas 2 fonemas cada.",
+      "C": "Incorreta. I é falsa porque o 'h' inicial de 'hei' não é pronunciado.",
+      "D": "Incorreta. IV é falsa porque 'qu' em 'que' forma dígrafo consonantal (/k/), reduzindo para 2 fonemas.",
+      "E": "Incorreta. IV é falsa; apenas III e V estão corretas nesse grupo."
+    },
+    "dica": "Para contar fonemas rapidamente: comece pelo número de letras e subtraia 1 para cada 'h' inicial, 1 para cada dígrafo consonantal e 1 para cada dígrafo vocálico (vogal + m/n na mesma sílaba).",
+    "visual": {
+      "type": "table",
+      "title": "Contagem de Letras × Fonemas",
+      "headers": ["Palavra", "Letras", "Fenômeno Fonológico", "Fonemas", "Item"],
+      "rows": [
+        ["hei", "3", "H inicial mudo (-1)", "2", "I (Falso)"],
+        ["espalhar", "8", "Dígrafo consonantal 'lh' (-1)", "7", "II (Verdadeiro)"],
+        ["derramar", "8", "Dígrafo consonantal 'rr' (-1)", "7", "III (Verdadeiro)"],
+        ["que", "3", "Dígrafo consonantal 'qu' (-1)", "2", "IV (Falso)"],
+        ["enquanto", "8", "Dígrafos vocálicos 'en' (-1) e 'an' (-1); 'qu' pronuncia /kw/", "6", "V (Verdadeiro)"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q03",
+    "ano": 2024,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Identificação e contagem de dígrafos",
+    "textoApoio": "Última estrofe de 'Soneto de Fidelidade' (Vinicius de Moraes):\n\nEu possa me dizer do amor (que tive):\nQue não seja imortal, posto que é chama\nMas que seja infinito enquanto dure.",
+    "imagem": null,
+    "enunciado": "Quantas ocorrências de dígrafos há na última estrofe do poema? Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "10 dígrafos.",
+      "B": "2 dígrafos.",
+      "C": "3 dígrafos.",
+      "D": "9 dígrafos.",
+      "E": "7 dígrafos."
+    },
+    "gabarito": "D",
+    "correcao": "Analisando palavra por palavra da última estrofe:\n• Verso 1 ('Eu possa me dizer do amor (que tive):'): 'po[ss]a' (1) e '[qu]e' (2).\n• Verso 2 ('Que não seja imortal, posto que é chama'): '[Qu]e' (3), '[qu]e' (4) e '[ch]ama' (5). Atenção: em 'imortal' (i-mor-tal), 'm' inicia a sílaba seguinte, portanto NÃO é dígrafo vocálico.\n• Verso 3 ('Mas que seja infinito enquanto dure.'): '[qu]e' (6), '[in]finito' (7 — dígrafo vocálico nasal), '[en]quanto' (8 — dígrafo vocálico nasal) e 'enqu[an]to' (9 — dígrafo vocálico nasal). Atenção: em 'enquanto', o 'u' de 'qu' é pronunciado (/ẽˈkwãtu/), logo 'qu' aí NÃO é dígrafo.\nTotal: 6 dígrafos consonantais + 3 dígrafos vocálicos = 9 dígrafos.",
+    "explicacaoConteudo": "Dígrafo é o encontro de duas letras que representam um único fonema. Existem dois tipos em Português:\n• Dígrafos consonantais: ch, lh, nh, rr, ss, sc, sç, xc, xs, qu (antes de e/i com u mudo) e gu (antes de e/i com u mudo).\n• Dígrafos vocálicos (ou nasais): vogal + m ou n na mesma sílaba (am, an, em, en, im, in, om, on, um, un), exceto em final de palavra quando formam ditongo nasal (como em 'falam' ou 'bem').",
+    "analiseAlternativas": {
+      "A": "Incorreta. 10 ocorrências contaria indevidamente 'qu' em 'enquanto' (onde o 'u' é pronunciado) ou 'im' em 'imortal' (onde o 'm' pertence à sílaba 'mor').",
+      "B": "Incorreta. 2 dígrafos desconsidera a maioria dos dígrafos da estrofe.",
+      "C": "Incorreta. 3 corresponderia apenas aos dígrafos vocálicos ('in', 'en', 'an'), ignorando os 6 consonantais.",
+      "D": "Correta. Há exatamente 9 dígrafos: 'ss' (possa), 'qu' (4 vezes em 'que'), 'ch' (chama), 'in' (infinito), 'en' e 'an' (enquanto).",
+      "E": "Incorreta. 7 deixaria de contar dois dígrafos presentes na estrofe (por exemplo, ignorando dois dos vocálicos)."
+    },
+    "dica": "Em questões de contagem de dígrafos do IFC, nunca esqueça os dígrafos vocálicos (vogal + m/n na mesma sílaba) e teste sempre a pronúncia do 'u' em 'qu' e 'gu'!",
+    "visual": {
+      "type": "table",
+      "title": "Mapeamento dos 9 Dígrafos da Última Estrofe",
+      "headers": ["Verso", "Palavra", "Dígrafo", "Tipo"],
+      "rows": [
+        ["1º verso", "possa", "ss", "Consonantal"],
+        ["1º verso", "que", "qu", "Consonantal"],
+        ["2º verso", "Que", "Qu", "Consonantal"],
+        ["2º verso", "que", "qu", "Consonantal"],
+        ["2º verso", "chama", "ch", "Consonantal"],
+        ["3º verso", "que", "qu", "Consonantal"],
+        ["3º verso", "infinito", "in", "Vocálico (nasal)"],
+        ["3º verso", "enquanto", "en", "Vocálico (nasal)"],
+        ["3º verso", "enquanto", "an", "Vocálico (nasal)"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q04",
+    "ano": 2024,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Conjunção concessiva e manutenção de sentido",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Na frase de Vinícius de Moraes “A vida é a arte do encontro, embora haja tanto desencontro pela vida\", assinale a alternativa que pode substituir a conjunção “embora” mantendo o mesmo sentido.",
+    "alternativas": {
+      "A": "porque",
+      "B": "mesmo que",
+      "C": "conforme",
+      "D": "como",
+      "E": "quando"
+    },
+    "gabarito": "B",
+    "correcao": "Na frase, a conjunção 'embora' introduz uma oração subordinada adverbial concessiva, expressando um fato contrário que não impede o fato principal (a vida continua sendo a arte do encontro, apesar dos desencontros). A locução conjuntiva 'mesmo que' também tem valor concessivo e aceita o verbo no presente do subjuntivo ('mesmo que haja tanto desencontro'), mantendo exatamente o mesmo sentido.",
+    "explicacaoConteudo": "Conjunções subordinativas concessivas indicam uma concessão, ou seja, admitem uma ideia contrária à da oração principal sem anulá-la. As principais são: embora, ainda que, mesmo que, posto que, conquanto, se bem que, apesar de que.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Porque' é conjunção causal ou explicativa, alterando o sentido de ressalva para justificativa.",
+      "B": "Correta. 'Mesmo que' é locução conjuntiva concessiva, perfeitamente sinônima de 'embora' nesse contexto.",
+      "C": "Incorreta. 'Conforme' é conjunção conformativa (indica acordo/conformidade).",
+      "D": "Incorreta. 'Como' pode ser causal, comparativa ou conformativa, mas não concessiva.",
+      "E": "Incorreta. 'Quando' é conjunção temporal (indica tempo)."
+    },
+    "dica": "Substitua a conjunção na frase completa e veja se o verbo continua no modo subjuntivo ('haja'): 'mesmo que haja' encaixa com perfeição e mantém o contraste concessivo.",
+    "visual": {
+      "type": "table",
+      "title": "Classificação Semântica das Conjunções da Questão",
+      "headers": ["Conjunção / Locução", "Valor Semântico", "Substitui 'embora'?"],
+      "rows": [
+        ["embora / mesmo que", "Concessiva (contraste que não impede)", "Sim (sinônimas)"],
+        ["porque", "Causal / Explicativa", "Não"],
+        ["conforme", "Conformativa", "Não"],
+        ["como", "Causal / Comparativa / Conformativa", "Não"],
+        ["quando", "Temporal", "Não"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q05",
+    "ano": 2024,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Oração com sujeito indeterminado",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Indique, dentre as frases abaixo, a única que possui sujeito indeterminado:",
+    "alternativas": {
+      "A": "Estudei muito na semana passada.",
+      "B": "Havia muitas pessoas naquele evento.",
+      "C": "Queríamos muito ler aquele livro.",
+      "D": "Bateram no meu carro no último final de semana.",
+      "E": "Nós estávamos muito preocupados com aquela situação."
+    },
+    "gabarito": "D",
+    "correcao": "Na alternativa D ('Bateram no meu carro no último final de semana.'), o verbo 'bater' está na 3ª pessoa do plural sem que haja nenhum termo anterior ou explícito a que se refira. Não se sabe (ou não se quer identificar) quem praticou a ação de bater. Essa é a forma clássica de sujeito indeterminado.",
+    "explicacaoConteudo": "O sujeito indeterminado ocorre quando não é possível (ou não se deseja) identificar o agente da ação verbal. Em Língua Portuguesa, há duas formas principais de indeterminar o sujeito:\n1) Verbo na 3ª pessoa do plural sem referente explícito no texto ('Bateram no meu carro', 'Falaram bem de você').\n2) Verbo na 3ª pessoa do singular acompanhado do índice de indeterminação do sujeito 'se' (com verbos transitivos indiretos, intransitivos ou de ligação, ex.: 'Precisa-se de vendedores').\nCuidado para não confundir com oração sem sujeito (verbo 'haver' no sentido de existir) nem com sujeito oculto/desinencial (1ª ou 2ª pessoa identificável pela desinência verbal).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Estudei' está na 1ª pessoa do singular — sujeito oculto/desinencial ('eu').",
+      "B": "Incorreta. 'Havia' com sentido de 'existiam' é verbo impessoal — oração sem sujeito.",
+      "C": "Incorreta. 'Queríamos' está na 1ª pessoa do plural — sujeito oculto/desinencial ('nós').",
+      "D": "Correta. Verbo na 3ª pessoa do plural ('Bateram') sem agente identificado — sujeito indeterminado.",
+      "E": "Incorreta. O pronome 'Nós' está explícito na frase — sujeito simples."
+    },
+    "dica": "Verbo na 3ª pessoa do plural sem sujeito escrito antes = sujeito indeterminado. Verbo 'haver' significando 'existir' = oração sem sujeito (nunca vai para o plural!).",
+    "visual": {
+      "type": "table",
+      "title": "Classificação do Sujeito nas Cinco Alternativas",
+      "headers": ["Alternativa", "Verbo", "Classificação do Sujeito"],
+      "rows": [
+        ["A) Estudei muito...", "Estudei (1ª p. sing.)", "Oculto / Desinencial ('Eu')"],
+        ["B) Havia muitas pessoas...", "Havia (impessoal)", "Oração sem sujeito (sujeito inexistente)"],
+        ["C) Queríamos muito...", "Queríamos (1ª p. pl.)", "Oculto / Desinencial ('Nós')"],
+        ["D) Bateram no meu carro...", "Bateram (3ª p. pl.)", "Sujeito Indeterminado (Gabarito)"],
+        ["E) Nós estávamos...", "Estávamos (1ª p. pl.)", "Sujeito Simples ('Nós')"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q06",
+    "ano": 2024,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L3",
+    "topico": "Argumentação e efeitos de sentido sobre privatizações",
+    "textoApoio": "Tirinha de Armandinho (Alexandre Beck):\nQuadro 1: Armandinho olha para um adulto com pasta e pergunta: \"QUEREM PRIVATIZAR PORQUE ESTÁ RUIM?\"\nQuadro 2: Armandinho come algo com som \"CRUNCH! CRUNCH!\".\nQuadro 3: Armandinho conclui a pergunta: \"OU ESTÁ RUIM PORQUE QUEREM PRIVATIZAR?\"\n\nDisponível em: https://www.facebook.com/photo/?fbid=5750402261671699&set=pb.100064627692059.-2207520000. Acesso em: 01 set. 2023.",
+    "imagem": "img/2024/p04_0.png",
+    "enunciado": "À luz da leitura da tira acima, leia as assertivas I e II e assinale a alternativa correta.\nI. Querem privatizar estes setores porque estão ruins.\nII. Estes setores estão ruins porque querem privatizá-los.",
+    "alternativas": {
+      "A": "A assertiva I é uma crítica à privatização.",
+      "B": "A assertiva II denota aprovação à privatização.",
+      "C": "A assertiva II entende a privatização como uma boa solução.",
+      "D": "Ambas assertivas, I e II, apresentam a mesma opinião sobre as privatizações.",
+      "E": "A assertiva I entende a privatização como uma boa solução."
+    },
+    "gabarito": "E",
+    "correcao": "Na tira, Armandinho contrapõe duas relações de causa e consequência:\n• Assertiva I ('Querem privatizar estes setores porque estão ruins'): a má qualidade atual é a causa, e a privatização aparece como a solução ou remédio necessário — logo, quem defende essa ideia entende a privatização como uma boa solução.\n• Assertiva II ('Estes setores estão ruins porque querem privatizá-los'): inverte a relação causal, sugerindo uma crítica — os setores públicos seriam propositalmente sucateados/precarizados justamente para justificar a venda ao setor privado.",
+    "explicacaoConteudo": "A ordem das orações ligadas pela conjunção causal 'porque' altera completamente o posicionamento argumentativo. Em 'A porque B', B é a causa e A é a consequência. Ao inverter causa e efeito em um debate político-social, a tirinha produz humor crítico e convida o leitor a questionar o discurso dominante sobre serviços públicos e privatizações.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A assertiva I justifica a privatização como medida corretiva para algo ruim, não sendo uma crítica a ela.",
+      "B": "Incorreta. A assertiva II critica o processo ao sugerir precarização intencional para viabilizar a privatização.",
+      "C": "Incorreta. Pelo contrário, a assertiva II problematiza os interesses por trás da privatização.",
+      "D": "Incorreta. As duas assertivas expressam opiniões opostas ao inverterem causa e consequência.",
+      "E": "Correta. A assertiva I parte da premissa de que privatizar resolverá o problema dos setores que 'estão ruins', vendo a privatização como boa solução."
+    },
+    "dica": "Fique atento à palavra 'porque': o que vem depois dela é a CAUSA. Invertendo os termos antes e depois do 'porque', inverte-se também a tese defendida no argumento.",
+    "visual": {
+      "type": "table",
+      "title": "Inversão Argumentativa na Tirinha de Armandinho",
+      "headers": ["Assertiva", "Causa apontada", "Consequência", "Posicionamento sobre privatizar"],
+      "rows": [
+        ["I. Querem privatizar porque está ruim", "Setor está ruim", "Privatizar", "Favorável (vê como solução)"],
+        ["II. Está ruim porque querem privatizar", "Interesse em privatizar", "Precarização do setor", "Crítico (denuncia sucateamento)"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q07",
+    "ano": 2024,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Emprego ortográfico dos quatro porquês",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Há quatro tipos de “porquês” na Língua Portuguesa; dessa forma, assinale a alternativa gramaticalmente correta com relação à grafia dos “porquês”.",
+    "alternativas": {
+      "A": "Comprei aqueles livros porquê eu preciso ler todos para a aula de Literatura.",
+      "B": "Não fui à aula ontem por quê eu estava doente.",
+      "C": "Você sempre acorda cedo. Por que?",
+      "D": "Você não foi ao concerto no sábado à noite. Porque?",
+      "E": "Por que todos os estudantes faltaram ao evento?"
+    },
+    "gabarito": "E",
+    "correcao": "Na alternativa E ('Por que todos os estudantes faltaram ao evento?'), trata-se de uma frase interrogativa direta no início da oração, com o sentido de 'por qual razão/motivo'. Pela norma-padrão, usa-se 'por que' separado e sem acento.",
+    "explicacaoConteudo": "Os quatro usos dos porquês:\n• por que (separado, sem acento): em perguntas diretas ou indiretas ('por qual razão') ou quando equivale a 'pelo qual / pela qual'.\n• por quê (separado, com acento): antes de pontuação final (ponto final, interrogação, exclamação) ou isolado.\n• porque (junto, sem acento): conjunção explicativa ou causal em respostas e justificativas ('pois', 'já que').\n• porquê (junto, com acento): substantivo, sempre antecedido de artigo, pronome ou numeral ('o porquê', 'os porquês'), significando 'o motivo'.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Há relação de explicação/causa no meio da frase ('pois preciso ler'); o correto seria 'porque' (junto e sem acento).",
+      "B": "Incorreta. Indica causa/explicação no meio da frase ('pois eu estava doente'); o correto seria 'porque' (junto e sem acento).",
+      "C": "Incorreta. Por estar imediatamente antes do ponto de interrogação, o correto seria 'Por quê?' (separado e com acento).",
+      "D": "Incorreta. É uma pergunta em final de frase; o correto seria 'Por quê?' (separado e com acento).",
+      "E": "Correta. 'Por que' separado e sem acento é a grafia exigida em início/meio de perguntas diretas ou indiretas."
+    },
+    "dica": "Se puder trocar por 'por qual razão', é separado ('por que'); se encostar em um ponto (., ?, !), ganha chapéu ('por quê'). Se for resposta/explicação ('pois'), é junto sem acento ('porque').",
+    "visual": {
+      "type": "table",
+      "title": "Guia Definitivo dos Quatro Porquês",
+      "headers": ["Grafia", "Função / Regra", "Exemplo Correto"],
+      "rows": [
+        ["por que", "Pergunta ('por qual razão') ou 'pelo qual'", "Por que todos faltaram ao evento?"],
+        ["por quê", "Fim de frase / antes de pontuação (., ?, !)", "Você acorda cedo. Por quê?"],
+        ["porque", "Conjunção causal/explicativa ('pois', 'já que')", "Não fui porque estava doente."],
+        ["porquê", "Substantivo ('o motivo'), vem com determinante", "Não entendi o porquê da falta."]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q08",
+    "ano": 2024,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Ambiguidade com pronome possessivo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Leia com atenção a frase abaixo e assinale a alternativa que explica o porquê de ela ser ambígua, ou seja, ter mais de um sentido.\n\nO diretor disse para o professor que o seu carro está impedindo a passagem do ônibus dos alunos.",
+    "alternativas": {
+      "A": "Não está claro se o diretor está dentro do ônibus.",
+      "B": "Não é possível saber com clareza quem é o dono do carro.",
+      "C": "Não sabemos se o professor veio trabalhar de ônibus ou de carro.",
+      "D": "Não conseguimos saber se nesta frase a palavra “passagem” significa “um tíquete para um meio de transporte” ou “o ato de passar”.",
+      "E": "Não sabemos se quem não pode passar é o professor ou os alunos."
+    },
+    "gabarito": "B",
+    "correcao": "Na oração, o pronome possessivo de 3ª pessoa 'seu' (em 'o seu carro') pode se referir tanto ao diretor ('o carro dele, do diretor') quanto ao professor ('o carro de você / do professor'). Como a frase apresenta dois referentes masculinos singulares possíveis para 'seu', não é possível saber com clareza quem é o dono do carro.",
+    "explicacaoConteudo": "A ambiguidade (duplo sentido) é um problema de construção textual quando ocorre sem intenção estilística. Uma das causas mais frequentes em português é o uso do pronome possessivo 'seu/sua' em frases com dois ou mais possíveis possuidores na 3ª pessoa. Para eliminar essa ambiguidade na norma culta, substitui-se 'seu' por 'dele' (ou especifica-se 'o carro do diretor' / 'o carro do professor').",
+    "analiseAlternativas": {
+      "A": "Incorreta. Nada na frase sugere que o diretor esteja dentro do ônibus.",
+      "B": "Correta. O possessivo 'seu' cria duplo sentido quanto à posse do veículo (pode ser do diretor ou do professor).",
+      "C": "Incorreta. A dúvida não é o meio de transporte do professor, mas a quem pertence o carro estacionado.",
+      "D": "Incorreta. Pelo contexto ('impedindo a passagem do ônibus'), 'passagem' significa exclusivamente o ato de passar/transitar.",
+      "E": "Incorreta. O texto deixa explícito que o que está impedido de passar é o 'ônibus dos alunos'."
+    },
+    "dica": "Sempre que vir os pronomes 'seu/sua' ou 'dele/dela' em uma frase com dois personagens, desconfie de ambiguidade na posse!",
+    "visual": {
+      "type": "table",
+      "title": "Análise da Ambiguidade em 'o seu carro'",
+      "headers": ["Leitura Possível", "Referente de 'seu'", "Como Reescrever sem Ambiguidade"],
+      "rows": [
+        ["Sentido 1", "Diretor", "O diretor disse para o professor que o carro dele (do diretor) está impedindo..."],
+        ["Sentido 2", "Professor", "O diretor disse para o professor que o carro deste está impedindo..."]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q09",
+    "ano": 2024,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, descontos e rendimento mensal",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Considere as proposições a seguir sobre matemática financeira.\nI. Ao comprar uma calça que custa R$220,00, Henrique obteve um desconto de 10% no pagamento à vista. Portanto, Henrique pagou R$198,00 pela calça.\nII. Letícia aplicou R$1800,00 em um investimento que rende 0,9% ao mês. No final do primeiro mês de aplicação, Letícia terá R$1816,20.\nIII. Sabendo que o desconto, no pagamento à vista, é de 8,2%, então um carro que custa R$100.000,00 poderá ser comprado, à vista, por R$99.180,00.\nIV. 12,5% de R$2.000,00 é R$250,00.\n\nEstão corretas:",
+    "alternativas": {
+      "A": "I, II e IV",
+      "B": "I, II e III",
+      "C": "I e III",
+      "D": "II, III e IV",
+      "E": "I e II"
+    },
+    "gabarito": "A",
+    "correcao": "Calculando cada proposição:\n• I (Correta): 10% de 220 = 0,10 × 220 = R$ 22,00. Valor pago: 220 - 22 = R$ 198,00.\n• II (Correta): 0,9% de 1800 = (0,9 / 100) × 1800 = 0,9 × 18 = R$ 16,20. Montante após 1 mês: 1800 + 16,20 = R$ 1.816,20.\n• III (Incorreta): 8,2% de 100.000 = 0,082 × 100.000 = R$ 8.200,00. O valor à vista seria 100.000 - 8.200 = R$ 91.800,00 (e não R$ 99.180,00, que equivale a apenas 0,82% de desconto!).\n• IV (Correta): 12,5% de 2.000 = 0,125 × 2000 = R$ 250,00 (ou 10% = 200 + 2,5% = 50 → 250).\nLogo, estão corretas I, II e IV.",
+    "explicacaoConteudo": "Para calcular p% de um valor V, multiplica-se V por p/100. Em situações com desconto de p%, multiplica-se por (1 - p/100); em acréscimos/rendimentos de p%, multiplica-se por (1 + p/100). Atenção redobrada com a vírgula em porcentagens decimais como 0,9% (= 0,009) e 8,2% (= 0,082).",
+    "analiseAlternativas": {
+      "A": "Correta. As proposições I, II e IV apresentam cálculos exatos; apenas a III erra uma casa decimal (calculou 0,82% em vez de 8,2%).",
+      "B": "Incorreta. Inclui a III, cujo valor correto com 8,2% de desconto seria R$ 91.800,00.",
+      "C": "Incorreta. Inclui a III (errada) e omite II e IV (corretas).",
+      "D": "Incorreta. Inclui a III (errada) e omite a I (correta).",
+      "E": "Incorreta. Embora I e II sejam verdadeiras, a proposição IV também é verdadeira."
+    },
+    "dica": "Cuidado com a pegadinha da vírgula! 8,2% de 100.000 é 8.200 (quase dez mil), e não 820. Faça sempre uma estimativa rápida antes de marcar.",
+    "visual": {
+      "type": "formula",
+      "title": "Conferência das 4 Proposições Financeiras",
+      "steps": [
+        "I) 220 × (1 − 0,10) = 220 × 0,90 = R$ 198,00 ✔",
+        "II) 1800 × (1 + 0,009) = 1800 + 16,20 = R$ 1.816,20 ✔",
+        "III) 100.000 × (1 − 0,082) = 100.000 − 8.200 = R$ 91.800,00 ≠ R$ 99.180,00 ✘",
+        "IV) 0,125 × 2.000 = R$ 250,00 ✔"
+      ],
+      "highlight": "Proposições corretas: I, II e IV (Alternativa A)"
+    }
+  },
+  {
+    "id": "2024-Q10",
+    "ano": 2024,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Valor anterior após aumento percentual",
+    "textoApoio": "Violações sexuais contra crianças crescem quase 70% no Brasil: dados são relativos aos quatro primeiros meses deste ano.\n\nSinais sutis, como agressividade, falta de apetite e isolamento social podem denunciar que algo errado está ocorrendo na vida de uma criança ou adolescente. É o que afirma a pedagoga e diretora de uma escola em Brasília, Carol Cianni. O abuso sexual é uma das causas desses comportamentos e, portanto, o crescimento desse tipo de crime no Brasil assusta. Só nos quatro primeiros meses deste ano (2023), 17,5 mil violações sexuais contra crianças ou adolescentes foram registradas pelo Disque 100. Os dados são do Ministério dos Direitos Humanos e Cidadania e apontam um aumento de quase 70% em relação ao mesmo período de 2022.\n\nFonte: https://agenciabrasil.ebc.com.br/educacao/noticia/2023-05/abusos-sexuais-contra-criancas-crescem-quase-70-no-brasil. Acesso em: 01/09/2023.",
+    "imagem": null,
+    "enunciado": "Com base na leitura do texto acima, pode-se afirmar que, no ano de 2022, ocorreram, aproximadamente, quantas violações sexuais de crianças ou adolescentes no Brasil?",
+    "alternativas": {
+      "A": "10,294 mil",
+      "B": "17,5 mil",
+      "C": "15 mil",
+      "D": "18 mil",
+      "E": "16 mil"
+    },
+    "gabarito": "ANULADA",
+    "correcao": "QUESTÃO ANULADA OFICIALMENTE pelo IFC. Motivos da anulação:\n1) Incompatibilidade de período temporal: o texto informa 17,5 mil registros referentes apenas aos QUATRO PRIMEIROS MESES de 2023 e afirma que o aumento foi em relação ao MESMO PERÍODO de 2022 (1º quadrimestre). Entretanto, o enunciado pergunta quantas violações ocorreram 'no ano de 2022' (o ano inteiro), dado impossível de calcular com as informações fornecidas.\n2) Imprecisão numérica: o texto diz 'quase 70%', sem especificar a taxa exata, embora a alternativa A (10,294 mil) tenha sido obtida dividindo 17,5 por 1,70 exato (17,5 ÷ 1,70 ≈ 10,294).\n\nConceito ensinado (porcentagem reversa): Quando um valor inicial V₀ cresce 70%, o novo valor é V = V₀ × 1,70. Para descobrir V₀, dividimos V por 1,70 (e nunca subtraímos 70% de V!).",
+    "explicacaoConteudo": "Cálculo do valor anterior a um aumento percentual (fator de aumento): se uma grandeza V₀ sofre um aumento de p%, o valor final é V = V₀ × (1 + p/100). Para encontrar o valor original V₀, devemos dividir o valor final pelo fator multiplicativo: V₀ = V / (1 + p/100). Erro clássico a evitar: calcular 70% de 17,5 e subtrair de 17,5 daria 5,25, pois estaria aplicando a porcentagem sobre a base errada (sobre 2023 em vez de sobre 2022).",
+    "analiseAlternativas": {
+      "A": "Era o gabarito pretendido originalmente pela banca (17,5 ÷ 1,70 ≈ 10,294 mil), mas refere-se apenas aos 4 primeiros meses de 2022 (assumindo exatamente 70%), não ao ano todo de 2022 — motivo da anulação.",
+      "B": "Incorreta. 17,5 mil é o total dos 4 primeiros meses de 2023, não de 2022.",
+      "C": "Incorreta. Não corresponde ao cálculo percentual nem há dados para o ano completo de 2022.",
+      "D": "Incorreta. Um valor maior que 17,5 mil contrariaria o fato de ter havido aumento de 2022 para 2023 (no quadrimestre).",
+      "E": "Incorreta. Não corresponde ao fator de aumento de quase 70%."
+    },
+    "dica": "Para achar o valor ANTES de um aumento de 70%, divida por 1,70! E em questões de interpretação de dados, confira sempre se a pergunta fala do mesmo período do texto (mês, quadrimestre ou ano inteiro).",
+    "visual": {
+      "type": "formula",
+      "title": "Porcentagem Reversa (e o Erro que Anulou a Q10)",
+      "steps": [
+        "1) Fator de aumento de 70%: F = 1 + 0,70 = 1,70",
+        "2) Cálculo para o 1º quadrimestre de 2022: V₀ = 17,5 ÷ 1,70 ≈ 10,294 mil",
+        "3) Motivo da anulação: o texto só informa jan–abr (4 meses), mas a pergunta pede 'o ano de 2022' inteiro + usa 'quase 70%'."
+      ],
+      "highlight": "Questão ANULADA — Conceito: V_anterior = V_final ÷ (1 + taxa)"
+    }
+  },
+  {
+    "id": "2024-Q11",
+    "ano": 2024,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M3c",
+    "topico": "Volume de paralelepípedo (piscina) em litros",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em um certo dia, André perguntou ao seu pai quantos litros de água seriam necessários para encher, completamente, a piscina. O pai de André disse ao filho que, para saber esta quantidade, precisariam medir as dimensões da piscina. Para calcular as medidas, eles utilizaram uma trena, que é um objeto próprio para medidas de comprimento. As medidas obtidas foram: 6,5 metros de comprimento, 5 metros de largura e 2 metros de profundidade. Diante desta situação, determine a alternativa que representa a quantidade de litros de água que cabem nesta piscina.",
+    "alternativas": {
+      "A": "2000 litros",
+      "B": "5000 litros",
+      "C": "6500 litros",
+      "D": "65000 litros",
+      "E": "13000 litros"
+    },
+    "gabarito": "D",
+    "correcao": "A piscina tem formato de paralelepípedo reto-retângulo. Primeiro calculamos o volume em metros cúbicos (m³):\nV = comprimento × largura × profundidade = 6,5 × 5 × 2 = 6,5 × 10 = 65 m³.\nComo cada 1 m³ equivale a 1.000 litros, convertemos:\n65 m³ × 1.000 = 65.000 litros.",
+    "explicacaoConteudo": "O volume de um paralelepípedo (bloco retangular) é dado pelo produto de suas três dimensões: V = a · b · c. Na relação entre volume e capacidade:\n• 1 dm³ = 1 litro\n• 1 m³ = 1.000 dm³ = 1.000 litros\n• 1 cm³ = 1 mL",
+    "analiseAlternativas": {
+      "A": "Incorreta. 2.000 litros equivaleria a apenas 2 m³.",
+      "B": "Incorreta. 5.000 litros equivaleria a apenas 5 m³.",
+      "C": "Incorreta. 6.500 litros equivale a 6,5 m³ (faltou multiplicar por 10, ou errou uma casa decimal na conversão).",
+      "D": "Correta. V = 6,5 × 5 × 2 = 65 m³ = 65.000 litros.",
+      "E": "Incorreta. 13.000 litros equivaleria a 13 m³ (esquecendo a largura de 5 m)."
+    },
+    "dica": "Memorize a conversão de ouro da Matemática e da Física no IFC: 1 m³ = 1.000 litros. Calcule o volume em m³ e apenas acrescente três zeros (ou mova a vírgula 3 casas à direita)!",
+    "visual": {
+      "type": "diagram",
+      "kind": "paralelepipedo",
+      "title": "Piscina Retangular: Volume e Capacidade",
+      "params": {
+        "comprimento": 6.5,
+        "largura": 5,
+        "altura": 2,
+        "unidade": "m",
+        "volumeM3": 65,
+        "litros": 65000
+      }
+    }
+  },
+  {
+    "id": "2024-Q12",
+    "ano": 2024,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Pitágoras, área, perímetro e triângulo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Roberto irá comprar lajotas para ladrilhar um terreno, que tem a forma de um triângulo retângulo, com base medindo 5 metros e hipotenusa medindo 13 metros. Considerando esses dados, analise as proposições abaixo.\nI. A altura desse triângulo mede 12 metros.\nII. Roberto deverá comprar, no mínimo, 20 metros quadrados de lajota para preencher toda área do terreno.\nIII. O perímetro desse terreno mede 30 metros.\nIV. Esse terreno triangular classifica-se, com relação ao tamanho dos lados, em isósceles.\n\nEstão corretas:",
+    "alternativas": {
+      "A": "I, II e III",
+      "B": "I e III",
+      "C": "I, III e IV",
+      "D": "I e IV",
+      "E": "I e II"
+    },
+    "gabarito": "B",
+    "correcao": "Analisando cada proposição:\n• I (Correta): Pelo Teorema de Pitágoras (a² = b² + c²), temos 13² = 5² + h² → 169 = 25 + h² → h² = 144 → h = 12 m (é a famosa terna pitagórica 5, 12, 13).\n• II (Incorreta): A área do triângulo retângulo é A = (base × altura) / 2 = (5 × 12) / 2 = 60 / 2 = 30 m². Portanto, 20 m² não são suficientes (ele precisa de no mínimo 30 m²).\n• III (Correta): O perímetro é a soma de todos os lados: P = 5 + 12 + 13 = 30 m.\n• IV (Incorreta): Como os três lados possuem medidas diferentes (5 m, 12 m e 13 m), o triângulo é escaleno, e não isósceles.\nPortanto, apenas I e III estão corretas.",
+    "explicacaoConteudo": "Em um triângulo retângulo:\n• Teorema de Pitágoras: hipotenusa² = cateto₁² + cateto₂².\n• Área: A = (cateto₁ × cateto₂) / 2.\n• Perímetro: soma dos três lados.\n• Classificação quanto aos lados: equilátero (3 lados iguais), isósceles (2 lados iguais) e escaleno (3 lados diferentes).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A proposição II é falsa porque a área é 30 m², não 20 m².",
+      "B": "Correta. A altura mede 12 m (I) e o perímetro mede 30 m (III).",
+      "C": "Incorreta. A proposição IV é falsa porque os lados 5, 12 e 13 são todos distintos (triângulo escaleno).",
+      "D": "Incorreta. Inclui a IV (falsa) e exclui a III (verdadeira).",
+      "E": "Incorreta. Inclui a II (falsa) e exclui a III (verdadeira)."
+    },
+    "dica": "Decore os dois triângulos retângulos pitagóricos mais famosos de provas: (3, 4, 5) e (5, 12, 13)! Isso economiza tempo precioso na hora do exame.",
+    "visual": {
+      "type": "diagram",
+      "kind": "pitagoras",
+      "title": "Triângulo Retângulo do Terreno (5 - 12 - 13)",
+      "params": {
+        "catetoA": 5,
+        "catetoB": 12,
+        "hipotenusa": 13,
+        "unidade": "m",
+        "area": 30,
+        "perimetro": 30
+      }
+    }
+  },
+  {
+    "id": "2024-Q13",
+    "ano": 2024,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equação do 1º grau sobre idades",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Davi tem o dobro da idade de Manoela. Somando as idades deles, obtém-se 84 anos. Considerando as idades de Davi e Manoela, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O produto das duas idades é igual a 1208.",
+      "B": "Manoela tem 28 anos.",
+      "C": "O triplo da idade de Manoela é igual a 78.",
+      "D": "Davi tem 52 anos.",
+      "E": "O dobro da idade de Davi é igual a 104."
+    },
+    "gabarito": "B",
+    "correcao": "Representando a idade de Manoela por x, a idade de Davi (o dobro) será 2x.\nSomando as duas idades:\nx + 2x = 84\n3x = 84\nx = 84 ÷ 3 = 28 anos (idade de Manoela).\nLogo, a idade de Davi é 2 × 28 = 56 anos.\nVerificando a alternativa B: 'Manoela tem 28 anos' está correta.",
+    "explicacaoConteudo": "Problemas de idade traduzidos para equações do 1º grau exigem escolher uma incógnita para a menor quantidade (aqui, a idade de Manoela = x) e escrever as demais relações em função dela ('o dobro' = 2x). Depois, monta-se a igualdade com o total dado e isola-se o x.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O produto das idades é 28 × 56 = 1.568 (não 1.208).",
+      "B": "Correta. Manoela tem 28 anos (e Davi tem 56 anos).",
+      "C": "Incorreta. O triplo da idade de Manoela é 3 × 28 = 84 (não 78).",
+      "D": "Incorreta. Davi tem 2 × 28 = 56 anos (não 52).",
+      "E": "Incorreta. O dobro da idade de Davi é 2 × 56 = 112 (não 104)."
+    },
+    "dica": "Quando uma idade é o dobro da outra, o total corresponde a 3 partes iguais (1 parte + 2 partes). Basta dividir a soma por 3 para achar a menor idade!",
+    "visual": {
+      "type": "formula",
+      "title": "Equacionamento das Idades",
+      "steps": [
+        "1) Seja Manoela = x e Davi = 2x",
+        "2) Soma das idades: x + 2x = 84 → 3x = 84",
+        "3) Manoela: x = 84 ÷ 3 = 28 anos",
+        "4) Davi: 2x = 2 × 28 = 56 anos (28 + 56 = 84 ✔)"
+      ],
+      "highlight": "Manoela = 28 anos | Davi = 56 anos (Alternativa B)"
+    }
+  },
+  {
+    "id": "2024-Q14",
+    "ano": 2024,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M2b",
+    "topico": "Equação do 1º grau com produto",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A solução da equação (x+3). (x+2) = x² + 11, na variável real x, é o número:",
+    "alternativas": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "-2",
+      "E": "1"
+    },
+    "gabarito": "E",
+    "correcao": "Aplicando a propriedade distributiva no primeiro membro:\n(x + 3)(x + 2) = x² + 2x + 3x + 6 = x² + 5x + 6.\nIgualando ao segundo membro:\nx² + 5x + 6 = x² + 11.\nSubtraindo x² dos dois lados (os termos quadráticos se cancelam):\n5x + 6 = 11\n5x = 11 - 6\n5x = 5\nx = 1.",
+    "explicacaoConteudo": "Para multiplicar dois binômios (x + a)(x + b), aplica-se a propriedade distributiva: x² + (a + b)x + a·b. Embora apareça x² inicialmente, quando o mesmo termo x² existe dos dois lados da igualdade com o mesmo sinal, ele é cancelado, reduzindo a equação a uma simples equação do 1º grau.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Testando x = 2: (2+3)(2+2) = 20, enquanto 2² + 11 = 15.",
+      "B": "Incorreta. Testando x = 3: (3+3)(3+2) = 30, enquanto 3² + 11 = 20.",
+      "C": "Incorreta. Testando x = 4: (4+3)(4+2) = 42, enquanto 4² + 11 = 27.",
+      "D": "Incorreta. Testando x = -2: (-2+3)(-2+2) = 0, enquanto (-2)² + 11 = 15.",
+      "E": "Correta. Testando x = 1: (1+3)(1+2) = 4 × 3 = 12, e 1² + 11 = 12."
+    },
+    "dica": "Sempre que terminar de resolver uma equação em uma prova objetiva, faça a prova real substituindo o valor encontrado na equação original!",
+    "visual": {
+      "type": "formula",
+      "title": "Resolução Passo a Passo da Equação",
+      "steps": [
+        "1) Distributiva: (x + 3)(x + 2) = x² + 2x + 3x + 6 = x² + 5x + 6",
+        "2) Igualdade: x² + 5x + 6 = x² + 11",
+        "3) Cancelamento de x²: 5x + 6 = 11",
+        "4) Isolamento: 5x = 11 − 6 → 5x = 5 → x = 1"
+      ],
+      "highlight": "Solução: x = 1 (Alternativa E)"
+    }
+  },
+  {
+    "id": "2024-Q15",
+    "ano": 2024,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Potenciação em sequência de cubos perfeitos",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Sequência numérica é uma sucessão de números que geralmente possui uma lei de formação (uma fórmula), com especificidades, como a sequência de números pares ou de números primos, por exemplo. Sobre a sequência numérica 1, 8, 27, 64, 125, .... é correto afirmar que o próximo número dessa sequência é:",
+    "alternativas": {
+      "A": "186",
+      "B": "196",
+      "C": "206",
+      "D": "216",
+      "E": "226"
+    },
+    "gabarito": "D",
+    "correcao": "Observando cada termo em função de sua posição n:\n• 1º termo: 1³ = 1\n• 2º termo: 2³ = 8\n• 3º termo: 3³ = 27\n• 4º termo: 4³ = 64\n• 5º termo: 5³ = 125\nTrata-se da sequência dos cubos dos números naturais positivos (aₙ = n³). Logo, o 6º termo é 6³ = 6 × 6 × 6 = 36 × 6 = 216.",
+    "explicacaoConteudo": "Em sequências numéricas, além de Progressões Aritméticas (diferença constante) e Geométricas (razão constante), é muito comum aparecerem sequências de potências, como quadrados perfeitos (1, 4, 9, 16, 25, 36...) e cubos perfeitos (1, 8, 27, 64, 125, 216...).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 186 não é cubo perfeito (e a diferença para 125 seria 61, fora do padrão).",
+      "B": "Incorreta. 196 é 14² (quadrado perfeito), não 6³.",
+      "C": "Incorreta. Distrator numérico terminado em 6.",
+      "D": "Correta. 6³ = 6 × 6 × 6 = 216.",
+      "E": "Incorreta. Distrator numérico terminado em 6."
+    },
+    "dica": "Se as diferenças entre os termos da sequência crescem muito rápido (1, 8, 27, 64, 125...), teste imediatamente os quadrados (n²) e os cubos (n³) dos números naturais!",
+    "visual": {
+      "type": "line",
+      "title": "Crescimento da Sequência dos Cubos Perfeitos (aₙ = n³)",
+      "xLabel": "Posição (n)",
+      "yLabel": "Valor (n³)",
+      "points": [
+        {"x": "n=1", "y": 1},
+        {"x": "n=2", "y": 8},
+        {"x": "n=3", "y": 27},
+        {"x": "n=4", "y": 64},
+        {"x": "n=5", "y": 125},
+        {"x": "n=6", "y": 216}
+      ]
+    }
+  },
+  {
+    "id": "2024-Q16",
+    "ano": 2024,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M1a",
+    "topico": "Mínimo Múltiplo Comum em pista de atletismo",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Um professor de Educação Física pediu que três estudantes, Ari, Ana e Lara, dessem voltas em uma pista de atletismo com vistas a testar o desempenho desses três estudantes. Sabendo-se que os três estudantes iniciaram a corrida ao mesmo tempo, ao final da primeira volta, o professor observou que Ari completou o percurso em 6 minutos, enquanto Ana e Lara fizeram o mesmo percurso em 10 e 12 minutos, respectivamente. Com base nessas informações, pode-se afirmar que eles passarão juntos novamente pelo mesmo local da largada em quanto tempo?",
+    "alternativas": {
+      "A": "18 minutos",
+      "B": "36 minutos",
+      "C": "48 minutos",
+      "D": "45 minutos",
+      "E": "60 minutos"
+    },
+    "gabarito": "E",
+    "correcao": "Os três estudantes passam pelo ponto de largada em múltiplos de seus respectivos tempos de volta: Ari a cada 6 min, Ana a cada 10 min e Lara a cada 12 min. O primeiro instante após a largada em que passarão juntos novamente é o Mínimo Múltiplo Comum MMC(6, 10, 12):\nFatorando simultaneamente:\n6, 10, 12 | 2\n3,  5,  6 | 2\n3,  5,  3 | 3\n1,  5,  1 | 5\n1,  1,  1\nMMC = 2 × 2 × 3 × 5 = 60 minutos.\nNesse momento, Ari terá dado 10 voltas, Ana 6 voltas e Lara 5 voltas.",
+    "explicacaoConteudo": "Problemas clássicos de 'encontro periódico' (corredores na pista, ônibus saindo de um terminal, luzes piscando juntas, remédios tomados em intervalos diferentes) são resolvidos calculando o Mínimo Múltiplo Comum (MMC) dos intervalos de tempo.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Em 18 minutos, apenas Ari (3 voltas) passa na largada; 18 não é múltiplo de 10 nem de 12.",
+      "B": "Incorreta. 36 é múltiplo de 6 e 12, mas não é múltiplo de 10 (Ana estará na pista).",
+      "C": "Incorreta. 48 é múltiplo de 6 e 12, mas não de 10.",
+      "D": "Incorreta. 45 não é múltiplo de nenhum dos três tempos (6, 10 ou 12).",
+      "E": "Correta. 60 é o menor múltiplo comum a 6, 10 e 12."
+    },
+    "dica": "Palavra-chave 'partiram juntos e quando se encontrarão novamente no mesmo ponto' = MMC! Você também pode testar as alternativas vendo qual é a menor divisível pelos 3 tempos.",
+    "visual": {
+      "type": "table",
+      "title": "Passagens pela Largada até o Encontro (MMC = 60 min)",
+      "headers": ["Estudante", "Tempo por volta", "Instantes de passagem pela largada (min)", "Voltas em 60 min"],
+      "rows": [
+        ["Ari", "6 min", "6, 12, 18, 24, 30, 36, 42, 48, 54, 60", "10 voltas"],
+        ["Ana", "10 min", "10, 20, 30, 40, 50, 60", "6 voltas"],
+        ["Lara", "12 min", "12, 24, 36, 48, 60", "5 voltas"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q17",
+    "ano": 2024,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2a",
+    "topico": "Composição orgânica e estrutura celular",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "As células são as unidades fundamentais que constituem os seres vivos, que podem ser compostos por apenas uma célula ou por muitas. Considerando a estrutura de uma célula, analise as afirmativas que seguem:\nI. As células são compostas por substâncias orgânicas, tais como lipídeos, proteínas, carboidratos e ácidos nucleicos.\nII. A parede celular é uma estrutura de revestimento que está presente em todos os tipos de células.\nIII. As células possuem material genético, no qual estão contidas informações importantes para o funcionamento celular.\n\nAssinale a alternativa que contém a(s) afirmativa(s) correta(s):",
+    "alternativas": {
+      "A": "Somente a III",
+      "B": "I e III",
+      "C": "Somente a I",
+      "D": "Somente a II",
+      "E": "I e II"
+    },
+    "gabarito": "B",
+    "correcao": "Analisando as afirmativas sobre Citologia:\n• I (Correta): Os principais compostos orgânicos celulares são carboidratos, lipídeos, proteínas e ácidos nucleicos (DNA e RNA), além das substâncias inorgânicas (água e sais minerais).\n• II (Incorreta): A estrutura presente em TODOS os tipos de células é a MEMBRANA PLASMÁTICA, e não a parede celular. Células animais e muitos protozoários não possuem parede celular (que ocorre em plantas, fungos, algas e bactérias).\n• III (Correta): Toda célula possui material genético (DNA), seja disperso no citoplasma (procariontes) ou envolvido pela carioteca no núcleo (eucariontes).\nLogo, apenas I e III estão corretas.",
+    "explicacaoConteudo": "Três estruturas são universais em qualquer célula viva (procarionte ou eucarionte): membrana plasmática, citoplasma (com ribossomos) e material genético (DNA). Já a parede celular é um envoltório externo rígido ausente nas células animais.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A afirmativa I também está correta.",
+      "B": "Correta. As afirmativas I (substâncias orgânicas celulares) e III (presença de material genético) estão corretas.",
+      "C": "Incorreta. A afirmativa III também está correta.",
+      "D": "Incorreta. A II é falsa, pois células animais não possuem parede celular.",
+      "E": "Incorreta. Inclui a II (falsa) e omite a III (verdadeira)."
+    },
+    "dica": "Não confunda membrana plasmática (presente em TODAS as células) com parede celular (ausente nas células animais!).",
+    "visual": {
+      "type": "diagram",
+      "kind": "celula",
+      "title": "Estruturas Comuns e Diferenciais entre Tipos Celulares",
+      "params": {
+        "estruturasUniversais": ["Membrana plasmática", "Citoplasma e ribossomos", "Material genético (DNA)"],
+        "exclusivaNaoAnimal": "Parede celular (plantas, fungos, bactérias, algas — ausente em animais)"
+      }
+    }
+  },
+  {
+    "id": "2024-Q18",
+    "ano": 2024,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Sistema reprodutor feminino e fecundação",
+    "textoApoio": "Legendas da imagem (sistema genital feminino em plano frontal): Trompas de Falópio (Tubas uterinas), Ovário, Útero (com endométrio e miométrio), Cérvix (Colo) e vagina.\nImagem editada (traduzida) a partir de https://bvsms.saude.gov.br/cancer-do-colo-de-utero/. Acesso em: 01 set. 2023.",
+    "imagem": "img/2024/p09_0.jpeg",
+    "enunciado": "A figura abaixo representa o plano frontal da porção interna do sistema genital feminino.\nApós a análise da figura acima, marque a alternativa que apresenta o órgão onde normalmente ocorre a fecundação.",
+    "alternativas": {
+      "A": "Ovário.",
+      "B": "Vagina.",
+      "C": "Cérvix (Colo).",
+      "D": "Útero.",
+      "E": "Trompas de Falópio (Tubas uterinas)."
+    },
+    "gabarito": "E",
+    "correcao": "A fecundação — encontro do espermatozoide com o ovócito II (gameta feminino) liberado na ovulação — ocorre normalmente nas tubas uterinas (antigamente chamadas de Trompas de Falópio). Após a fecundação, o zigoto inicia divisões celulares enquanto é transportado até o útero, onde se implanta no endométrio (nidação).",
+    "explicacaoConteudo": "Funções principais dos órgãos do sistema reprodutor feminino:\n• Ovários: produzem os gametas femininos (ovócitos) e hormônios (estrogênio e progesterona).\n• Tubas uterinas (Trompas de Falópio): captam o ovócito após a ovulação e são o local onde ocorre a fecundação.\n• Útero: abriga e nutre o embrião/feto durante a gestação (nidação ocorre no endométrio).\n• Cérvix (colo do útero): porção inferior do útero que se comunica com a vagina.\n• Vagina: canal muscular que recebe o pênis na relação sexual e serve como canal do parto.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O ovário produz e libera o gameta (ovulação), mas a fecundação não ocorre normalmente dentro dele.",
+      "B": "Incorreta. A vagina é o canal de entrada dos espermatozoides e canal do parto.",
+      "C": "Incorreta. O colo do útero (cérvix) é a passagem entre a vagina e a cavidade uterina.",
+      "D": "Incorreta. O útero é o local de implantação (nidação) e desenvolvimento do embrião/feto, não o local habitual da fecundação.",
+      "E": "Correta. As tubas uterinas (trompas de Falópio) são o local fisiológico normal da fecundação."
+    },
+    "dica": "Diferencie dois momentos em prova: FECUNDAÇÃO ocorre na tuba uterina (trompa de Falópio); NIDAÇÃO (implantação do embrião) ocorre no endométrio do útero.",
+    "visual": {
+      "type": "table",
+      "title": "Órgãos do Sistema Genital Feminino e Suas Funções",
+      "headers": ["Órgão", "Função Principal"],
+      "rows": [
+        ["Ovário", "Produção de gametas (ovócitos) e hormônios sexuais"],
+        ["Tubas uterinas (Trompas de Falópio)", "Local onde ocorre a fecundação e transporte até o útero"],
+        ["Útero (Endométrio)", "Implantação do embrião (nidação) e gestação"],
+        ["Cérvix (Colo do útero)", "Passagem entre a cavidade uterina e a vagina"],
+        ["Vagina", "Recepção dos espermatozoides e canal do parto"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q19",
+    "ano": 2024,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Unidades de medida: tempo, força, massa e velocidade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "As unidades de medida são essenciais em todas as áreas da ciência, pois fornecem uma base sólida para a padronização de processos. Indique a alternativa que apresenta as unidades de medida de TEMPO, FORÇA, MASSA e VELOCIDADE, nesta ordem.:",
+    "alternativas": {
+      "A": "quilômetro, quilograma-força, newton, metro",
+      "B": "segundo, newton, quilograma, metro por segundo",
+      "C": "hora, quilograma-força, tonelada, metro",
+      "D": "metro, newton, quilograma, quilômetro por hora",
+      "E": "segundo, metro, quilograma-força, metro por segundo"
+    },
+    "gabarito": "B",
+    "correcao": "Na ordem solicitada — TEMPO, FORÇA, MASSA e VELOCIDADE — no Sistema Internacional de Unidades (SI):\n1) Tempo: segundo (s)\n2) Força: newton (N)\n3) Massa: quilograma (kg)\n4) Velocidade: metro por segundo (m/s)\nEssa sequência exata aparece na alternativa B.",
+    "explicacaoConteudo": "O Sistema Internacional de Unidades (SI) padroniza as grandezas físicas no mundo todo para evitar erros de conversão. Suas unidades-padrão mais cobradas no IFC são: Comprimento = metro (m); Tempo = segundo (s); Massa = quilograma (kg); Velocidade = metro por segundo (m/s); Aceleração = m/s²; Força = newton (N); Energia/Trabalho = joule (J); Potência = watt (W); Temperatura = kelvin (K).",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Quilômetro' e 'metro' medem comprimento (não tempo nem velocidade), e 'newton' mede força (não massa).",
+      "B": "Correta. Tempo (segundo), Força (newton), Massa (quilograma) e Velocidade (metro por segundo) na ordem exata e todas no SI.",
+      "C": "Incorreta. 'Metro' mede comprimento, não velocidade; além disso, hora/kgf/tonelada não são as unidades básicas do SI.",
+      "D": "Incorreta. 'Metro' é unidade de comprimento, não de tempo.",
+      "E": "Incorreta. Inverte/troca força por 'metro' (comprimento) e massa por 'quilograma-força' (unidade de força, não de massa)."
+    },
+    "dica": "Massa se mede em quilograma (kg) e peso/força em newton (N)! Nunca confunda massa com força nem metro (comprimento) com velocidade (m/s).",
+    "visual": {
+      "type": "table",
+      "title": "Grandezas Físicas e Unidades Padrão do SI",
+      "headers": ["Ordem na Questão", "Grandeza", "Unidade no SI", "Símbolo"],
+      "rows": [
+        ["1ª", "Tempo", "segundo", "s"],
+        ["2ª", "Força", "newton", "N"],
+        ["3ª", "Massa", "quilograma", "kg"],
+        ["4ª", "Velocidade", "metro por segundo", "m/s"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q20",
+    "ano": 2024,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Cinemática: velocidade média e tempo de viagem",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "O IFC possui 15 campi situados em várias cidades do estado de Santa Catarina, por isso é comum o deslocamento de servidores entre esses campi. Considere que um servidor sai do campus Santa Rosa do Sul às 8h da manhã e viaja até o campus Camboriú, distante cerca de 300 km, com velocidade média de 75 km/h. O servidor permanece no campus Camboriú por uma hora. Depois, segue para o campus Rio do Sul, cerca de 180 km, com velocidade média de 60 km/h. O horário de chegada em Rio do Sul será:",
+    "alternativas": {
+      "A": "7h",
+      "B": "14h",
+      "C": "16h",
+      "D": "8h",
+      "E": "15h"
+    },
+    "gabarito": "C",
+    "correcao": "Calculamos o tempo de cada etapa usando Δt = ΔS / v:\n1) Trecho Santa Rosa do Sul → Camboriú: Δt₁ = 300 km ÷ 75 km/h = 4 horas.\n2) Permanência em Camboriú: 1 hora.\n3) Trecho Camboriú → Rio do Sul: Δt₂ = 180 km ÷ 60 km/h = 3 horas.\nTempo total decorrido: 4 h + 1 h + 3 h = 8 horas.\nComo o servidor saiu às 8h da manhã, ele chegará às 8h + 8h = 16h.",
+    "explicacaoConteudo": "A velocidade escalar média relaciona a distância percorrida (ΔS) e o intervalo de tempo (Δt): v = ΔS / Δt. Isolando o tempo, obtemos Δt = ΔS / v. Em viagens com paradas intermediárias, deve-se somar o tempo de cada trecho em movimento mais os tempos de parada ao horário inicial de saída.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 7h é anterior ao horário de saída (8h).",
+      "B": "Incorreta. 14h corresponde a apenas 6 horas de viagem (esquecendo parte do trajeto ou a parada).",
+      "C": "Correta. 8h (saída) + 4h (1º trecho) + 1h (parada) + 3h (2º trecho) = 16h.",
+      "D": "Incorreta. 8h foi o horário de partida, não de chegada (ou somou 8h com erro de ciclo de 24h).",
+      "E": "Incorreta. 15h esquece de somar 1 hora de permanência no campus Camboriú (8 + 4 + 3 = 15)."
+    },
+    "dica": "Atenção ao clássico distrator da prova: a letra E (15h) é exatamente a conta sem a parada de 1 hora em Camboriú! Leia o enunciado sublinhando todas as pausas.",
+    "visual": {
+      "type": "formula",
+      "title": "Cronograma e Cálculo da Viagem entre Campi do IFC",
+      "steps": [
+        "1) Saída de Santa Rosa do Sul: 8h",
+        "2) 1º trecho (Camboriú): Δt₁ = 300 ÷ 75 = 4h (chega às 12h)",
+        "3) Parada em Camboriú: +1h (sai às 13h)",
+        "4) 2º trecho (Rio do Sul): Δt₂ = 180 ÷ 60 = 3h (chega às 13h + 3h = 16h)"
+      ],
+      "highlight": "Horário de chegada: 16h (Alternativa C)"
+    }
+  },
+  {
+    "id": "2024-Q21",
+    "ano": 2024,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2b",
+    "topico": "Efeito estufa, CO2 e biocombustíveis",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A diminuição do aquecimento global é um dos principais desafios para a sociedade contemporânea. Várias atividades desenvolvidas pelo homem dão origem aos gases do efeito estufa, entre elas, a queima de combustíveis fósseis. Uma das opções mais difundidas no país para a redução da emissão de gases do efeito estufa é a utilização de biocombustíveis renováveis. Indique a opção que apresenta o principal gás responsável pelo efeito estufa e a atividade humana que pode ajudar a minimizar a liberação desse gás:",
+    "alternativas": {
+      "A": "Gás carbônico e o uso de biodiesel como combustível.",
+      "B": "Gás carbônico e o uso individual de veículos movidos a combustíveis fósseis.",
+      "C": "Gás metano e a derrubada de árvores.",
+      "D": "Gás carbônico e a realização de queimadas.",
+      "E": "Gás metano e o aumento do rebanho bovino."
+    },
+    "gabarito": "A",
+    "correcao": "O principal gás associado à intensificação do efeito estufa por atividades humanas (especialmente queima de combustíveis fósseis e desmatamento) é o gás carbônico (dióxido de carbono, CO₂). Para minimizar sua emissão líquida na atmosfera, o próprio texto destaca o uso de biocombustíveis renováveis — como o biodiesel (e o etanol) —, pois o CO₂ liberado na sua queima é compensado pelo CO₂ absorvido pelas plantas durante a fotossíntese.",
+    "explicacaoConteudo": "O efeito estufa é um fenômeno natural essencial para manter a Terra aquecida, mas a emissão excessiva de gases como CO₂ (dióxido de carbono) e CH₄ (metano) intensifica o aquecimento global. Enquanto combustíveis fósseis (petróleo, carvão, gás natural) liberam carbono aprisionado há milhões de anos, biocombustíveis (biodiesel, etanol) integram um ciclo renovável de curto prazo.",
+    "analiseAlternativas": {
+      "A": "Correta. Aponta o gás carbônico (CO₂) como principal gás e o uso de biodiesel (biocombustível renovável) como medida mitigadora.",
+      "B": "Incorreta. O uso individual de veículos a combustíveis fósseis aumenta, em vez de minimizar, a emissão de CO₂.",
+      "C": "Incorreta. A derrubada de árvores agrava o efeito estufa ao reduzir a absorção de CO₂ pela fotossíntese.",
+      "D": "Incorreta. Queimadas liberam grandes quantidades de CO₂ na atmosfera.",
+      "E": "Incorreta. O aumento do rebanho bovino eleva a emissão de gás metano (CH₄) pela fermentação entérica."
+    },
+    "dica": "Todas as alternativas B, C, D e E trazem atividades que AGRAVAM o aquecimento global! A única que ajuda a reduzir (como pede o comando 'minimizar') é o biodiesel (A).",
+    "visual": {
+      "type": "table",
+      "title": "Gases do Efeito Estufa e Impacto das Atividades Humanas",
+      "headers": ["Atividade Humana", "Efeito nas Emissões", "Impacto Climático"],
+      "rows": [
+        ["Uso de biodiesel / etanol", "Reduz emissão líquida de CO₂", "Minimiza o aquecimento global (Correta)"],
+        ["Veículos a combustíveis fósseis", "Aumenta emissão de CO₂", "Agrava o aquecimento global"],
+        ["Queimadas e desmatamento", "Aumenta CO₂ e reduz fotossíntese", "Agrava o aquecimento global"],
+        ["Aumento do rebanho bovino", "Aumenta emissão de metano (CH₄)", "Agrava o aquecimento global"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q22",
+    "ano": 2024,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2d",
+    "topico": "Bactéria Salmonella (unicelular, procarionte)",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "No mês de fevereiro de 2019, foi amplamente noticiado que uma das maiores companhias de alimento do mercado mundial recolheu 164,7 toneladas de carne de frango por risco de presença da bactéria Salmonella enteritidis. Santa Catarina foi um dos estados afetados por esta medida.\n\nAssinale a alternativa que indica a descrição correta da bactéria Salmonella.",
+    "alternativas": {
+      "A": "Um organismo microscópico, unicelular, procarionte.",
+      "B": "Um organismo macroscópico, pluricelular, procarionte.",
+      "C": "Um organismo macroscópico, unicelular, eucarionte.",
+      "D": "Um organismo microscópico, unicelular, eucarionte.",
+      "E": "Um organismo microscópico, acelular."
+    },
+    "gabarito": "A",
+    "correcao": "A Salmonella enteritidis é uma bactéria (pertencente ao Reino Monera / Domínio Bacteria). Todas as bactérias são organismos microscópicos (visíveis apenas ao microscópio), unicelulares (formados por uma única célula) e procariontes (não possuem carioteca nem organelas membranosas, ficando o DNA disperso no citoplasma).",
+    "explicacaoConteudo": "Classificação básica dos seres vivos quanto à organização celular:\n• Vírus: acelulares (não possuem célula).\n• Bactérias (como Salmonella): microscópicas, unicelulares e procariontes (sem núcleo individualizado por carioteca).\n• Protozoários e algumas algas/leveduras: microscópicos, unicelulares e eucariontes (com núcleo organizado).\n• Animais, plantas e maioria dos fungos: pluricelulares e eucariontes.",
+    "analiseAlternativas": {
+      "A": "Correta. Bactérias são sempre microscópicas, unicelulares e procariontes.",
+      "B": "Incorreta. Não existem organismos procariontes macroscópicos e pluricelulares.",
+      "C": "Incorreta. Bactérias não são macroscópicas nem eucariontes.",
+      "D": "Incorreta. Microscópico, unicelular e eucarionte descreve protozoários ou leveduras, não bactérias.",
+      "E": "Incorreta. Acelular é a característica dos vírus, não das bactérias."
+    },
+    "dica": "Bactéria = Reino Monera = ÚNICO grupo de seres vivos PROCARIONTES (sem carioteca). Vírus = acelular!",
+    "visual": {
+      "type": "table",
+      "title": "Comparativo Celular: Bactérias × Vírus × Protozoários",
+      "headers": ["Grupo", "Organização", "Tipo Celular", "Tamanho"],
+      "rows": [
+        ["Bactérias (Salmonella)", "Unicelular", "Procarionte (sem carioteca)", "Microscópico"],
+        ["Vírus", "Acelular", "Sem célula", "Submicroscópico"],
+        ["Protozoários / Leveduras", "Unicelular", "Eucarionte (com carioteca)", "Microscópico"],
+        ["Animais e Plantas", "Pluricelular", "Eucarionte (com carioteca)", "Em geral macroscópico"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q23",
+    "ano": 2024,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5a",
+    "topico": "Expansão oceânica europeia e racismo moderno",
+    "textoApoio": "“Enquanto as Cruzadas instalaram simbolicamente a cidade de Jerusalém no centro do mundo e reforçaram os preconceitos étnicos com base na religião, a exploração oceânica mudou esse centro simbólico do mundo para a Europa e desenvolveu a ideia da supremacia branca sobre os povos das outras partes do globo. Foi um processo longo, caracterizado por uma tensão permanente entre a identificação de uma variedade cada vez maior de povos e a projeção de imagens estereotipadas nos povos africano, americano e asiático”.\n(BETHENCOURT, Francisco. Racismos: Das Cruzadas ao século XX. São Paulo: Companhia das Letras, 2018, p. 99).",
+    "imagem": null,
+    "enunciado": "A partir das ideias contidas no texto citado e de seus conhecimentos, assinale a alternativa correta:",
+    "alternativas": {
+      "A": "O racismo originado a partir da expansão oceânica europeia substituiu critérios étnicos e de cor da pele pela religião como forma de diferenciar, de maneira discriminatória, os diferentes povos encontrados nos continentes europeu, africano e asiático.",
+      "B": "A expansão oceânica europeia a partir do século XV esteve ligada a um processo contínuo de identificação e classificação hierárquica de povos não-europeus, o que foi decisivo para o surgimento do racismo moderno.",
+      "C": "Apesar do intenso tráfico transatlântico de escravizados que marcou a História Moderna, esse fato não foi decisivo para a consolidação de uma visão estereotipada dos povos africanos pelos conquistadores europeus.",
+      "D": "As Grandes Navegações foram produto de uma estratégia exclusivamente econômica (mercantilismo), não tendo gerado consequências na disseminação do preconceito racial pelo mundo.",
+      "E": "As sociedades coloniais formadas na América foram exceção ao racismo disseminado pelos conquistadores europeus nas colônias fundadas por eles na costa dos continentes africano e asiático, pois naquelas não havia desigualdade étnica relevante."
+    },
+    "gabarito": "B",
+    "correcao": "O texto de Francisco Bethencourt mostra que a expansão oceânica europeia (a partir do século XV) deslocou o centro simbólico do mundo para a Europa e construiu a ideia de supremacia branca, associada à projeção de estereótipos sobre povos africanos, americanos e asiáticos. Isso corresponde exatamente à alternativa B: a identificação e classificação hierárquica de povos não-europeus foi decisiva para o surgimento do racismo moderno.",
+    "explicacaoConteudo": "Durante a Idade Média (como nas Cruzadas), a alteridade e o preconceito eram estruturados sobretudo pela religião (cristãos × 'infiéis'). Com as Grandes Navegações (séc. XV–XVI), a colonização da América e o tráfico transatlântico de africanos escravizados, consolidou-se o eurocentrismo e a hierarquização racial — base do racismo moderno, mais tarde reforçado por teorias pseudocientíficas no século XIX.",
+    "analiseAlternativas": {
+      "A": "Incorreta. Inverte o texto: foram os critérios étnicos e de cor da pele ('supremacia branca') que ganharam força após a expansão oceânica, e não a substituição deles pela religião.",
+      "B": "Correta. Sintetiza com fidelidade o argumento do texto sobre a hierarquização racial construída a partir da expansão marítima europeia.",
+      "C": "Incorreta. O tráfico transatlântico de escravizados foi justamente um dos pilares da desumanização e dos estereótipos raciais sobre os povos africanos.",
+      "D": "Incorreta. As Grandes Navegações tiveram impactos econômicos, políticos, culturais e raciais profundos.",
+      "E": "Incorreta. As sociedades coloniais americanas (incluindo o Brasil) foram profundamente marcadas pela escravidão e pela desigualdade étnico-racial."
+    },
+    "dica": "Em questões com texto de apoio de historiadores, desconfie de alternativas que dizem exatamente o inverso do texto (A) ou usam afirmações absolutas ('exclusivamente', 'não foi decisivo', 'exceção') como em C, D e E.",
+    "visual": {
+      "type": "timeline",
+      "title": "Do Preconceito Religioso ao Racismo Moderno (Bethencourt)",
+      "events": [
+        {"year": "Séc. XI–XIII", "label": "Cruzadas: Jerusalém no centro; preconceito de base religiosa"},
+        {"year": "Séc. XV–XVI", "label": "Expansão Oceânica: Europa como centro; ideia de supremacia branca"},
+        {"year": "Séc. XVI–XIX", "label": "Colonialismo e tráfico transatlântico: estereótipos sobre africanos e indígenas"},
+        {"year": "Séc. XIX", "label": "Imperialismo e pseudociência consolidam o racismo moderno"}
+      ]
+    }
+  },
+  {
+    "id": "2024-Q24",
+    "ano": 2024,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5a",
+    "topico": "Revolução Francesa e liberdade de expressão",
+    "textoApoio": "Artigo 11° da Declaração dos Direitos do Homem e do Cidadão (1789):\n“A livre comunicação dos pensamentos e das opiniões é um dos mais preciosos direitos do Homem; todo o cidadão pode, portanto, falar, escrever, imprimir livremente, respondendo, todavia, pelos abusos desta liberdade nos termos previstos na Lei.”",
+    "imagem": null,
+    "enunciado": "Leia o Artigo 11° da Declaração Universal dos Direitos do Homem e do Cidadão, documento elaborado em 1789, durante a Revolução Francesa:\nQual é o princípio defendido na citação acima?",
+    "alternativas": {
+      "A": "Direitos do Homem e do Cidadão.",
+      "B": "Liberdade econômica.",
+      "C": "Direito à propriedade privada.",
+      "D": "Igualdade de todos perante a Lei.",
+      "E": "Liberdade de expressão e opinião."
+    },
+    "gabarito": "E",
+    "correcao": "O artigo citado declara explicitamente que 'a livre comunicação dos pensamentos e das opiniões é um dos mais preciosos direitos do Homem' e assegura que todo cidadão pode 'falar, escrever, imprimir livremente'. Esse é o princípio iluminista e revolucionário da liberdade de expressão e opinião (e de imprensa), sujeito apenas aos limites previstos em lei.",
+    "explicacaoConteudo": "A Declaração dos Direitos do Homem e do Cidadão (agosto de 1789), inspirada nos ideais iluministas (Locke, Voltaire, Montesquieu, Rousseau), rompeu com o Antigo Regime absolutista ao consagrar direitos individuais universais como liberdade, igualdade jurídica, propriedade, resistência à opressão e liberdade de pensamento e expressão.",
+    "analiseAlternativas": {
+      "A": "Incorreta. 'Direitos do Homem e do Cidadão' é o nome geral do documento de 1789, não o princípio específico tratado no Artigo 11.",
+      "B": "Incorreta. O texto fala de pensamentos, opiniões e imprensa, não de comércio ou mercado.",
+      "C": "Incorreta. A propriedade privada é tratada em outro artigo da Declaração (Art. 17), não neste.",
+      "D": "Incorreta. A igualdade jurídica aparece em outros artigos (Arts. 1º e 6º); o foco do Art. 11 é a livre manifestação de ideias.",
+      "E": "Correta. 'Falar, escrever, imprimir livremente' suas opiniões define a liberdade de expressão e opinião."
+    },
+    "dica": "Atenção à distinção entre o título do documento ('Direitos do Homem e do Cidadão') e o direito específico descrito no artigo ('livre comunicação dos pensamentos e das opiniões').",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos Iniciais da Revolução Francesa (1789)",
+      "events": [
+        {"year": "Maio 1789", "label": "Reunião dos Estados Gerais e crise do Antigo Regime"},
+        {"year": "14 Jul 1789", "label": "Queda da Bastilha (início simbólico da Revolução)"},
+        {"year": "Ago 1789", "label": "Declaração dos Direitos do Homem e do Cidadão (Art. 11: Liberdade de Expressão)"},
+        {"year": "1791–1792", "label": "Constituição de 1791 e proclamação da República"}
+      ]
+    }
+  },
+  {
+    "id": "2024-Q25",
+    "ano": 2024,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "Primeira e Segunda Guerras Mundiais",
+    "textoApoio": "“Por fim, as potências vitoriosas da guerra buscaram desesperadamente o tipo de acordo de paz que tornasse impossível outra guerra como a que acabara de devastar o mundo (...) e fracassaram de forma espetacular. Vinte anos depois, o mundo estava de novo em guerra.”\n(HOBSBAWN, E. Era dos Extremos: o breve século XX (1914-1991). São Paulo: Cia das Letras, 2007, pp 39-40 [texto adaptado])",
+    "imagem": null,
+    "enunciado": "O texto acima faz referência a duas guerras que ocorreram no século XX, quais são elas?",
+    "alternativas": {
+      "A": "Primeira Guerra Mundial e Segunda Guerra Mundial.",
+      "B": "Primeira Guerra Mundial e Guerra Civil Espanhola.",
+      "C": "Segunda Guerra Mundial e Guerra Fria.",
+      "D": "Primeira Guerra Mundial e Guerra Fria.",
+      "E": "Guerra Civil Espanhola e Guerra Fria."
+    },
+    "gabarito": "A",
+    "correcao": "O historiador Eric Hobsbawm refere-se ao término da Primeira Guerra Mundial (1914–1918) e aos tratados de paz assinados em 1919 — especialmente o Tratado de Versalhes, cujas duras imposições à Alemanha contribuíram para a crise econômica e a ascensão do nazismo. Exatamente 'vinte anos depois' de 1919, em setembro de 1939, eclodiu a Segunda Guerra Mundial (1939–1945).",
+    "explicacaoConteudo": "O intervalo entre 1919 (Tratado de Versalhes, pós-1ª Guerra) e 1939 (invasão da Polônia pela Alemanha nazista, início da 2ª Guerra) é conhecido como Período Entre-Guerras. A Liga das Nações, criada após a 1ª Guerra para garantir a paz mundial, falhou em conter o expansionismo fascista/nazista.",
+    "analiseAlternativas": {
+      "A": "Correta. O acordo de paz de 1919 encerrou a Primeira Guerra Mundial e, 20 anos depois (1939), iniciou-se a Segunda Guerra Mundial.",
+      "B": "Incorreta. A Guerra Civil Espanhola (1936–1939) foi um conflito nacional com participação externa, não a guerra mundial que 'devastou o mundo' 20 anos após o tratado.",
+      "C": "Incorreta. A Guerra Fria iniciou-se logo após 1945 (não 20 anos depois) e não foi um conflito militar direto global entre as potências.",
+      "D": "Incorreta. Entre a 1ª Guerra (fim em 1918) e a Guerra Fria (pós-1945) passaram-se quase 30 anos, além de ter havido a 2ª Guerra no meio.",
+      "E": "Incorreta. Nenhuma das duas corresponde à referência de Hobsbawm sobre os tratados pós-1918 e a guerra de 1939."
+    },
+    "dica": "Faça a conta com as datas! Fim da 1ª Guerra (1918) + Tratado de Versalhes (1919) + 20 anos = 1939 (início da 2ª Guerra Mundial).",
+    "visual": {
+      "type": "timeline",
+      "title": "Os 20 Anos entre a 1ª e a 2ª Guerras Mundiais",
+      "events": [
+        {"year": "1914–1918", "label": "Primeira Guerra Mundial"},
+        {"year": "1919", "label": "Tratado de Versalhes e criação da Liga das Nações (acordo de paz)"},
+        {"year": "1929–1933", "label": "Crise de 1929 e ascensão do nazifascismo na Europa"},
+        {"year": "1939–1945", "label": "Vinte anos depois: Segunda Guerra Mundial"}
+      ]
+    }
+  },
+  {
+    "id": "2024-Q26",
+    "ano": 2024,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3a",
+    "topico": "Pacto colonial e monopólio comercial",
+    "textoApoio": "“A produção das colônias só é válida na medida em que possibilite lucros elevados aos comerciantes da metrópole, detentores do monopólio sobre o comércio de importação e exportação das colônias. A atividade econômica das colônias deve ser complementar e jamais concorrente em relação à das respectivas metrópoles.”\n(FALCON, F.J.C. Mercantilismo e Transição. São Paulo, Brasiliense, 1981, pp. 79)",
+    "imagem": null,
+    "enunciado": "Com base no texto acima e seus conhecimentos sobre o sistema colonial implantado no Brasil a partir do século XVI, assinale a alternativa correta:",
+    "alternativas": {
+      "A": "O objetivo da colônia brasileira era fornecer produtos manufaturados a Portugal.",
+      "B": "Portugal estimulava o desenvolvimento do livre comércio na sua colônia brasileira.",
+      "C": "Portugal procurava estimular a independência e o desenvolvimento da sua colônia brasileira.",
+      "D": "A colônia brasileira deveria comercializar apenas com os comerciantes da metrópole portuguesa.",
+      "E": "A produção econômica da colônia brasileira enfraqueceu a metrópole portuguesa."
+    },
+    "gabarito": "ANULADA",
+    "correcao": "QUESTÃO ANULADA OFICIALMENTE pelo IFC. Motivo da anulação:\nA alternativa D (originalmente esperada como gabarito por remeter ao Pacto Colonial) afirma que a colônia brasileira 'a partir do século XVI' deveria comercializar 'apenas com os comerciantes da metrópole portuguesa'. Do ponto de vista histórico rigoroso, essa generalização apresenta falhas: durante a União Ibérica (1580–1640) Portugal esteve sob domínio da Coroa espanhola; além disso, houve intenso comércio direto entre o Brasil e portos africanos (tráfico negreiro de Angola e Costa da Mina) sem passar por Lisboa, bem como acordos que concediam privilégios comerciais a ingleses (como o Tratado de 1654 e o Tratado de Methuen) e, ainda no período colonial (1808), a Abertura dos Portos às Nações Amigas.\n\nConceito ensinado (Pacto Colonial): No Antigo Sistema Colonial mercantilista, vigorava o Exclusivo Metropolitano (Pacto Colonial): a colônia devia produzir gêneros agrícolas/minerais complementares à metrópole e comprar manufaturados metropolitanos sob regime de monopólio.",
+    "explicacaoConteudo": "O Pacto Colonial (ou Exclusivo Comercial Metropolitano) era o pilar do mercantilismo colonial: a metrópole buscava garantir lucros comprando barato matérias-primas da colônia (açúcar, tabaco, ouro) e vendendo caro produtos manufaturados, proibindo concorrentes e manufaturas locais (como ocorreu no Brasil com o Alvará de 1785 de D. Maria I).",
+    "analiseAlternativas": {
+      "A": "Incorreta. A colônia fornecia matérias-primas e gêneros tropicais (açúcar, ouro, algodão), e não produtos manufaturados.",
+      "B": "Incorreta. O sistema colonial baseava-se no monopólio mercantilista, o oposto do livre comércio.",
+      "C": "Incorreta. A metrópole mantinha a colônia em situação de dependência econômica e política.",
+      "D": "Era a alternativa originalmente associada ao conceito de Pacto Colonial do texto, mas foi anulada por generalizar historicamente que o Brasil colonial (desde o séc. XVI) comerciava exclusivamente com comerciantes portugueses.",
+      "E": "Incorreta. A exploração colonial gerou enormes riquezas e tributos para a metrópole portuguesa."
+    },
+    "dica": "Para provas do IFC, lembre os três pilares do Pacto Colonial: monopólio comercial da metrópole, produção colonial complementar (matérias-primas/agroexportação) e proibição de manufaturas na colônia.",
+    "visual": {
+      "type": "table",
+      "title": "Pacto Colonial (Mercantilismo) — Conceito e Nuance da Anulação",
+      "headers": ["Papel no Sistema", "Função Econômica", "Observação Histórica"],
+      "rows": [
+        ["Colônia (Brasil)", "Exportar gêneros tropicais e metais (açúcar, ouro)", "Comércio direto Brasil–África no tráfico negreiro"],
+        ["Metrópole (Portugal)", "Detentora legal do exclusivo comercial (monopólio)", "Privilégios ingleses (1654/1703) e União Ibérica (1580–1640)"],
+        ["Resultado esperado", "Acumulação de capital e balança favorável na metrópole", "Questão anulada pela generalização absoluta na letra D"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q27",
+    "ano": 2024,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Relevo de planalto e bioma Cerrado",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "A sua cobertura vegetal é predominantemente arbustiva. Está concentrada, majoritariamente, na região central do país. Trata-se, em extensão, do segundo maior bioma brasileiro. É também chamado de “caixa d’água brasileira” por concentrar nascentes de rios que abastecem as bacias dos rios Paraná, São Francisco e Amazonas.\n\nO relevo e o bioma em questão são:",
+    "alternativas": {
+      "A": "Depressão e Caatinga;",
+      "B": "Planalto e Mata Atlântica.",
+      "C": "Planície e Amazônia;",
+      "D": "Planalto e Cerrado;",
+      "E": "Depressão e Pantanal;"
+    },
+    "gabarito": "D",
+    "correcao": "Todas as pistas descrevem o Cerrado:\n• Vegetação predominantemente arbustiva/savânica (árvores baixas de troncos retorcidos e casca espessa).\n• Localizado majoritariamente na região central do Brasil (Planalto Central Brasileiro).\n• Segundo maior bioma do país em área (atrás apenas da Amazônia).\n• Chamado de 'caixa d'água brasileira' (ou berço das águas) porque em seus planaltos e chapadas nascem rios que alimentam algumas das maiores bacias hidrográficas da América do Sul (Paraná, São Francisco, Tocantins-Araguaia e Amazônia).",
+    "explicacaoConteudo": "O Cerrado ocupa cerca de 22% a 24% do território brasileiro, sob clima Tropical Típico (verão chuvoso e inverno seco) e relevo predominante de planaltos e chapadas. Seus solos naturalmente ácidos e ricos em alumínio foram corrigidos com calagem (calcário) nas últimas décadas para a expansão do agronegócio (soja, milho, pecuária), tornando o bioma um dos mais ameaçados.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A Caatinga localiza-se principalmente na Depressão Sertaneja do Nordeste, não na região central, nem é o 2º maior bioma.",
+      "B": "Incorreta. A Mata Atlântica estende-se pela faixa litorânea (floresta latifoliada densa), não é arbustiva da região central.",
+      "C": "Incorreta. A Amazônia é o 1º maior bioma (não o 2º) e apresenta floresta equatorial densa no Norte.",
+      "D": "Correta. O bioma é o Cerrado e o relevo predominante da região central brasileira é de Planalto.",
+      "E": "Incorreta. O Pantanal ocupa uma planície alagável (Planície do Pantanal) e é o menor bioma brasileiro em extensão."
+    },
+    "dica": "Memorize as associações-chave do Cerrado: Região Central + Planalto/Chapadas + 2º maior bioma + Troncos retorcidos + 'Caixa d'água do Brasil'.",
+    "visual": {
+      "type": "table",
+      "title": "Características do Bioma Cerrado",
+      "headers": ["Aspecto", "Característica Principal"],
+      "rows": [
+        ["Posição em área", "2º maior bioma do Brasil (~23% do território)"],
+        ["Relevo predominante", "Planalto (Planalto Central e chapadas)"],
+        ["Clima", "Tropical Típico / Continental (verão chuvoso, inverno seco)"],
+        ["Vegetação", "Savana brasileira: árvores baixas, troncos retorcidos, casca grossa"],
+        ["Importância hídrica", "'Caixa d'água do Brasil' (nascentes: Paraná, São Francisco, Amazonas)"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q28",
+    "ano": 2024,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H5b",
+    "topico": "Imperialismo e Partilha da África (Berlim)",
+    "textoApoio": "Charge de Arionauro mostrando mãos identificadas com nomes de potências europeias (Portugal, França, Bélgica, Inglaterra, Alemanha, Holanda, Espanha, Itália) recortando com tesouras e facas o mapa do continente africano.\nDisponível em: http://www.arionaurocartuns.com.br/2018/10/charge-partilha-da-africa.html. Acesso em: 18 set. 2023.",
+    "imagem": "img/2024/p14_0.jpeg",
+    "enunciado": "O Movimento das Grandes Navegações resultou na colonização do continente americano, um processo conhecido como colonialismo e que se estendeu do século XVI até a terceira década do século XIX. A 1º Revolução Industrial, a partir da metade do século XVIII, na Inglaterra, e a 2º Revolução Industrial, a partir da metade do século XIX, desencadearam o processo conhecido como neocolonialismo ou imperialismo, que resultaram na colonização da África e da Ásia. O colonialismo viabilizou a expansão do capitalismo comercial. O neocolonialismo, a expansão do capitalismo industrial. Nesse contexto, a figura abaixo retrata:",
+    "alternativas": {
+      "A": "a resistência europeia diante da evidente expansão migratória dos povos africanos para o território europeu;",
+      "B": "a atuação das potências europeias na contenção das revoltas tribais recorrentes até os dias atuais no continente africano;",
+      "C": "a contribuição das potências europeias para o desenvolvimento da África, quando cada potência se responsabilizou por ajudar uma região do continente;",
+      "D": "a partilha da África entre as potências imperialistas europeias, decidida na Conferência de Berlim em 1884, quando povos africanos perderam seus territórios para os europeus;",
+      "E": "o empenho que a colonização europeia no continente africano teve em preservar as fronteiras estabelecidas há milênios pelas nações dos povos africanos."
+    },
+    "gabarito": "D",
+    "correcao": "A charge mostra claramente as potências europeias fatiando o continente africano sem qualquer participação dos povos locais. Isso representa a Partilha da África, formalizada na Conferência de Berlim (1884–1885), durante o Neocolonialismo/Imperialismo (ligado à 2ª Revolução Industrial), que dividiu o continente em busca de matérias-primas, mercados consumidores e áreas de investimento.",
+    "explicacaoConteudo": "O Imperialismo (ou Neocolonialismo) do século XIX distinguiu-se do colonialismo do século XVI por ocorrer após a Revolução Industrial, tendo como foco principal a África e a Ásia. Na Conferência de Berlim (1884–1885), potências europeias traçaram fronteiras artificiais na África ignorando etnias, línguas e culturas locais — o que gerou conflitos internos que perduram após os processos de descolonização no século XX.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O movimento retratado é de invasão e partilha europeia sobre a África, não de migração africana para a Europa.",
+      "B": "Incorreta. Longe de conter conflitos, as fronteiras artificiais impostas pelos europeus alimentaram rivalidades e guerras civis pós-independência.",
+      "C": "Incorreta. O objetivo era a exploração econômica em benefício das metrópoles industriais, não a ajuda humanitária ('missão civilizatória' era apenas discurso ideológico).",
+      "D": "Correta. Descreve com precisão a Partilha da África na Conferência de Berlim (1884–1885) pelas potências imperialistas europeias.",
+      "E": "Incorreta. As potências desrespeitaram completamente as fronteiras étnicas e históricas dos povos africanos."
+    },
+    "dica": "Veja tesouras e facas cortando o mapa da África na mão de países europeus? Ligação imediata: Imperialismo / Neocolonialismo + Conferência de Berlim (1884–1885) + Fronteiras artificiais.",
+    "visual": {
+      "type": "timeline",
+      "title": "Do Colonialismo (Séc. XVI) ao Neocolonialismo (Séc. XIX)",
+      "events": [
+        {"year": "Séc. XVI–XIX", "label": "Colonialismo: foco na América (capitalismo comercial)"},
+        {"year": "1760 / 1850", "label": "1ª e 2ª Revoluções Industriais: busca por matérias-primas e mercados"},
+        {"year": "1884–1885", "label": "Conferência de Berlim: Partilha da África entre potências europeias"},
+        {"year": "Pós-1945", "label": "Descolonização da África e herança de fronteiras artificiais"}
+      ]
+    }
+  },
+  {
+    "id": "2024-Q29",
+    "ano": 2024,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Bioma Caatinga e clima Tropical Semiárido",
+    "textoApoio": "Cartaz em estilo xilogravura com os dizeres: \"28 DE ABRIL • DIA NACIONAL DA CAATINGA\", ilustrando vegetação com cactos, plantas adaptadas à seca, raízes profundas e sol forte.\nDisponível em: https://multidatas.wordpress.com/2015/04/28/28-de-abril-%E2%80%A2-dia-nacional-da-caatinga/. Acesso em: 19 set. 2023.",
+    "imagem": "img/2024/p15_0.jpeg",
+    "enunciado": "O dia 28 de abril foi determinado como o “Dia nacional da Caatinga”. Vegetação arbustiva, com plantas xerófitas e caducifoliadas, é a única vegetação exclusiva do Brasil, ou seja, não há caatinga em nenhum outro país do mundo. Analise as preposições abaixo e assinale a que contenha o clima predominante ao bioma da caatinga.",
+    "alternativas": {
+      "A": "Tropical Semiúmido",
+      "B": "Tropical de Altitude",
+      "C": "Tropical Semiárido",
+      "D": "Equatorial",
+      "E": "Subtropical"
+    },
+    "gabarito": "C",
+    "correcao": "A Caatinga é um bioma exclusivamente brasileiro localizado principalmente no sertão da Região Nordeste (e norte de Minas Gerais). Suas plantas xerófitas (adaptadas à escassez de água, como cactáceas) e caducifólias (que perdem as folhas na seca para evitar transpiração) são adaptações típicas do clima Tropical Semiárido, marcado por altas temperaturas e chuvas escassas e irregulares.",
+    "explicacaoConteudo": "Principais características da Caatinga:\n• Clima: Tropical Semiárido (elevada insolação, baixos índices pluviométricos e longos períodos de estiagem).\n• Vegetação: xerófita (espinhos no lugar de folhas, acúmulo de água como nos cactos) e caducifólia (perda de folhas na estação seca, deixando os galhos esbranquiçados — em tupi, 'caatinga' significa 'mata branca').\n• Hidrografia: predomínio de rios intermitentes (secam na estiagem), com exceção de grandes rios perenes como o São Francisco.",
+    "analiseAlternativas": {
+      "A": "Incorreta. O clima Tropical Semiúmido (Tropical Típico) predomina no Brasil Central (Cerrado).",
+      "B": "Incorreta. O Tropical de Altitude ocorre em áreas serranas do Sudeste (Mata Atlântica).",
+      "C": "Correta. O clima Tropical Semiárido caracteriza o sertão nordestino, domínio da Caatinga.",
+      "D": "Incorreta. O clima Equatorial (quente e muito chuvoso) domina a Floresta Amazônica.",
+      "E": "Incorreta. O clima Subtropical domina a Região Sul (Mata de Araucárias e Pampa)."
+    },
+    "dica": "Caatinga = 'mata branca' em tupi + único bioma 100% brasileiro + plantas xerófitas/caducifólias + clima Tropical Semiárido!",
+    "visual": {
+      "type": "table",
+      "title": "Relação entre Biomas Brasileiros e Climas Predominantes",
+      "headers": ["Bioma", "Clima Predominante", "Destaque Vegetal"],
+      "rows": [
+        ["Caatinga", "Tropical Semiárido", "Xerófita e caducifólia (exclusiva do Brasil)"],
+        ["Cerrado", "Tropical Típico (Semiúmido)", "Arbustiva de troncos retorcidos"],
+        ["Amazônia", "Equatorial", "Floresta densa latifoliada e perene"],
+        ["Mata Atlântica", "Tropical Litorâneo / Altitude", "Floresta úmida costeira"],
+        ["Pampa / Araucárias", "Subtropical", "Campos sulinos e pinhais"]
+      ]
+    }
+  },
+  {
+    "id": "2024-Q30",
+    "ano": 2024,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Gráfico demográfico: Índia e China",
+    "textoApoio": "Gráfico 'População da China e da Índia: 1950-2100' (UN/Pop Division: World Population Prospects 2019), com eixo vertical em mil habitantes (0 a 1.800.000 mil = 1,8 bilhão).\n• Curva vermelha (China): sobe de ~550 milhões (1950) até um pico entre 1,4 e 1,5 bilhão por volta de 2030, e depois declina até ~1,07 bilhão em 2100.\n• Curva azul (Índia): sobe de ~380 milhões (1950), ultrapassa a China na década de 2020, atinge um pico acima de 1,6 bilhão em meados da década de 2060, e depois declina suavemente até ~1,45 bilhão em 2100.",
+    "imagem": "img/2024/p16_0.jpeg",
+    "enunciado": "Em 2023, a Índia ultrapassou a China e se tornou o país mais populoso do planeta. Se analisarmos o gráfico abaixo, perceberemos a evolução das populações indiana e chinesa, desde 1950 até a previsão demográfica em 2100. Sobre a demografia indiana e chinesa podemos afirmar:",
+    "alternativas": {
+      "A": "A Índia é um país de ateus. O aborto é legalizado e este é um dos fatores que ajudaram a frear o elevado crescimento demográfico.",
+      "B": "Mesmo China e Índia apresentando elevado número de habitantes, não superaram a população Russa que, além de mais populoso do mundo, é o país com o maior território.",
+      "C": "O auge de crescimento da população indiana será em meados da década de 2060, com um número superior a 1,6 bilhões de habitantes.",
+      "D": "A China, apesar de ter sido ultrapassada pela Índia, ainda não atingiu seu auge demográfico, que ocorrerá próximo ao ano 2100.",
+      "E": "A China, com a adoção da política de um filho só, reduziu muitas nascimentos. Esta lei se mantém até os dias atuais."
+    },
+    "gabarito": "C",
+    "correcao": "Observando a curva azul (Índia) no gráfico da ONU: a população indiana cresce continuamente desde 1950, ultrapassa a linha chinesa por volta de 2023–2027 na projeção de 2019, e atinge seu ponto máximo (auge demográfico) em meados da década de 2060, ultrapassando a marca de 1.600.000 mil (= 1,6 bilhão de habitantes), antes de iniciar leve redução até 2100.",
+    "explicacaoConteudo": "Questões com gráficos demográficos exigem leitura atenta dos eixos e unidades (aqui 'População em mil', ou seja, 1.600.000 mil = 1,6 bilhão) e conhecimentos de geopolítica e demografia contemporânea:\n• A China implementou a política do filho único entre 1979 e 2015; diante do rápido envelhecimento populacional e queda da natalidade, o governo encerrou a regra, passando a permitir dois filhos (2015) e até três filhos (2021).\n• A Índia superou a China em 2023 e apresenta uma população mais jovem, razão pela qual seu pico populacional só ocorrerá na década de 2060.",
+    "analiseAlternativas": {
+      "A": "Incorreta. A Índia não é um país de ateus — é majoritariamente religiosa (cerca de 80% de hinduístas, além de expressivas populações muçulmana, cristã e sikh).",
+      "B": "Incorreta. A Rússia é o maior país em território, mas tem cerca de 144 milhões de habitantes — mais de dez vezes menor que Índia e China.",
+      "C": "Correta. O gráfico mostra exatamente o ponto máximo da curva azul (Índia) na década de 2060, acima da linha de 1.600.000 mil (1,6 bilhão).",
+      "D": "Incorreta. A curva da China atinge o auge por volta de 2030 (cerca de 1,46 bilhão) e entra em declínio constante até 2100.",
+      "E": "Incorreta. A política do filho único reduziu a natalidade chinesa, mas NÃO se mantém até hoje — foi encerrada em 2015."
+    },
+    "dica": "Nos gráficos demográficos da ONU, fique atento à unidade do eixo Y! '1 600 000' com o rótulo '(em mil)' significa 1.600.000 × 1.000 = 1,6 bilhão.",
+    "visual": {
+      "type": "line",
+      "title": "Projeção da População da Índia (em bilhões de habitantes)",
+      "xLabel": "Ano",
+      "yLabel": "Bilhões de habitantes",
+      "points": [
+        {"x": "1950", "y": 0.38},
+        {"x": "1980", "y": 0.70},
+        {"x": "2000", "y": 1.06},
+        {"x": "2023", "y": 1.43},
+        {"x": "2060", "y": 1.65},
+        {"x": "2100", "y": 1.45}
+      ]
+    }
+  }
+]

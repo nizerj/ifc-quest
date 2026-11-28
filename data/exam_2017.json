@@ -1,0 +1,999 @@
+[
+  {
+    "id": "2017-Q01",
+    "ano": 2017,
+    "numero": 1,
+    "area": "Linguagens",
+    "topicoCodigo": "L2a",
+    "topico": "Morfossintaxe, Fonologia e Ortografia",
+    "textoApoio": "Tirinha (3 quadrinhos):\n1º quadrinho — Pudim (olhando para uma folha): \"UM DEZ? FALA A VERDADE, DINHO... VOCÊ COLOU NA PROVA!\"\n2º quadrinho — Dinho: \"PIOR QUE NÃO, PUDIM... EU NEM TENHO COLA!\"\n3º quadrinho — Dinho (abrindo a mochila toda melada e cheia de papéis grudados): \"EU ATÉ TINHA... MAS ABRIU NA MOCHILA!\"\n\nFonte: https://www.facebook.com/tirasarmandinho/. Acesso em: 9 jul. 2016.",
+    "imagem": "img/2017/p02_0.png",
+    "enunciado": "O processo de nominalização consiste em transformar palavras de outras classes em substantivo, permitindo, assim, que a linguagem se torne mais expressiva. A palavra da tirinha apresentada que sofre esse processo é:",
+    "alternativas": {
+      "A": "mochila (3º quadrinho)",
+      "B": "prova (1º quadrinho)",
+      "C": "pudim (2º quadrinho)",
+      "D": "cola (2º quadrinho)",
+      "E": "dez (1º quadrinho)"
+    },
+    "gabarito": "E",
+    "correcao": "Na fala inicial do 1º quadrinho ('UM DEZ?'), o numeral cardinal 'dez' aparece precedido pelo artigo indefinido 'um'. Em português, sempre que uma palavra de outra classe gramatical (numeral, adjetivo, verbo, advérbio) é antecedida por um determinante (como um artigo, pronome ou numeral), ocorre a derivação imprópria (ou nominalização/substantivação). Aqui, 'dez' deixa de apenas quantificar um substantivo e passa a nomear a própria nota máxima ('um dez'), funcionando como substantivo. Portanto, a alternativa correta é (E).",
+    "explicacaoConteudo": "Nominalização (ou substantivação, um caso clássico de derivação imprópria) é o processo morfossintático pelo qual uma palavra originalmente pertencente a outra classe gramatical passa a exercer função de substantivo sem alteração na sua forma. O sinal mais comum desse processo é a presença de um artigo ('o', 'a', 'um', 'uma') ou pronome antes da palavra — por exemplo: 'o andar' (verbo substantivado), 'o azul' (adjetivo substantivado), 'um dez' (numeral substantivado), 'o não' (advérbio substantivado).",
+    "analiseAlternativas": "A) Incorreta. 'Mochila' já é originalmente um substantivo comum, não resultando de nominalização.\nB) Incorreta. 'Prova' é originalmente um substantivo (derivado regressivo de provar, mas já dicionarizado como substantivo comum no uso cotidiano, sem depender do contexto para ser substantivo).\nC) Incorreta. 'Pudim', além de ser originalmente um substantivo comum, atua na tirinha como substantivo próprio (apelido/nome do amigo, em função de vocativo).\nD) Incorreta. 'Cola' no 2º quadrinho é usado no sentido concreto do material escolar adesivo (gerando o humor com o verbo 'colou' do 1º quadrinho), sendo substantivo.\nE) Correta. 'Dez' é originalmente um numeral cardinal, mas em 'UM DEZ?' vem precedido do artigo indefinido 'um', assumindo o valor de substantivo ('uma nota dez').",
+    "dica": "Procurando uma palavra substantivada (nominalizada)? Procure um artigo ('o', 'um') antes de uma palavra que normalmente seria verbo, adjetivo, advérbio ou numeral — como em 'um dez'!",
+    "visual": {
+      "type": "table",
+      "title": "Classificação Gramatical das Palavras da Tirinha",
+      "headers": ["Palavra", "Ocorrência na tira", "Classe original", "Processo na tira"],
+      "rows": [
+        ["dez", "\"UM DEZ?\" (1º q.)", "Numeral cardinal", "Nominalizado (precedido do artigo 'um' -> substantivo)"],
+        ["mochila", "\"NA MOCHILA!\" (3º q.)", "Substantivo", "Sem mudança de classe"],
+        ["prova", "\"NA PROVA!\" (1º q.)", "Substantivo", "Sem mudança de classe"],
+        ["Pudim", "\"NÃO, PUDIM...\" (2º q.)", "Substantivo", "Substantivo próprio (vocativo)"],
+        ["cola", "\"TENHO COLA!\" (2º q.)", "Substantivo", "Sem mudança de classe (trocadilho com 'colou')"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q02",
+    "ano": 2017,
+    "numero": 2,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "TEXTO 1:\n\"Você. Está. Precisando. Dirigir. Um. Carro. Com. Câmbio. Em. Que. Você. Não. Sente. A. Mudança. De. Marcha.\"\n\nTEXTO 2:\n\"Você está precisando dirigir um carro com câmbio em que você não sente a mudança de marcha.\"\n\nFonte: adaptado de: http://www.portuguescomgabi.com.br/2014/04/exercicio-de-crase.html",
+    "imagem": "img/2017/p02_1.jpeg",
+    "enunciado": "Uma marca de automóveis lançou uma campanha publicitária para anunciar um modelo de carro com câmbio automático. A arrancada do carro com câmbio automático não “daria os soquinhos”, que o motorista menos hábil apresenta no uso do carro com embreagem. Observe, então, o uso criativo dos sinais de pontuação para demonstrar esta diferença:\n\nA respeito dos textos 1 e 2 do quadro, analise os itens a seguir, indicando V para Verdadeiro ou F para Falso:\n(  ) Percebe-se que os textos 1 e 2 apresentam o mesmo conteúdo, diferenciando-se, porém, devido à pontuação utilizada, a qual tem o propósito de criar o efeito (no texto 1) do uso do câmbio mecânico em automóveis.\n(  ) A estratégia da campanha publicitária foi a de criar o efeito de suavidade, proporcionada pelo uso do câmbio automático, no caso do texto 2.\n(  ) Os diferentes usos do ponto final, em ambos os textos, representam os mesmos efeitos de sentido.\n\nAgora, assinale a alternativa que apresenta a sequência correta:",
+    "alternativas": {
+      "A": "V – V – V",
+      "B": "V – V – F",
+      "C": "V – F – V",
+      "D": "F – V – F",
+      "E": "F – F – V"
+    },
+    "gabarito": "B",
+    "correcao": "Analisando cada afirmação:\n1) (V) Verdadeiro: os dois textos trazem exatamente as mesmas palavras (mesmo conteúdo proposicional), mas no Texto 1 há um ponto final após cada palavra ('Você. Está. Precisando...'), fragmentando a leitura para simular os solavancos ('soquinhos') da troca manual de marchas.\n2) (V) Verdadeiro: no Texto 2, a frase flui continuamente sem interrupções internas, gerando ritmo contínuo e suave, em analogia direta ao conforto do câmbio automático.\n3) (F) Falso: os pontos finais cumprem papéis estilísticos opostos — no Texto 1 provocam truncamento e pausas bruscas; no Texto 2 há apenas o ponto final convencional encerrando o enunciado com fluidez.\nLogo, a sequência correta é V – V – F (alternativa B).",
+    "explicacaoConteudo": "Em textos publicitários e literários, os sinais de pontuação vão além da norma gramatical: atuam como recursos expressivos (estilísticos e icônicos). O ponto final interrompe o fluxo sintático e impõe pausa longa; repetido após cada vocábulo, cria ritmo entrecortado (efeito de tropeço ou solavanco). Já a ausência de pausas internas preserva a continuidade rítmica do período.",
+    "analiseAlternativas": "A) Incorreta. O terceiro item é falso, pois os efeitos de sentido da pontuação nos textos 1 e 2 são opostos (truncamento vs. fluidez).\nB) Correta. O 1º e o 2º itens descrevem exatamente o contraste expressivo da campanha, e o 3º item é falso.\nC) Incorreta. Inverte os valores dos itens 2 (que é verdadeiro) e 3 (que é falso).\nD) Incorreta. O primeiro item é verdadeiro, pois ambos os textos têm exatamente as mesmas palavras.\nE) Incorreta. Os dois primeiros itens são verdadeiros e o terceiro é falso.",
+    "dica": "Em questões de estilo e publicidade, observe o efeito sensorial da forma do texto: pontuação excessiva = ritmo picotado/solavancos; frase corrida = ritmo fluido/suave.",
+    "visual": {
+      "type": "table",
+      "title": "Efeito Estilístico da Pontuação na Campanha",
+      "headers": ["Aspecto", "Texto 1", "Texto 2"],
+      "rows": [
+        ["Pontuação", "Ponto final após cada palavra (15 pontos)", "Apenas 1 ponto final no encerramento"],
+        ["Ritmo de leitura", "Entrecortado, pausado, brusco", "Contínuo, linear, fluido"],
+        ["Analogia com o carro", "Solavancos do câmbio manual/mecânico", "Suavidade do câmbio automático"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q03",
+    "ano": 2017,
+    "numero": 3,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "NO RESTAURANTE (Carlos Drummond de Andrade)\n\n— QUERO LASANHA.\nAquele anteprojeto de mulher — quatro anos, no máximo, desabrochando na ultraminissaia — entrou decidida no restaurante. Não precisava de menu, não precisava de mesa, não precisava de nada. Sabia perfeitamente o que queria. Queria lasanha.\nO pai, que mal acabara de estacionar o carro em uma vaga de milagre, apareceu para dirigir a operação-jantar, que é, ou era, da competência dos senhores pais.\n— Meu bem, venha cá.\n— Quero lasanha.\n— Escute aqui, querida. Primeiro, escolhe-se a mesa.\n— Não, já escolhi. Lasanha.\nQue parada — lia-se na cara do pai. Relutante, a garotinha condescendeu em sentar-se primeiro, e depois encomendar o prato:\n— Vou querer lasanha.\n— Filhinha, por que não pedimos camarão? Você gosta tanto de camarão.\n— Gosto, mas quero lasanha.\n— Eu sei, eu sei que você adora camarão. A gente pede fritada bem bacana de camarão. Tá?\n— Quero lasanha, papai. Não quero camarão.\n— Vamos fazer uma coisa. Depois do camarão a gente traça uma lasanha. Que tal?\n— Você come camarão e eu como lasanha.\nO garçom aproximou-se, e ela foi logo instruindo:\n— Quero uma lasanha.\nO pai corrigiu:\n— Traga uma fritada de camarão pra dois. Caprichada.\nA coisinha amuou. Então não podia querer? Queriam querer em nome dela? Por que é proibido comer lasanha? Essas interrogações também se liam no seu rosto, pois os lábios mantinham reserva.\nQuando o garçom voltou com os pratos e o serviço, ela atacou:\n— Moço, tem lasanha?\n— Perfeitamente, senhorita.\nO pai, no contra-ataque:\n— O senhor providenciou a fritada?\n— Já, sim, doutor.\n— De camarões bem grandes?\n— Daqueles legais, doutor.\n— Bem, então me vê um chinite, e pra ela... O que é que você quer, meu anjo?\n— Uma lasanha.\n— Traz um suco de laranja pra ela.\nCom o chopinho e o suco de laranja, veio a famosa fritada de camarão, que, para surpresa do restaurante inteiro, interessado no desenrolar dos acontecimentos, não foi recusada pela senhorita. Ao contrário, papou-a, e bem. A silenciosa manducação atestava, ainda uma vez, no mundo, a vitória do mais forte.\n— Estava uma coisa, hem? — comentou o pai, com um sorriso bem alimentado. — Sábado que vem, a gente repete... Combinado?\n— Agora a lasanha, não é, papai?\n— Eu estou satisfeito. Uns camarões tão geniais! Mas você vai comer mesmo?\n— Eu e você, tá?\n— Meu amor, eu...\n— Tem de me acompanhar, ouviu? Pede a lasanha.\nO pai baixou a cabeça, chamou o garçom, pediu. Aí, um casal, na mesa vizinha, bateu palmas. O resto da sala acompanhou. O pai não sabia onde se meter. A garotinha, impassível. Se, na conjuntura, o poder jovem cambaleia, vem aí, com força total, o poder ultrajovem.\n\n(ANDRADE, Carlos Drummond. In: Crônicas I - Para Gostar de Ler 1, 27.ed. São Paulo: Editora Ática, 2005.)",
+    "imagem": null,
+    "enunciado": "O texto “NO RESTAURANTE”, que você acabou de ler, cria uma expectativa em relação à disputa entre pai e filha. Desta relação, o poder ultrajovem se sobressai, porque:",
+    "alternativas": {
+      "A": "A garotinha não recusou a fritada de camarão pedida pelo pai, contudo, exigiu que o combinado fosse cumprido e pediu também a lasanha.",
+      "B": "A menina mostrou-se mimada e bateu o pé até que o pai pedisse a lasanha, e, como ele não o fez, ela foi embora.",
+      "C": "A garotinha apenas fingiu comer a fritada de camarão, mas ao final exigiu a lasanha por ainda estar com fome.",
+      "D": "Todas as pessoas presentes acompanhavam a situação e aplaudiram a garotinha devido a sua desobediência.",
+      "E": "O pai, contrariado, decidiu fazer a vontade da filha por medo de que ela chorasse ou gritasse em público."
+    },
+    "gabarito": "A",
+    "correcao": "Ao longo da crônica, o pai propõe um acordo ('Depois do camarão a gente traça uma lasanha') e impõe a fritada de camarão ao garçom. Embora todos esperassem uma recusa, a menina comeu a fritada de camarão ('papou-a, e bem') e, logo após, cobrou do pai exatamente o que ele havia prometido ('Agora a lasanha, não é, papai? / Tem de me acompanhar, ouviu? Pede a lasanha'). O pai, derrotado pela persistência e coerência da filha de quatro anos, abaixa a cabeça e pede a lasanha. Portanto, a alternativa correta é (A).",
+    "explicacaoConteudo": "Na crônica narrativa de Carlos Drummond de Andrade, o humor e a crítica leve nascem da inversão de autoridade entre gerações: a expressão irônica 'poder ultrajovem' destaca como uma criança de quatro anos, mantendo-se impassível e cobrando o combinado feito pelo próprio adulto, vence a disputa com o pai diante de todo o restaurante.",
+    "analiseAlternativas": "A) Correta. Resume fielmente o desfecho da crônica: a menina comeu a fritada de camarão sem recusar e depois cobrou o cumprimento do combinado (pedir a lasanha para os dois).\nB) Incorreta. A menina não foi embora e o pai acabou cedendo e pedindo a lasanha.\nC) Incorreta. Ela não fingiu comer: o texto afirma que ela 'papou-a, e bem'.\nD) Incorreta. As pessoas aplaudiram a vitória estratégica e a determinação da garotinha ao dobrar o pai após cumprir sua parte, não por mera desobediência.\nE) Incorreta. A menina manteve-se silenciosa e 'impassível', sem chorar nem gritar; o pai cedeu vencido pelo argumento do combinado.",
+    "dica": "Em questões de interpretação de crônicas, volte sempre aos parágrafos finais do texto: é neles que ocorre a reviravolta (o desfecho) que justifica a expressão do enunciado ('poder ultrajovem').",
+    "visual": {
+      "type": "timeline",
+      "title": "Sequência da Disputa Pai x Filha na Crônica",
+      "events": [
+        { "year": "1º ato", "label": "Menina entra decidida: 'Quero lasanha'" },
+        { "year": "2º ato", "label": "Pai tenta negociar: 'Depois do camarão a gente traça uma lasanha'" },
+        { "year": "3º ato", "label": "Pai pede camarão; menina come tudo em silêncio ('papou-a, e bem')" },
+        { "year": "Desfecho", "label": "Menina cobra o combinado ('Agora a lasanha'); pai cede e salão aplaude" }
+      ]
+    }
+  },
+  {
+    "id": "2017-Q04",
+    "ano": 2017,
+    "numero": 4,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "Texto de referência: crônica \"NO RESTAURANTE\", de Carlos Drummond de Andrade (mesmo texto da Questão 03).\nTrechos-chave:\n• \"O pai, que mal acabara de estacionar o carro em uma vaga de milagre, apareceu para dirigir a operação-jantar, que é, ou era, da competência dos senhores pais.\"\n• \"— Filhinha, por que não pedimos camarão? Você gosta tanto de camarão. — Gosto, mas quero lasanha.\"\n• \"...veio a famosa fritada de camarão, que, para surpresa do restaurante inteiro, interessado no desenrolar dos acontecimentos, não foi recusada pela senhorita.\"\n• \"O pai baixou a cabeça, chamou o garçom, pediu. Aí, um casal, na mesa vizinha, bateu palmas. O resto da sala acompanhou. O pai não sabia onde se meter.\"",
+    "imagem": null,
+    "enunciado": "Com base no texto NO RESTAURANTE, analise os itens a seguir, indicando V para Verdadeiro ou F para Falso:\n(  ) O pai queria dirigir o jantar, pois acreditava que esta deveria ser uma tarefa dos adultos.\n(  ) Embora a menina gostasse de camarões, naquele dia ela estava com vontade de comer lasanha.\n(  ) A atitude da garota não surpreende o seu pai e as outras pessoas presentes no restaurante.\n(  ) No final do texto, o pai demonstra sentir-se orgulhoso da atitude determinada da filha.\n\nAgora, assinale a alternativa que apresenta a sequência correta:",
+    "alternativas": {
+      "A": "F – V – F – V",
+      "B": "V – F – F – F",
+      "C": "F – V – F – F",
+      "D": "V – V – V – F",
+      "E": "V – V – F – F"
+    },
+    "gabarito": "E",
+    "correcao": "Conferindo cada afirmação diretamente no texto:\n1) (V) Verdadeiro: o texto afirma que o pai 'apareceu para dirigir a operação-jantar, que é, ou era, da competência dos senhores pais'.\n2) (V) Verdadeiro: quando o pai lembra que ela gosta de camarão, a menina responde explicitamente: '— Gosto, mas quero lasanha'.\n3) (F) Falso: o texto diz exatamente o oposto — a atitude da garota ocorreu 'para surpresa do restaurante inteiro, interessado no desenrolar dos acontecimentos'.\n4) (F) Falso: ao final, o pai 'baixou a cabeça' e 'não sabia onde se meter', demonstrando constrangimento/derrota, e não orgulho.\nPortanto, a sequência correta é V – V – F – F (alternativa E).",
+    "explicacaoConteudo": "Questões de Verdadeiro/Falso sobre textos literários exigem leitura literal e inferencial precisa: deve-se confrontar cada enunciado com pistas explícitas no texto (como 'competência dos senhores pais', 'para surpresa do restaurante inteiro' e 'não sabia onde se meter'), evitando suposições psicológicas que contrariem o narrador.",
+    "analiseAlternativas": "A) Incorreta. O 1º item é verdadeiro e o 4º item é falso (o pai ficou sem graça, não orgulhoso).\nB) Incorreta. O 2º item é verdadeiro, pois a menina confirma gostar de camarão ('Gosto, mas quero lasanha').\nC) Incorreta. O 1º item é verdadeiro conforme o 3º parágrafo do texto.\nD) Incorreta. O 3º item é falso, pois todo o restaurante se surpreendeu.\nE) Correta. Sequência exata: V – V – F – F.",
+    "dica": "Em questões de V ou F, sublinhe no texto a frase que comprova ou desmente cada item; palavras absolutas ou negativas ('não surpreende', 'orgulhoso') costumam denunciar as falsas.",
+    "visual": {
+      "type": "table",
+      "title": "Conferência dos Itens no Texto 'No Restaurante'",
+      "headers": ["Item", "Evidência textual", "Julgamento"],
+      "rows": [
+        ["1) Pai queria dirigir o jantar", "\"...dirigir a operação-jantar, que é, ou era, da competência dos senhores pais.\"", "Verdadeiro (V)"],
+        ["2) Gostava de camarão, mas queria lasanha", "\"— Gosto, mas quero lasanha.\"", "Verdadeiro (V)"],
+        ["3) Não surpreende pai e clientes", "\"...para surpresa do restaurante inteiro...\"", "Falso (F)"],
+        ["4) Pai sente-se orgulhoso no final", "\"O pai baixou a cabeça... não sabia onde se meter.\"", "Falso (F)"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q05",
+    "ano": 2017,
+    "numero": 5,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "CHIKUNGUNYA DESAFIA CIÊNCIA E JÁ MATA MAIS QUE DENGUE E ZIKA NO NORDESTE\n\nO alto número de mortes confirmadas por chikungunya no Nordeste está desafiando médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal. A doença é transmitida pelos mosquitos Aedes aegypti e Aedes albopictus.\nA chikungunya foi motivo confirmado de 45 mortes no 1° semestre na região, contra 35 mortes por dengue e cinco pelo vírus da zika. O número de mortes ainda deve crescer consideravelmente, já que há outras 400 mortes por arboviroses em investigação nesses Estados, todas sem causa confirmada.\nO levantamento inclui dados das secretarias estaduais de Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí e Rio Grande do Norte. O governo de Sergipe não indica a quantidade de mortes em seus boletins divulgados nem a secretaria estadual de Saúde informou o número.\nO Nordeste é a região do Brasil que mais sofre com o vírus, segundo o Ministério da Saúde. Até o fim de maio, 107 mil pessoas foram infectadas pela febre chikungunya -- a região tem 87% das infecções registradas em todo o país. O número de pessoas infectadas no Brasil em 2016 já é quase nove vezes maior que as registradas em todo o ano passado: 13 mil.\nAssim como dengue e zika, não existe um tratamento específico para chikungunya. Os sintomas são tratados com medicação para a febre e dores articulares.\n\nFonte: MADEIRO, C. UOL Notícias, 12 jul. 2016.",
+    "imagem": null,
+    "enunciado": "Segundo o texto “Chikungunya desafia ciência e já mata mais que dengue e zika no Nordeste”, é correto afirmar:",
+    "alternativas": {
+      "A": "A chikungunya é uma doença transmitida pelos mosquitos Aedes aegypti e Aedes albopictus, especialmente por este último mosquito que também transmite a dengue.",
+      "B": "Em comparação entre as mortes ocasionadas pela chikungunya e pela dengue, no primeiro semestre de 2016, a última liderou com 45 mortes registradas.",
+      "C": "O Nordeste possui o maior número de infectados pelo vírus chikungunya, mas é na região central onde existe o maior número de mortes por causa da doença.",
+      "D": "O alto número de pessoas levadas a óbito por chikungunya no Nordeste tem chamado a atenção de pesquisadores e médicos por normalmente ser uma doença com baixa mortalidade.",
+      "E": "O vírus chikungunya no Brasil é altamente perigoso e o mais agressivo já registrado nas últimas décadas."
+    },
+    "gabarito": "D",
+    "correcao": "Logo no primeiro parágrafo da reportagem lê-se: 'O alto número de mortes confirmadas por chikungunya no Nordeste está desafiando médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal.' A alternativa (D) parafraseia com exatidão essa informação central da notícia. Todas as demais distorcem dados numéricos, geográficos ou extrapolam o texto.",
+    "explicacaoConteudo": "Em questões de compreensão de textos jornalísticos ('Segundo o texto...'), a resposta correta reproduz fielmente (por paráfrase) uma informação explicitamente sustentada pela reportagem, enquanto os distratores costumam inverter números/comparações, inventar regiões não citadas ou fazer generalizações exageradas (extrapolação).",
+    "analiseAlternativas": "A) Incorreta. O texto apenas cita os dois mosquitos transmissores da chikungunya, sem afirmar que o Aedes albopictus seja o principal transmissor da dengue.\nB) Incorreta. Inverte os números: chikungunya teve 45 mortes e dengue teve 35 mortes no 1º semestre.\nC) Incorreta. O texto não menciona nenhuma 'região central' com mais mortes; os óbitos citados referem-se ao Nordeste.\nD) Correta. Paráfrase exata do 1º parágrafo do texto.\nE) Incorreta. Extrapolação não sustentada pelo texto (que inclusive caracteriza a doença como tendo normalmente 'taxa de mortalidade baixa').",
+    "dica": "Quando a questão pergunta 'Segundo o texto...', desconfie de superlativos absolutos ('o mais agressivo das últimas décadas') e confira sempre a ordem das comparações numéricas!",
+    "visual": {
+      "type": "bar",
+      "title": "Mortes Confirmadas no Nordeste (1º Semestre — Dados do Texto)",
+      "unit": "óbitos",
+      "labels": ["Chikungunya", "Dengue", "Zika"],
+      "values": [45, 35, 5],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2017-Q06",
+    "ano": 2017,
+    "numero": 6,
+    "area": "Linguagens",
+    "topicoCodigo": "L2b",
+    "topico": "Semântica, Conectivos e Figuras",
+    "textoApoio": "Trecho do texto \"Chikungunya desafia ciência e já mata mais que dengue e zika no Nordeste\":\n\"O alto número de mortes confirmadas por chikungunya no Nordeste está desafiando médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal.\"\n\n[Palavra destacada no texto original: \"desafiando\"]",
+    "imagem": null,
+    "enunciado": "Na frase: “o alto número de mortes confirmadas por chikungunya no Nordeste está DESAFIANDO médicos e pesquisadores a buscar explicações do porquê de uma doença de taxa de mortalidade baixa apresentar saltos fora do padrão normal”, a palavra destacada pode ser substituída, sem alteração de sentido, por:",
+    "alternativas": {
+      "A": "Obrigando",
+      "B": "Acalentando",
+      "C": "Provocando",
+      "D": "Desatinando",
+      "E": "Operando"
+    },
+    "gabarito": "C",
+    "correcao": "No contexto da frase, 'desafiar médicos e pesquisadores a buscar explicações' significa instigá-los, estimulá-los, provocá-los intelectualmente a investigar um fenômeno inesperado. Entre as opções apresentadas, 'Provocando' (no sentido de incitar, estimular, desafiar a agir/investigar) é a única que mantém o sentido contextual original (alternativa C).",
+    "explicacaoConteudo": "A sinonímia contextual avalia o significado de um vocábulo dentro da situação discursiva em que aparece. O verbo 'desafiar', nesse contexto científico, equivale a 'instigar', 'provocar', 'repto intelectual', não a 'obrigar' (coerção) nem a 'desatinar' (enlouquecer).",
+    "analiseAlternativas": "A) Incorreta. 'Obrigando' traz ideia de imposição coercitiva, diferente de colocar um enigma científico.\nB) Incorreta. 'Acalentando' significa confortando, embalando, estimulando afetivamente (sentido oposto ao de desafio).\nC) Correta. 'Provocando' preserva o sentido de instigar e estimular os cientistas a procurar respostas.\nD) Incorreta. 'Desatinando' significa perdendo o tino, enlouquecendo, descontrolando-se.\nE) Incorreta. 'Operando' refere-se a agir cirurgicamente ou fazer funcionar, sem relação semântica com 'desafiar'.",
+    "dica": "Teste cada alternativa diretamente dentro da frase original: 'está provocando médicos e pesquisadores a buscar explicações' soa natural e mantém a ideia de desafio científico!",
+    "visual": {
+      "type": "table",
+      "title": "Substituição Semântica de 'Desafiando'",
+      "headers": ["Substituto", "Sentido predominante", "Mantém o sentido?"],
+      "rows": [
+        ["Provocando (C)", "Instigando, incitando à busca de respostas", "Sim (sinônimo contextual)"],
+        ["Obrigando (A)", "Impondo por força/dever", "Não (muda para coerção)"],
+        ["Acalentando (B)", "Acalmando, alimentando esperança", "Não (sentido oposto)"],
+        ["Desatinando (D)", "Fazendo perder o juízo", "Não (incoerente)"],
+        ["Operando (E)", "Executando operação/cirurgia", "Não (sem nexo)"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q07",
+    "ano": 2017,
+    "numero": 7,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "CONVITE (José Paulo Paes)\n\nPoesia\né brincar com palavras\ncomo se brinca\ncom bola, papagaio, pião.\n\nSó que\nbola, papagaio, pião\nde tanto brincar\nse gastam.\n\nAs palavras não:\nquanto mais se brinca\ncom elas\nmais novas ficam.\n\nComo a água do rio\nque é água sempre nova.\n\nComo cada dia\nque é sempre um novo dia.\n\nVamos brincar de poesia?\n\n(PAES, José Paulo. Poemas para brincar. 16. ed. São Paulo: Ática, 2000.)",
+    "imagem": null,
+    "enunciado": "Levando em conta que o eu-lírico é a voz que se manifesta nos poemas, qual é a razão de o poema intitular-se “Convite”?",
+    "alternativas": {
+      "A": "O eu-lírico procura convencer o leitor de que brincar de poesia é sempre melhor do que brincar com os brinquedos comuns.",
+      "B": "O eu-lírico convida o leitor a brincar com jogos convencionais, como bola, papagaio e pião.",
+      "C": "O eu-lírico convida o leitor a explorar o mundo da poesia e a se divertir brincando com as palavras.",
+      "D": "O eu-lírico procura convencer o leitor a não mais brincar com jogos convencionais, já que a poesia é mais divertida.",
+      "E": "O eu-lírico procura satisfazer a curiosidade do leitor apenas a respeito do processo de escrita das poesias."
+    },
+    "gabarito": "C",
+    "correcao": "O poema apresenta a poesia como uma brincadeira lúdica com as palavras que, ao contrário de brinquedos físicos que se desgastam ('bola, papagaio, pião'), renovam-se quanto mais são usadas ('quanto mais se brinca com elas / mais novas ficam'). No último verso, o eu-lírico dirige-se diretamente ao interlocutor com a pergunta-chamado: 'Vamos brincar de poesia?'. É justamente esse chamamento lúdico que justifica o título 'Convite' (alternativa C).",
+    "explicacaoConteudo": "Em poemas metalinguísticos (poemas que refletem sobre a própria poesia e a linguagem), o eu-lírico frequentemente estabelece um diálogo com o leitor. O título 'Convite' antecipa a função apelativa/interativa concretizada no verso final ('Vamos brincar de poesia?'), propondo uma relação lúdica e criativa com as palavras.",
+    "analiseAlternativas": "A) Incorreta. O poema compara os brinquedos às palavras quanto à durabilidade/renovação, sem dizer que a poesia 'é sempre melhor' para desmerecer o brincar comum.\nB) Incorreta. O convite final é explicitamente para 'brincar de poesia', não com bola, papagaio ou pião.\nC) Correta. Sintetiza a definição lúdica da poesia ('brincar com palavras') e o chamado final ('Vamos brincar de poesia?').\nD) Incorreta. O eu-lírico não pede para abandonar brinquedos convencionais; apenas contrasta o desgaste material com a renovação das palavras.\nE) Incorreta. A palavra restritiva 'apenas' e a ideia de mera 'curiosidade sobre o processo de escrita' ignoram o chamado afetivo e lúdico do título e do último verso.",
+    "dica": "Quando a questão perguntar a razão do título de um poema, verifique a conexão entre o título e o verso de encerramento — aqui, 'Convite' liga-se diretamente a 'Vamos brincar de poesia?'.",
+    "visual": {
+      "type": "table",
+      "title": "Comparação Poética em 'Convite' (José Paulo Paes)",
+      "headers": ["Elemento", "Comportamento ao brincar", "Analogia no poema"],
+      "rows": [
+        ["Bola, papagaio, pião", "Se gastam com o uso", "Objetos materiais finitos"],
+        ["Palavras / Poesia", "Ficam sempre mais novas", "Água do rio e cada novo dia"],
+        ["Verso final", "\"Vamos brincar de poesia?\"", "Justifica o título 'Convite'"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q08",
+    "ano": 2017,
+    "numero": 8,
+    "area": "Linguagens",
+    "topicoCodigo": "L1",
+    "topico": "Gêneros Textuais e Interpretação",
+    "textoApoio": "O LOBO E O CORDEIRO\n\nNa água limpa de um regato, matava a sede um cordeiro, quando, saindo do mato, veio um lobo carniceiro.\nTinha a barriga vazia, não comera o dia inteiro.\n- Como tu ousas sujar a água que estou bebendo? - rosnou o Lobo a antegozar o almoço.\n- Fica sabendo que caro vais me pagar!\n- Senhor - falou o Cordeiro - encareço a Vossa Alteza que me desculpeis mas acho que vos enganais: bebendo, quase dez braças abaixo de vós, nesta correnteza, não posso sujar-vos a água.\n- Não importa. Guardo mágoa de ti, que ano passado, me destrataste, fingido!\n- Mas eu nem tinha nascido.\n- Pois então foi teu irmão.\n- Não tenho irmão, Excelência.\n- Chega de argumentação. Estou perdendo a paciência!\n- Não vos zangueis, desculpai!\n- Não foi teu irmão? Foi o teu pai ou senão foi teu avô.\nDisse o Lobo carniceiro.\nE ao Cordeiro devorou.\n“Onde a lei não existe, ao que parece, a razão do mais forte prevalece.”\n\n(Fonte: LA FONTAINE. O lobo e o cordeiro. [...] Trad. Ferreira Gullar. Rio de Janeiro: Revan, 2002.)",
+    "imagem": null,
+    "enunciado": "Em relação ao texto “O lobo e o Cordeiro”, assinale a única alternativa correta quanto a seu gênero textual e as características textuais apresentadas:",
+    "alternativas": {
+      "A": "O texto é uma narrativa do gênero fábula, na qual o narrador se utiliza de discurso direto ao apresentar travessões e parágrafos para introduzir a fala dos personagens e delegar voz a eles.",
+      "B": "O texto é uma narrativa do gênero crônica, na qual o narrador se utiliza de discurso indireto em todo o texto, pois apresenta travessões e parágrafos para introduzir a fala dos personagens e delegar voz a eles.",
+      "C": "No texto há predominância de sequências descritivas, pois seu principal objetivo é caracterizar a paisagem na qual as ações acontecem.",
+      "D": "No texto há predominância de sequências dissertativas, que o caracterizam como um conto de fadas, no qual animais possuem linguagem e ações humanas.",
+      "E": "A estrutura do texto é a de um poema, pois é organizado em versos e apresenta rimas, como em “[...] cordeiro [...] lobo carniceiro [...] dia inteiro”."
+    },
+    "gabarito": "A",
+    "correcao": "'O Lobo e o Cordeiro' (de La Fontaine, traduzido por Ferreira Gullar) é uma clássica fábula: narrativa curta com animais personificados (que falam e agem como seres humanos) e que se encerra com uma moral explícita ('Onde a lei não existe, ao que parece, a razão do mais forte prevalece'). Na forma apresentada pela prova, o narrador reproduz diretamente os diálogos entre o Lobo e o Cordeiro usando parágrafos e travessões — o que caracteriza o discurso direto. Assim, a alternativa correta é (A).",
+    "explicacaoConteudo": "Fábula é um gênero narrativo alegórico curto, geralmente protagonizado por animais com características humanas (prosopopeia/personificação), que culmina em um ensinamento moral. Quanto à citação das falas, o discurso direto reproduz textualmente a voz dos personagens, marcado por travessão (—) ou aspas e mudança de parágrafo, ao contrário do discurso indireto (em que o narrador resume a fala em 3ª pessoa).",
+    "analiseAlternativas": "A) Correta. Identifica exatamente o gênero (fábula) e o recurso enunciativo (discurso direto com uso de travessões para dar voz às personagens).\nB) Incorreta. Comete dois erros: não é crônica (é fábula) e travessões reproduzindo a fala exata configuram discurso direto, não indireto.\nC) Incorreta. A sequência predominante é narrativa/dialogal, não descritiva de paisagem.\nD) Incorreta. Não é conto de fadas nem há predominância dissertativa; é uma narrativa do gênero fábula.\nE) Incorreta. Embora La Fontaine escreva originalmente em versos (e a tradução de Gullar preserve rimas internas como cordeiro/carniceiro/inteiro), na diagramação em prosa com diálogos apresentada na questão o gênero e as características corretas estão descritos em (A), enquanto (E) reduz o texto apenas a 'poema' ignorando o gênero fábula (e na própria prova o texto foi disposto em parágrafos em prosa, não em versos).",
+    "dica": "Animais que falam + lição de moral no final = FÁBULA. Fala literal introduzida por travessão = DISCURSO DIRETO!",
+    "visual": {
+      "type": "table",
+      "title": "Traços do Gênero Fábula em 'O Lobo e o Cordeiro'",
+      "headers": ["Característica", "Exemplo no texto"],
+      "rows": [
+        ["Personificação de animais", "Lobo e Cordeiro dialogam e argumentam"],
+        ["Discurso direto (travessões)", "\"- Como tu ousas sujar a água que estou bebendo?\""],
+        ["Enredo curto com conflito", "Lobo busca pretexto para devorar o Cordeiro"],
+        ["Moral da história", "\"Onde a lei não existe... a razão do mais forte prevalece.\""]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q09",
+    "ano": 2017,
+    "numero": 9,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": "Dados da piscina olímpica informados no enunciado:\n• Comprimento: 50 metros\n• Largura total: 25 metros\n• Número de raias: 8 raias\n• Largura de cada raia: 2,5 metros",
+    "imagem": null,
+    "enunciado": "Entre os dias 5 e 21 de agosto de 2016, ocorreram no Brasil as Olimpíadas 2016, na cidade do Rio de Janeiro/RJ. Durante esse período, foram exibidas as competições de várias modalidades de esportes. Dentre elas, a natação, um dos esportes mais antigos do mundo, praticado inicialmente pelos gregos e posteriormente organizado por regras, pelos ingleses. As medidas para uma piscina oficial são de 50 metros de comprimento e 25 metros de largura, com 8 raias cada. Sabendo que cada raia mede 2,5 metros, quantos metros da piscina NÃO são destinados às raias, considerando a largura da piscina?",
+    "alternativas": {
+      "A": "3, 5 metros",
+      "B": "4, 5 metros",
+      "C": "4 metros",
+      "D": "5 metros",
+      "E": "3 metros"
+    },
+    "gabarito": "D",
+    "correcao": "1) Calculamos a largura total ocupada pelas 8 raias:\n   8 × 2,5 m = 20 m.\n2) Subtraímos essa largura da largura total da piscina (25 m):\n   25 m − 20 m = 5 m.\nLogo, 5 metros da largura da piscina não são destinados às raias (alternativa D). (Normalmente correspondem a duas faixas laterais de 2,5 m junto às bordas.)",
+    "explicacaoConteudo": "Em problemas envolvendo medidas de retângulos e subdivisões em faixas paralelas, deve-se identificar corretamente qual dimensão está sendo subdividida (aqui, a largura de 25 m, e não o comprimento de 50 m). Multiplica-se a quantidade de subdivisões pela medida de cada uma e subtrai-se do total correspondente.",
+    "analiseAlternativas": "A) Incorreta. 3,5 m resultaria de erro na multiplicação ou subtração (ex.: considerar 8 × 2,5 = 21,5).\nB) Incorreta. 4,5 m não corresponde a 25 − 20.\nC) Incorreta. 4 m corresponderia a 25 − 21.\nD) Correta. 8 × 2,5 = 20 m destinados às raias; 25 − 20 = 5 m não destinados às raias.\nE) Incorreta. 3 m corresponderia a 25 − 22.",
+    "dica": "Atenção aos dados extras! O comprimento (50 m) é apenas informação contextual; a pergunta pede a largura não ocupada pelas raias (25 − 8 × 2,5).",
+    "visual": {
+      "type": "formula",
+      "title": "Cálculo da Largura Livre da Piscina",
+      "steps": [
+        "1) Largura total da piscina = 25 m",
+        "2) Largura ocupada pelas 8 raias = 8 × 2,5 m = 20 m",
+        "3) Largura NÃO destinada às raias = 25 m − 20 m = 5 m"
+      ],
+      "highlight": "Resposta: 5 metros (Alternativa D)"
+    }
+  },
+  {
+    "id": "2017-Q10",
+    "ano": 2017,
+    "numero": 10,
+    "area": "Matemática",
+    "topicoCodigo": "M3b",
+    "topico": "Geometria Plana e Pitágoras",
+    "textoApoio": "Questão oficial anulada pelo IFC. Dados do enunciado:\n• Barracão quadrado com lado = 10 metros (área interna = 100 m²).\n• Cavalo amarrado no ponto central do barracão com corda de raio r = 8 metros.\n• Valor indicado de π = 3,14.",
+    "imagem": null,
+    "enunciado": "Um fazendeiro amarrou um cavalo no ponto central de um barracão quadrado com o lado medindo 10 metros. A corda em que o cavalo está amarrado mede 8 metros de comprimento. O cavalo é muito comilão! Qual é a área total de pasto que o cavalo comilão tem para pastar? Considere o valor de π = 3,14.",
+    "alternativas": {
+      "A": "50, 24 m²",
+      "B": "192, 96 m²",
+      "C": "251, 20 m²",
+      "D": "64 m²",
+      "E": "200, 96 m²"
+    },
+    "gabarito": "ANULADA",
+    "correcao": "MOTIVO DA ANULAÇÃO: O enunciado apresenta inconsistência física e geométrica. O cavalo está amarrado no ponto central de um barracão quadrado de lado 10 m com uma corda de 8 m. Porém:\n1) A distância do centro de um quadrado de lado 10 m até suas paredes laterais é de apenas 5 m (e até os vértices é 5√2 ≈ 7,07 m), ambas MENORES que a corda de 8 m! Logo, o círculo de raio 8 m (área = π·8² = 200,96 m², alternativa E) ultrapassa os limites do barracão de 100 m².\n2) Se o barracão tiver paredes fechadas, o cavalo ficaria restrito aos 100 m² do quadrado (valor que nem consta nas alternativas); além disso, um 'barracão' é uma construção coberta, não sendo um 'pasto'. Como o enunciado não esclarece se as paredes impedem a passagem ou se a corda atravessa/contorna o barracão, a questão tornou-se ambígua e foi oficialmente ANULADA.\n\nCONCEITO MATEMÁTICO: Ignorando as paredes do barracão, a área de um círculo de raio r = 8 m é A = π · r² = 3,14 · 8² = 3,14 · 64 = 200,96 m².",
+    "explicacaoConteudo": "A área de um círculo de raio r é dada por A = π · r². Em problemas clássicos de 'cavalo amarrado por uma corda', o alcance livre forma um círculo (se no meio do pasto aberto) ou setores circulares (se amarrado no vértice externo de um muro/barracão). Sempre compare o raio da corda com as dimensões dos obstáculos!",
+    "analiseAlternativas": "A) 50,24 m² corresponde a 3,14 × 4² (como se o raio fosse 4 m, metade de 8 m) ou 2π·8 (confundindo área com perímetro C = 2πr = 50,24 m).\nB) 192,96 m² resulta de erro aritmético.\nC) 251,20 m² corresponde a 3,14 × 80 (ou 5 × 50,24).\nD) 64 m² corresponde apenas a r² = 8², esquecendo de multiplicar por π.\nE) 200,96 m² corresponde a π · r² = 3,14 × 64 (área do círculo livre de raio 8 m), mas é incompatível com o barracão quadrado de 10 m × 10 m = 100 m² citado no texto — razão da anulação oficial.",
+    "dica": "Em questões de geometria com obstáculos ('barracão', 'cerca', 'muro'), compare o comprimento da corda com a distância até as paredes: se 8 m > 5 m (metade do lado de 10 m), o círculo não cabe dentro do quadrado!",
+    "visual": {
+      "type": "diagram",
+      "kind": "circulo",
+      "title": "Comparação: Círculo de Raio 8 m vs. Quadrado 10 m × 10 m",
+      "params": {
+        "r": "r = 8 m (círculo = 200,96 m²)",
+        "area": "Barracão 10×10 = 100 m² (< 200,96 m²)"
+      }
+    }
+  },
+  {
+    "id": "2017-Q11",
+    "ano": 2017,
+    "numero": 11,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": "Quadro: candidatos aos exames de 2015 (Fonte: IFC).\n• Informática — Número de vagas: 40 | Total de candidatos: 160\n• Agropecuária — Número de vagas: 40 | Total de candidatos: 200",
+    "imagem": null,
+    "enunciado": "Em um campus do Instituto Federal Catarinense, há dois exames de ingresso aos cursos integrados ao ensino médio: um para o curso de Informática e outro para o curso de Agropecuária. Observe, no quadro abaixo, o número de vagas e o número total de candidatos por curso nos exames de 2015:\n\nDe acordo com esse quadro, a relação de candidatos por vaga do curso mais concorrido foi de:",
+    "alternativas": {
+      "A": "3 candidatos por vaga",
+      "B": "5 candidatos por vaga",
+      "C": "6 candidatos por vaga",
+      "D": "4 candidatos por vaga",
+      "E": "8 candidatos por vaga"
+    },
+    "gabarito": "B",
+    "correcao": "Calculamos a razão (relação) candidatos por vaga para cada curso:\n• Informática: 160 / 40 = 4 candidatos por vaga.\n• Agropecuária: 200 / 40 = 5 candidatos por vaga.\nO curso mais concorrido é Agropecuária, com 5 candidatos por vaga (alternativa B).",
+    "explicacaoConteudo": "A 'relação candidato/vaga' é uma razão matemática obtida pela divisão do número total de inscritos pelo número de vagas ofertadas: Razão = (Total de candidatos) / (Número de vagas). Quanto maior essa razão, mais concorrido é o processo seletivo.",
+    "analiseAlternativas": "A) Incorreta. 3 candidatos por vaga corresponderia a 120 candidatos para 40 vagas.\nB) Correta. Agropecuária teve 200 / 40 = 5 candidatos por vaga, superando Informática (4 candidatos por vaga).\nC) Incorreta. 6 candidatos por vaga exigiria 240 candidatos para 40 vagas.\nD) Incorreta. 4 candidatos por vaga é a concorrência de Informática (160 / 40), que foi o curso MENOS concorrido.\nE) Incorreta. 8 candidatos por vaga exigiria 320 candidatos para 40 vagas.",
+    "dica": "Leia com atenção o que o enunciado pede: 'do curso MAIS concorrido'! Calcule os dois cursos e escolha o maior valor (Agropecuária: 200 ÷ 40 = 5).",
+    "visual": {
+      "type": "bar",
+      "title": "Concorrência (Candidatos por Vaga) — IFC 2015",
+      "unit": "cand/vaga",
+      "labels": ["Agropecuária (200 / 40)", "Informática (160 / 40)"],
+      "values": [5, 4],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2017-Q12",
+    "ano": 2017,
+    "numero": 12,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": "Quadro apresentado na questão (Fonte: http://globoesporte.globo.com. Acesso em: 12 jul. 2016):\n• Cruzeiro — 80 pontos — Ano: 2014\n• São Paulo — 78 pontos — Ano: 2006\n• Fluminense — 77 pontos — Ano: 2012\n• São Paulo — 77 pontos — Ano: 2007\n• Cruzeiro — 76 pontos — Ano: 2013",
+    "imagem": null,
+    "enunciado": "No quadro a seguir, temos a pontuação dos clubes recordistas, no campeonato brasileiro de futebol, entre os anos de 2006 e 2013.\n\nDe acordo com esse quadro, a média aritmética dos pontos obtidos por esses clubes recordistas, no campeonato brasileiro de futebol, foi de:",
+    "alternativas": {
+      "A": "77,6 pontos",
+      "B": "78 pontos",
+      "C": "77 pontos",
+      "D": "78,5 pontos",
+      "E": "79 pontos"
+    },
+    "gabarito": "ANULADA",
+    "correcao": "MOTIVO DA ANULAÇÃO: Há uma contradição direta entre o texto do enunciado e os dados da tabela. O enunciado delimita o período 'entre os anos de 2006 e 2013', mas a primeira linha da tabela traz o Cruzeiro com 80 pontos no ano de 2014 (fora do intervalo citado).\nIsso gera duas interpretações possíveis, ambas presentes nas alternativas:\n• Considerando todas as 5 linhas da tabela (incluindo 2014): Média = (80 + 78 + 77 + 77 + 76) / 5 = 388 / 5 = 77,6 pontos (alternativa A).\n• Considerando apenas os anos de 2006 a 2013 (4 linhas): Média = (78 + 77 + 77 + 76) / 4 = 308 / 4 = 77 pontos (alternativa C).\nDiante da duplicidade de respostas válidas decorrente do erro de recorte temporal, a questão foi oficialmente ANULADA.",
+    "explicacaoConteudo": "A média aritmética simples de n valores é a soma de todos os valores dividida por n: M = (x₁ + x₂ + ... + xₙ) / n. Em provas objetivas, o intervalo descrito no enunciado deve coincidir rigorosamente com os dados da tabela para que não haja ambiguidade sobre quais termos entram na soma.",
+    "analiseAlternativas": "A) 77,6 pontos é a média exata das 5 linhas do quadro (388 ÷ 5), incluindo o dado de 2014.\nB) 78 pontos não corresponde a nenhuma das duas médias possíveis.\nC) 77 pontos é a média exata das 4 linhas entre 2006 e 2013 (308 ÷ 4), excluindo 2014 conforme o texto inicial.\nD) 78,5 pontos não corresponde a nenhuma média do quadro.\nE) 79 pontos não corresponde a nenhuma média do quadro.\nComo tanto (A) quanto (C) são defensáveis pela contradição texto vs. tabela, a questão foi anulada.",
+    "dica": "Sempre confira se os anos/categorias da tabela batem com o recorte do enunciado. Aqui, o ano de 2014 na tabela contrariava 'entre os anos de 2006 e 2013', gerando as médias 77,6 (5 dados) e 77 (4 dados).",
+    "visual": {
+      "type": "table",
+      "title": "Comparação das Duas Médias (Causa da Anulação)",
+      "headers": ["Critério", "Dados incluídos", "Soma / Quantidade", "Resultado"],
+      "rows": [
+        ["Todas as linhas da tabela", "2014, 2006, 2012, 2007, 2013", "388 ÷ 5", "77,6 pontos (Alt. A)"],
+        ["Apenas intervalo 2006–2013", "2006, 2012, 2007, 2013", "308 ÷ 4", "77,0 pontos (Alt. C)"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q13",
+    "ano": 2017,
+    "numero": 13,
+    "area": "Matemática",
+    "topicoCodigo": "M1b",
+    "topico": "Porcentagem, Razão, Proporção e Frações",
+    "textoApoio": "Dados do problema:\n• Razão entre as idades: João / Maria = 4 / 5\n• Soma das idades: João + Maria = 72 anos",
+    "imagem": null,
+    "enunciado": "A idade de João está para a idade de Maria, assim como 4 está para 5. As duas idades somadas correspondem a 72 anos. Dessa forma, a idade em anos de João e Maria, respectivamente, corresponde a:",
+    "alternativas": {
+      "A": "30 e 42",
+      "B": "40 e 32",
+      "C": "32 e 40",
+      "D": "22 e 50",
+      "E": "30 e 42"
+    },
+    "gabarito": "ANULADA",
+    "correcao": "MOTIVO DA ANULAÇÃO: Embora a resolução matemática conduza de forma única a 32 e 40 anos (alternativa C), a questão foi publicada com duas alternativas idênticas — tanto a letra A quanto a letra E trazem '30 e 42' — comprometendo a estrutura formal da prova (5 alternativas distintas). Por vício formal na elaboração das alternativas, a questão foi oficialmente ANULADA.\n\nRESOLUÇÃO DO CONTEÚDO: Se J / M = 4 / 5, podemos escrever J = 4k e M = 5k.\nComo J + M = 72:\n4k + 5k = 72 → 9k = 72 → k = 8.\nLogo, João tem 4 × 8 = 32 anos e Maria tem 5 × 8 = 40 anos (respectivamente, 32 e 40).",
+    "explicacaoConteudo": "Em problemas de divisão proporcional direta com soma conhecida, usa-se a constante de proporcionalidade k: se a/b = 4/5, então a = 4k e b = 5k. Substituindo na equação da soma (4k + 5k = 72), encontra-se k = 8 e multiplicam-se as partes proporcionais por k. Atenção sempre à palavra 'respectivamente', que fixa a ordem (primeiro João, depois Maria).",
+    "analiseAlternativas": "A) '30 e 42' — soma 72, mas 30/42 = 5/7 ≠ 4/5 (além de estar duplicada com a alternativa E, motivo formal da anulação).\nB) '40 e 32' — inverte a ordem pedida ('respectivamente'), colocando a idade de Maria antes da de João.\nC) '32 e 40' — matematicamente correta: 32 + 40 = 72 e 32/40 = 4/5.\nD) '22 e 50' — soma 72, mas 22/50 = 11/25 ≠ 4/5.\nE) '30 e 42' — idêntica à alternativa A (erro de digitação/diagramação da prova original).",
+    "dica": "Método rápido de 'partes': 4 partes para João + 5 partes para Maria = 9 partes iguais. Divida 72 ÷ 9 = 8 anos por parte. João = 4×8 = 32; Maria = 5×8 = 40!",
+    "visual": {
+      "type": "formula",
+      "title": "Divisão Proporcional das Idades (João e Maria)",
+      "steps": [
+        "1) J / M = 4 / 5  ⇒  J = 4k e M = 5k",
+        "2) J + M = 72  ⇒  4k + 5k = 72",
+        "3) 9k = 72  ⇒  k = 8",
+        "4) João = 4 × 8 = 32 anos  |  Maria = 5 × 8 = 40 anos"
+      ],
+      "highlight": "Resposta matemática: 32 e 40 (Anulada por A = E = '30 e 42')"
+    }
+  },
+  {
+    "id": "2017-Q14",
+    "ano": 2017,
+    "numero": 14,
+    "area": "Matemática",
+    "topicoCodigo": "M1c",
+    "topico": "Reais, Potenciação, Radiciação e Expressões",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Qual é o resultado da expressão aritmética dada pelo quíntuplo de 4, somado com o quadrado do -3, menos o triplo de -6?",
+    "alternativas": {
+      "A": "11",
+      "B": "47",
+      "C": "-7",
+      "D": "29",
+      "E": "35"
+    },
+    "gabarito": "B",
+    "correcao": "Traduzindo cada termo do enunciado para a expressão numérica:\n• Quíntuplo de 4: 5 × 4 = 20\n• Quadrado de −3: (−3)² = (−3) × (−3) = +9\n• Triplo de −6: 3 × (−6) = −18\nMontando a expressão:\n5 × 4 + (−3)² − 3 × (−6) = 20 + 9 − (−18) = 29 + 18 = 47.\nPortanto, o resultado é 47 (alternativa B).",
+    "explicacaoConteudo": "Duas regras fundamentais de números inteiros e potenciação evitam erros aqui: 1) O quadrado de um número negativo entre parênteses, (−3)², é positivo (+9), pois (−3)·(−3) = +9; 2) Subtrair um número negativo equivale a somar seu oposto: −(−18) = +18.",
+    "analiseAlternativas": "A) Incorreta. 11 resulta do erro 20 + 9 − 18 = 11 (esquecendo o jogo de sinais de −(−18)).\nB) Correta. 20 + 9 − (−18) = 29 + 18 = 47.\nC) Incorreta. −7 resulta de trocar o sinal de (−3)² para −9 e errar o sinal de −18: 20 − 9 − 18 = −7.\nD) Incorreta. 29 resulta de 20 − 9 + 18 = 29 (errando o sinal de (−3)²).\nE) Incorreta. 35 não corresponde às operações do enunciado.",
+    "dica": "Cuidado duplo com os sinais negativos! 'O quadrado de -3' é (-3)² = +9 (positivo), e 'menos o triplo de -6' é -(-18) = +18 (também soma!).",
+    "visual": {
+      "type": "formula",
+      "title": "Passo a Passo da Expressão Aritmética",
+      "steps": [
+        "1) Quíntuplo de 4 = 5 · 4 = 20",
+        "2) Quadrado de −3 = (−3)² = +9",
+        "3) Triplo de −6 = 3 · (−6) = −18",
+        "4) Expressão: 20 + 9 − (−18) = 20 + 9 + 18 = 47"
+      ],
+      "highlight": "Resultado = 47 (Alternativa B)"
+    }
+  },
+  {
+    "id": "2017-Q15",
+    "ano": 2017,
+    "numero": 15,
+    "area": "Matemática",
+    "topicoCodigo": "M4",
+    "topico": "Gráficos, Tabelas, Média e Probabilidade",
+    "textoApoio": "Municípios mais Populosos de Santa Catarina (Fonte: IBGE - Censo demográfico, 2010):\n• Joinville: 515.288 habitantes\n• Florianópolis: 421.240 habitantes\n• Blumenau: 309.011 habitantes\n• São José: 209.804 habitantes\n• Criciúma: 192.308 habitantes\n• Chapecó: 183.530 habitantes",
+    "imagem": null,
+    "enunciado": "A tabela a seguir traz a população dos seis municípios mais populosos de Santa Catarina.\n\nCom base nos dados da tabela, podemos afirmar que:",
+    "alternativas": {
+      "A": "O dobro da população de Blumenau é maior que a soma da população de Florianópolis e São José.",
+      "B": "A soma dos habitantes de Criciúma e Blumenau é maior que a população de Joinville.",
+      "C": "Chapecó tem 2/3 dos habitantes de Joinville.",
+      "D": "A soma da população de Florianópolis e Chapecó é maior que o triplo da população de Criciúma.",
+      "E": "São José tem menos habitantes que a soma da população de Criciúma e Chapecó."
+    },
+    "gabarito": "ANULADA",
+    "correcao": "MOTIVO DA ANULAÇÃO: Testando todas as cinco afirmações com os números exatos da tabela, verifica-se que DUAS alternativas são matematicamente verdadeiras (D e E):\n• A) Falsa: 2 × 309.011 = 618.022, que NÃO é maior que 421.240 + 209.804 = 631.044.\n• B) Falsa: 192.308 + 309.011 = 501.319, que NÃO é maior que Joinville (515.288).\n• C) Falsa: (2/3) × 515.288 ≈ 343.525 ≠ 183.530.\n• D) VERDADEIRA: Florianópolis + Chapecó = 421.240 + 183.530 = 604.770 > 3 × 192.308 = 576.924.\n• E) VERDADEIRA: São José = 209.804 < Criciúma + Chapecó = 192.308 + 183.530 = 375.838.\nComo uma questão objetiva não pode ter duas alternativas corretas simultaneamente, foi oficialmente ANULADA.",
+    "explicacaoConteudo": "Questões de interpretação de tabelas numéricas exigem testar cada sentença com operações básicas (adição, multiplicação por inteiro e fração) e comparações de desigualdade ('maior que', 'menos que'). Mesmo quando uma alternativa parece óbvia, vale conferir as demais para evitar pegadinhas — ou identificar erros de gabarito.",
+    "analiseAlternativas": "A) Falsa (618.022 < 631.044).\nB) Falsa (501.319 < 515.288).\nC) Falsa (2/3 de 515.288 ≈ 343.525 ≠ 183.530).\nD) Verdadeira (604.770 > 576.924).\nE) Verdadeira (209.804 < 375.838).\nA existência de duas alternativas verdadeiras (D e E) provocou a anulação oficial.",
+    "dica": "Confira todas as contas até o final: na prova de 2017, tanto (D) quanto (E) satisfaziam os dados da tabela do IBGE!",
+    "visual": {
+      "type": "bar",
+      "title": "6 Municípios Mais Populosos de SC (Censo IBGE 2010)",
+      "unit": "hab.",
+      "labels": ["Joinville", "Florianópolis", "Blumenau", "São José", "Criciúma", "Chapecó"],
+      "values": [515288, 421240, 309011, 209804, 192308, 183530]
+    }
+  },
+  {
+    "id": "2017-Q16",
+    "ano": 2017,
+    "numero": 16,
+    "area": "Matemática",
+    "topicoCodigo": "M1a",
+    "topico": "Naturais e Inteiros (MMC, MDC, Sequências)",
+    "textoApoio": "Dados históricos do enunciado:\n• Fundação lendária de Roma: 753 a.C.\n• Fundação de Florianópolis (SC): 1726 d.C.",
+    "imagem": null,
+    "enunciado": "Analise as seguintes situações:\n- Segundo a tradição lendária, Roma, famosa cidade italiana, foi fundada pelos gêmeos Remo e Rômulo, descendentes do guerreiro troiano Enéias, no ano de 753 a.C.\n- A fundação de Florianópolis, capital do estado de Santa Catarina, foi no ano de 1726 d.C.\n\nQuantos anos se passaram entre a fundação de Roma e a fundação da cidade de Florianópolis?",
+    "alternativas": {
+      "A": "973",
+      "B": "2479",
+      "C": "2363",
+      "D": "969",
+      "E": "1073"
+    },
+    "gabarito": "B",
+    "correcao": "Na reta numérica do tempo histórico, os anos antes de Cristo (a.C.) equivalem aos números negativos (−753) e os anos depois de Cristo (d.C.) aos números positivos (+1726). Para calcular o intervalo entre eles, calculamos a variação:\nΔt = 1726 − (−753) = 1726 + 753 = 2.479 anos.\nPortanto, a alternativa correta é (B).",
+    "explicacaoConteudo": "O cálculo de intervalos envolvendo datas a.C. e d.C. segue a mesma lógica da diferença entre um número positivo e um número negativo na reta numérica: d(A, B) = B − A. Como A = −753 e B = +1726, subtrair o negativo faz os valores se somarem (753 anos até a era cristã + 1726 anos depois = 2479 anos).",
+    "analiseAlternativas": "A) Incorreta. 973 = 1726 − 753 (erro clássico: subtrair em vez de somar os dois períodos a.C. e d.C.).\nB) Correta. 1726 − (−753) = 1726 + 753 = 2479 anos.\nC) Incorreta. 2363 resulta de erro na adição.\nD) Incorreta. 969 resulta de erro na subtração.\nE) Incorreta. 1073 resulta de erro ao subtrair as centenas.",
+    "dica": "De uma data a.C. até uma data d.C., NUNCA subtraia os números: pense na reta numérica (−753 até 0 são 753 anos; de 0 até +1726 são mais 1726 anos → some 753 + 1726)!",
+    "visual": {
+      "type": "timeline",
+      "title": "Distância na Reta Numérica do Tempo (a.C. → d.C.)",
+      "events": [
+        { "year": "753 a.C.", "label": "Fundação de Roma (−753)" },
+        { "year": "Marco 0", "label": "Início da Era Cristã (+753 anos transcorridos)" },
+        { "year": "1726 d.C.", "label": "Fundação de Florianópolis (+1726 anos → Total: 2.479 anos)" }
+      ]
+    }
+  },
+  {
+    "id": "2017-Q17",
+    "ano": 2017,
+    "numero": 17,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": "Fórmula estrutural da Furosemida exibida na imagem:\n• Anéis de carbono (anel benzênico e anel furano) com hidrogênios ligados (C e H)\n• Átomo de cloro ligado ao anel (Cl)\n• Grupamento carboxila (-C(=O)OH) e oxigênios no anel e na sulfonamida (O)\n• Grupamento amina (-NH-) e sulfonamida (-S(=O)2-NH2) (N, S, O, H)\nFonte: https://pt.wikipedia.org/wiki/Furosemida#/media/File:Furosemide.svg",
+    "imagem": "img/2017/q17_furosemida.png",
+    "enunciado": "As olimpíadas realizadas recentemente no Brasil levantaram a polêmica em torno do doping. O doping consiste no uso de substâncias químicas que aumentam o potencial físico dos atletas. Existem várias substâncias proibidas pelo comitê olímpico internacional, dentre estas substâncias podemos citar:\n\nA substância Furosemida é um medicamento da classe dos diuréticos da alça, intensificador da excreção de urina e sódio pelo organismo. É uma substância proibida pelo Comitê Olímpico Internacional (COI), apresentando os seguintes elementos químicos:",
+    "alternativas": {
+      "A": "Carbono, cloro, nitrogênio, oxigênio, enxofre e hidrogênio.",
+      "B": "Cloro, carbono, nitrogênio, enxofre, hélio, oxigênio.",
+      "C": "Clorofila, carbono, nitrogênio, enxofre, hélio, oxigênio.",
+      "D": "Cloro, carbono, nióbio, enxofre, hélio, oxigênio.",
+      "E": "Cloro, carbono, nitrogênio, enxofre, hélio, oxina."
+    },
+    "gabarito": "A",
+    "correcao": "Observando a fórmula estrutural em bastão da Furosemida (C₁₂H₁₁ClN₂O₅S), identificamos os símbolos químicos:\n• Vértices e extremidades das ligações orgânicas: Carbono (C) e Hidrogênio (H) implícito (além de H explícito em HN, OH e NH₂);\n• Cl: Cloro;\n• N: Nitrogênio;\n• O: Oxigênio;\n• S: Enxofre.\nTodas as demais alternativas trazem 'hélio' (He, gás nobre inerte que não forma moléculas orgânicas desse tipo!) ou termos que sequer são elementos químicos ('clorofila', 'oxina') ou elementos ausentes ('nióbio', Nb). Portanto, a única correta é (A).",
+    "explicacaoConteudo": "Na Química Orgânica, fórmulas em bastão representam átomos de carbono nos vértices e interseções de linhas, com hidrogênios ligados a eles subentendidos, enquanto heteroátomos aparecem por seus símbolos da Tabela Periódica: C (carbono), H (hidrogênio), O (oxigênio), N (nitrogênio), S (enxofre) e Cl (cloro). O hélio (He) é um gás nobre e nunca aparece em cadeias orgânicas.",
+    "analiseAlternativas": "A) Correta. Lista exatamente os seis elementos presentes na furosemida: C, Cl, N, O, S e H.\nB) Incorreta. Inclui 'hélio' (He), inexistente na molécula, e omite o hidrogênio (H).\nC) Incorreta. 'Clorofila' é um pigmento vegetal (não um elemento químico) e ainda cita 'hélio'.\nD) Incorreta. Inclui 'nióbio' (Nb, metal) e 'hélio' (He) em vez de nitrogênio e hidrogênio.\nE) Incorreta. Inclui 'hélio' e 'oxina' (composto orgânico/termo distrator, não elemento químico).",
+    "dica": "Bateu o olho nas alternativas? O HÉLIO (He) é gás nobre e não forma moléculas desse tipo — eliminando B, C, D e E imediatamente, sobra apenas a letra (A)!",
+    "visual": {
+      "type": "table",
+      "title": "Elementos Químicos Presentes na Furosemida (C₁₂H₁₁ClN₂O₅S)",
+      "headers": ["Símbolo na figura", "Elemento químico", "Onde aparece na estrutura"],
+      "rows": [
+        ["Vértices (implícito)", "Carbono (C)", "Anéis benzênico e furano, além da carboxila"],
+        ["H (explícito e implícito)", "Hidrogênio (H)", "Grupos HN, OH, NH₂ e ligados aos carbonos"],
+        ["Cl", "Cloro (Cl)", "Ligado ao anel aromático central"],
+        ["N", "Nitrogênio (N)", "Grupos amina (-NH-) e sulfonamida (-NH₂)"],
+        ["O", "Oxigênio (O)", "Anel furano, ácido carboxílico (-COOH) e grupo -SO₂-"],
+        ["S", "Enxofre (S)", "Ligado a dois oxigênios e ao grupo -NH₂"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q18",
+    "ano": 2017,
+    "numero": 18,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": "Charge de Jader (Fonte: http://www.ocorreio.com.br/charges/52/charge. Acesso em: 04 jul. 2016):\nDois mosquitos Aedes aegypti (com 'ZIKA' escrito no abdômen) arrumam uma mala sobre uma cama. Um deles diz: \"ARRUMA AS MALAS. COM AS OLIMPÍADAS VAMOS CONHECER O MUNDO!\"",
+    "imagem": "img/2017/q18_charge_zika.png",
+    "enunciado": "Observe a charge e leia o texto na sequência.\n\nNos Jogos Olímpicos – Rio 2016 -, o mosquito Aedes aegypti causou preocupações não somente entre os atletas, mas também entre representantes da comunidade científica.\n\nConsiderando esta temática, analise os itens a seguir e assinale a única alternativa correta.",
+    "alternativas": {
+      "A": "A respeito do mosquito Aedes aegypti, apenas a fêmea é o agente de transmissão dos vírus causadores de doenças como zika, chikungunya, dengue e febre amarela.",
+      "B": "Não deixar água parada em locais fora de uso e evitar a construção de casas de pau-a-pique (também conhecidas como taipa de mão) são ações importantes no combate à proliferação do mosquito Aedes.",
+      "C": "Além das doenças conhecidas como zika, chikungunya, dengue e febre amarela, a fêmea do mosquito Aedes aegypti também é um agente transmissor da malária e da leptospirose. Todas estas doenças são causadas por vírus.",
+      "D": "A microcefalia (condição em que o tamanho da cabeça do afetado é menor do que o observado na maioria das pessoas de mesma faixa etária) pode se manifestar apenas em bebês de gestantes infectadas com o vírus zika, não existindo a possibilidade da manifestação desta doença em bebês de gestantes que possuem como hábitos o tabagismo e o alcoolismo.",
+      "E": "O Ministério da Saúde confirmou uma relação entre a chikungunya e o surto de casos de microcefalia no Nordeste do Brasil."
+    },
+    "gabarito": "A",
+    "correcao": "Apenas a fêmea do mosquito Aedes aegypti é hematófaga (alimenta-se de sangue), pois precisa das proteínas do sangue para a maturação dos ovos; o macho alimenta-se exclusivamente de néctar e seiva vegetal. Por isso, somente a fêmea pica seres humanos e transmite os arbovírus causadores da dengue, zika, chikungunya e febre amarela urbana (alternativa A).",
+    "explicacaoConteudo": "As arboviroses urbanas (dengue, zika, chikungunya e febre amarela urbana) são causadas por vírus transmitidos pela picada da fêmea do mosquito Aedes aegypti. É importante distinguir agentes etiológicos e vetores: a malária é causada por protozoário (Plasmodium) transmitido pelo mosquito Anopheles; a leptospirose é causada por bactéria (Leptospira) transmitida pela urina de roedores; e casas de pau-a-pique favorecem o inseto 'barbeiro' (doença de Chagas), não o Aedes.",
+    "analiseAlternativas": "A) Correta. Apenas a fêmea do Aedes aegypti pica pessoas (necessidade reprodutiva de sangue) e transmite dengue, zika, chikungunya e febre amarela.\nB) Incorreta. Evitar casas de pau-a-pique combate o barbeiro (vetor da doença de Chagas), não o Aedes aegypti (cujas larvas se criam em água parada).\nC) Incorreta. A malária é causada por protozoário (vetor: Anopheles) e a leptospirose por bactéria (urina de ratos), não sendo virais nem transmitidas pelo Aedes.\nD) Incorreta. A microcefalia tem múltiplas causas possíveis, incluindo infecções congênitas, uso de álcool (síndrome alcoólica fetal), tabagismo e fatores genéticos.\nE) Incorreta. O surto de microcefalia foi associado ao vírus Zika, e não à chikungunya.",
+    "dica": "Lembre-se da regra biológica: no mosquito Aedes aegypti, SÓ A FÊMEA pica (precisa de sangue para produzir ovos) e transmite dengue, zika, chikungunya e febre amarela!",
+    "visual": {
+      "type": "table",
+      "title": "Comparação de Doenças, Agentes e Vetores",
+      "headers": ["Doença", "Agente causador", "Transmissor / Prevenção"],
+      "rows": [
+        ["Dengue, Zika, Chikungunya, Febre Amarela", "Vírus (arbovírus)", "Fêmea do Aedes aegypti / Eliminar água parada"],
+        ["Doença de Chagas", "Protozoário (Trypanosoma cruzi)", "Barbeiro / Melhoria de casas (pau-a-pique)"],
+        ["Malária", "Protozoário (Plasmodium)", "Fêmea do mosquito Anopheles"],
+        ["Leptospirose", "Bactéria (Leptospira)", "Contato com água/urina de ratos"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q19",
+    "ano": 2017,
+    "numero": 19,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1d",
+    "topico": "Química e Matéria (Átomos, Estados, Reações)",
+    "textoApoio": "Infográfico do Ministério da Saúde (combateaedes.saude.gov.br):\n• Mantenha a caixa d'água bem fechada e coloque tela no ladrão.\n• Mantenha bem tampados tonéis e barris d'água.\n• Lave toda semana com escova e sabão os tanques e utensílios usados para guardar água.\n• Remova tudo que possa impedir a água de correr pelas calhas e não deixe água da chuva acumular sobre a laje.\n• Encha de areia até a borda os pratinhos dos vasos de planta (ou lave-os semanalmente).\n• Troque a água dos vasos de plantas aquáticas semanalmente.\n• Jogue no lixo objetos que possam acumular água, feche bem o saco de lixo e mantenha a lixeira fechada.",
+    "imagem": "img/2017/q19_combate_aedes.png",
+    "enunciado": "A dengue é uma doença transmitida pelo mosquito Aedes aegypti. No Brasil, foi identificada pela primeira vez em 1986. Estima-se que 50 milhões de infecções por dengue ocorram anualmente no mundo. Sabe-se também que o mosquito Aedes aegypti pode transmitir outros tipos de doenças, como o zika e a chikungunya.\nPara combater o inseto transmissor, existem várias recomendações:\n\nOutra recomendação para combater a proliferação do inseto é a adição de cloro em locais onde há água parada. O cloro, contendo hipoclorito de sódio (NaClO), é usado frequentemente como desinfetante e como agente alvejante.\n\nIdentifique e assinale, dentre as alternativas abaixo, aquela/aquele que pertence à função inorgânica do hipoclorito de sódio:",
+    "alternativas": {
+      "A": "Óxido",
+      "B": "Base",
+      "C": "Ácido",
+      "D": "Sal",
+      "E": "Anidrido"
+    },
+    "gabarito": "D",
+    "correcao": "O hipoclorito de sódio (NaClO) é um composto iônico formado pelo cátion sódio (Na⁺) — diferente de H⁺ — e pelo ânion hipoclorito (ClO⁻) — diferente de OH⁻ e O²⁻. Na Química Inorgânica, todo composto iônico formado por um cátion diferente de H⁺ e um ânion diferente de OH⁻ (originado da neutralização entre o ácido HClO e a base NaOH) pertence à função SAL (alternativa D).",
+    "explicacaoConteudo": "As quatro principais funções inorgânicas são:\n1) Ácido: em solução aquosa libera H⁺ como único cátion (ex.: HCl, H₂SO₄, HClO).\n2) Base (hidróxido): libera OH⁻ como único ânion (ex.: NaOH, Ca(OH)₂).\n3) Óxido: composto binário (2 elementos) em que o oxigênio é o elemento mais eletronegativo (ex.: CO₂, CaO, H₂O). Anidridos são óxidos ácidos (como CO₂ e SO₃).\n4) Sal: composto iônico com cátion ≠ H⁺ e ânion ≠ OH⁻, formado por reação de neutralização ácido + base (ex.: NaCl, NaClO, CaCO₃).",
+    "analiseAlternativas": "A) Incorreta. Óxidos são compostos binários (apenas 2 elementos, sendo um o oxigênio); NaClO possui 3 elementos (Na, Cl, O).\nB) Incorreta. Bases possuem o grupo hidroxila (OH⁻), o que não ocorre em NaClO.\nC) Incorreta. Ácidos iniciam com hidrogênio ionizável (H⁺), como o ácido hipocloroso (HClO), não com sódio (Na⁺).\nD) Correta. NaClO dissocia-se em Na⁺ e ClO⁻, caracterizando um sal (formado por NaOH + HClO → NaClO + H₂O).\nE) Incorreta. Anidridos são óxidos ácidos binários (ex.: Cl₂O é o anidrido hipocloroso), não compostos ternários iônicos com sódio.",
+    "dica": "Viu um composto com metal + não metal + oxigênio (sem H no início e sem OH no final), como NaClO, Na₂CO₃ ou KNO₃? É quase sempre um SAL!",
+    "visual": {
+      "type": "table",
+      "title": "Identificando as Funções Inorgânicas",
+      "headers": ["Função", "Regra prática", "Exemplo"],
+      "rows": [
+        ["Ácido", "Começa com H⁺ (em água)", "HClO (ácido hipocloroso)"],
+        ["Base", "Termina com OH⁻ (metal + hidroxila)", "NaOH (hidróxido de sódio)"],
+        ["Sal", "Cátion ≠ H⁺ e Ânion ≠ OH⁻", "NaClO (hipoclorito de sódio) ✓"],
+        ["Óxido / Anidrido", "Composto binário com Oxigênio", "CaO (óxido básico), CO₂ (anidrido)"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q20",
+    "ano": 2017,
+    "numero": 20,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1b",
+    "topico": "Termodinâmica e Fontes de Energia",
+    "textoApoio": "Descrição dos 5 gráficos apresentados na questão (ver figura anexa):\n• A) Eixo T(°C) de 0 a 10 e ρ(g/ml) de 0,9997 a 1,0000: curva sobe de 0 °C até um pico máximo em T = 4 °C (ρ ≈ 1,0000 g/ml) e depois cai até 10 °C.\n• B) Eixo T(°C) de 0 a 10 e ρ(g/ml) de 1,0000 a 1,0003: curva desce até um ponto mínimo em T = 4 °C e depois sobe.\n• C) Eixo T(°C) de 4 a 14 e ρ(g/ml) de 0,9997 a 1,0000: curva com pico máximo em T = 9 °C.\n• D) Eixo T(°C) de 0 a 10 e ρ(g/ml) de −0,2 a 1,2: reta linear crescente.\n• E) Eixo T(°C) de 0 a 12 e ρ(g/ml) de 0,0 a 2,5: curva sempre crescente.",
+    "imagem": "img/2017/q20_graficos.png",
+    "enunciado": "Apesar de exibir uma composição química relativamente simples, a água apresenta um comportamento singular. Os cientistas conhecem mais de 60 anomalias existentes na água, tais como as anomalias termodinâmicas, as dinâmicas e as estruturais. A anomalia mais conhecida é a anomalia na densidade (ρ), caracterizada pelo aumento da densidade da água com o aumento da temperatura até aproximadamente 4°C, quando a densidade é máxima. A partir deste ponto, a água se comporta como um fluido normal, tal que sua densidade passa a decrescer com o aumento da temperatura.\n\nCom base nestas informações, assinale a alternativa que melhor representa a variação da densidade da água, em função de sua temperatura, ou o comportamento anômalo da água:",
+    "alternativas": {
+      "A": "Gráfico A (ver figura): curva crescente de 0 °C até máximo em T = 4 °C (ρ ≈ 1,0000 g/ml), decrescendo após 4 °C.",
+      "B": "Gráfico B (ver figura): curva decrescente de 0 °C até mínimo em T = 4 °C (ρ ≈ 1,0000 g/ml), crescendo após 4 °C.",
+      "C": "Gráfico C (ver figura): curva com máximo deslocado em T = 9 °C (eixo T iniciando em 4 °C).",
+      "D": "Gráfico D (ver figura): função linear crescente de ρ em relação a T entre 0 °C e 10 °C.",
+      "E": "Gráfico E (ver figura): curva continuamente crescente de ρ entre 0 °C e 12 °C até cerca de 2,5 g/ml."
+    },
+    "gabarito": "A",
+    "correcao": "O enunciado descreve passo a passo a curva procurada:\n1) De 0 °C até 4 °C, a densidade (ρ) AUMENTA;\n2) Em T ≈ 4 °C, a densidade atinge o valor MÁXIMO (≈ 1,0000 g/ml);\n3) Acima de 4 °C, a densidade DECRESCE com o aumento da temperatura.\nObservando os cinco gráficos da prova, apenas o Gráfico A apresenta concavidade para baixo com pico exatamente em T = 4 °C e ρ = 1,0000 g/ml (alternativa A).",
+    "explicacaoConteudo": "A dilatação anômala da água (entre 0 °C e 4 °C) ocorre devido às ligações de hidrogênio: no gelo e na água muito fria (próxima de 0 °C), as moléculas formam arranjos mais abertos e volumosos. Ao aquecer de 0 °C a 4 °C, parte dessas estruturas colapsa, o volume diminui e a densidade (d = m/V) aumenta até atingir o máximo em 4 °C (~1,000 g/ml). É por isso que o gelo flutua e a água no fundo de lagos congelados permanece líquida a 4 °C, preservando a vida aquática.",
+    "analiseAlternativas": "A) Correta. Mostra ρ crescendo de ~0,99985 g/ml (0 °C) até o máximo ~1,0000 g/ml (4 °C) e caindo depois até 10 °C.\nB) Incorreta. Mostra um ponto de MÍNIMO em 4 °C (comportamento inverso ao descrito no texto).\nC) Incorreta. Apesar de ter a mesma forma parabólica invertida, o eixo horizontal vai de 4 °C a 14 °C, colocando o máximo em 9 °C.\nD) Incorreta. Mostra crescimento linear indefinido de 0 a 1,0 g/ml, sem máximo em 4 °C.\nE) Incorreta. Mostra densidade sempre crescente até 2,5 g/ml, incompatível com a água (ρ ≈ 1 g/ml).",
+    "dica": "Em gráficos de Física/Química, confira SEMPRE os dois eixos e os valores numéricos! O gráfico C tem a mesma 'cara' do A, mas o pico lá está em 9 °C — só o gráfico A tem o máximo em 4 °C!",
+    "visual": {
+      "type": "line",
+      "title": "Comportamento Anômalo da Densidade da Água (0 °C a 10 °C)",
+      "xLabel": "T (°C)",
+      "yLabel": "ρ (g/ml)",
+      "points": [
+        { "x": "0°C", "y": 0.99987 },
+        { "x": "2°C", "y": 0.99997 },
+        { "x": "4°C", "y": 1.00000 },
+        { "x": "6°C", "y": 0.99997 },
+        { "x": "8°C", "y": 0.99988 },
+        { "x": "10°C", "y": 0.99973 }
+      ]
+    }
+  },
+  {
+    "id": "2017-Q21",
+    "ano": 2017,
+    "numero": 21,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N1a",
+    "topico": "Mecânica e Unidades do SI",
+    "textoApoio": "Dados da questão:\n• Velocidade média do protótipo North American X-15: v = 7.273 km/h\n• Raio da Terra: R = 6.371 km\n• Manila (Filipinas) e Tangará da Serra (MT): pontos diametralmente opostos (antípodas) na superfície da Terra.",
+    "imagem": null,
+    "enunciado": "Leia atentamente um trecho da notícia sobre o avião mais rápido de todos os tempos:\n\n[...] O avião mais rápido de todos os tempos, o protótipo North American X-15, atingiu incríveis 7.273 km/h em 1967. O avião foi um pedido conjunto da Força Aérea dos EUA e da NASA, que pesquisavam novas formas de alcançar velocidades até então impensáveis.\n(Disponível em http://airway.uol.com.br/conheca-os-avioes-mais-rapidos-de-todos-os-tempos/. Acesso em: 12 jul. 2016).\n\nAgora, considere a seguinte situação: As cidades de Manila, nas Filipinas, e Tangará da Serra (MT), no Brasil, estão situadas em pontos diametralmente opostos no globo terrestre. Sabendo que o raio da Terra é igual a 6.371 km, assinale a alternativa que apresenta o tempo aproximado que é gasto pelo protótipo North American X-15 no percurso entre estas duas cidades, considerando que sua velocidade média seja a máxima atingida pelo avião:",
+    "alternativas": {
+      "A": "Cinco horas e trinta minutos",
+      "B": "Duas horas e quarenta e cinco minutos",
+      "C": "Cinquenta e três minutos",
+      "D": "Três horas",
+      "E": "Três horas e vinte minutos"
+    },
+    "gabarito": "B",
+    "correcao": "1) Um avião voa contornando a superfície esférica da Terra (não perfura o planeta em linha reta!). Como as duas cidades são diametralmente opostas (antípodas), o percurso pela superfície corresponde à metade do comprimento de uma circunferência máxima:\n   Δs = (2 · π · R) / 2 = π · R\n   Δs ≈ 3,1416 × 6.371 km ≈ 20.015 km.\n2) Aplicando a fórmula da velocidade média (v = Δs / Δt → Δt = Δs / v):\n   Δt = 20.015 / 7.273 ≈ 2,752 horas.\n3) Convertendo a parte decimal em minutos:\n   0,752 h × 60 min/h ≈ 45 minutos.\nPortanto, o tempo aproximado é de 2 horas e 45 minutos (alternativa B).",
+    "explicacaoConteudo": "Esta questão integra Cinemática (v = Δs / Δt) com Geometria Esférica básica: a distância mais curta entre dois pontos antípodas sobre uma esfera de raio R é metade da circunferência máxima (C/2 = π·R). Também é fundamental converter corretamente horas decimais para horas e minutos multiplicando a fração decimal por 60 (0,75 h = 3/4 de hora = 45 min, NÃO 75 minutos!).",
+    "analiseAlternativas": "A) Incorreta. 5 h 30 min corresponderia à volta completa na Terra (2πR ≈ 40.030 km → 40.030 / 7.273 ≈ 5,5 h).\nB) Correta. Metade da circunferência (π · 6.371 ≈ 20.015 km) dividida por 7.273 km/h dá 2,75 h = 2 h 45 min.\nC) Incorreta. 53 min ≈ 0,88 h corresponderia apenas a R / v = 6.371 / 7.273 (usou o raio como distância).\nD) Incorreta. 3 horas exigiria cerca de 21.819 km.\nE) Incorreta. 3 h 20 min exigiria cerca de 24.243 km.",
+    "dica": "Cuidado com duas armadilhas clássicas: 1) Avião contorna a Terra (distância = π·R ≈ 20.015 km, não 2·R); 2) 2,75 horas NÃO são 2h75min — são 2h + 0,75×60 min = 2h45min!",
+    "visual": {
+      "type": "formula",
+      "title": "Percurso Antípoda na Superfície Terrestre (X-15)",
+      "steps": [
+        "1) Comprimento da semicircunferência: Δs = π · R = 3,1416 × 6.371 ≈ 20.015 km",
+        "2) Tempo: Δt = Δs / v = 20.015 / 7.273 ≈ 2,75 horas",
+        "3) Conversão: 2 h + (0,75 × 60 min) = 2 horas e 45 minutos"
+      ],
+      "highlight": "Δt ≈ 2 horas e 45 minutos (Alternativa B)"
+    }
+  },
+  {
+    "id": "2017-Q22",
+    "ano": 2017,
+    "numero": 22,
+    "area": "Ciências da Natureza",
+    "topicoCodigo": "N2e",
+    "topico": "Corpo Humano, Saúde, Vírus e ISTs",
+    "textoApoio": "Charge de Fernando Gonsales (3 quadrinhos):\n1º quadrinho — Menino pergunta: \"SABE COMO SE TIRA LEITE DE GATO?\"\n2º quadrinho — Menino puxa o pratinho de leite do gato e ri: \"PUXANDO O PRATO!! HA' HA' HA'\"\n3º quadrinho — O gato enfurecido salta e arranha o rosto do menino, que diz: \"SABE COMO SE TIRA SANGUE DE GENTE?\"\n\nFonte: Fernando Gonsales. Disponível em: http://s666.photobucket.com/user/menino_mau/media/nn19.jpg.html. Acesso em: 04 jul. 2016.",
+    "imagem": "img/2017/q22_charge_leite.png",
+    "enunciado": "Observe a charge, considerando que o leite é fundamental na alimentação dos mamíferos:\n\nAlimentos derivados do leite são ricos em um determinado mineral que, além de ser o mais abundante do corpo humano, também é um importante componente no processo de coagulação sanguínea. Marque a alternativa abaixo que contenha o mineral relatado no texto.",
+    "alternativas": {
+      "A": "Magnésio",
+      "B": "Ferro",
+      "C": "Cálcio",
+      "D": "Iodo",
+      "E": "Potássio"
+    },
+    "gabarito": "C",
+    "correcao": "O cálcio (Ca²⁺) é o mineral mais abundante do corpo humano (cerca de 99% encontra-se armazenado nos ossos e dentes, dando-lhes rigidez). Além da função estrutural e da contração muscular/transmissão nervosa, os íons cálcio atuam como cofator indispensável na cascata de coagulação sanguínea (conversão da protrombina em trombina). O leite e seus derivados (queijo, iogurte) são suas principais fontes alimentares. Portanto, a alternativa correta é (C).",
+    "explicacaoConteudo": "Os sais minerais desempenham papéis vitais específicos no organismo:\n• Cálcio (Ca): mineral mais abundante do corpo; forma ossos e dentes, participa da contração muscular, sinapses nervosas e coagulação sanguínea (fontes: leite, derivados e folhas verde-escuras).\n• Ferro (Fe): compõe a hemoglobina das hemácias (transporte de O₂); sua carência causa anemia ferropriva.\n• Iodo (I): compõe os hormônios da tireoide (T3 e T4); sua falta causa bócio.\n• Potássio (K) e Sódio (Na): essenciais na bomba de sódio-potássio e condução do impulso nervoso.",
+    "analiseAlternativas": "A) Incorreta. O magnésio é cofator enzimático importante (e compõe a clorofila nas plantas), mas não é o mineral mais abundante do corpo humano.\nB) Incorreta. O ferro é essencial no transporte de oxigênio (hemoglobina), não sendo o principal mineral do leite nem o mais abundante do corpo.\nC) Correta. O cálcio é abundante nos laticínios, é o mineral em maior quantidade no corpo humano (ossos/dentes) e participa da coagulação do sangue.\nD) Incorreta. O iodo está ligado à glândula tireoide e é adicionado ao sal de cozinha.\nE) Incorreta. O potássio atua no equilíbrio osmótico e nos impulsos nervosos, não sendo o principal mineral estrutural nem fator típico de coagulação.",
+    "dica": "Leite + ossos/dentes + mineral mais abundante do corpo + coagulação sanguínea = CÁLCIO!",
+    "visual": {
+      "type": "table",
+      "title": "Principais Sais Minerais e Suas Funções no Corpo Humano",
+      "headers": ["Mineral", "Função principal", "Principais fontes"],
+      "rows": [
+        ["Cálcio (Ca) ✓", "Ossos/dentes, contração muscular e coagulação sanguínea", "Leite e derivados, vegetais verde-escuros"],
+        ["Ferro (Fe)", "Composição da hemoglobina (transporte de O₂)", "Carnes vermelhas, fígado, feijão"],
+        ["Iodo (I)", "Síntese dos hormônios da tireoide (T3/T4)", "Sal iodado, frutos do mar"],
+        ["Potássio (K)", "Impulso nervoso e equilíbrio hídrico", "Banana, abacate, batata"],
+        ["Magnésio (Mg)", "Cofator enzimático e metabolismo energético", "Oleaginosas, grãos integrais"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q23",
+    "ano": 2017,
+    "numero": 23,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3b",
+    "topico": "Brasil República",
+    "textoApoio": "Fotografia histórica do desfile de 1º de maio na Era Vargas: trabalhadores carregam grande faixa com os dizeres \"O TRABALHADOR TAMBÉM TEM O SEU LUGAR NO ESTADO NOVO\".\nFonte: https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/u35/poli_vargas.jpg.",
+    "imagem": "img/2017/q23_vargas.png",
+    "enunciado": "No dia 1º de maio de 1940, o presidente do Brasil, Getúlio Vargas, reuniu, no estádio de futebol de São Januário, na cidade do Rio de Janeiro, a então capital federal, cerca de 40 mil pessoas para celebrar o dia do trabalhador. Esta foi a primeira vez que o trabalhador no Brasil recebeu a celebração oficial que instituiu aquela data como feriado nacional.\n\nO marco histórico sobre a organização do mundo do trabalho, criado a partir do governo Vargas, durante o Estado Novo, é:",
+    "alternativas": {
+      "A": "o reconhecimento, por parte do Estado Novo, do Partido Comunista como representante político legítimo dos interesses dos trabalhadores.",
+      "B": "a abolição legal do trabalho escravo no Brasil, eliminando de vez o trabalho forçado na sociedade brasileira.",
+      "C": "a emissão de passaporte nacional aos imigrantes, valorizando nesse momento a sua mão de obra em detrimento do trabalhador nacional.",
+      "D": "a instituição da Consolidação das Leis Trabalhistas, que passava a regulamentar as relações trabalhistas no país.",
+      "E": "a criação do primeiro sindicato e da primeira greve de trabalhadores, que tinham como finalidade representar os diferentes tipos de trabalhadores existentes naquele momento no Brasil."
+    },
+    "gabarito": "D",
+    "correcao": "Durante o Estado Novo (1937–1945), Getúlio Vargas estruturou uma política trabalhista voltada ao trabalhador urbano como base de legitimidade e controle social (trabalhismo/peleguismo). O maior marco dessa política foi a promulgação da Consolidação das Leis do Trabalho (CLT), em 1º de maio de 1943, reunindo e regulamentando direitos como salário mínimo, carteira de trabalho, jornada de 8 horas, férias remuneradas e Justiça do Trabalho (alternativa D).",
+    "explicacaoConteudo": "A Era Vargas (1930–1945), especialmente no Estado Novo (1937–1945), combinou forte centralização autoritária e censura (DIP) com a criação da legislação trabalhista (Ministério do Trabalho em 1930, salário mínimo em 1940 e CLT em 1943). Os sindicatos foram atrelados ao Estado (imposto sindical e proibição de greves na Constituição de 1937), enquanto partidos políticos — incluindo o Partido Comunista — foram colocados na ilegalidade.",
+    "analiseAlternativas": "A) Incorreta. O Estado Novo fechou partidos políticos e reprimiu duramente os comunistas (desde a Intentona Comunista de 1935).\nB) Incorreta. A abolição legal da escravidão ocorreu em 1888 (Lei Áurea), no final do Segundo Reinado.\nC) Incorreta. A Era Vargas adotou políticas nacionalistas (como a Lei dos Dois Terços, que obrigava empresas a contratar ao menos 2/3 de trabalhadores brasileiros), valorizando o trabalhador nacional, não preterindo-o.\nD) Correta. A CLT (1943) consolidou e regulamentou as relações trabalhistas no país durante o Estado Novo.\nE) Incorreta. Os primeiros sindicatos e greves operárias no Brasil surgiram muito antes, ainda na Primeira República (final do século XIX e início do XX, como a Greve Geral de 1917); além disso, o Estado Novo proibiu as greves.",
+    "dica": "Estado Novo (1937–1945) + 1º de maio + Getúlio Vargas → lembre imediatamente da CLT (Consolidação das Leis do Trabalho, 1943) e do controle estatal sobre os sindicatos!",
+    "visual": {
+      "type": "timeline",
+      "title": "Marcos Trabalhistas na Era Vargas",
+      "events": [
+        { "year": "1930", "label": "Criação do Ministério do Trabalho, Indústria e Comércio" },
+        { "year": "1937", "label": "Início da ditadura do Estado Novo (sindicatos atrelados ao Estado)" },
+        { "year": "1º/05/1940", "label": "Instituição do Salário Mínimo no estádio de São Januário" },
+        { "year": "1º/05/1943", "label": "Promulgação da CLT (Consolidação das Leis do Trabalho)" }
+      ]
+    }
+  },
+  {
+    "id": "2017-Q24",
+    "ano": 2017,
+    "numero": 24,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "Mapa esquemático de fluxo comercial em 2010 (Fonte: http://www.europarl.europa.eu - Adaptado):\n• Seta superior (União Europeia → China): 113.100.000.000 € (ícones: trator/máquinas agrícolas, indústria, trem/transportes, trigo, produtos químicos).\n• Seta inferior (China → União Europeia): 281.900.000.000 € (ícones: lâmpada, dados/brinquedos, taça/vidros, guarda-chuva, rádio, celular, vestuário, TV, câmera).",
+    "imagem": "img/2017/q24_ue_china.png",
+    "enunciado": "Observe a imagem, que apresenta o fluxo comercial do ano de 2010, em euros, entre União Europeia e China:\n\nA respeito do comércio entre União Europeia e a China, conforme apresentado na imagem, é correto afirmar que ambos:",
+    "alternativas": {
+      "A": "possuem dependências comerciais, predominando, na China, a exportação de gêneros agrícolas.",
+      "B": "se beneficiam mutuamente das relações comerciais, predominando maior fluxo da China para a União Europeia.",
+      "C": "possuem relações de cooperação comercial, devido ao interesse da União Europeia em fortalecer o socialismo chinês.",
+      "D": "se fortalecem comercialmente, predominando, na União Europeia, a exportação de recursos minerais.",
+      "E": "consolidam práticas comerciais competitivas, devido aos altos salários pagos à mão de obra chinesa."
+    },
+    "gabarito": "B",
+    "correcao": "A leitura direta dos valores nas setas do mapa comprova que:\n• A União Europeia exportou 113,1 bilhões de euros para a China (bens de capital, máquinas, trens, químicos, agrícolas);\n• A China exportou 281,9 bilhões de euros para a União Europeia (eletrônicos, vestuário, bens de consumo manufaturados).\nPortanto, há troca bilateral benéfica a ambos, com saldo/fluxo muito maior partindo da China para a União Europeia (281,9 bilhões € > 113,1 bilhões €) — alternativa (B).",
+    "explicacaoConteudo": "No comércio internacional contemporâneo, a China consolidou-se como 'fábrica do mundo', exportando grande volume de bens manufaturados e eletroeletrônicos para mercados consumidores como a União Europeia e os EUA, gerando forte superávit comercial chinês, enquanto importa máquinas pesadas, tecnologia, insumos químicos e commodities.",
+    "analiseAlternativas": "A) Incorreta. Os ícones na seta da China mostram bens manufaturados (TV, celular, roupas, eletrônicos), não gêneros agrícolas.\nB) Correta. Os fluxos bilaterais existem nos dois sentidos, sendo o da China → UE (281,9 bilhões €) mais que o dobro do fluxo UE → China (113,1 bilhões €).\nC) Incorreta. A relação é movida por interesses econômicos e de mercado capitalista globalizado, não por desejo europeu de fortalecer o socialismo.\nD) Incorreta. Os ícones da seta europeia mostram máquinas industriais, trens, tratores, químicos e grãos, não predomínio de minérios brutos.\nE) Incorreta. Historicamente, a competitividade industrial chinesa apoiou-se justamente nos baixos custos trabalhistas e na produção em larga escala, não em 'altos salários'.",
+    "dica": "Em questões com mapas de fluxos comerciais, compare o tamanho/valor das setas e observe os ícones desenhados dentro delas!",
+    "visual": {
+      "type": "bar",
+      "title": "Fluxo Comercial Bilateral em 2010 (em bilhões de €)",
+      "unit": "bi €",
+      "labels": ["China → União Europeia", "União Europeia → China"],
+      "values": [281.9, 113.1],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2017-Q25",
+    "ano": 2017,
+    "numero": 25,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": "I - Charge de Latuff (2008): Uma figura com camisa da União Europeia e a palavra 'EUROPA' no mapa pisa/chuta para fora uma família de 'IMIGRANTES'. Fonte: http://blogdoenem.com.br/xenofobia-racismo-europa (Adaptado).\n\nII - Cartaz exposto nas ruas de Berlim em 1994:\n\"Seu Cristo é judeu. Seu carro é japonês. Sua pizza é italiana. Sua democracia, grega. Seu café, brasileiro. Seu feriado, turco. Seus algarismos, arábicos. Suas letras, latinas. Só o seu vizinho é estrangeiro.\" (BAUMAN, 2005. Adaptado.)",
+    "imagem": "img/2017/q25_xenofobia.png",
+    "enunciado": "Analise a charge (I) e o texto de um cartaz (II):\n\nAgora, assinale a alternativa que relaciona corretamente os contextos abordados na charge e no cartaz.",
+    "alternativas": {
+      "A": "A xenofobia não está mais presente no cenário mundial atual, devido ao processo de globalização que vem possibilitando a construção de uma aldeia global, baseada nos princípios dos Direitos Humanos.",
+      "B": "A percepção da xenofobia vem aumentando, devido ao protecionismo estabelecido pelas políticas de bem-estar social, que garante aos imigrantes condições mínimas de reconstrução de suas vidas em um novo país.",
+      "C": "A xenofobia vem crescendo no cenário mundial, em especial na Europa, que limita a entrada dos imigrantes, mas não dos bens, mercadorias, serviços e elementos culturais de caráter global.",
+      "D": "A xenofobia tem sido ampliada na Europa, devido à presença de símbolos culturais de diversos países que contribuem para construir a identidade nacional.",
+      "E": "A xenofobia deixou de ser praticada no mundo, desde a década de 1990, devido à ampliação dos laços de cooperação e amizade que marcaram o fim da Guerra Fria."
+    },
+    "gabarito": "C",
+    "correcao": "A charge I denuncia a rejeição violenta e as barreiras impostas pela Europa aos imigrantes (xenofobia). O cartaz II escancara a contradição desse preconceito: o cidadão europeu consome livremente produtos, comidas, religiões, tecnologias e símbolos do mundo inteiro (carro japonês, café brasileiro, algarismos arábicos...), mas rejeita o próprio ser humano estrangeiro ('Só o seu vizinho é estrangeiro'). A globalização libera fluxos de mercadorias, capitais e culturas, porém restringe a circulação de pessoas (alternativa C).",
+    "explicacaoConteudo": "Xenofobia é a aversão, hostilidade ou preconceito contra estrangeiros e imigrantes. Uma das grandes contradições da globalização contemporânea é a assimetria de fluxos: enquanto fronteiras são abertas para mercadorias, finanças e informações (neoliberalismo global), levantam-se muros, leis restritivas e discursos xenófobos contra migrantes e refugiados vindos de países periféricos.",
+    "analiseAlternativas": "A) Incorreta. Afirma que a xenofobia 'não está mais presente', contrariando diretamente os dois documentos.\nB) Incorreta. Políticas de bem-estar que acolhem imigrantes reduzem a exclusão, não são a causa do aumento da xenofobia.\nC) Correta. Captura exatamente a contradição entre a livre circulação de bens/cultura (cartaz II) e a barreira xenófoba aos imigrantes na Europa (charge I).\nD) Incorreta. O cartaz II critica o preconceito mostrando que o europeu já convive naturalmente com elementos estrangeiros; a causa da xenofobia não é a construção da identidade nacional por esses símbolos.\nE) Incorreta. A xenofobia não deixou de existir após a Guerra Fria — ao contrário, cresceu com as crises econômicas e migratórias.",
+    "dica": "Lembre-se do paradoxo clássico da Globalização cobrado em provas: 'Fronteiras abertas para o dinheiro e mercadorias; fronteiras fechadas e xenofobia para os imigrantes!'",
+    "visual": {
+      "type": "table",
+      "title": "O Paradoxo da Globalização nos Dois Documentos",
+      "headers": ["Documento", "Fluxo retratado", "Realidade criticada"],
+      "rows": [
+        ["Charge I (Latuff)", "Pessoas / Imigrantes", "Repressão, fechamento de fronteiras e xenofobia na Europa"],
+        ["Cartaz II (Berlim)", "Bens e elementos culturais", "Aceitação natural de carro japonês, café brasileiro, pizza italiana..."],
+        ["Síntese (Alt. C)", "Capital/bens vs. Pessoas", "Mundo aberto ao consumo global, mas hostil ao trabalhador estrangeiro"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q26",
+    "ano": 2017,
+    "numero": 26,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": "Número de teatros no Brasil, por UF, em 2009 (Fonte: Funarte; Minc, 2009):\n01. São Paulo: 306 | 02. Rio de Janeiro: 231 | 03. Minas Gerais: 132 | 04. Paraná: 77 | 05. Rio Grande do Sul: 76 | 06. Pernambuco: 66 | 07. Bahia: 60 | 08. Santa Catarina: 30 | 09. Distrito Federal: 30 | 10. Ceará: 29 | 11. Paraíba: 28 | 12. Espírito Santo: 20 | 13. Piauí: 18 | 14. Goiás: 17 | 15. Pará: 16 | 16. Rio Grande do Norte: 16 | 17. Amazonas: 13 | 18. Mato Grosso do Sul: 11 | 19. Maranhão: 11 | 20. Sergipe: 9 | 21. Alagoas: 9 | 22. Mato Grosso: 7 | 23. Acre: 6 | 24. Roraima: 5 | 25. Rondônia: 3 | 26. Amapá: 2 | 27. Tocantins: 1",
+    "imagem": null,
+    "enunciado": "Observe o número de teatros no Brasil, por Unidade da Federação, em 2009:\n\nApós a leitura e análise da tabela, assinale a alternativa que indica, por ordem decrescente, a quantidade de teatros segundo as regiões do Brasil:",
+    "alternativas": {
+      "A": "Norte, Nordeste, Centro-Oeste, Sul e Sudeste.",
+      "B": "Sudeste, Sul, Nordeste, Norte e Centro-Oeste.",
+      "C": "Sudeste, Sul, Norte, Nordeste e Centro-Oeste.",
+      "D": "Norte, Centro-Oeste, Sul, Nordeste e Sudeste.",
+      "E": "Sudeste, Nordeste, Sul, Centro-Oeste e Norte."
+    },
+    "gabarito": "E",
+    "correcao": "Agrupando e somando as UFs pelas 5 grandes regiões do IBGE:\n1) Sudeste: SP (306) + RJ (231) + MG (132) + ES (20) = 689 teatros.\n2) Nordeste: PE (66) + BA (60) + CE (29) + PB (28) + PI (18) + RN (16) + MA (11) + SE (9) + AL (9) = 246 teatros.\n3) Sul: PR (77) + RS (76) + SC (30) = 183 teatros.\n4) Centro-Oeste: DF (30) + GO (17) + MS (11) + MT (7) = 65 teatros.\n5) Norte: PA (16) + AM (13) + AC (6) + RR (5) + RO (3) + AP (2) + TO (1) = 46 teatros.\nEm ordem decrescente (do maior para o menor): Sudeste (689), Nordeste (246), Sul (183), Centro-Oeste (65) e Norte (46) — alternativa (E).",
+    "explicacaoConteudo": "Esta questão combina a regionalização oficial do IBGE (Norte, Nordeste, Centro-Oeste, Sudeste e Sul, com seus respectivos estados e Distrito Federal) à leitura da desigualdade regional de infraestrutura cultural no Brasil, concentrada no Sudeste (especialmente SP e RJ).",
+    "analiseAlternativas": "A) Incorreta. Está em ordem crescente (do menor para o maior), e não decrescente, além de inverter Sul e Nordeste.\nB) Incorreta. Coloca Sul (183) antes do Nordeste (246) e Norte (46) antes do Centro-Oeste (65).\nC) Incorreta. Coloca Sul e Norte acima de Nordeste e Centro-Oeste.\nD) Incorreta. Ordem crescente (do menor para o maior).\nE) Correta. Sudeste (689) > Nordeste (246) > Sul (183) > Centro-Oeste (65) > Norte (46).",
+    "dica": "Muita atenção: 'ordem DECRESCENTE' vai do MAIOR para o MENOR! E não esqueça que o Tocantins (TO) pertence à região Norte, e que os 9 estados do Nordeste juntos somam 246 teatros — superando os 3 estados do Sul (183)!",
+    "visual": {
+      "type": "bar",
+      "title": "Quantidade Total de Teatros por Região do Brasil (2009)",
+      "unit": "teatros",
+      "labels": ["Sudeste", "Nordeste", "Sul", "Centro-Oeste", "Norte"],
+      "values": [689, 246, 183, 65, 46],
+      "highlight": 0
+    }
+  },
+  {
+    "id": "2017-Q27",
+    "ano": 2017,
+    "numero": 27,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Em 26 de março de 1991, foi assinado o acordo de integração regional Mercosul. Conhecido também como Tratado de Assunção, o acordo de integração regional entre a Argentina, o Brasil, o Paraguai e o Uruguai surgiu no contexto em que outros blocos econômicos e de uniões geopolíticas estavam sendo criados no mundo. Alterações e inclusões de novos países no Mercosul e o recente contexto do Reino Unido na União Europeia evidenciam que a existência desses blocos e uniões tem sido repensada, o que também coloca em aberto a continuidade ou não dessa forma de política de integração.\n\nSobre a atualidade de blocos geopolíticos e o contexto histórico nacional e internacional em que foram criados, é correto afirmar que:",
+    "alternativas": {
+      "A": "A existência de blocos geopolíticos, além de ser um instrumento político para o desenvolvimento das economias regionais, marca o início e o fim da globalização capitalista do final do século XX.",
+      "B": "A União Europeia, fundada em 1º de novembro de 1993, teve como finalidade, entre outras coisas, impedir o livre trânsito de pessoas e de produtos entre os seus países membros.",
+      "C": "A criação de blocos de integração regional, no final do século XX, surgiu para se opor ao desenvolvimento de identidades sociais plurais nas culturas e sociedades dos países membros, reforçando a homogeneidade cultural.",
+      "D": "O Brasil se negou a entrar Mercosul já que entende que sua presença é simbólica como nação pertencente à América Latina.",
+      "E": "O acordo de cooperação internacional entre o Brasil, a Rússia, a Índia, a China e a África do Sul – BRICS – é um importante marco político, no sentido de privilegiar uma agenda de cooperação multissetorial, rompendo um relativo silêncio histórico de seus países membros."
+    },
+    "gabarito": "E",
+    "correcao": "Os BRICS (Brasil, Rússia, Índia, China e África do Sul — grupo de grandes economias emergentes consolidado a partir dos anos 2000 e com a entrada sul-africana em 2011) representam um foro de cooperação Sul-Sul e multissetorial (economia, finanças — como o Novo Banco de Desenvolvimento —, ciência, saúde e diplomacia), ampliando a voz política e econômica desses países fora do eixo tradicional EUA–Europa Ocidental (alternativa E).",
+    "explicacaoConteudo": "No mundo pós-Guerra Fria, além dos blocos econômicos regionais tradicionais (União Europeia, Mercosul, NAFTA/USMCA), ganharam força arranjos geopolíticos de cooperação entre países emergentes, como os BRICS. Ao mesmo tempo, crises recentes (como o Brexit no Reino Unido) demonstram tensões entre integração supranacional e soberania nacional.",
+    "analiseAlternativas": "A) Incorreta. Os blocos econômicos não marcaram 'o fim da globalização capitalista'; ao contrário, fazem parte da regionalização dentro da globalização.\nB) Incorreta. A União Europeia (Tratado de Maastricht, 1993) teve justamente o objetivo oposto: PROMOVER a livre circulação de pessoas, mercadorias, serviços e capitais entre seus membros.\nC) Incorreta. Blocos econômicos visam principalmente integração econômica e comercial, não suprimir identidades sociais plurais.\nD) Incorreta. O Brasil é um dos quatro membros fundadores do Mercosul (Tratado de Assunção, 1991), como já informa o próprio enunciado!\nE) Correta. Descreve com precisão o papel geopolítico e de cooperação multissetorial do agrupamento BRICS.",
+    "dica": "Fique atento às inversões absurdas: a União Europeia facilita (não impede) o livre trânsito entre membros, e o Brasil é fundador do Mercosul (já está dito no próprio enunciado!).",
+    "visual": {
+      "type": "table",
+      "title": "Principais Blocos e Arranjos Geopolíticos Citados",
+      "headers": ["Grupo / Bloco", "Países principais / Origem", "Objetivo central"],
+      "rows": [
+        ["Mercosul (1991)", "Brasil, Argentina, Paraguai, Uruguai", "Integração comercial e aduaneira no Cone Sul"],
+        ["União Europeia (1993)", "Países europeus (Tratado de Maastricht)", "Mercado comum, livre circulação e moeda única (Eurozone)"],
+        ["BRICS (2009–2011)", "Brasil, Rússia, Índia, China, África do Sul", "Cooperação multissetorial entre grandes potências emergentes"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q28",
+    "ano": 2017,
+    "numero": 28,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Na sociedade do século XX e do início do século XXI, os meios de comunicação de massa atuam como poderosos produtores de padrões culturais, normas morais de comportamento e de formas distintas de sentir, ver, ouvir e pensar o mundo. O poder dos meios de comunicação baseia-se, sobretudo, na ampla aceitação e na incorporação desses veículos discursivos no cotidiano das pessoas.\n\nCom base neste enunciado, analise e assinale a alternativa que corresponde corretamente ao ponto de vista apresentado:",
+    "alternativas": {
+      "A": "Ao longo do desenvolvimento da indústria cultural norte-americana, os diversos estúdios de cinema forçaram a aprovação da nacionalização dos seus enredos, proibindo o uso da imagem da bandeira americana.",
+      "B": "A criação de faixas etárias de classificação da programação das televisões abertas e fechadas, bem como do cinema e de outros espetáculos populares, é considerada força de censura desses meios de comunicação.",
+      "C": "O rádio tem sido, historicamente, ignorado pelas campanhas políticas e pelos informes publicitários, tendo sido substituído pelos jingles políticos produzidos para a televisão.",
+      "D": "O monopólio da produção e da circulação da informação mantida por alguns veículos de comunicação, como a televisão e o telejornal, dificulta a percepção crítica dos diversos eventos sociais e cria modelos de consumo.",
+      "E": "A percepção de que informação e política são pares importantes do universo do poder na sociedade brasileira é recente e surgiu a partir da popularização do acesso à rede de computadores, a Internet."
+    },
+    "gabarito": "D",
+    "correcao": "O enunciado enfatiza como os meios de comunicação de massa moldam padrões culturais, comportamentos e visões de mundo por estarem profundamente incorporados ao cotidiano. Na perspectiva crítica da Indústria Cultural (Escola de Frankfurt e sociologia da comunicação), a concentração (oligopólio/monopólio) da produção e circulação de informações em grandes grupos midiáticos reduz a pluralidade de pontos de vista, dificulta a leitura crítica da realidade social e difunde padrões de consumo (alternativa D).",
+    "explicacaoConteudo": "Na sociologia e na geografia crítica da globalização, a 'Indústria Cultural' (Adorno e Horkheimer) designa a transformação da cultura e da informação em mercadorias padronizadas difundidas pelos meios de comunicação de massa (rádio, TV, cinema, grandes portais). Quando poucos conglomerados controlam a informação, há homogeneização cultural, estímulo ao consumismo e menor diversidade crítica.",
+    "analiseAlternativas": "A) Incorreta. O cinema de Hollywood frequentemente exaltou símbolos nacionais norte-americanos (inclusive a bandeira dos EUA), nunca proibiu seu uso.\nB) Incorreta. No Brasil democrático (CF/88 e ECA), a classificação indicativa por faixa etária tem caráter informativo e protetivo para famílias/crianças, não configurando censura prévia.\nC) Incorreta. O rádio foi (e continua sendo) amplamente usado em campanhas políticas e publicidade (desde a Era Vargas com a 'Hora do Brasil').\nD) Correta. Alinha-se ao enunciado ao apontar o poder da concentração midiática na criação de modelos de consumo e na limitação do senso crítico.\nE) Incorreta. A relação entre imprensa/informação e poder político no Brasil é histórica (desde o Império, passando pelo DIP na Era Vargas e pela TV na Ditadura Militar), muito anterior à Internet.",
+    "dica": "Sempre que o enunciado mencionar 'meios de comunicação de massa produtores de padrões culturais e modos de pensar', busque a alternativa ligada ao conceito de Indústria Cultural, concentração midiática e criação de modelos de consumo!",
+    "visual": {
+      "type": "table",
+      "title": "Análise Crítica dos Meios de Comunicação de Massa",
+      "headers": ["Eixo", "Efeito na sociedade (Visão Crítica)"],
+      "rows": [
+        ["Concentração informacional", "Poucos veículos definem a pauta pública e limitam visões plurais"],
+        ["Padronização cultural", "Difusão de valores, normas morais e estilos de vida homogêneos"],
+        ["Sociedade de consumo", "Publicidade e entretenimento criam necessidades e modelos de consumo"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q29",
+    "ano": 2017,
+    "numero": 29,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H3c",
+    "topico": "Geografia do Brasil (Biomas, Urbanização, Campo)",
+    "textoApoio": "Alagados (Herbert Viana, Bi Ribeiro e João Barone, 1986):\n\nTodo dia o sol da manhã\nVem e lhes desafia\nTraz do sonho pro mundo\nQuem já não o queria\nPalafitas, trapiches, farrapos\nFilhos da mesma agonia\nE a cidade que tem braços abertos\nNum cartão-postal\nCom os punhos fechados da vida real\nLhes nega oportunidades\nMostra a face dura do mal\nAlagados, Trenchtown, Favela da Maré\nA esperança não vem do mar\nNem das antenas de TV\nA arte de viver dá fé\nSó não se sabe fé em quê\nA arte de viver dá fé\nSó não se sabe fé em quê [...]\n\nFonte: https://www.letras.mus.br (Adaptado)",
+    "imagem": null,
+    "enunciado": "Leia o trecho da canção Alagados, composta por Herbert Viana, Bi Ribeiro e João Barone, em 1986.\n\nCom base no contexto urbano tratado na canção, analise os itens a seguir, indicando V para Verdadeiro e F para Falso:\n(  ) A cidade, construída pelo Homem, garante aos cidadãos livre acesso às moradias e qualidade nos serviços de bem-estar social.\n(  ) Palafitas, trapiches e farrapos são expressões utilizadas para denominar as precárias condições vivenciadas, cotidianamente, por parcela da população nas metrópoles brasileiras.\n(  ) A cidade apresentada na canção faz referência ao Rio de Janeiro.\n(  ) A canção Alagados corresponde à forma precária de vida na cidade, sem tirar de seus moradores, no entanto, a esperança e a fé.\n(  ) A esperança de uma vida melhor nas cidades é representada pelo acesso aos equipamentos de consumo, como os Shopping Centers, bem como as atividades artísticas.\n\nAgora, assinale a alternativa que apresenta a sequência correta:",
+    "alternativas": {
+      "A": "F, V, F, V, V.",
+      "B": "V, V, F, V, F.",
+      "C": "F, V, V, V, F.",
+      "D": "F, V, V, F, F.",
+      "E": "V, F, F, V, F."
+    },
+    "gabarito": "C",
+    "correcao": "Analisando item por item com base na letra da música e na geografia urbana:\n1) (F) Falso: a canção denuncia exatamente a segregação e a negação de direitos ('Com os punhos fechados da vida real / Lhes nega oportunidades').\n2) (V) Verdadeiro: 'palafitas, trapiches, farrapos' retratam a precariedade habitacional e socioeconômica das periferias/favelas urbanas.\n3) (V) Verdadeiro: 'a cidade que tem braços abertos / Num cartão-postal' (Cristo Redentor) e 'Favela da Maré' fazem referência explícita ao Rio de Janeiro (em diálogo com Alagados/Salvador e Trenchtown/Jamaica).\n4) (V) Verdadeiro: apesar da dureza da vida urbana, o refrão destaca a resistência pela fé ('A arte de viver dá fé / Só não se sabe fé em quê').\n5) (F) Falso: a canção não associa a esperança ao consumo em Shopping Centers; diz que 'A esperança não vem do mar / Nem das antenas de TV / A arte de viver dá fé'.\nPortanto, a sequência correta é F, V, V, V, F (alternativa C).",
+    "explicacaoConteudo": "A urbanização brasileira produziu grandes metrópoles marcadas pela segregação socioespacial: ao lado da 'cidade-cartão-postal' (infraestrutura, turismo, áreas nobres), crescem favelas, palafitas e ocupações irregulares sem acesso pleno a moradia digna, saneamento e oportunidades. A canção 'Alagados' (Os Paralamas do Sucesso, 1986) é um clássico da MPB sobre essa dualidade urbana.",
+    "analiseAlternativas": "A) Incorreta. O 3º item é verdadeiro (referência ao Rio de Janeiro: Cristo Redentor e Maré) e o 5º é falso (sem referência a shoppings).\nB) Incorreta. O 1º item é falso e o 3º é verdadeiro.\nC) Correta. Sequência exata: F, V, V, V, F.\nD) Incorreta. O 4º item é verdadeiro ('A arte de viver dá fé').\nE) Incorreta. O 1º item é falso e os itens 2 e 3 são verdadeiros.",
+    "dica": "Pistas geográficas nos versos: 'braços abertos num cartão-postal' = Cristo Redentor; 'Favela da Maré' = Zona Norte do Rio de Janeiro!",
+    "visual": {
+      "type": "table",
+      "title": "Leitura Geográfica da Canção 'Alagados'",
+      "headers": ["Verso", "Significado urbano / espacial", "Item (V/F)"],
+      "rows": [
+        ["\"Lhes nega oportunidades\"", "Segregação e desigualdade de acesso à cidade", "Item 1 = F"],
+        ["\"Palafitas, trapiches, farrapos\"", "Moradia precária em áreas alagadas/periféricas", "Item 2 = V"],
+        ["\"Braços abertos num cartão-postal\" / \"Maré\"", "Referência explícita ao Rio de Janeiro", "Item 3 = V"],
+        ["\"A arte de viver dá fé\"", "Resistência e esperança apesar da precariedade", "Item 4 = V"],
+        ["\"Não vem do mar / Nem das antenas de TV\"", "Rejeita ilusão midiática; não cita shoppings", "Item 5 = F"]
+      ]
+    }
+  },
+  {
+    "id": "2017-Q30",
+    "ano": 2017,
+    "numero": 30,
+    "area": "Ciências Humanas",
+    "topicoCodigo": "H4",
+    "topico": "Globalização, Capitalismo e Desigualdade",
+    "textoApoio": null,
+    "imagem": null,
+    "enunciado": "Os estudos da Globalização apresentam suas diferentes fases e suas diferentes abordagens, dentre estas a econômica e a cultural. Identifique, entre as alternativas a seguir, a sentença que realiza a análise crítica dos efeitos da globalização cultural:",
+    "alternativas": {
+      "A": "A homogeneização da cultura é fruto da necessidade da sociedade em experimentar novos padrões.",
+      "B": "A globalização cultural corresponde ao mesmo conceito de globalização econômica, pois praticamente elimina as desigualdades sociais.",
+      "C": "A globalização cultural torna as sociedades cada vez mais iguais economicamente.",
+      "D": "A homogeneização de padrões ocorre independente do processo de globalização.",
+      "E": "A globalização cultural é um fenômeno da globalização que homogeniza hábitos e consumo das sociedades."
+    },
+    "gabarito": "E",
+    "correcao": "Na análise crítica da globalização cultural, destaca-se a tendência à padronização (homogeneização) de hábitos, gostos, vestuário, alimentação, entretenimento e padrões de consumo ao redor do planeta, impulsionada pela indústria cultural e pelas grandes corporações transnacionais (redes de fast-food, streaming, cinema, marcas globais), frequentemente ameaçando saberes e identidades locais. Portanto, a alternativa correta é (E).",
+    "explicacaoConteudo": "A globalização apresenta múltiplas dimensões: econômica (integração produtiva, comercial e financeira via transnacionais), informacional (redes digitais em tempo real) e cultural (difusão mundial de valores, idiomas, símbolos e bens culturais). Uma crítica central à globalização cultural é a 'homogeneização' ou 'ocidentalização/americanização' dos hábitos de consumo, em tensão com culturas locais.",
+    "analiseAlternativas": "A) Incorreta. A homogeneização não decorre apenas de uma 'necessidade espontânea' da sociedade, mas de estratégias comerciais da indústria cultural e das transnacionais.\nB) Incorreta. Globalização cultural e econômica são dimensões distintas, e nenhuma delas 'elimina as desigualdades sociais' (ao contrário, a globalização tende a concentrar renda).\nC) Incorreta. A difusão cultural global não equaliza economicamente os países nem elimina a pobreza.\nD) Incorreta. A padronização global de hábitos e marcas está diretamente ligada aos fluxos de informação e comércio da globalização.\nE) Correta. Define exatamente o efeito crítico apontado pelos estudos culturais da globalização: a homogeneização de hábitos e de consumo.",
+    "dica": "Em questões sobre globalização cultural, desconfie de qualquer alternativa que diga que ela 'elimina desigualdades' ou 'torna as sociedades iguais economicamente'. O efeito clássico cobrado é a HOMOGENEIZAÇÃO de hábitos e consumo!",
+    "visual": {
+      "type": "table",
+      "title": "Dimensões da Globalização e Seus Efeitos",
+      "headers": ["Dimensão", "Principais agentes", "Efeito crítico principal"],
+      "rows": [
+        ["Econômica", "Transnacionais, bancos, OMC", "Divisão internacional do trabalho e concentração de capital"],
+        ["Técnico-informacional", "Internet, satélites, redes", "Instantaneidade da informação (encurtamento do espaço-tempo)"],
+        ["Cultural", "Indústria cultural, mídia, marcas globais", "Homogeneização de hábitos, valores e consumo (Alt. E)"]
+      ]
+    }
+  }
+]
